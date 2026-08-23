@@ -98,6 +98,7 @@ Authorization                                                          rva=0xC7E
 Authorization                                                          rva=0xCA2EA60    refs=6
 AuthorizationRequiredPushMessage                                       rva=0xC8226E6    refs=2
 AutoStart                                                              rva=0xC6AF65D    refs=1
+AutoXHashTable                                                         rva=0x8AB66E2    refs=1
 AutolaunchHSM                                                          rva=0xC6B842C    refs=4
 Average                                                                rva=0xC5E6B97    refs=5
 AvtDecalVolumeLruCache                                                 rva=0xC5C8EFB    refs=2
@@ -3107,6 +3108,7 @@ all_tiers_done                                                         rva=0xC6D
 allies                                                                 rva=0xC54F878    refs=14
 allies_combat                                                          rva=0xC56F6D9    refs=4
 allocator                                                              rva=0xC48F270    refs=24
+allowCalloutMarkerPing                                                 rva=0x2E4149D    refs=1
 allowServerPauseOnCoopDedi                                             rva=0xE066580    refs=4
 allowWZFavoriteBuilds                                                  rva=0xC59D05E    refs=2
 allow_laststand_decision                                               rva=0xEDEADA0    refs=5
@@ -3156,6 +3158,7 @@ ambush                                                                 rva=0xC59
 ambush_nodes_only                                                      rva=0xC59BE43    refs=2
 amd_driverpackageversion                                               rva=0xD757B30    refs=4
 amd_radeonsoftwareversion                                              rva=0xD757B50    refs=4
+ammoDisplayName                                                        rva=0x8D4AA79    refs=1
 ammoModID                                                              rva=0xC6B7178    refs=2
 ammoalt                                                                rva=0xC6B6E1D    refs=2
 amount                                                                 rva=0xC823FF2    refs=6
@@ -5240,6 +5243,7 @@ control_scheme                                                         rva=0xC6D
 control_scheme                                                         rva=0xCB44CBC    refs=4
 controller                                                             rva=0xC46DCD0    refs=120
 controllerId                                                           rva=0xC6AED63    refs=2
+controllerIndex                                                        rva=0x8913073    refs=1
 controllerIndex                                                        rva=0xC4E867A    refs=22
 controller_activated_time_taken                                        rva=0xC6D1A9B    refs=2
 controller_active                                                      rva=0xD7582D0    refs=4
@@ -5748,6 +5752,7 @@ disable_update_while_turning_off                                       rva=0xC59
 disabled                                                               rva=0xC54ACCC    refs=15
 disband_lobby                                                          rva=0xC8622B0    refs=2
 discard                                                                rva=0xC8904F8    refs=1
+discardxhash                                                           rva=0x89AA4C0    refs=1
 discardxhash                                                           rva=0xC890500    refs=1
 disconnect                                                             rva=0xC6FC0AB    refs=2
 disconnected                                                           rva=0xC822C11    refs=2
@@ -5760,6 +5765,7 @@ dismemberment                                                          rva=0xC7D
 dismembermenttype                                                      rva=0xC7D768C    refs=1
 dispatchEventToParent                                                  rva=0xC6B1F2C    refs=2
 dispatchWhenAvaiable                                                   rva=0xC6AF018    refs=2
+displayAsInt                                                           rva=0x8D47E85    refs=1
 displayMapping                                                         rva=0xC6BE8A4    refs=2
 displayMappingGraphParams                                              rva=0x1060AC50   refs=5
 displayName                                                            rva=0xC6B6FFD    refs=4
@@ -6345,6 +6351,7 @@ effectFogLightmapTexture                                               rva=0x106
 effectLightmapColorTexture                                             rva=0x1060BAE0   refs=5
 el_GR                                                                  rva=0xC86DAEE    refs=1
 elapsed                                                                rva=0xC85ECB0    refs=2
+elapsedTimeSeconds                                                     rva=0x88E4EC1    refs=1
 electrocuteAssists                                                     rva=0xC6E9BAC    refs=2
 electrocutedAndKilled                                                  rva=0xC6E9B93    refs=2
 element                                                                rva=0xC465F0A    refs=18
@@ -7696,6 +7703,7 @@ hellstorm_missile_default                                              rva=0xC4F
 hellstorm_missile_zoom_in                                              rva=0xC4FCB56    refs=1
 hellstorm_missile_zoom_out                                             rva=0xC4FCB3B    refs=1
 helmet                                                                 rva=0xC5347A7    refs=3
+helmetCamDisabled                                                      rva=0x2E41269    refs=1
 henkan                                                                 rva=0xC6B43D5    refs=2
 hepburn                                                                rva=0xC86DD27    refs=2
 heploc                                                                 rva=0xC86DD20    refs=2
@@ -7703,6 +7711,7 @@ hi_IN                                                                  rva=0xC86
 hidden                                                                 rva=0xC593EB2    refs=2
 hideHeader                                                             rva=0xC82A92A    refs=4
 hideInWorldWhenLocked                                                  rva=0xC6B74A2    refs=2
+hideReserveAmmo                                                        rva=0x8D4A729    refs=1
 hide_nvg_goggles                                                       rva=0xC5969BA    refs=2
 hide_upper_body                                                        rva=0xC595E63    refs=2
 hidecloth                                                              rva=0xC59D400    refs=2
@@ -8211,6 +8220,7 @@ inflation                                                              rva=0x133
 infoFeedColor                                                          rva=0xC6B760B    refs=2
 infoString                                                             rva=0xC6B7593    refs=2
 info_player_start                                                      rva=0xC59BEED    refs=2
+info_vehicle_node                                                      rva=0x6C9A88B    refs=1
 info_vehicle_node_notify                                               rva=0xC5C04B9    refs=2
 info_vehicle_node_rotate                                               rva=0xC5C04A0    refs=2
 info_volume                                                            rva=0xC594A2C    refs=2
@@ -8237,6 +8247,7 @@ inity                                                                  rva=0xC76
 innerRadiusValue                                                       rva=0xC6C144F    refs=2
 input                                                                  rva=0xC8A6987    refs=4
 input.last_active_time                                                 rva=0xC6C2DEE    refs=3
+inputSwapEnabled                                                       rva=0x2E40BD6    refs=1
 inputType                                                              rva=0xC6BD06D    refs=14
 input_matrix                                                           rva=0xC86E8B8    refs=2
 input_mode                                                             rva=0xD7594C0    refs=4
@@ -9521,6 +9532,7 @@ nameAllocator                                                          rva=0xC4C
 nameWithHash                                                           rva=0xC6BCCDB    refs=6
 namedMutex-20260822-201027560                                          rva=0x14FAA2D0   refs=16
 namedMutex-20260822-201027560                                          rva=0x14FAC6E0   refs=2
+nameplateSettings                                                      rva=0x2E3FFF2    refs=1
 nameplatesettings                                                      rva=0xC7D6E1D    refs=1
 names                                                                  rva=0xC6B757B    refs=2
 nan-x-zh-min                                                           rva=0xCA0C779    refs=1
@@ -9559,6 +9571,7 @@ nemesisKills                                                           rva=0xC59
 net_const_string_not_found                                             rva=0xC58F030    refs=2
 net_mode                                                               rva=0xD75A090    refs=4
 netascii                                                               rva=0xCB400B8    refs=2
+netcodeVersion                                                         rva=0x88E43C2    refs=1
 netconststrings                                                        rva=0xC7D688E    refs=1
 netmodel                                                               rva=0xC59D548    refs=2
 network                                                                rva=0xC47152B    refs=1
@@ -9683,6 +9696,7 @@ numItemsShown                                                          rva=0xC82
 numMarkers                                                             rva=0xC825648    refs=2
 numMessages                                                            rva=0xC8254DF    refs=2
 numPlayers                                                             rva=0xC6E6573    refs=2
+numQoSPlayers                                                          rva=0x88E388C    refs=1
 numRapidFireBullets                                                    rva=0xC6BCE78    refs=2
 numRows                                                                rva=0xC6BED65    refs=4
 numTeams                                                               rva=0xC6E656A    refs=2
@@ -10066,6 +10080,7 @@ per_primitive_shading_rate_supported_with_viewport_indexing            rva=0x149
 per_process_virtual_addressing_max_size                                rva=0x1492BA30   refs=4
 per_resource_virtual_addressing_max_size                               rva=0x1492BA60   refs=4
 percentileRank                                                         rva=0xC822030    refs=4
+perf_camera                                                            rva=0x6C9A3D6    refs=1
 perf_camera                                                            rva=0xF0BC3E0    refs=3
 perfect_enemy_info                                                     rva=0xC59A38C    refs=2
 perfinfo_handle_count                                                  rva=0xD75A220    refs=4
@@ -10290,6 +10305,7 @@ playlist                                                               rva=0xC6D
 playlistID                                                             rva=0xC6BC486    refs=2
 playlistIds                                                            rva=0xC823CF2    refs=2
 playlistRef                                                            rva=0xC6BC50F    refs=2
+playlistVersion                                                        rva=0x88E4006    refs=1
 playlistVersion                                                        rva=0xC823CE2    refs=2
 playlist_entry                                                         rva=0xC736E00    refs=4
 playlist_id                                                            rva=0xC6E1608    refs=6
@@ -10399,6 +10415,7 @@ previousSessionPrivateKey                                              rva=0xC82
 price                                                                  rva=0xC6BBE22    refs=6
 primary                                                                rva=0xC596768    refs=4
 primaryAxis                                                            rva=0xC6BF1E1    refs=2
+primaryProject                                                         rva=0x8B8A311    refs=1
 primary_black_cer                                                      rva=0xC749965    refs=1
 primary_black_jup                                                      rva=0xC7498C4    refs=1
 primary_bold_cer                                                       rva=0xC749977    refs=1
@@ -11185,6 +11202,7 @@ script_impulse_field                                                   rva=0xC59
 script_item                                                            rva=0xC597F53    refs=2
 script_linkname                                                        rva=0xC596A79    refs=2
 script_loadgame_continue                                               rva=0x13A2EF80   refs=4
+script_model                                                           rva=0x6C9BFC0    refs=1
 script_model                                                           rva=0xC594409    refs=2
 script_noteworthy                                                      rva=0xC596A89    refs=2
 script_origin                                                          rva=0xC594416    refs=2
@@ -11192,6 +11210,7 @@ script_override                                                        rva=0xC59
 script_penalty                                                         rva=0xC594464    refs=2
 script_struct                                                          rva=0xC52EFAC    refs=4
 script_struct_traverse                                                 rva=0xF0BC440    refs=3
+script_vehicle                                                         rva=0x6C9C3BC    refs=1
 script_vehicle                                                         rva=0xC595430    refs=2
 script_weapon                                                          rva=0xC594430    refs=2
 scriptable                                                             rva=0xC471558    refs=4
@@ -11222,7 +11241,10 @@ sd_stream                                                              rva=0xC73
 sd_stream_buf_read_file_err                                            rva=0xD75A690    refs=4
 sd_stream_buf_read_not_open                                            rva=0xD75A6B0    refs=4
 search                                                                 rva=0xC7EEA2F    refs=2
+searchContext                                                          rva=0x88E5D49    refs=1
 searchProviders                                                        rva=0xC7EEAA2    refs=2
+searchStatus                                                           rva=0x88E528A    refs=1
+searchStatus                                                           rva=0x88E56DB    refs=1
 searchTerm                                                             rva=0xC7EEA6C    refs=2
 searchType                                                             rva=0xC7EEA00    refs=8
 search_objects                                                         rva=0xC762791    refs=2
@@ -11587,6 +11609,9 @@ slayer_zoom_in                                                         rva=0xC4F
 slayer_zoom_out                                                        rva=0xC4F4757    refs=3
 slide_start                                                            rva=0xC5239A0    refs=2
 slideangle                                                             rva=0xC5989C8    refs=2
+sliderLabelUnits                                                       rva=0x8D4768B    refs=1
+sliderMaxVal                                                           rva=0x8D47B65    refs=1
+sliderMinVal                                                           rva=0x8D4782E    refs=1
 slidetosupineratio                                                     rva=0xC596DB6    refs=2
 sloadouts_commit                                                       rva=0xC6E4213    refs=5
 sloadouts_delete                                                       rva=0xC6E4202    refs=5
@@ -11761,6 +11786,7 @@ spatialcinematics                                                      rva=0xC7D
 spawn                                                                  rva=0xC4F6902    refs=6
 spawnAngle                                                             rva=0xC6C0182    refs=2
 spawnDistance                                                          rva=0xC6C0174    refs=2
+spawnProtectionTimer                                                   rva=0x2E420C7    refs=1
 spawnTime_msFromMatchStart                                             rva=0xC59D20F    refs=2
 spawn_ai                                                               rva=0xC5945BB    refs=2
 spawn_id                                                               rva=0xC558328    refs=10
@@ -11783,6 +11809,7 @@ specialty_armorpiercing                                                rva=0xC59
 specialty_glintlrg                                                     rva=0xC59B2F6    refs=2
 specialty_glintmed                                                     rva=0xC59B309    refs=2
 specialty_glintsml                                                     rva=0xC59B31C    refs=2
+spectateModeAllowed                                                    rva=0x2E3F514    refs=1
 spectator                                                              rva=0xC54F864    refs=6
 spectator_aerialcam                                                    rva=0xC533459    refs=2
 spectator_firstperson                                                  rva=0xC53346D    refs=4
@@ -13322,6 +13349,7 @@ virtualTexturingSectorsInfo                                            rva=0x106
 virtualTexturingSelfShadows                                            rva=0x1060B920   refs=5
 virtualcutoutmap                                                       rva=0xC7D7AC3    refs=1
 visDistData                                                            rva=0xC6AE448    refs=2
+visibilityLevel                                                        rva=0x8B8A664    refs=1
 visionset                                                              rva=0xC7D7539    refs=1
 visualscript                                                           rva=0xC7D7A4D    refs=1
 vivid                                                                  rva=0xC86E388    refs=2

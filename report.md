@@ -1,27 +1,27 @@
 # dvar dump report
 
 - image base: `0x7FF71FBE0000`
-- generated: 2026-08-23 00:04:36
-- strings indexed: 143935
-- dvar shaped strings: 32505
-- referenced name strings: 13756
+- generated: 2026-08-23 03:15:16
+- strings indexed: 143963
+- dvar shaped strings: 32533
+- referenced name strings: 13784
 - registrars found: 131
 - dvar records: 46756
 - named dvars: 8369
-- hash only unresolved: 29799
-- hashes reversed: 2611
+- hash only unresolved: 29798
+- hashes reversed: 2612
 - name hash confirmed: 0
 - table entries: 5358
 - hexrays: True
 - raw string scan: False
 - raw xref scan: True
-- elapsed sec: 590.2
+- elapsed sec: 451.9
 
 ## Registrars
 
 | rva | label | call sites | distinct names | name slot | desc slot | flags slot |
 |---|---|---|---|---|---|---|
-| `0xA71A400` | sub_7FF72A2FA400 | 3073 | 2514 | 1 | None | 3 |
+| `0xA71A400` | sub_7FF72A2FA400 | 3073 | 2517 | 1 | None | 3 |
 | `0x8C95B30` | sub_7FF728875B30 | 643 | 1252 | 8 | None | None |
 | `0x88C6C60` | sub_7FF7284A6C60 | 508 | 651 | 8 | None | None |
 | `0x1CB0CD0` | sub_7FF721890CD0 | 617 | 615 | 2 | None | 1 |
@@ -42,7 +42,7 @@
 | `0xB213670` | sub_7FF72ADF3670 | 149 | 118 | None | None | None |
 | `0xB2C03B0` | sub_7FF72AEA03B0 | 564 | 116 | 2 | None | None |
 | `0x91B2B00` | sub_7FF728D92B00 | 1605 | 114 | 2 | None | None |
-| `0xB2DD7E0` | sub_7FF72AEBD7E0 | 197 | 112 | 2 | None | None |
+| `0xB2DD7E0` | sub_7FF72AEBD7E0 | 197 | 113 | 2 | None | None |
 | `0x88C3C50` | sub_7FF7284A3C50 | 293 | 110 | 1 | None | None |
 | `0xB32C990` | sub_7FF72AF0C990 | 231 | 99 | 1 | None | None |
 | `0xB32C080` | sub_7FF72AF0C080 | 238 | 85 | 1 | None | None |
@@ -80,8 +80,8 @@
 | `0x9F2AD80` | sub_7FF729B0AD80 | 64 | 37 | 0 | None | None |
 | `0xB867510` | sub_7FF72B447510 | 201 | 36 | 1 | None | None |
 | `0x68FCE60` | sub_7FF7264DCE60 | 1814 | 36 | None | None | 2 |
+| `0x8BA9810` | sub_7FF728789810 | 2595 | 36 | 4 | None | None |
 | `0xB2DE850` | sub_7FF72AEBE850 | 561 | 35 | 9 | None | 3 |
-| `0x8BA9810` | sub_7FF728789810 | 2595 | 35 | 4 | None | None |
 | `0x907D5F0` | sub_7FF728C5D5F0 | 33 | 33 | 1 | None | 5 |
 | `0xB328D10` | sub_7FF72AF08D10 | 99 | 31 | 1 | None | None |
 | `0xB337510` | sub_7FF72AF17510 | 176 | 31 | 1 | None | None |
@@ -158,3 +158,5 @@
 - Flag bit names in `DVAR_FLAGS` are a Quake-lineage guess; verify against this build before trusting `flags_decoded`.
 - `default`/`min`/`max` are positional heuristics over the unclaimed numeric slots. `args` in dvars.json holds every recovered argument verbatim - trust that first.
 - Hash-only registrations are reversed against strings in this image plus the configured wordlists; anything else lands in unresolved_hashes.txt.
+- `confidence: medium` means at least one of the name / default / range / flags values was written before an intervening call. Optimised code legitimately keeps arguments live across calls, so these are usually right, but they are the ones to spot-check first - the raw argument carries `crossed_call: true`.
+- A record whose `hash_match` is true had a literal name and a literal hash at the same call site that agree: that name is proven, not inferred.

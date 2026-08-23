@@ -1,4 +1,4 @@
-# dvar dump - image base 0x7FF71FBE0000 - 2026-08-23 00:04:22
+# dvar dump - image base 0x7FF71FBE0000 - 2026-08-23 03:15:00
 # 46756 dvars from 131 registrars
 #
 #?                                                               flags=0x1(ARCHIVE)
@@ -13191,8 +13191,6 @@ $X                                                               flags=0x80(SAVE
                                                                    @ 0x8BEB084  <- sub_7FF720ADBB00
 #0x57170CA591EFD385                                              flags=0x30(INIT|LATCHED)
                                                                    @ 0x8BF8AFB  <- sub_7FF720ADBB00
-#0x571D5C215BAE0BFD                                              
-                                                                   @ 0x8B98C3B  <- sub_7FF728789810
 #0x571F5C084EE45494                                              flags=0x30(INIT|LATCHED)
                                                                    @ 0x8E1F1A1  <- sub_7FF720ADBB00
 #0x572242BA7F77B653                                              flags=0x30(INIT|LATCHED)
@@ -40771,8 +40769,6 @@ Unsubscribe
                                                                    @ 0x8BA9793  <- sub_7FF728789810
 UnsubscribeFromAllModels                                         
                                                                    @ 0x8BA94D5  <- sub_7FF72AEBC910
-UnsubscribeFromAllModels                                         flags=0x0()
-                                                                   @ 0x8BA94EF  <- sub_7FF72AEBE850
 UnsubscribeFromAllModels                                         
                                                                    @ 0x8BA9508  <- sub_7FF728789810
 UnsubscribeFromAllModels                                         
@@ -40791,6 +40787,8 @@ UnsubscribeFromAllModels
                                                                    @ 0x8BA95B7  <- sub_7FF728789810
 UnsubscribeFromAllModels                                         
                                                                    @ 0x8BA95D0  <- sub_7FF728789810
+UnsubscribeFromAllModels                                         flags=0x0()
+                                                                   @ 0x8BA94EF  <- sub_7FF72AEBE850
 UnwrapMaskedQuery                                                flags=0x0()
                                                                    @ 0x9EECA9B  <- sub_7FF729AA9C00
 UnwrapMaskedTarget                                               flags=0x0()
@@ -48858,6 +48856,8 @@ input.last_active_time                                           bool  default=0
                                                                    @ 0x908BA03  <- sub_7FF728C5C930
 inputSwapEnabled                                                 flags=0x1(ARCHIVE)
                                                                    @ 0x2E40D37  <- sub_7FF72A2FA400
+inputSwapEnabled                                                 
+                                                                   @ 0x8B98C3B  <- sub_7FF728789810
 inputType                                                        
                                                                    @ 0xB61E6F0  <- sub_7FF72AF0E400
 inputType                                                        

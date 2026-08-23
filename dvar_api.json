@@ -5,7 +5,7 @@
     "rva_hex": "0xA71A400",
     "label": "sub_7FF72A2FA400",
     "call_sites": 3073,
-    "distinct_name_args": 2514,
+    "distinct_name_args": 2517,
     "roles": {
       "name": 1,
       "description": null,
@@ -2202,7 +2202,7 @@
     "rva_hex": "0xB2DD7E0",
     "label": "sub_7FF72AEBD7E0",
     "call_sites": 197,
-    "distinct_name_args": 112,
+    "distinct_name_args": 113,
     "roles": {
       "name": 2,
       "description": null,
@@ -6166,6 +6166,110 @@
     }
   },
   {
+    "ea": 140699512641552,
+    "rva": 146446352,
+    "rva_hex": "0x8BA9810",
+    "label": "sub_7FF728789810",
+    "call_sites": 2595,
+    "distinct_name_args": 36,
+    "roles": {
+      "name": 4,
+      "description": null,
+      "hash": 1,
+      "flags": null,
+      "arity": 3,
+      "value_slots": [],
+      "type": null
+    },
+    "slot_scores": {
+      "name": [
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        7,
+        0,
+        5,
+        0
+      ],
+      "desc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "imm": [
+        0,
+        2547,
+        0,
+        30,
+        0,
+        9,
+        0,
+        7,
+        0,
+        5
+      ],
+      "float": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "str": [
+        0,
+        0,
+        2595,
+        0,
+        9,
+        0,
+        7,
+        0,
+        5,
+        0
+      ],
+      "hash": [
+        0,
+        2547,
+        0,
+        0,
+        0,
+        9,
+        0,
+        7,
+        0,
+        5
+      ],
+      "resolved": [
+        0,
+        2547,
+        2595,
+        30,
+        9,
+        9,
+        7,
+        7,
+        5,
+        5
+      ],
+      "callsites": 2595
+    }
+  },
+  {
     "ea": 140699553753168,
     "rva": 187557968,
     "rva_hex": "0xB2DE850",
@@ -6267,110 +6371,6 @@
         10
       ],
       "callsites": 561
-    }
-  },
-  {
-    "ea": 140699512641552,
-    "rva": 146446352,
-    "rva_hex": "0x8BA9810",
-    "label": "sub_7FF728789810",
-    "call_sites": 2595,
-    "distinct_name_args": 35,
-    "roles": {
-      "name": 4,
-      "description": null,
-      "hash": 1,
-      "flags": null,
-      "arity": 3,
-      "value_slots": [],
-      "type": null
-    },
-    "slot_scores": {
-      "name": [
-        0,
-        0,
-        0,
-        0,
-        9,
-        0,
-        7,
-        0,
-        5,
-        0
-      ],
-      "desc": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "imm": [
-        0,
-        2547,
-        0,
-        30,
-        0,
-        9,
-        0,
-        7,
-        0,
-        5
-      ],
-      "float": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "str": [
-        0,
-        0,
-        2595,
-        0,
-        9,
-        0,
-        7,
-        0,
-        5,
-        0
-      ],
-      "hash": [
-        0,
-        2547,
-        0,
-        0,
-        0,
-        9,
-        0,
-        7,
-        0,
-        5
-      ],
-      "resolved": [
-        0,
-        2547,
-        2595,
-        30,
-        9,
-        9,
-        7,
-        7,
-        5,
-        5
-      ],
-      "callsites": 2595
     }
   },
   {
