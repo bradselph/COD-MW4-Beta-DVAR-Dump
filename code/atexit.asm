@@ -1,0 +1,8 @@
+00007FF72BEBA764  sub     rsp, 28h
+00007FF72BEBA768  call    _onexit
+00007FF72BEBA76D  neg     rax
+00007FF72BEBA770  sbb     eax, eax
+00007FF72BEBA772  neg     eax
+00007FF72BEBA774  dec     eax
+00007FF72BEBA776  add     rsp, 28h
+00007FF72BEBA77A  retn

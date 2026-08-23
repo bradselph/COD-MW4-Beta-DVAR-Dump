@@ -1,0 +1,3720 @@
+// sub_7FF72188B140 @ rva 0x1CAB140 - registers 616 dvars
+
+00007FF72188B140  sub     rsp, 298h
+00007FF72188B147  mov     rax, cs:__security_cookie
+00007FF72188B14E  xor     rax, rsp
+00007FF72188B151  mov     [rsp+298h+var_8], rax
+00007FF72188B159  lea     rcx, [rsp+298h+var_9]
+00007FF72188B161  call    sub_7FF7218909B0
+00007FF72188B166  lea     rcx, unk_7FF72D329BA0
+00007FF72188B16D  lea     r8, aChangelist; "changelist"
+00007FF72188B174  xor     edx, edx
+00007FF72188B176  call    sub_7FF721890CD0
+00007FF72188B17B  lea     rcx, [rsp+298h+var_A]
+00007FF72188B183  call    sub_7FF721891220
+00007FF72188B188  lea     rcx, unk_7FF72D329BC4
+00007FF72188B18F  lea     r8, aKvpBufferSize; "kvp_buffer_size"
+00007FF72188B196  mov     edx, 1
+00007FF72188B19B  call    sub_7FF721890CD0
+00007FF72188B1A0  lea     rcx, [rsp+298h+var_B]
+00007FF72188B1A8  call    sub_7FF721891540
+00007FF72188B1AD  lea     rcx, unk_7FF72D329BE8
+00007FF72188B1B4  lea     r8, aKvpBufferUsed; "kvp_buffer_used"
+00007FF72188B1BB  mov     edx, 2
+00007FF72188B1C0  call    sub_7FF721890CD0
+00007FF72188B1C5  lea     rcx, [rsp+298h+var_C]
+00007FF72188B1CD  call    sub_7FF721891860
+00007FF72188B1D2  lea     rcx, unk_7FF72D329C0C
+00007FF72188B1D9  lea     r8, aKvpBufferUsedP; "kvp_buffer_used_percent"
+00007FF72188B1E0  mov     edx, 3
+00007FF72188B1E5  call    sub_7FF721890CD0
+00007FF72188B1EA  lea     rcx, [rsp+298h+var_D]
+00007FF72188B1F2  call    sub_7FF721891B90
+00007FF72188B1F7  lea     rcx, unk_7FF72D329C30
+00007FF72188B1FE  lea     r8, aPlatform; "platform"
+00007FF72188B205  mov     edx, 4
+00007FF72188B20A  call    sub_7FF721890CD0
+00007FF72188B20F  lea     rcx, [rsp+298h+var_E]
+00007FF72188B217  call    sub_7FF721891EB0
+00007FF72188B21C  lea     rcx, unk_7FF72D329C54
+00007FF72188B223  lea     r8, aProject_0; "project"
+00007FF72188B22A  mov     edx, 5
+00007FF72188B22F  call    sub_7FF721890CD0
+00007FF72188B234  lea     rcx, [rsp+298h+var_F]
+00007FF72188B23C  call    sub_7FF7218921C0
+00007FF72188B241  lea     rcx, unk_7FF72D329C78
+00007FF72188B248  lea     r8, aSubmitter; "submitter"
+00007FF72188B24F  mov     edx, 6
+00007FF72188B254  call    sub_7FF721890CD0
+00007FF72188B259  lea     rcx, [rsp+298h+var_10]
+00007FF72188B261  call    sub_7FF7218924E0
+00007FF72188B266  lea     rcx, unk_7FF72D329C9C
+00007FF72188B26D  lea     r8, aToolname; "toolname"
+00007FF72188B274  mov     edx, 7
+00007FF72188B279  call    sub_7FF721890CD0
+00007FF72188B27E  lea     rcx, [rsp+298h+var_11]
+00007FF72188B286  call    sub_7FF721892800
+00007FF72188B28B  lea     rcx, unk_7FF72D329CC0
+00007FF72188B292  lea     r8, aAftermathCrash; "aftermath_crashdump_status"
+00007FF72188B299  mov     edx, 8
+00007FF72188B29E  call    sub_7FF721890CD0
+00007FF72188B2A3  lea     rcx, [rsp+298h+var_12]
+00007FF72188B2AB  call    sub_7FF721892B40
+00007FF72188B2B0  lea     rcx, unk_7FF72D329CE4
+00007FF72188B2B7  lea     r8, aAftermathDevic; "aftermath_device_status"
+00007FF72188B2BE  mov     edx, 9
+00007FF72188B2C3  call    sub_7FF721890CD0
+00007FF72188B2C8  lea     rcx, [rsp+298h+var_13]
+00007FF72188B2D0  call    sub_7FF721892E70
+00007FF72188B2D5  lea     rcx, unk_7FF72D329D08
+00007FF72188B2DC  lea     r8, aAftermathFeatu; "aftermath_features"
+00007FF72188B2E3  mov     edx, 0Ah
+00007FF72188B2E8  call    sub_7FF721890CD0
+00007FF72188B2ED  lea     rcx, [rsp+298h+var_14]
+00007FF72188B2F5  call    sub_7FF7218931A0
+00007FF72188B2FA  lea     rcx, unk_7FF72D329D2C
+00007FF72188B301  lea     r8, aAftermathFinge; "aftermath_fingerprint_hash"
+00007FF72188B308  mov     edx, 0Bh
+00007FF72188B30D  call    sub_7FF721890CD0
+00007FF72188B312  lea     rcx, [rsp+298h+var_15]
+00007FF72188B31A  call    sub_7FF7218934E0
+00007FF72188B31F  lea     rcx, unk_7FF72D329D50
+00007FF72188B326  lea     r8, aAftermathFinge_0; "aftermath_fingerprint_quality"
+00007FF72188B32D  mov     edx, 0Ch
+00007FF72188B332  call    sub_7FF721890CD0
+00007FF72188B337  lea     rcx, [rsp+298h+var_16]
+00007FF72188B33F  call    sub_7FF721893820
+00007FF72188B344  lea     rcx, unk_7FF72D329D74
+00007FF72188B34B  lea     r8, aAftermathPagef; "aftermath_pagefault_gpu_va"
+00007FF72188B352  mov     edx, 0Dh
+00007FF72188B357  call    sub_7FF721890CD0
+00007FF72188B35C  lea     rcx, [rsp+298h+var_17]
+00007FF72188B364  call    sub_7FF721893B60
+00007FF72188B369  lea     rcx, unk_7FF72D329D98
+00007FF72188B370  lea     r8, aAftermathPagef_0; "aftermath_pagefault_occurred"
+00007FF72188B377  mov     edx, 0Eh
+00007FF72188B37C  call    sub_7FF721890CD0
+00007FF72188B381  lea     rcx, [rsp+298h+var_18]
+00007FF72188B389  call    sub_7FF721893EA0
+00007FF72188B38E  lea     rcx, unk_7FF72D329DBC
+00007FF72188B395  lea     r8, aAftermathResou; "aftermath_resource"
+00007FF72188B39C  mov     edx, 0Fh
+00007FF72188B3A1  call    sub_7FF721890CD0
+00007FF72188B3A6  lea     rcx, [rsp+298h+var_19]
+00007FF72188B3AE  call    sub_7FF7218941D0
+00007FF72188B3B3  lea     rcx, unk_7FF72D329DE0
+00007FF72188B3BA  lea     r8, aAftermathPagef_1; "aftermath_pagefault_size"
+00007FF72188B3C1  mov     edx, 10h
+00007FF72188B3C6  call    sub_7FF721890CD0
+00007FF72188B3CB  lea     rcx, [rsp+298h+var_1A]
+00007FF72188B3D3  call    sub_7FF721894510
+00007FF72188B3D8  lea     rcx, unk_7FF72D329E04
+00007FF72188B3DF  lea     r8, aAftermathShade; "aftermath_shader"
+00007FF72188B3E6  mov     edx, 11h
+00007FF72188B3EB  call    sub_7FF721890CD0
+00007FF72188B3F0  lea     rcx, [rsp+298h+var_1B]
+00007FF72188B3F8  call    sub_7FF721894840
+00007FF72188B3FD  lea     rcx, unk_7FF72D329E28
+00007FF72188B404  lea     r8, aAmdDriverpacka; "amd_driverpackageversion"
+00007FF72188B40B  mov     edx, 12h
+00007FF72188B410  call    sub_7FF721890CD0
+00007FF72188B415  lea     rcx, [rsp+298h+var_1C]
+00007FF72188B41D  call    sub_7FF721894B80
+00007FF72188B422  lea     rcx, unk_7FF72D329E4C
+00007FF72188B429  lea     r8, aAmdRadeonsoftw; "amd_radeonsoftwareversion"
+00007FF72188B430  mov     edx, 13h
+00007FF72188B435  call    sub_7FF721890CD0
+00007FF72188B43A  lea     rcx, [rsp+298h+var_1D]
+00007FF72188B442  call    sub_7FF721894EC0
+00007FF72188B447  lea     rcx, unk_7FF72D329E70
+00007FF72188B44E  lea     r8, aAssertExpressi; "assert_expression"
+00007FF72188B455  mov     edx, 14h
+00007FF72188B45A  call    sub_7FF721890CD0
+00007FF72188B45F  lea     rcx, [rsp+298h+var_1E]
+00007FF72188B467  call    sub_7FF7218951F0
+00007FF72188B46C  lea     rcx, unk_7FF72D329E94
+00007FF72188B473  lea     r8, aAssertMessage; "assert_message"
+00007FF72188B47A  mov     edx, 15h
+00007FF72188B47F  call    sub_7FF721890CD0
+00007FF72188B484  lea     rcx, [rsp+298h+var_1F]
+00007FF72188B48C  call    sub_7FF721895510
+00007FF72188B491  lea     rcx, unk_7FF72D329EB8
+00007FF72188B498  lea     r8, aAssertOccurred; "assert_occurred"
+00007FF72188B49F  mov     edx, 16h
+00007FF72188B4A4  call    sub_7FF721890CD0
+00007FF72188B4A9  lea     rcx, [rsp+298h+var_20]
+00007FF72188B4B1  call    sub_7FF721895830
+00007FF72188B4B6  lea     rcx, unk_7FF72D329EDC
+00007FF72188B4BD  lea     r8, aBackendViewpos; "backend_viewpos"
+00007FF72188B4C4  mov     edx, 17h
+00007FF72188B4C9  call    sub_7FF721890CD0
+00007FF72188B4CE  lea     rcx, [rsp+298h+var_21]
+00007FF72188B4D6  call    sub_7FF721895B50
+00007FF72188B4DB  lea     rcx, unk_7FF72D329F00
+00007FF72188B4E2  lea     r8, aBelowMinspecs; "below_minspecs"
+00007FF72188B4E9  mov     edx, 18h
+00007FF72188B4EE  call    sub_7FF721890CD0
+00007FF72188B4F3  lea     rcx, [rsp+298h+var_22]
+00007FF72188B4FB  call    sub_7FF721895E70
+00007FF72188B500  lea     rcx, unk_7FF72D329F24
+00007FF72188B507  lea     r8, aBelowMinspecsG; "below_minspecs_gpu_driver_msg"
+00007FF72188B50E  mov     edx, 19h
+00007FF72188B513  call    sub_7FF721890CD0
+00007FF72188B518  lea     rcx, [rsp+298h+var_23]
+00007FF72188B520  call    sub_7FF7218961B0
+00007FF72188B525  lea     rcx, unk_7FF72D329F48
+00007FF72188B52C  lea     r8, aBelowMinspecsG_0; "below_minspecs_global_memory"
+00007FF72188B533  mov     edx, 1Ah
+00007FF72188B538  call    sub_7FF721890CD0
+00007FF72188B53D  lea     rcx, [rsp+298h+var_24]
+00007FF72188B545  call    sub_7FF7218964F0
+00007FF72188B54A  lea     rcx, unk_7FF72D329F6C
+00007FF72188B551  lea     r8, aBelowMinspecsV; "below_minspecs_virtual_memory"
+00007FF72188B558  mov     edx, 1Bh
+00007FF72188B55D  call    sub_7FF721890CD0
+00007FF72188B562  lea     rcx, [rsp+298h+var_25]
+00007FF72188B56A  call    sub_7FF721896830
+00007FF72188B56F  lea     rcx, unk_7FF72D329F90
+00007FF72188B576  lea     r8, aBelowMinspecsO; "below_minspecs_os"
+00007FF72188B57D  mov     edx, 1Ch
+00007FF72188B582  call    sub_7FF721890CD0
+00007FF72188B587  lea     rcx, [rsp+298h+var_26]
+00007FF72188B58F  call    sub_7FF721896B60
+00007FF72188B594  lea     rcx, unk_7FF72D329FB4
+00007FF72188B59B  lea     r8, aBelowMinspecsV_0; "below_minspecs_vram"
+00007FF72188B5A2  mov     edx, 1Dh
+00007FF72188B5A7  call    sub_7FF721890CD0
+00007FF72188B5AC  lea     rcx, [rsp+298h+var_27]
+00007FF72188B5B4  call    sub_7FF721896E90
+00007FF72188B5B9  lea     rcx, unk_7FF72D329FD8
+00007FF72188B5C0  lea     r8, aBnetBcLogContr; "bnet_bc_log_control"
+00007FF72188B5C7  mov     edx, 1Eh
+00007FF72188B5CC  call    sub_7FF721890CD0
+00007FF72188B5D1  lea     rcx, [rsp+298h+var_28]
+00007FF72188B5D9  call    sub_7FF7218971C0
+00007FF72188B5DE  lea     rcx, unk_7FF72D329FFC
+00007FF72188B5E5  lea     r8, aBnetBcLogFileE; "bnet_bc_log_file_error"
+00007FF72188B5EC  mov     edx, 1Fh
+00007FF72188B5F1  call    sub_7FF721890CD0
+00007FF72188B5F6  lea     rcx, [rsp+298h+var_29]
+00007FF72188B5FE  call    sub_7FF7218974F0
+00007FF72188B603  lea     rcx, unk_7FF72D32A020
+00007FF72188B60A  lea     r8, aBnetBcLogPathE; "bnet_bc_log_path_error"
+00007FF72188B611  mov     edx, 20h ; ' '
+00007FF72188B616  call    sub_7FF721890CD0
+00007FF72188B61B  lea     rcx, [rsp+298h+var_2A]
+00007FF72188B623  call    sub_7FF721897820
+00007FF72188B628  lea     rcx, unk_7FF72D32A044
+00007FF72188B62F  lea     r8, aBnetBcLogs; "bnet_bc_logs"
+00007FF72188B636  mov     edx, 21h ; '!'
+00007FF72188B63B  call    sub_7FF721890CD0
+00007FF72188B640  lea     rcx, [rsp+298h+var_2B]
+00007FF72188B648  call    sub_7FF721897B40
+00007FF72188B64D  lea     rcx, unk_7FF72D32A068
+00007FF72188B654  lea     r8, aBnetErrDiag; "bnet_err_diag"
+00007FF72188B65B  mov     edx, 22h ; '"'
+00007FF72188B660  call    sub_7FF721890CD0
+00007FF72188B665  lea     rcx, [rsp+298h+var_2C]
+00007FF72188B66D  call    sub_7FF721897E60
+00007FF72188B672  lea     rcx, unk_7FF72D32A08C
+00007FF72188B679  lea     r8, aBreadcrumbsLev; "breadcrumbs_level"
+00007FF72188B680  mov     edx, 23h ; '#'
+00007FF72188B685  call    sub_7FF721890CD0
+00007FF72188B68A  lea     rcx, [rsp+298h+var_2D]
+00007FF72188B692  call    sub_7FF721898190
+00007FF72188B697  lea     rcx, unk_7FF72D32A0B0
+00007FF72188B69E  lea     r8, aBspVersion; "bsp_version"
+00007FF72188B6A5  mov     edx, 24h ; '$'
+00007FF72188B6AA  call    sub_7FF721890CD0
+00007FF72188B6AF  lea     rcx, [rsp+298h+var_2E]
+00007FF72188B6B7  call    sub_7FF7218984B0
+00007FF72188B6BC  lea     rcx, unk_7FF72D32A0D4
+00007FF72188B6C3  lea     r8, aBuilder; "builder"
+00007FF72188B6CA  mov     edx, 25h ; '%'
+00007FF72188B6CF  call    sub_7FF721890CD0
+00007FF72188B6D4  lea     rcx, [rsp+298h+var_2F]
+00007FF72188B6DC  call    sub_7FF7218987C0
+00007FF72188B6E1  lea     rcx, unk_7FF72D32A0F8
+00007FF72188B6E8  lea     r8, aBuildExeDateti; "build_exe_datetime"
+00007FF72188B6EF  mov     edx, 26h ; '&'
+00007FF72188B6F4  call    sub_7FF721890CD0
+00007FF72188B6F9  lea     rcx, [rsp+298h+var_30]
+00007FF72188B701  call    sub_7FF721898AF0
+00007FF72188B706  lea     rcx, unk_7FF72D32A11C
+00007FF72188B70D  lea     r8, aBuildNumber; "build_number"
+00007FF72188B714  mov     edx, 27h ; '''
+00007FF72188B719  call    sub_7FF721890CD0
+00007FF72188B71E  lea     rcx, [rsp+298h+var_31]
+00007FF72188B726  call    sub_7FF721898E10
+00007FF72188B72B  lea     rcx, unk_7FF72D32A140
+00007FF72188B732  lea     r8, aBuildTypeBeta; "build_type_beta"
+00007FF72188B739  mov     edx, 28h ; '('
+00007FF72188B73E  call    sub_7FF721890CD0
+00007FF72188B743  lea     rcx, [rsp+298h+var_32]
+00007FF72188B74B  call    sub_7FF721899130
+00007FF72188B750  lea     rcx, unk_7FF72D32A164
+00007FF72188B757  lea     r8, aBuildTypeCerBu; "build_type_cer_build"
+00007FF72188B75E  mov     edx, 29h ; ')'
+00007FF72188B763  call    sub_7FF721890CD0
+00007FF72188B768  lea     rcx, [rsp+298h+var_33]
+00007FF72188B770  call    sub_7FF721899460
+00007FF72188B775  lea     rcx, unk_7FF72D32A188
+00007FF72188B77C  lea     r8, aBuildTypeCia; "build_type_cia"
+00007FF72188B783  mov     edx, 2Ah ; '*'
+00007FF72188B788  call    sub_7FF721890CD0
+00007FF72188B78D  lea     rcx, [rsp+298h+var_34]
+00007FF72188B795  call    sub_7FF721899780
+00007FF72188B79A  lea     rcx, unk_7FF72D32A1AC
+00007FF72188B7A1  lea     r8, aBuildTypeCodhq; "build_type_codhq_core"
+00007FF72188B7A8  mov     edx, 2Bh ; '+'
+00007FF72188B7AD  call    sub_7FF721890CD0
+00007FF72188B7B2  lea     rcx, [rsp+298h+var_35]
+00007FF72188B7BA  call    sub_7FF721899AB0
+00007FF72188B7BF  lea     rcx, unk_7FF72D32A1D0
+00007FF72188B7C6  lea     r8, aBuildTypeConta; "build_type_containerless"
+00007FF72188B7CD  mov     edx, 2Ch ; ','
+00007FF72188B7D2  call    sub_7FF721890CD0
+00007FF72188B7D7  lea     rcx, [rsp+298h+var_36]
+00007FF72188B7DF  call    sub_7FF721899DF0
+00007FF72188B7E4  lea     rcx, unk_7FF72D32A1F4
+00007FF72188B7EB  lea     r8, aBuildTypeDisab; "build_type_disable_uds"
+00007FF72188B7F2  mov     edx, 2Dh ; '-'
+00007FF72188B7F7  call    sub_7FF721890CD0
+00007FF72188B7FC  lea     rcx, [rsp+298h+var_37]
+00007FF72188B804  call    sub_7FF72189A120
+00007FF72188B809  lea     rcx, unk_7FF72D32A218
+00007FF72188B810  lea     r8, aBuildTypeForce; "build_type_forced_devenv"
+00007FF72188B817  mov     edx, 2Eh ; '.'
+00007FF72188B81C  call    sub_7FF721890CD0
+00007FF72188B821  lea     rcx, [rsp+298h+var_38]
+00007FF72188B829  call    sub_7FF72189A460
+00007FF72188B82E  lea     rcx, unk_7FF72D32A23C
+00007FF72188B835  lea     r8, aBuildTypeMgl; "build_type_mgl"
+00007FF72188B83C  mov     edx, 2Fh ; '/'
+00007FF72188B841  call    sub_7FF721890CD0
+00007FF72188B846  lea     rcx, [rsp+298h+var_39]
+00007FF72188B84E  call    sub_7FF72189A780
+00007FF72188B853  lea     rcx, unk_7FF72D32A260
+00007FF72188B85A  lea     r8, aBuildTypeMobil; "build_type_mobile_partners"
+00007FF72188B861  mov     edx, 30h ; '0'
+00007FF72188B866  call    sub_7FF721890CD0
+00007FF72188B86B  lea     rcx, [rsp+298h+var_3A]
+00007FF72188B873  call    sub_7FF72189AAC0
+00007FF72188B878  lea     rcx, unk_7FF72D32A284
+00007FF72188B87F  lea     r8, aBuildTypeNexus; "build_type_nexus"
+00007FF72188B886  mov     edx, 31h ; '1'
+00007FF72188B88B  call    sub_7FF721890CD0
+00007FF72188B890  lea     rcx, [rsp+298h+var_3B]
+00007FF72188B898  call    sub_7FF72189ADF0
+00007FF72188B89D  lea     rcx, unk_7FF72D32A2A8
+00007FF72188B8A4  lea     r8, aBuildTypePacka; "build_type_package_build"
+00007FF72188B8AB  mov     edx, 32h ; '2'
+00007FF72188B8B0  call    sub_7FF721890CD0
+00007FF72188B8B5  lea     rcx, [rsp+298h+var_3C]
+00007FF72188B8BD  call    sub_7FF72189B130
+00007FF72188B8C2  lea     rcx, unk_7FF72D32A2CC
+00007FF72188B8C9  lea     r8, aBuildTypePcPar; "build_type_pc_partners"
+00007FF72188B8D0  mov     edx, 33h ; '3'
+00007FF72188B8D5  call    sub_7FF721890CD0
+00007FF72188B8DA  lea     rcx, [rsp+298h+var_3D]
+00007FF72188B8E2  call    sub_7FF72189B460
+00007FF72188B8E7  lea     rcx, unk_7FF72D32A2F0
+00007FF72188B8EE  lea     r8, aBuildTypePlayt; "build_type_playtest"
+00007FF72188B8F5  mov     edx, 34h ; '4'
+00007FF72188B8FA  call    sub_7FF721890CD0
+00007FF72188B8FF  lea     rcx, [rsp+298h+var_3E]
+00007FF72188B907  call    sub_7FF72189B790
+00007FF72188B90C  lea     rcx, unk_7FF72D32A314
+00007FF72188B913  lea     r8, aBuildTypePrece; "build_type_precert"
+00007FF72188B91A  mov     edx, 35h ; '5'
+00007FF72188B91F  call    sub_7FF721890CD0
+00007FF72188B924  lea     rcx, [rsp+298h+var_3F]
+00007FF72188B92C  call    sub_7FF72189BAC0
+00007FF72188B931  lea     rcx, unk_7FF72D32A338
+00007FF72188B938  lea     r8, aBuildTypePreGo; "build_type_pre_gold"
+00007FF72188B93F  mov     edx, 36h ; '6'
+00007FF72188B944  call    sub_7FF721890CD0
+00007FF72188B949  lea     rcx, [rsp+298h+var_40]
+00007FF72188B951  call    sub_7FF72189BDF0
+00007FF72188B956  lea     rcx, unk_7FF72D32A35C
+00007FF72188B95D  lea     r8, aBuildTypePubli; "build_type_public_alpha"
+00007FF72188B964  mov     edx, 37h ; '7'
+00007FF72188B969  call    sub_7FF721890CD0
+00007FF72188B96E  lea     rcx, [rsp+298h+var_41]
+00007FF72188B976  call    sub_7FF72189C120
+00007FF72188B97B  lea     rcx, unk_7FF72D32A380
+00007FF72188B982  lea     r8, aBuildTypeRelea; "build_type_release_branch"
+00007FF72188B989  mov     edx, 38h ; '8'
+00007FF72188B98E  call    sub_7FF721890CD0
+00007FF72188B993  lea     rcx, [rsp+298h+var_42]
+00007FF72188B99B  call    sub_7FF72189C460
+00007FF72188B9A0  lea     rcx, unk_7FF72D32A3A4
+00007FF72188B9A7  lea     r8, aBuildTypeSubex; "build_type_subexe_mp"
+00007FF72188B9AE  mov     edx, 39h ; '9'
+00007FF72188B9B3  call    sub_7FF721890CD0
+00007FF72188B9B8  lea     rcx, [rsp+298h+var_43]
+00007FF72188B9C0  call    sub_7FF72189C790
+00007FF72188B9C5  lea     rcx, unk_7FF72D32A3C8
+00007FF72188B9CC  lea     r8, aBuildTypeSubex_0; "build_type_subexe_sp"
+00007FF72188B9D3  mov     edx, 3Ah ; ':'
+00007FF72188B9D8  call    sub_7FF721890CD0
+00007FF72188B9DD  lea     rcx, [rsp+298h+var_44]
+00007FF72188B9E5  call    sub_7FF72189CAC0
+00007FF72188B9EA  lea     rcx, unk_7FF72D32A3EC
+00007FF72188B9F1  lea     r8, aBuildTypeSvAnt; "build_type_sv_anticheat_stub"
+00007FF72188B9F8  mov     edx, 3Bh ; ';'
+00007FF72188B9FD  call    sub_7FF721890CD0
+00007FF72188BA02  lea     rcx, [rsp+298h+var_45]
+00007FF72188BA0A  call    sub_7FF72189CE00
+00007FF72188BA0F  lea     rcx, unk_7FF72D32A410
+00007FF72188BA16  lea     r8, aBuildTypeWfhBu; "build_type_wfh_build"
+00007FF72188BA1D  mov     edx, 3Ch ; '<'
+00007FF72188BA22  call    sub_7FF721890CD0
+00007FF72188BA27  lea     rcx, [rsp+298h+var_46]
+00007FF72188BA2F  call    sub_7FF72189D130
+00007FF72188BA34  lea     rcx, unk_7FF72D32A434
+00007FF72188BA3B  lea     r8, aCdniCrashHint; "cdni_crash_hint"
+00007FF72188BA42  mov     edx, 3Dh ; '='
+00007FF72188BA47  call    sub_7FF721890CD0
+00007FF72188BA4C  lea     rcx, [rsp+298h+var_47]
+00007FF72188BA54  call    sub_7FF72189D450
+00007FF72188BA59  lea     rcx, unk_7FF72D32A458
+00007FF72188BA60  lea     r8, aCdniInstallId; "cdni_install_id"
+00007FF72188BA67  mov     edx, 3Eh ; '>'
+00007FF72188BA6C  call    sub_7FF721890CD0
+00007FF72188BA71  lea     rcx, [rsp+298h+var_48]
+00007FF72188BA79  call    sub_7FF72189D770
+00007FF72188BA7E  lea     rcx, unk_7FF72D32A47C
+00007FF72188BA85  lea     r8, aCdniInstallPro; "cdni_install_process_id"
+00007FF72188BA8C  mov     edx, 3Fh ; '?'
+00007FF72188BA91  call    sub_7FF721890CD0
+00007FF72188BA96  lea     rcx, [rsp+298h+var_49]
+00007FF72188BA9E  call    sub_7FF72189DAA0
+00007FF72188BAA3  lea     rcx, unk_7FF72D32A4A0
+00007FF72188BAAA  lea     r8, aCdniStateCrumb; "cdni_state_crumb"
+00007FF72188BAB1  mov     edx, 40h ; '@'
+00007FF72188BAB6  call    sub_7FF721890CD0
+00007FF72188BABB  lea     rcx, [rsp+298h+var_4A]
+00007FF72188BAC3  call    sub_7FF72189DDD0
+00007FF72188BAC8  lea     rcx, unk_7FF72D32A4C4
+00007FF72188BACF  lea     r8, aCdnsBuffersTra; "cdns_buffers_transferred"
+00007FF72188BAD6  mov     edx, 41h ; 'A'
+00007FF72188BADB  call    sub_7FF721890CD0
+00007FF72188BAE0  lea     rcx, [rsp+298h+var_4B]
+00007FF72188BAE8  call    sub_7FF72189E110
+00007FF72188BAED  lea     rcx, unk_7FF72D32A4E8
+00007FF72188BAF4  lea     r8, aCdnsBuffersRem; "cdns_buffers_remaining_bytes"
+00007FF72188BAFB  mov     edx, 42h ; 'B'
+00007FF72188BB00  call    sub_7FF721890CD0
+00007FF72188BB05  lea     rcx, [rsp+298h+var_4C]
+00007FF72188BB0D  call    sub_7FF72189E450
+00007FF72188BB12  lea     rcx, unk_7FF72D32A50C
+00007FF72188BB19  lea     r8, aCdnsBuffersRem_0; "cdns_buffers_remaining_space"
+00007FF72188BB20  mov     edx, 43h ; 'C'
+00007FF72188BB25  call    sub_7FF721890CD0
+00007FF72188BB2A  lea     rcx, [rsp+298h+var_4D]
+00007FF72188BB32  call    sub_7FF72189E790
+00007FF72188BB37  lea     rcx, unk_7FF72D32A530
+00007FF72188BB3E  lea     r8, aCdnsBuffersSta; "cdns_buffers_status"
+00007FF72188BB45  mov     edx, 44h ; 'D'
+00007FF72188BB4A  call    sub_7FF721890CD0
+00007FF72188BB4F  lea     rcx, [rsp+298h+var_4E]
+00007FF72188BB57  call    sub_7FF72189EAC0
+00007FF72188BB5C  lea     rcx, unk_7FF72D32A554
+00007FF72188BB63  lea     r8, aCdnsStatus; "cdns_status"
+00007FF72188BB6A  mov     edx, 45h ; 'E'
+00007FF72188BB6F  call    sub_7FF721890CD0
+00007FF72188BB74  lea     rcx, [rsp+298h+var_4F]
+00007FF72188BB7C  call    sub_7FF72189EDE0
+00007FF72188BB81  lea     rcx, unk_7FF72D32A578
+00007FF72188BB88  lea     r8, aCineInstance; "cine_instance"
+00007FF72188BB8F  mov     edx, 46h ; 'F'
+00007FF72188BB94  call    sub_7FF721890CD0
+00007FF72188BB99  lea     rcx, [rsp+298h+var_50]
+00007FF72188BBA1  call    sub_7FF72189F100
+00007FF72188BBA6  lea     rcx, unk_7FF72D32A59C
+00007FF72188BBAD  lea     r8, aCineIsInUpdate; "cine_is_in_update_frame"
+00007FF72188BBB4  mov     edx, 47h ; 'G'
+00007FF72188BBB9  call    sub_7FF721890CD0
+00007FF72188BBBE  lea     rcx, [rsp+298h+var_51]
+00007FF72188BBC6  call    sub_7FF72189F430
+00007FF72188BBCB  lea     rcx, unk_7FF72D32A5C0
+00007FF72188BBD2  lea     r8, aCineLastStall; "cine_last_stall"
+00007FF72188BBD9  mov     edx, 48h ; 'H'
+00007FF72188BBDE  call    sub_7FF721890CD0
+00007FF72188BBE3  lea     rcx, [rsp+298h+var_52]
+00007FF72188BBEB  call    sub_7FF72189F750
+00007FF72188BBF0  lea     rcx, unk_7FF72D32A5E4
+00007FF72188BBF7  lea     r8, aCineMemory; "cine_memory"
+00007FF72188BBFE  mov     edx, 49h ; 'I'
+00007FF72188BC03  call    sub_7FF721890CD0
+00007FF72188BC08  lea     rcx, [rsp+298h+var_53]
+00007FF72188BC10  call    sub_7FF72189FA70
+00007FF72188BC15  lea     rcx, unk_7FF72D32A608
+00007FF72188BC1C  lea     r8, aCineNumberActi; "cine_number_active"
+00007FF72188BC23  mov     edx, 4Ah ; 'J'
+00007FF72188BC28  call    sub_7FF721890CD0
+00007FF72188BC2D  lea     rcx, [rsp+298h+var_54]
+00007FF72188BC35  call    sub_7FF72189FDA0
+00007FF72188BC3A  lea     rcx, unk_7FF72D32A62C
+00007FF72188BC41  lea     r8, aClientManagerM; "client_manager_mode"
+00007FF72188BC48  mov     edx, 4Bh ; 'K'
+00007FF72188BC4D  call    sub_7FF721890CD0
+00007FF72188BC52  lea     rcx, [rsp+298h+var_55]
+00007FF72188BC5A  call    sub_7FF7218A00D0
+00007FF72188BC5F  lea     rcx, unk_7FF72D32A650
+00007FF72188BC66  lea     r8, aClientsViewFla; "clients_view_flags"
+00007FF72188BC6D  mov     edx, 4Ch ; 'L'
+00007FF72188BC72  call    sub_7FF721890CD0
+00007FF72188BC77  lea     rcx, [rsp+298h+var_56]
+00007FF72188BC7F  call    sub_7FF7218A0400
+00007FF72188BC84  lea     rcx, unk_7FF72D32A674
+00007FF72188BC8B  lea     r8, aClientsViewpos; "clients_viewpos"
+00007FF72188BC92  mov     edx, 4Dh ; 'M'
+00007FF72188BC97  call    sub_7FF721890CD0
+00007FF72188BC9C  lea     rcx, [rsp+298h+var_57]
+00007FF72188BCA4  call    sub_7FF7218A0720
+00007FF72188BCA9  lea     rcx, unk_7FF72D32A698
+00007FF72188BCB0  lea     r8, aCloudProvider; "cloud_provider"
+00007FF72188BCB7  mov     edx, 4Eh ; 'N'
+00007FF72188BCBC  call    sub_7FF721890CD0
+00007FF72188BCC1  lea     rcx, [rsp+298h+var_58]
+00007FF72188BCC9  call    sub_7FF7218A0A40
+00007FF72188BCCE  lea     rcx, unk_7FF72D32A6BC
+00007FF72188BCD5  lea     r8, aComErrorParams; "com_error_params"
+00007FF72188BCDC  mov     edx, 4Fh ; 'O'
+00007FF72188BCE1  call    sub_7FF721890CD0
+00007FF72188BCE6  lea     rcx, [rsp+298h+var_59]
+00007FF72188BCEE  call    sub_7FF7218A0D70
+00007FF72188BCF3  lea     rcx, unk_7FF72D32A6E0
+00007FF72188BCFA  lea     r8, aComErrorPromot; "com_error_promotion_reason"
+00007FF72188BD01  mov     edx, 50h ; 'P'
+00007FF72188BD06  call    sub_7FF721890CD0
+00007FF72188BD0B  lea     rcx, [rsp+298h+var_5A]
+00007FF72188BD13  call    sub_7FF7218A10B0
+00007FF72188BD18  lea     rcx, unk_7FF72D32A704
+00007FF72188BD1F  lea     r8, aCommandBufferE; "command_buffer_error_cbname"
+00007FF72188BD26  mov     edx, 51h ; 'Q'
+00007FF72188BD2B  call    sub_7FF721890CD0
+00007FF72188BD30  lea     rcx, [rsp+298h+var_5B]
+00007FF72188BD38  call    sub_7FF7218A13F0
+00007FF72188BD3D  lea     rcx, unk_7FF72D32A728
+00007FF72188BD44  lea     r8, aCommandBufferE_0; "command_buffer_error_code"
+00007FF72188BD4B  mov     edx, 52h ; 'R'
+00007FF72188BD50  call    sub_7FF721890CD0
+00007FF72188BD55  lea     rcx, [rsp+298h+var_5C]
+00007FF72188BD5D  call    sub_7FF7218A1730
+00007FF72188BD62  lea     rcx, unk_7FF72D32A74C
+00007FF72188BD69  lea     r8, aCommandBufferE_1; "command_buffer_error_encoder"
+00007FF72188BD70  mov     edx, 53h ; 'S'
+00007FF72188BD75  call    sub_7FF721890CD0
+00007FF72188BD7A  lea     rcx, [rsp+298h+var_5D]
+00007FF72188BD82  call    sub_7FF7218A1A70
+00007FF72188BD87  lea     rcx, unk_7FF72D32A770
+00007FF72188BD8E  lea     r8, aCommandline; "commandline"
+00007FF72188BD95  mov     edx, 54h ; 'T'
+00007FF72188BD9A  call    sub_7FF721890CD0
+00007FF72188BD9F  lea     rcx, [rsp+298h+var_5E]
+00007FF72188BDA7  call    sub_7FF7218A1D90
+00007FF72188BDAC  lea     rcx, unk_7FF72D32A794
+00007FF72188BDB3  lea     r8, aCompassTaskUrl; "compass_task_url"
+00007FF72188BDBA  mov     edx, 55h ; 'U'
+00007FF72188BDBF  call    sub_7FF721890CD0
+00007FF72188BDC4  lea     rcx, [rsp+298h+var_5F]
+00007FF72188BDCC  call    sub_7FF7218A20C0
+00007FF72188BDD1  lea     rcx, unk_7FF72D32A7B8
+00007FF72188BDD8  lea     r8, aCompiler; "compiler"
+00007FF72188BDDF  mov     edx, 56h ; 'V'
+00007FF72188BDE4  call    sub_7FF721890CD0
+00007FF72188BDE9  lea     rcx, [rsp+298h+var_60]
+00007FF72188BDF1  call    sub_7FF7218A23E0
+00007FF72188BDF6  lea     rcx, unk_7FF72D32A7DC
+00007FF72188BDFD  lea     r8, aCompilerToolch; "compiler_toolchain_version"
+00007FF72188BE04  mov     edx, 57h ; 'W'
+00007FF72188BE09  call    sub_7FF721890CD0
+00007FF72188BE0E  lea     rcx, [rsp+298h+var_61]
+00007FF72188BE16  call    sub_7FF7218A2720
+00007FF72188BE1B  lea     rcx, unk_7FF72D32A800
+00007FF72188BE22  lea     r8, aConnectionStat; "connection_state"
+00007FF72188BE29  mov     edx, 58h ; 'X'
+00007FF72188BE2E  call    sub_7FF721890CD0
+00007FF72188BE33  lea     rcx, [rsp+298h+var_62]
+00007FF72188BE3B  call    sub_7FF7218A2A50
+00007FF72188BE40  lea     rcx, unk_7FF72D32A824
+00007FF72188BE47  lea     r8, aConsoleId; "console_id"
+00007FF72188BE4E  mov     edx, 59h ; 'Y'
+00007FF72188BE53  call    sub_7FF721890CD0
+00007FF72188BE58  lea     rcx, [rsp+298h+var_63]
+00007FF72188BE60  call    sub_7FF7218A2D70
+00007FF72188BE65  lea     rcx, unk_7FF72D32A848
+00007FF72188BE6C  lea     r8, aConsoleType; "console_type"
+00007FF72188BE73  mov     edx, 5Ah ; 'Z'
+00007FF72188BE78  call    sub_7FF721890CD0
+00007FF72188BE7D  lea     rcx, [rsp+298h+var_64]
+00007FF72188BE85  call    sub_7FF7218A3090
+00007FF72188BE8A  lea     rcx, unk_7FF72D32A86C
+00007FF72188BE91  lea     r8, aControllerActi; "controller_active"
+00007FF72188BE98  mov     edx, 5Bh ; '['
+00007FF72188BE9D  call    sub_7FF721890CD0
+00007FF72188BEA2  lea     rcx, [rsp+298h+var_65]
+00007FF72188BEAA  call    sub_7FF7218A33C0
+00007FF72188BEAF  lea     rcx, unk_7FF72D32A890
+00007FF72188BEB6  lea     r8, aControllerForC; "controller_for_client"
+00007FF72188BEBD  mov     edx, 5Ch ; '\'
+00007FF72188BEC2  call    sub_7FF721890CD0
+00007FF72188BEC7  lea     rcx, [rsp+298h+var_66]
+00007FF72188BECF  call    sub_7FF7218A36F0
+00007FF72188BED4  lea     rcx, unk_7FF72D32A8B4
+00007FF72188BEDB  lea     r8, aCrashArchiveTi; "crash_archive_time_ms"
+00007FF72188BEE2  mov     edx, 5Dh ; ']'
+00007FF72188BEE7  call    sub_7FF721890CD0
+00007FF72188BEEC  lea     rcx, [rsp+298h+var_67]
+00007FF72188BEF4  call    sub_7FF7218A3A20
+00007FF72188BEF9  lea     rcx, unk_7FF72D32A8D8
+00007FF72188BF00  lea     r8, aCrashBundleVer; "crash_bundle_version_code"
+00007FF72188BF07  mov     edx, 5Eh ; '^'
+00007FF72188BF0C  call    sub_7FF721890CD0
+00007FF72188BF11  lea     rcx, [rsp+298h+var_68]
+00007FF72188BF19  call    sub_7FF7218A3D60
+00007FF72188BF1E  lea     rcx, unk_7FF72D32A8FC
+00007FF72188BF25  lea     r8, aCrashBundleVer_0; "crash_bundle_version_number"
+00007FF72188BF2C  mov     edx, 5Fh ; '_'
+00007FF72188BF31  call    sub_7FF721890CD0
+00007FF72188BF36  lea     rcx, [rsp+298h+var_69]
+00007FF72188BF3E  call    sub_7FF7218A40A0
+00007FF72188BF43  lea     rcx, unk_7FF72D32A920
+00007FF72188BF4A  lea     r8, aCrashCallstack; "crash_callstack_offset"
+00007FF72188BF51  mov     edx, 60h ; '`'
+00007FF72188BF56  call    sub_7FF721890CD0
+00007FF72188BF5B  lea     rcx, [rsp+298h+var_6A]
+00007FF72188BF63  call    sub_7FF7218A43D0
+00007FF72188BF68  lea     rcx, unk_7FF72D32A944
+00007FF72188BF6F  lea     r8, aCrashedModuleF; "crashed_module_file"
+00007FF72188BF76  mov     edx, 61h ; 'a'
+00007FF72188BF7B  call    sub_7FF721890CD0
+00007FF72188BF80  lea     rcx, [rsp+298h+var_6B]
+00007FF72188BF88  call    sub_7FF7218A4700
+00007FF72188BF8D  lea     rcx, unk_7FF72D32A968
+00007FF72188BF94  lea     r8, aCrashedModuleH; "crashed_module_hash"
+00007FF72188BF9B  mov     edx, 62h ; 'b'
+00007FF72188BFA0  call    sub_7FF721890CD0
+00007FF72188BFA5  lea     rcx, [rsp+298h+var_6C]
+00007FF72188BFAD  call    sub_7FF7218A4A30
+00007FF72188BFB2  lea     rcx, unk_7FF72D32A98C
+00007FF72188BFB9  lea     r8, aCrashedModuleV; "crashed_module_version"
+00007FF72188BFC0  mov     edx, 63h ; 'c'
+00007FF72188BFC5  call    sub_7FF721890CD0
+00007FF72188BFCA  lea     rcx, [rsp+298h+var_6D]
+00007FF72188BFD2  call    sub_7FF7218A4D60
+00007FF72188BFD7  lea     rcx, unk_7FF72D32A9B0
+00007FF72188BFDE  lea     r8, aCrashthreadSta; "crashthread_stack_left"
+00007FF72188BFE5  mov     edx, 64h ; 'd'
+00007FF72188BFEA  call    sub_7FF721890CD0
+00007FF72188BFEF  lea     rcx, [rsp+298h+var_6E]
+00007FF72188BFF7  call    sub_7FF7218A5090
+00007FF72188BFFC  lea     rcx, unk_7FF72D32A9D4
+00007FF72188C003  lea     r8, aCrashthreadSta_0; "crashthread_stack_left_pct"
+00007FF72188C00A  mov     edx, 65h ; 'e'
+00007FF72188C00F  call    sub_7FF721890CD0
+00007FF72188C014  lea     rcx, [rsp+298h+var_6F]
+00007FF72188C01C  call    sub_7FF7218A53D0
+00007FF72188C021  lea     rcx, unk_7FF72D32A9F8
+00007FF72188C028  lea     r8, aCrashthreadSta_1; "crashthread_stack_safe_limit"
+00007FF72188C02F  mov     edx, 66h ; 'f'
+00007FF72188C034  call    sub_7FF721890CD0
+00007FF72188C039  lea     rcx, [rsp+298h+var_70]
+00007FF72188C041  call    sub_7FF7218A5710
+00007FF72188C046  lea     rcx, unk_7FF72D32AA1C
+00007FF72188C04D  lea     r8, aCrashthreadSta_2; "crashthread_stack_total"
+00007FF72188C054  mov     edx, 67h ; 'g'
+00007FF72188C059  call    sub_7FF721890CD0
+00007FF72188C05E  lea     rcx, [rsp+298h+var_71]
+00007FF72188C066  call    sub_7FF7218A5A40
+00007FF72188C06B  lea     rcx, unk_7FF72D32AA40
+00007FF72188C072  lea     r8, aCrashthreadSta_3; "crashthread_stack_used"
+00007FF72188C079  mov     edx, 68h ; 'h'
+00007FF72188C07E  call    sub_7FF721890CD0
+00007FF72188C083  lea     rcx, [rsp+298h+var_72]
+00007FF72188C08B  call    sub_7FF7218A5D70
+00007FF72188C090  lea     rcx, unk_7FF72D32AA64
+00007FF72188C097  lea     r8, aCrashesSinceBo; "crashes_since_boot"
+00007FF72188C09E  mov     edx, 69h ; 'i'
+00007FF72188C0A3  call    sub_7FF721890CD0
+00007FF72188C0A8  lea     rcx, [rsp+298h+var_73]
+00007FF72188C0B0  call    sub_7FF7218A60A0
+00007FF72188C0B5  lea     rcx, unk_7FF72D32AA88
+00007FF72188C0BC  lea     r8, aCrashHandlingH; "crash_handling_had_exception"
+00007FF72188C0C3  mov     edx, 6Ah ; 'j'
+00007FF72188C0C8  call    sub_7FF721890CD0
+00007FF72188C0CD  lea     rcx, [rsp+298h+var_74]
+00007FF72188C0D5  call    sub_7FF7218A63E0
+00007FF72188C0DA  lea     rcx, unk_7FF72D32AAAC
+00007FF72188C0E1  lea     r8, aCrashHandlingL; "crash_handling_last_step"
+00007FF72188C0E8  mov     edx, 6Bh ; 'k'
+00007FF72188C0ED  call    sub_7FF721890CD0
+00007FF72188C0F2  lea     rcx, [rsp+298h+var_75]
+00007FF72188C0FA  call    sub_7FF7218A6720
+00007FF72188C0FF  lea     rcx, unk_7FF72D32AAD0
+00007FF72188C106  lea     r8, aCrashkvpcbFail; "crashkvpcb_failure"
+00007FF72188C10D  mov     edx, 6Ch ; 'l'
+00007FF72188C112  call    sub_7FF721890CD0
+00007FF72188C117  lea     rcx, [rsp+298h+var_76]
+00007FF72188C11F  call    sub_7FF7218A6A50
+00007FF72188C124  lea     rcx, unk_7FF72D32AAF4
+00007FF72188C12B  lea     r8, aCrashkvpcbFail_0; "crashkvpcb_failure_count"
+00007FF72188C132  mov     edx, 6Dh ; 'm'
+00007FF72188C137  call    sub_7FF721890CD0
+00007FF72188C13C  lea     rcx, [rsp+298h+var_77]
+00007FF72188C144  call    sub_7FF7218A6D90
+00007FF72188C149  lea     rcx, unk_7FF72D32AB18
+00007FF72188C150  lea     r8, aCrashkvpcbRanC; "crashkvpcb_ran_count"
+00007FF72188C157  mov     edx, 6Eh ; 'n'
+00007FF72188C15C  call    sub_7FF721890CD0
+00007FF72188C161  lea     rcx, [rsp+298h+var_78]
+00007FF72188C169  call    sub_7FF7218A70C0
+00007FF72188C16E  lea     rcx, unk_7FF72D32AB3C
+00007FF72188C175  lea     r8, aCrashMatchId; "crash_match_id"
+00007FF72188C17C  mov     edx, 6Fh ; 'o'
+00007FF72188C181  call    sub_7FF721890CD0
+00007FF72188C186  lea     rcx, [rsp+298h+var_79]
+00007FF72188C18E  call    sub_7FF7218A73E0
+00007FF72188C193  lea     rcx, unk_7FF72D32AB60
+00007FF72188C19A  lea     r8, aCrashNote; "crash_note"
+00007FF72188C1A1  mov     edx, 70h ; 'p'
+00007FF72188C1A6  call    sub_7FF721890CD0
+00007FF72188C1AB  lea     rcx, [rsp+298h+var_7A]
+00007FF72188C1B3  call    sub_7FF7218A7700
+00007FF72188C1B8  lea     rcx, unk_7FF72D32AB84
+00007FF72188C1BF  lea     r8, aCrashReportThr; "crash_report_throttle_overr"
+00007FF72188C1C6  mov     edx, 71h ; 'q'
+00007FF72188C1CB  call    sub_7FF721890CD0
+00007FF72188C1D0  lea     rcx, [rsp+298h+var_7B]
+00007FF72188C1D8  call    sub_7FF7218A7A40
+00007FF72188C1DD  lea     rcx, unk_7FF72D32ABA8
+00007FF72188C1E4  lea     r8, aCrashSignalNam; "crash_signal_name"
+00007FF72188C1EB  mov     edx, 72h ; 'r'
+00007FF72188C1F0  call    sub_7FF721890CD0
+00007FF72188C1F5  lea     rcx, [rsp+298h+var_7C]
+00007FF72188C1FD  call    sub_7FF7218A7D70
+00007FF72188C202  lea     rcx, unk_7FF72D32ABCC
+00007FF72188C209  lea     r8, aCrashSignature; "crash_signature"
+00007FF72188C210  mov     edx, 73h ; 's'
+00007FF72188C215  call    sub_7FF721890CD0
+00007FF72188C21A  lea     rcx, [rsp+298h+var_7D]
+00007FF72188C222  call    sub_7FF7218A8090
+00007FF72188C227  lea     rcx, unk_7FF72D32ABF0
+00007FF72188C22E  lea     r8, aCrashTime; "crash_time"
+00007FF72188C235  mov     edx, 74h ; 't'
+00007FF72188C23A  call    sub_7FF721890CD0
+00007FF72188C23F  lea     rcx, [rsp+298h+var_7E]
+00007FF72188C247  call    sub_7FF7218A83B0
+00007FF72188C24C  lea     rcx, unk_7FF72D32AC14
+00007FF72188C253  lea     r8, aCrashTimeUtc; "crash_time_utc"
+00007FF72188C25A  mov     edx, 75h ; 'u'
+00007FF72188C25F  call    sub_7FF721890CD0
+00007FF72188C264  lea     rcx, [rsp+298h+var_7F]
+00007FF72188C26C  call    sub_7FF7218A86D0
+00007FF72188C271  lea     rcx, unk_7FF72D32AC38
+00007FF72188C278  lea     r8, aCrossexecError; "crossexec_error"
+00007FF72188C27F  mov     edx, 76h ; 'v'
+00007FF72188C284  call    sub_7FF721890CD0
+00007FF72188C289  lea     rcx, [rsp+298h+var_80]
+00007FF72188C291  call    sub_7FF7218A89F0
+00007FF72188C296  lea     rcx, unk_7FF72D32AC5C
+00007FF72188C29D  lea     r8, aCrosslaunchDee; "crosslaunch_deeplink"
+00007FF72188C2A4  mov     edx, 77h ; 'w'
+00007FF72188C2A9  call    sub_7FF721890CD0
+00007FF72188C2AE  lea     rcx, [rsp+298h+var_81]
+00007FF72188C2B6  call    sub_7FF7218A8D20
+00007FF72188C2BB  lea     rcx, unk_7FF72D32AC80
+00007FF72188C2C2  lea     r8, aCrosslaunchFro; "crosslaunch_from_titleid"
+00007FF72188C2C9  mov     edx, 78h ; 'x'
+00007FF72188C2CE  call    sub_7FF721890CD0
+00007FF72188C2D3  lea     rcx, [rsp+298h+var_82]
+00007FF72188C2DB  call    sub_7FF7218A9060
+00007FF72188C2E0  lea     rcx, unk_7FF72D32ACA4
+00007FF72188C2E7  lea     r8, aCurrentWeapon; "current_weapon"
+00007FF72188C2EE  mov     edx, 79h ; 'y'
+00007FF72188C2F3  call    sub_7FF721890CD0
+00007FF72188C2F8  lea     rcx, [rsp+298h+var_83]
+00007FF72188C300  call    sub_7FF7218A9380
+00007FF72188C305  lea     rcx, unk_7FF72D32ACC8
+00007FF72188C30C  lea     r8, aDataContextGam; "data_context_gameexe"
+00007FF72188C313  mov     edx, 7Ah ; 'z'
+00007FF72188C318  call    sub_7FF721890CD0
+00007FF72188C31D  lea     rcx, [rsp+298h+var_84]
+00007FF72188C325  call    sub_7FF7218A96B0
+00007FF72188C32A  lea     rcx, unk_7FF72D32ACEC
+00007FF72188C331  lea     r8, aDataContextGam_0; "data_context_gamemode"
+00007FF72188C338  mov     edx, 7Bh ; '{'
+00007FF72188C33D  call    sub_7FF721890CD0
+00007FF72188C342  lea     rcx, [rsp+298h+var_85]
+00007FF72188C34A  call    sub_7FF7218A99E0
+00007FF72188C34F  lea     rcx, unk_7FF72D32AD10
+00007FF72188C356  lea     r8, aDataContextPro; "data_context_project"
+00007FF72188C35D  mov     edx, 7Ch ; '|'
+00007FF72188C362  call    sub_7FF721890CD0
+00007FF72188C367  lea     rcx, [rsp+298h+var_86]
+00007FF72188C36F  call    sub_7FF7218A9D10
+00007FF72188C374  lea     rcx, unk_7FF72D32AD34
+00007FF72188C37B  lea     r8, aDataVersion; "data_version"
+00007FF72188C382  mov     edx, 7Dh ; '}'
+00007FF72188C387  call    sub_7FF721890CD0
+00007FF72188C38C  lea     rcx, [rsp+298h+var_87]
+00007FF72188C394  call    sub_7FF7218AA030
+00007FF72188C399  lea     rcx, unk_7FF72D32AD58
+00007FF72188C3A0  lea     r8, aDbAsyncLastDca; "db_async_last_dcache_read"
+00007FF72188C3A7  mov     edx, 7Eh ; '~'
+00007FF72188C3AC  call    sub_7FF721890CD0
+00007FF72188C3B1  lea     rcx, [rsp+298h+var_88]
+00007FF72188C3B9  call    sub_7FF7218AA370
+00007FF72188C3BE  lea     rcx, unk_7FF72D32AD7C
+00007FF72188C3C5  lea     r8, aDbAsyncLastDca_0; "db_async_last_dcache_return"
+00007FF72188C3CC  mov     edx, 7Fh
+00007FF72188C3D1  call    sub_7FF721890CD0
+00007FF72188C3D6  lea     rcx, [rsp+298h+var_89]
+00007FF72188C3DE  call    sub_7FF7218AA6B0
+00007FF72188C3E3  lea     rcx, unk_7FF72D32ADA0
+00007FF72188C3EA  lea     r8, aDbLastFfPause; "db_last_ff_pause"
+00007FF72188C3F1  mov     edx, 80h
+00007FF72188C3F6  call    sub_7FF721890CD0
+00007FF72188C3FB  lea     rcx, [rsp+298h+var_8A]
+00007FF72188C403  call    sub_7FF7218AA9E0
+00007FF72188C408  lea     rcx, unk_7FF72D32ADC4
+00007FF72188C40F  lea     r8, aDbLastFfPauseO; "db_last_ff_pause_op"
+00007FF72188C416  mov     edx, 81h
+00007FF72188C41B  call    sub_7FF721890CD0
+00007FF72188C420  lea     rcx, [rsp+298h+var_8B]
+00007FF72188C428  call    sub_7FF7218AAD10
+00007FF72188C42D  lea     rcx, unk_7FF72D32ADE8
+00007FF72188C434  lea     r8, aDbLastPatchFil; "db_last_patch_file"
+00007FF72188C43B  mov     edx, 82h
+00007FF72188C440  call    sub_7FF721890CD0
+00007FF72188C445  lea     rcx, [rsp+298h+var_8C]
+00007FF72188C44D  call    sub_7FF7218AB040
+00007FF72188C452  lea     rcx, unk_7FF72D32AE0C
+00007FF72188C459  lea     r8, aDbLastUnsafeAs; "db_last_unsafe_asset"
+00007FF72188C460  mov     edx, 83h
+00007FF72188C465  call    sub_7FF721890CD0
+00007FF72188C46A  lea     rcx, [rsp+298h+var_8D]
+00007FF72188C472  call    sub_7FF7218AB370
+00007FF72188C477  lea     rcx, unk_7FF72D32AE30
+00007FF72188C47E  lea     r8, aDbPatchHeaderM; "db_patch_header_mis_base_ff"
+00007FF72188C485  mov     edx, 84h
+00007FF72188C48A  call    sub_7FF721890CD0
+00007FF72188C48F  lea     rcx, [rsp+298h+var_8E]
+00007FF72188C497  call    sub_7FF7218AB6B0
+00007FF72188C49C  lea     rcx, unk_7FF72D32AE54
+00007FF72188C4A3  lea     r8, aDbPatchHeaderM_0; "db_patch_header_mis_cur_fp"
+00007FF72188C4AA  mov     edx, 85h
+00007FF72188C4AF  call    sub_7FF721890CD0
+00007FF72188C4B4  lea     rcx, [rsp+298h+var_8F]
+00007FF72188C4BC  call    sub_7FF7218AB9F0
+00007FF72188C4C1  lea     rcx, unk_7FF72D32AE78
+00007FF72188C4C8  lea     r8, aDbZoneLastFf; "db_zone_last_ff"
+00007FF72188C4CF  mov     edx, 86h
+00007FF72188C4D4  call    sub_7FF721890CD0
+00007FF72188C4D9  lea     rcx, [rsp+298h+var_90]
+00007FF72188C4E1  call    sub_7FF7218ABD10
+00007FF72188C4E6  lea     rcx, unk_7FF72D32AE9C
+00007FF72188C4ED  lea     r8, aDbZoneLastFfLo; "db_zone_last_ff_load_type"
+00007FF72188C4F4  mov     edx, 87h
+00007FF72188C4F9  call    sub_7FF721890CD0
+00007FF72188C4FE  lea     rcx, [rsp+298h+var_91]
+00007FF72188C506  call    sub_7FF7218AC050
+00007FF72188C50B  lea     rcx, unk_7FF72D32AEC0
+00007FF72188C512  lea     r8, aDeltaVersion; "delta_version"
+00007FF72188C519  mov     edx, 88h
+00007FF72188C51E  call    sub_7FF721890CD0
+00007FF72188C523  lea     rcx, [rsp+298h+var_92]
+00007FF72188C52B  call    sub_7FF7218AC370
+00007FF72188C530  lea     rcx, unk_7FF72D32AEE4
+00007FF72188C537  lea     r8, aDirtydiskMsNat; "dirtydisk_ms_native_error"
+00007FF72188C53E  mov     edx, 89h
+00007FF72188C543  call    sub_7FF721890CD0
+00007FF72188C548  lea     rcx, [rsp+298h+var_93]
+00007FF72188C550  call    sub_7FF7218AC6B0
+00007FF72188C555  lea     rcx, unk_7FF72D32AF08
+00007FF72188C55C  lea     r8, aDiscordOverlay; "discord_overlay_active"
+00007FF72188C563  mov     edx, 8Ah
+00007FF72188C568  call    sub_7FF721890CD0
+00007FF72188C56D  lea     rcx, [rsp+298h+var_94]
+00007FF72188C575  call    sub_7FF7218AC9E0
+00007FF72188C57A  lea     rcx, unk_7FF72D32AF2C
+00007FF72188C581  lea     r8, aDlogExecutable; "dlog_executable_run_sent"
+00007FF72188C588  mov     edx, 8Bh
+00007FF72188C58D  call    sub_7FF721890CD0
+00007FF72188C592  lea     rcx, [rsp+298h+var_95]
+00007FF72188C59A  call    sub_7FF7218ACD20
+00007FF72188C59F  lea     rcx, unk_7FF72D32AF50
+00007FF72188C5A6  lea     r8, aDlogSessionId; "dlog_session_id"
+00007FF72188C5AD  mov     edx, 8Ch
+00007FF72188C5B2  call    sub_7FF721890CD0
+00007FF72188C5B7  lea     rcx, [rsp+298h+var_96]
+00007FF72188C5BF  call    sub_7FF7218AD040
+00007FF72188C5C4  lea     rcx, unk_7FF72D32AF74
+00007FF72188C5CB  lea     r8, aDlogSessionSta; "dlog_session_start_sent"
+00007FF72188C5D2  mov     edx, 8Dh
+00007FF72188C5D7  call    sub_7FF721890CD0
+00007FF72188C5DC  lea     rcx, [rsp+298h+var_97]
+00007FF72188C5E4  call    sub_7FF7218AD370
+00007FF72188C5E9  lea     rcx, unk_7FF72D32AF98
+00007FF72188C5F0  lea     r8, aDobjModels; "dobj_models"
+00007FF72188C5F7  mov     edx, 8Eh
+00007FF72188C5FC  call    sub_7FF721890CD0
+00007FF72188C601  lea     rcx, [rsp+298h+var_98]
+00007FF72188C609  call    sub_7FF7218AD690
+00007FF72188C60E  lea     rcx, unk_7FF72D32AFBC
+00007FF72188C615  lea     r8, aDockedMode; "docked_mode"
+00007FF72188C61C  mov     edx, 8Fh
+00007FF72188C621  call    sub_7FF721890CD0
+00007FF72188C626  lea     rcx, [rsp+298h+var_99]
+00007FF72188C62E  call    sub_7FF7218AD9B0
+00007FF72188C633  lea     rcx, unk_7FF72D32AFE0
+00007FF72188C63A  lea     r8, aDredDeviceStat; "dred_device_status"
+00007FF72188C641  mov     edx, 90h
+00007FF72188C646  call    sub_7FF721890CD0
+00007FF72188C64B  lea     rcx, [rsp+298h+var_9A]
+00007FF72188C653  call    sub_7FF7218ADCE0
+00007FF72188C658  lea     rcx, unk_7FF72D32B004
+00007FF72188C65F  lea     r8, aDredPageFaultA; "dred_page_fault_address"
+00007FF72188C666  mov     edx, 91h
+00007FF72188C66B  call    sub_7FF721890CD0
+00007FF72188C670  lea     rcx, [rsp+298h+var_9B]
+00007FF72188C678  call    sub_7FF7218AE010
+00007FF72188C67D  lea     rcx, unk_7FF72D32B028
+00007FF72188C684  lea     r8, aDwFlavorGroup; "dw_flavor_group"
+00007FF72188C68B  mov     edx, 92h
+00007FF72188C690  call    sub_7FF721890CD0
+00007FF72188C695  lea     rcx, [rsp+298h+var_9C]
+00007FF72188C69D  call    sub_7FF7218AE330
+00007FF72188C6A2  lea     rcx, unk_7FF72D32B04C
+00007FF72188C6A9  lea     r8, aDwTitleId_0; "dw_title_id"
+00007FF72188C6B0  mov     edx, 93h
+00007FF72188C6B5  call    sub_7FF721890CD0
+00007FF72188C6BA  lea     rcx, [rsp+298h+var_9D]
+00007FF72188C6C2  call    sub_7FF7218AE650
+00007FF72188C6C7  lea     rcx, unk_7FF72D32B070
+00007FF72188C6CE  lea     r8, aDxcallDeviceRe; "dxcall_device_removed_reason"
+00007FF72188C6D5  mov     edx, 94h
+00007FF72188C6DA  call    sub_7FF721890CD0
+00007FF72188C6DF  lea     rcx, [rsp+298h+var_9E]
+00007FF72188C6E7  call    sub_7FF7218AE990
+00007FF72188C6EC  lea     rcx, unk_7FF72D32B094
+00007FF72188C6F3  lea     r8, aDxcallError; "dxcall_error"
+00007FF72188C6FA  mov     edx, 95h
+00007FF72188C6FF  call    sub_7FF721890CD0
+00007FF72188C704  lea     rcx, [rsp+298h+var_9F]
+00007FF72188C70C  call    sub_7FF7218AECB0
+00007FF72188C711  lea     rcx, unk_7FF72D32B0B8
+00007FF72188C718  lea     r8, aDxrEnabled; "dxr_enabled"
+00007FF72188C71F  mov     edx, 96h
+00007FF72188C724  call    sub_7FF721890CD0
+00007FF72188C729  lea     rcx, [rsp+298h+var_A0]
+00007FF72188C731  call    sub_7FF7218AEFD0
+00007FF72188C736  lea     rcx, unk_7FF72D32B0DC
+00007FF72188C73D  lea     r8, aEngineRuntime; "engine_runtime"
+00007FF72188C744  mov     edx, 97h
+00007FF72188C749  call    sub_7FF721890CD0
+00007FF72188C74E  lea     rcx, [rsp+298h+var_A1]
+00007FF72188C756  call    sub_7FF7218AF2F0
+00007FF72188C75B  lea     rcx, unk_7FF72D32B100
+00007FF72188C762  lea     r8, aEngineRuntimeG; "engine_runtime_group"
+00007FF72188C769  mov     edx, 98h
+00007FF72188C76E  call    sub_7FF721890CD0
+00007FF72188C773  lea     rcx, [rsp+298h+var_A2]
+00007FF72188C77B  call    sub_7FF7218AF620
+00007FF72188C780  lea     rcx, unk_7FF72D32B124
+00007FF72188C787  lea     r8, aEngineRuntimeT; "engine_runtime_total_bg_ms"
+00007FF72188C78E  mov     edx, 99h
+00007FF72188C793  call    sub_7FF721890CD0
+00007FF72188C798  lea     rcx, [rsp+298h+var_A3]
+00007FF72188C7A0  call    sub_7FF7218AF960
+00007FF72188C7A5  lea     rcx, unk_7FF72D32B148
+00007FF72188C7AC  lea     r8, aEngineRuntimeT_0; "engine_runtime_total_fg_ms"
+00007FF72188C7B3  mov     edx, 9Ah
+00007FF72188C7B8  call    sub_7FF721890CD0
+00007FF72188C7BD  lea     rcx, [rsp+298h+var_A4]
+00007FF72188C7C5  call    sub_7FF7218AFCA0
+00007FF72188C7CA  lea     rcx, unk_7FF72D32B16C
+00007FF72188C7D1  lea     r8, aErrorMessage_0; "error_message"
+00007FF72188C7D8  mov     edx, 9Bh
+00007FF72188C7DD  call    sub_7FF721890CD0
+00007FF72188C7E2  lea     rcx, [rsp+298h+var_A5]
+00007FF72188C7EA  call    sub_7FF7218AFFC0
+00007FF72188C7EF  lea     rcx, unk_7FF72D32B190
+00007FF72188C7F6  lea     r8, aErrorMessageHa; "error_message_hash"
+00007FF72188C7FD  mov     edx, 9Ch
+00007FF72188C802  call    sub_7FF721890CD0
+00007FF72188C807  lea     rcx, [rsp+298h+var_A6]
+00007FF72188C80F  call    sub_7FF7218B02F0
+00007FF72188C814  lea     rcx, unk_7FF72D32B1B4
+00007FF72188C81B  lea     r8, aErrorTitle; "error_title"
+00007FF72188C822  mov     edx, 9Dh
+00007FF72188C827  call    sub_7FF721890CD0
+00007FF72188C82C  lea     rcx, [rsp+298h+var_A7]
+00007FF72188C834  call    sub_7FF7218B0610
+00007FF72188C839  lea     rcx, unk_7FF72D32B1D8
+00007FF72188C840  lea     r8, aErrorType; "error_type"
+00007FF72188C847  mov     edx, 9Eh
+00007FF72188C84C  call    sub_7FF721890CD0
+00007FF72188C851  lea     rcx, [rsp+298h+var_A8]
+00007FF72188C859  call    sub_7FF7218B0930
+00007FF72188C85E  lea     rcx, unk_7FF72D32B1FC
+00007FF72188C865  lea     r8, aExceptionAddre; "exception_address"
+00007FF72188C86C  mov     edx, 9Fh
+00007FF72188C871  call    sub_7FF721890CD0
+00007FF72188C876  lea     rcx, [rsp+298h+var_A9]
+00007FF72188C87E  call    sub_7FF7218B0C60
+00007FF72188C883  lea     rcx, unk_7FF72D32B220
+00007FF72188C88A  lea     r8, aExceptionCode; "exception_code"
+00007FF72188C891  mov     edx, 0A0h
+00007FF72188C896  call    sub_7FF721890CD0
+00007FF72188C89B  lea     rcx, [rsp+298h+var_AA]
+00007FF72188C8A3  call    sub_7FF7218B0F80
+00007FF72188C8A8  lea     rcx, unk_7FF72D32B244
+00007FF72188C8AF  lea     r8, aExceptionCodeF; "exception_code_from_map_addr"
+00007FF72188C8B6  mov     edx, 0A1h
+00007FF72188C8BB  call    sub_7FF721890CD0
+00007FF72188C8C0  lea     rcx, [rsp+298h+var_AB]
+00007FF72188C8C8  call    sub_7FF7218B12C0
+00007FF72188C8CD  lea     rcx, unk_7FF72D32B268
+00007FF72188C8D4  lea     r8, aExceptionInfo; "exception_info"
+00007FF72188C8DB  mov     edx, 0A2h
+00007FF72188C8E0  call    sub_7FF721890CD0
+00007FF72188C8E5  lea     rcx, [rsp+298h+var_AC]
+00007FF72188C8ED  call    sub_7FF7218B15E0
+00007FF72188C8F2  lea     rcx, unk_7FF72D32B28C
+00007FF72188C8F9  lea     r8, aExceptionType; "exception_type"
+00007FF72188C900  mov     edx, 0A3h
+00007FF72188C905  call    sub_7FF721890CD0
+00007FF72188C90A  lea     rcx, [rsp+298h+var_AD]
+00007FF72188C912  call    sub_7FF7218B1900
+00007FF72188C917  lea     rcx, unk_7FF72D32B2B0
+00007FF72188C91E  lea     r8, aExecutableName; "executable_name"
+00007FF72188C925  mov     edx, 0A4h
+00007FF72188C92A  call    sub_7FF721890CD0
+00007FF72188C92F  lea     rcx, [rsp+298h+var_AE]
+00007FF72188C937  call    sub_7FF7218B1C20
+00007FF72188C93C  lea     rcx, unk_7FF72D32B2D4
+00007FF72188C943  lea     r8, aExtccsApplied; "extccs_applied"
+00007FF72188C94A  mov     edx, 0A5h
+00007FF72188C94F  call    sub_7FF721890CD0
+00007FF72188C954  lea     rcx, [rsp+298h+var_AF]
+00007FF72188C95C  call    sub_7FF7218B1F40
+00007FF72188C961  lea     rcx, unk_7FF72D32B2F8
+00007FF72188C968  lea     r8, aExtccsGvsConfi; "extccs_gvs_config_id"
+00007FF72188C96F  mov     edx, 0A6h
+00007FF72188C974  call    sub_7FF721890CD0
+00007FF72188C979  lea     rcx, [rsp+298h+var_B0]
+00007FF72188C981  call    sub_7FF7218B2270
+00007FF72188C986  lea     rcx, unk_7FF72D32B31C
+00007FF72188C98D  lea     r8, aExtccsGvsGroup; "extccs_gvs_group_id"
+00007FF72188C994  mov     edx, 0A7h
+00007FF72188C999  call    sub_7FF721890CD0
+00007FF72188C99E  lea     rcx, [rsp+298h+var_B1]
+00007FF72188C9A6  call    sub_7FF7218B25A0
+00007FF72188C9AB  lea     rcx, unk_7FF72D32B340
+00007FF72188C9B2  lea     r8, aExtccsGvsUrl; "extccs_gvs_url"
+00007FF72188C9B9  mov     edx, 0A8h
+00007FF72188C9BE  call    sub_7FF721890CD0
+00007FF72188C9C3  lea     rcx, [rsp+298h+var_B2]
+00007FF72188C9CB  call    sub_7FF7218B28C0
+00007FF72188C9D0  lea     rcx, unk_7FF72D32B364
+00007FF72188C9D7  lea     r8, aExtccsVersion; "extccs_version"
+00007FF72188C9DE  mov     edx, 0A9h
+00007FF72188C9E3  call    sub_7FF721890CD0
+00007FF72188C9E8  lea     rcx, [rsp+298h+var_B3]
+00007FF72188C9F0  call    sub_7FF7218B2BE0
+00007FF72188C9F5  lea     rcx, unk_7FF72D32B388
+00007FF72188C9FC  lea     r8, aFfotdVersion_0; "ffotd_version"
+00007FF72188CA03  mov     edx, 0AAh
+00007FF72188CA08  call    sub_7FF721890CD0
+00007FF72188CA0D  lea     rcx, [rsp+298h+var_B4]
+00007FF72188CA15  call    sub_7FF7218B2F00
+00007FF72188CA1A  lea     rcx, unk_7FF72D32B3AC
+00007FF72188CA21  lea     r8, aFileioCloseFil; "fileio_close_file_ms"
+00007FF72188CA28  mov     edx, 0ABh
+00007FF72188CA2D  call    sub_7FF721890CD0
+00007FF72188CA32  lea     rcx, [rsp+298h+var_B5]
+00007FF72188CA3A  call    sub_7FF7218B3230
+00007FF72188CA3F  lea     rcx, unk_7FF72D32B3D0
+00007FF72188CA46  lea     r8, aFileioCloseId0; "fileio_close_id0"
+00007FF72188CA4D  mov     edx, 0ACh
+00007FF72188CA52  call    sub_7FF721890CD0
+00007FF72188CA57  lea     rcx, [rsp+298h+var_B6]
+00007FF72188CA5F  call    sub_7FF7218B3560
+00007FF72188CA64  lea     rcx, unk_7FF72D32B3F4
+00007FF72188CA6B  lea     r8, aFileioFileStat; "fileio_file_state"
+00007FF72188CA72  mov     edx, 0ADh
+00007FF72188CA77  call    sub_7FF721890CD0
+00007FF72188CA7C  lea     rcx, [rsp+298h+var_B7]
+00007FF72188CA84  call    sub_7FF7218B3890
+00007FF72188CA89  lea     rcx, unk_7FF72D32B418
+00007FF72188CA90  lea     r8, aFileioFoundMru; "fileio_found_mru_slot"
+00007FF72188CA97  mov     edx, 0AEh
+00007FF72188CA9C  call    sub_7FF721890CD0
+00007FF72188CAA1  lea     rcx, [rsp+298h+var_B8]
+00007FF72188CAA9  call    sub_7FF7218B3BC0
+00007FF72188CAAE  lea     rcx, unk_7FF72D32B43C
+00007FF72188CAB5  lea     r8, aFileioLastDcac; "fileio_last_dcache_read_file"
+00007FF72188CABC  mov     edx, 0AFh
+00007FF72188CAC1  call    sub_7FF721890CD0
+00007FF72188CAC6  lea     rcx, [rsp+298h+var_B9]
+00007FF72188CACE  call    sub_7FF7218B3F00
+00007FF72188CAD3  lea     rcx, unk_7FF72D32B460
+00007FF72188CADA  lea     r8, aFileioLastDcac_0; "fileio_last_dcache_read_ret"
+00007FF72188CAE1  mov     edx, 0B0h
+00007FF72188CAE6  call    sub_7FF721890CD0
+00007FF72188CAEB  lea     rcx, [rsp+298h+var_BA]
+00007FF72188CAF3  call    sub_7FF7218B4240
+00007FF72188CAF8  lea     rcx, unk_7FF72D32B484
+00007FF72188CAFF  lea     r8, aFileioOpenId0; "fileio_open_id0"
+00007FF72188CB06  mov     edx, 0B1h
+00007FF72188CB0B  call    sub_7FF721890CD0
+00007FF72188CB10  lea     rcx, [rsp+298h+var_BB]
+00007FF72188CB18  call    sub_7FF7218B4560
+00007FF72188CB1D  lea     rcx, unk_7FF72D32B4A8
+00007FF72188CB24  lea     r8, aFovAds; "fov_ads"
+00007FF72188CB2B  mov     edx, 0B2h
+00007FF72188CB30  call    sub_7FF721890CD0
+00007FF72188CB35  lea     rcx, [rsp+298h+var_BC]
+00007FF72188CB3D  call    sub_7FF7218B4870
+00007FF72188CB42  lea     rcx, unk_7FF72D32B4CC
+00007FF72188CB49  lea     r8, aFovFirstPerson; "fov_first_person"
+00007FF72188CB50  mov     edx, 0B3h
+00007FF72188CB55  call    sub_7FF721890CD0
+00007FF72188CB5A  lea     rcx, [rsp+298h+var_BD]
+00007FF72188CB62  call    sub_7FF7218B4BA0
+00007FF72188CB67  lea     rcx, unk_7FF72D32B4F0
+00007FF72188CB6E  lea     r8, aFovThirdPerson; "fov_third_person"
+00007FF72188CB75  mov     edx, 0B4h
+00007FF72188CB7A  call    sub_7FF721890CD0
+00007FF72188CB7F  lea     rcx, [rsp+298h+var_BE]
+00007FF72188CB87  call    sub_7FF7218B4ED0
+00007FF72188CB8C  lea     rcx, unk_7FF72D32B514
+00007FF72188CB93  lea     r8, aFovVehicle; "fov_vehicle"
+00007FF72188CB9A  mov     edx, 0B5h
+00007FF72188CB9F  call    sub_7FF721890CD0
+00007FF72188CBA4  lea     rcx, [rsp+298h+var_BF]
+00007FF72188CBAC  call    sub_7FF7218B51F0
+00007FF72188CBB1  lea     rcx, unk_7FF72D32B538
+00007FF72188CBB8  lea     r8, aFovWeapon; "fov_weapon"
+00007FF72188CBBF  mov     edx, 0B6h
+00007FF72188CBC4  call    sub_7FF721890CD0
+00007FF72188CBC9  lea     rcx, [rsp+298h+var_C0]
+00007FF72188CBD1  call    sub_7FF7218B5510
+00007FF72188CBD6  lea     rcx, unk_7FF72D32B55C
+00007FF72188CBDD  lea     r8, aFrameGenTechAc; "frame_gen_tech_active"
+00007FF72188CBE4  mov     edx, 0B7h
+00007FF72188CBE9  call    sub_7FF721890CD0
+00007FF72188CBEE  lea     rcx, [rsp+298h+var_C1]
+00007FF72188CBF6  call    sub_7FF7218B5840
+00007FF72188CBFB  lea     rcx, unk_7FF72D32B580
+00007FF72188CC02  lea     r8, aFrameGenTechEn; "frame_gen_tech_enabled"
+00007FF72188CC09  mov     edx, 0B8h
+00007FF72188CC0E  call    sub_7FF721890CD0
+00007FF72188CC13  lea     rcx, [rsp+298h+var_C2]
+00007FF72188CC1B  call    sub_7FF7218B5B70
+00007FF72188CC20  lea     rcx, unk_7FF72D32B5A4
+00007FF72188CC27  lea     r8, aGamemode; "gamemode"
+00007FF72188CC2E  mov     edx, 0B9h
+00007FF72188CC33  call    sub_7FF721890CD0
+00007FF72188CC38  lea     rcx, [rsp+298h+var_C3]
+00007FF72188CC40  call    sub_7FF7218B5E90
+00007FF72188CC45  lea     rcx, unk_7FF72D32B5C8
+00007FF72188CC4C  lea     r8, aGamertag; "gamertag"
+00007FF72188CC53  mov     edx, 0BAh
+00007FF72188CC58  call    sub_7FF721890CD0
+00007FF72188CC5D  lea     rcx, [rsp+298h+var_C4]
+00007FF72188CC65  call    sub_7FF7218B61B0
+00007FF72188CC6A  lea     rcx, unk_7FF72D32B5EC
+00007FF72188CC71  lea     r8, aGametimeSec; "gametime_sec"
+00007FF72188CC78  mov     edx, 0BBh
+00007FF72188CC7D  call    sub_7FF721890CD0
+00007FF72188CC82  lea     rcx, [rsp+298h+var_C5]
+00007FF72188CC8A  call    sub_7FF7218B64D0
+00007FF72188CC8F  lea     rcx, unk_7FF72D32B610
+00007FF72188CC96  lea     r8, aGametype; "gametype"
+00007FF72188CC9D  mov     edx, 0BCh
+00007FF72188CCA2  call    sub_7FF721890CD0
+00007FF72188CCA7  lea     rcx, [rsp+298h+var_C6]
+00007FF72188CCAF  call    sub_7FF7218B67F0
+00007FF72188CCB4  lea     rcx, unk_7FF72D32B634
+00007FF72188CCBB  lea     r8, aGamevarsGameBu; "gamevars_game_build_name"
+00007FF72188CCC2  mov     edx, 0BDh
+00007FF72188CCC7  call    sub_7FF721890CD0
+00007FF72188CCCC  lea     rcx, [rsp+298h+var_C7]
+00007FF72188CCD4  call    sub_7FF7218B6B30
+00007FF72188CCD9  lea     rcx, unk_7FF72D32B658
+00007FF72188CCE0  lea     r8, aGamevarsProjec; "gamevars_project_name"
+00007FF72188CCE7  mov     edx, 0BEh
+00007FF72188CCEC  call    sub_7FF721890CD0
+00007FF72188CCF1  lea     rcx, [rsp+298h+var_C8]
+00007FF72188CCF9  call    sub_7FF7218B6E60
+00007FF72188CCFE  lea     rcx, unk_7FF72D32B67C
+00007FF72188CD05  lea     r8, aGamevarsShortV; "gamevars_short_version"
+00007FF72188CD0C  mov     edx, 0BFh
+00007FF72188CD11  call    sub_7FF721890CD0
+00007FF72188CD16  lea     rcx, [rsp+298h+var_C9]
+00007FF72188CD1E  call    sub_7FF7218B7190
+00007FF72188CD23  lea     rcx, unk_7FF72D32B6A0
+00007FF72188CD2A  lea     r8, aGdkSandbox; "gdk_sandbox"
+00007FF72188CD31  mov     edx, 0C0h
+00007FF72188CD36  call    sub_7FF721890CD0
+00007FF72188CD3B  lea     rcx, [rsp+298h+var_CA]
+00007FF72188CD43  call    sub_7FF7218B74B0
+00007FF72188CD48  lea     rcx, unk_7FF72D32B6C4
+00007FF72188CD4F  lea     r8, aGfxBreadcrumbS; "gfx_breadcrumb_screenshot"
+00007FF72188CD56  mov     edx, 0C1h
+00007FF72188CD5B  call    sub_7FF721890CD0
+00007FF72188CD60  lea     rcx, [rsp+298h+var_CB]
+00007FF72188CD68  call    sub_7FF7218B77F0
+00007FF72188CD6D  lea     rcx, unk_7FF72D32B6E8
+00007FF72188CD74  lea     r8, aGfxDescriptorO; "gfx_descriptor_overflow"
+00007FF72188CD7B  mov     edx, 0C2h
+00007FF72188CD80  call    sub_7FF721890CD0
+00007FF72188CD85  lea     rcx, [rsp+298h+var_CC]
+00007FF72188CD8D  call    sub_7FF7218B7B20
+00007FF72188CD92  lea     rcx, unk_7FF72D32B70C
+00007FF72188CD99  lea     r8, aGfxErrorCode; "gfx_error_code"
+00007FF72188CDA0  mov     edx, 0C3h
+00007FF72188CDA5  call    sub_7FF721890CD0
+00007FF72188CDAA  lea     rcx, [rsp+298h+var_CD]
+00007FF72188CDB2  call    sub_7FF7218B7E40
+00007FF72188CDB7  lea     rcx, unk_7FF72D32B730
+00007FF72188CDBE  lea     r8, aGfxErrorDesc; "gfx_error_desc"
+00007FF72188CDC5  mov     edx, 0C4h
+00007FF72188CDCA  call    sub_7FF721890CD0
+00007FF72188CDCF  lea     rcx, [rsp+298h+var_CE]
+00007FF72188CDD7  call    sub_7FF7218B8160
+00007FF72188CDDC  lea     rcx, unk_7FF72D32B754
+00007FF72188CDE3  lea     r8, aGfxErrorRemove; "gfx_error_removed_code"
+00007FF72188CDEA  mov     edx, 0C5h
+00007FF72188CDEF  call    sub_7FF721890CD0
+00007FF72188CDF4  lea     rcx, [rsp+298h+var_CF]
+00007FF72188CDFC  call    sub_7FF7218B8490
+00007FF72188CE01  lea     rcx, unk_7FF72D32B778
+00007FF72188CE08  lea     r8, aGfxErrorRemove_0; "gfx_error_removed_desc"
+00007FF72188CE0F  mov     edx, 0C6h
+00007FF72188CE14  call    sub_7FF721890CD0
+00007FF72188CE19  lea     rcx, [rsp+298h+var_D0]
+00007FF72188CE21  call    sub_7FF7218B87C0
+00007FF72188CE26  lea     rcx, unk_7FF72D32B79C
+00007FF72188CE2D  lea     r8, aGfxHeapAllocat; "gfx_heap_allocated"
+00007FF72188CE34  mov     edx, 0C7h
+00007FF72188CE39  call    sub_7FF721890CD0
+00007FF72188CE3E  lea     rcx, [rsp+298h+var_D1]
+00007FF72188CE46  call    sub_7FF7218B8AF0
+00007FF72188CE4B  lea     rcx, unk_7FF72D32B7C0
+00007FF72188CE52  lea     r8, aGfxHeapAllocEr; "gfx_heap_alloc_error"
+00007FF72188CE59  mov     edx, 0C8h
+00007FF72188CE5E  call    sub_7FF721890CD0
+00007FF72188CE63  lea     rcx, [rsp+298h+var_D2]
+00007FF72188CE6B  call    sub_7FF7218B8E20
+00007FF72188CE70  lea     rcx, unk_7FF72D32B7E4
+00007FF72188CE77  lea     r8, aGfxHeapCount; "gfx_heap_count"
+00007FF72188CE7E  mov     edx, 0C9h
+00007FF72188CE83  call    sub_7FF721890CD0
+00007FF72188CE88  lea     rcx, [rsp+298h+var_D3]
+00007FF72188CE90  call    sub_7FF7218B9140
+00007FF72188CE95  lea     rcx, unk_7FF72D32B808
+00007FF72188CE9C  lea     r8, aGfxHeapLoanAmo; "gfx_heap_loan_amount"
+00007FF72188CEA3  mov     edx, 0CAh
+00007FF72188CEA8  call    sub_7FF721890CD0
+00007FF72188CEAD  lea     rcx, [rsp+298h+var_D4]
+00007FF72188CEB5  call    sub_7FF7218B9470
+00007FF72188CEBA  lea     rcx, unk_7FF72D32B82C
+00007FF72188CEC1  lea     r8, aGfxHeapLoanDef; "gfx_heap_loan_deferred_amount"
+00007FF72188CEC8  mov     edx, 0CBh
+00007FF72188CECD  call    sub_7FF721890CD0
+00007FF72188CED2  lea     rcx, [rsp+298h+var_D5]
+00007FF72188CEDA  call    sub_7FF7218B97B0
+00007FF72188CEDF  lea     rcx, unk_7FF72D32B850
+00007FF72188CEE6  lea     r8, aGfxHeapUsed; "gfx_heap_used"
+00007FF72188CEED  mov     edx, 0CCh
+00007FF72188CEF2  call    sub_7FF721890CD0
+00007FF72188CEF7  lea     rcx, [rsp+298h+var_D6]
+00007FF72188CEFF  call    sub_7FF7218B9AD0
+00007FF72188CF04  lea     rcx, unk_7FF72D32B874
+00007FF72188CF0B  lea     r8, aGfxHeapUsedBuf; "gfx_heap_used_buffer"
+00007FF72188CF12  mov     edx, 0CDh
+00007FF72188CF17  call    sub_7FF721890CD0
+00007FF72188CF1C  lea     rcx, [rsp+298h+var_D7]
+00007FF72188CF24  call    sub_7FF7218B9E00
+00007FF72188CF29  lea     rcx, unk_7FF72D32B898
+00007FF72188CF30  lea     r8, aGfxHeapUsedCbu; "gfx_heap_used_cbuffer"
+00007FF72188CF37  mov     edx, 0CEh
+00007FF72188CF3C  call    sub_7FF721890CD0
+00007FF72188CF41  lea     rcx, [rsp+298h+var_D8]
+00007FF72188CF49  call    sub_7FF7218BA130
+00007FF72188CF4E  lea     rcx, unk_7FF72D32B8BC
+00007FF72188CF55  lea     r8, aGfxHeapUsedDep; "gfx_heap_used_depthstentil"
+00007FF72188CF5C  mov     edx, 0CFh
+00007FF72188CF61  call    sub_7FF721890CD0
+00007FF72188CF66  lea     rcx, [rsp+298h+var_D9]
+00007FF72188CF6E  call    sub_7FF7218BA470
+00007FF72188CF73  lea     rcx, unk_7FF72D32B8E0
+00007FF72188CF7A  lea     r8, aGfxHeapUsedInd; "gfx_heap_used_indexbuffer"
+00007FF72188CF81  mov     edx, 0D0h
+00007FF72188CF86  call    sub_7FF721890CD0
+00007FF72188CF8B  lea     rcx, [rsp+298h+var_DA]
+00007FF72188CF93  call    sub_7FF7218BA7B0
+00007FF72188CF98  lea     rcx, unk_7FF72D32B904
+00007FF72188CF9F  lea     r8, aGfxHeapUsedRen; "gfx_heap_used_rendertarget"
+00007FF72188CFA6  mov     edx, 0D1h
+00007FF72188CFAB  call    sub_7FF721890CD0
+00007FF72188CFB0  lea     rcx, [rsp+298h+var_DB]
+00007FF72188CFB8  call    sub_7FF7218BAAF0
+00007FF72188CFBD  lea     rcx, unk_7FF72D32B928
+00007FF72188CFC4  lea     r8, aGfxHeapUsedSha; "gfx_heap_used_shader"
+00007FF72188CFCB  mov     edx, 0D2h
+00007FF72188CFD0  call    sub_7FF721890CD0
+00007FF72188CFD5  lea     rcx, [rsp+298h+var_DC]
+00007FF72188CFDD  call    sub_7FF7218BAE20
+00007FF72188CFE2  lea     rcx, unk_7FF72D32B94C
+00007FF72188CFE9  lea     r8, aGfxHeapUsedTex; "gfx_heap_used_texture"
+00007FF72188CFF0  mov     edx, 0D3h
+00007FF72188CFF5  call    sub_7FF721890CD0
+00007FF72188CFFA  lea     rcx, [rsp+298h+var_DD]
+00007FF72188D002  call    sub_7FF7218BB150
+00007FF72188D007  lea     rcx, unk_7FF72D32B970
+00007FF72188D00E  lea     r8, aGfxHeapUsedVer; "gfx_heap_used_vertexbuffer"
+00007FF72188D015  mov     edx, 0D4h
+00007FF72188D01A  call    sub_7FF721890CD0
+00007FF72188D01F  lea     rcx, [rsp+298h+var_DE]
+00007FF72188D027  call    sub_7FF7218BB490
+00007FF72188D02C  lea     rcx, unk_7FF72D32B994
+00007FF72188D033  lea     r8, aGfxIndirectArg; "gfx_indirect_arg_flags"
+00007FF72188D03A  mov     edx, 0D5h
+00007FF72188D03F  call    sub_7FF721890CD0
+00007FF72188D044  lea     rcx, [rsp+298h+var_DF]
+00007FF72188D04C  call    sub_7FF7218BB7C0
+00007FF72188D051  lea     rcx, unk_7FF72D32B9B8
+00007FF72188D058  lea     r8, aGfxIndexIndire; "gfx_index_indirect_arg_flags"
+00007FF72188D05F  mov     edx, 0D6h
+00007FF72188D064  call    sub_7FF721890CD0
+00007FF72188D069  lea     rcx, [rsp+298h+var_E0]
+00007FF72188D071  call    sub_7FF7218BBB00
+00007FF72188D076  lea     rcx, unk_7FF72D32B9DC
+00007FF72188D07D  lea     r8, aGfxPrepassGrou; "gfx_prepass_group_index"
+00007FF72188D084  mov     edx, 0D7h
+00007FF72188D089  call    sub_7FF721890CD0
+00007FF72188D08E  lea     rcx, [rsp+298h+var_E1]
+00007FF72188D096  call    sub_7FF7218BBE30
+00007FF72188D09B  lea     rcx, unk_7FF72D32BA00
+00007FF72188D0A2  lea     r8, aGfxQueueIndex; "gfx_queue_index"
+00007FF72188D0A9  mov     edx, 0D8h
+00007FF72188D0AE  call    sub_7FF721890CD0
+00007FF72188D0B3  lea     rcx, [rsp+298h+var_E2]
+00007FF72188D0BB  call    sub_7FF7218BC150
+00007FF72188D0C0  lea     rcx, unk_7FF72D32BA24
+00007FF72188D0C7  lea     r8, aGfxSwpchnResiz; "gfx_swpchn_resize_retry_count"
+00007FF72188D0CE  mov     edx, 0D9h
+00007FF72188D0D3  call    sub_7FF721890CD0
+00007FF72188D0D8  lea     rcx, [rsp+298h+var_E3]
+00007FF72188D0E0  call    sub_7FF7218BC490
+00007FF72188D0E5  lea     rcx, unk_7FF72D32BA48
+00007FF72188D0EC  lea     r8, aGfxSwpchnRetry; "gfx_swpchn_retry_ok_count"
+00007FF72188D0F3  mov     edx, 0DAh
+00007FF72188D0F8  call    sub_7FF721890CD0
+00007FF72188D0FD  lea     rcx, [rsp+298h+var_E4]
+00007FF72188D105  call    sub_7FF7218BC7D0
+00007FF72188D10A  lea     rcx, unk_7FF72D32BA6C
+00007FF72188D111  lea     r8, aGfxSystemsInit; "gfx_systems_init_last_step"
+00007FF72188D118  mov     edx, 0DBh
+00007FF72188D11D  call    sub_7FF721890CD0
+00007FF72188D122  lea     rcx, [rsp+298h+var_E5]
+00007FF72188D12A  call    sub_7FF7218BCB10
+00007FF72188D12F  lea     rcx, unk_7FF72D32BA90
+00007FF72188D136  lea     r8, aGfxTaskIndex; "gfx_task_index"
+00007FF72188D13D  mov     edx, 0DCh
+00007FF72188D142  call    sub_7FF721890CD0
+00007FF72188D147  lea     rcx, [rsp+298h+var_E6]
+00007FF72188D14F  call    sub_7FF7218BCE30
+00007FF72188D154  lea     rcx, unk_7FF72D32BAB4
+00007FF72188D15B  lea     r8, aGfxTaskName; "gfx_task_name"
+00007FF72188D162  mov     edx, 0DDh
+00007FF72188D167  call    sub_7FF721890CD0
+00007FF72188D16C  lea     rcx, [rsp+298h+var_E7]
+00007FF72188D174  call    sub_7FF7218BD150
+00007FF72188D179  lea     rcx, unk_7FF72D32BAD8
+00007FF72188D180  lea     r8, aHandledAsStack; "handled_as_stackoverflow"
+00007FF72188D187  mov     edx, 0DEh
+00007FF72188D18C  call    sub_7FF721890CD0
+00007FF72188D191  lea     rcx, [rsp+298h+var_E8]
+00007FF72188D199  call    sub_7FF7218BD490
+00007FF72188D19E  lea     rcx, unk_7FF72D32BAFC
+00007FF72188D1A5  lea     r8, aGpuScheduling; "gpu_scheduling"
+00007FF72188D1AC  mov     edx, 0DFh
+00007FF72188D1B1  call    sub_7FF721890CD0
+00007FF72188D1B6  lea     rcx, [rsp+298h+var_E9]
+00007FF72188D1BE  call    sub_7FF7218BD7B0
+00007FF72188D1C3  lea     rcx, unk_7FF72D32BB20
+00007FF72188D1CA  lea     r8, aHasLogAttached; "has_log_attached"
+00007FF72188D1D1  mov     edx, 0E0h
+00007FF72188D1D6  call    sub_7FF721890CD0
+00007FF72188D1DB  lea     rcx, [rsp+298h+var_EA]
+00007FF72188D1E3  call    sub_7FF7218BDAE0
+00007FF72188D1E8  lea     rcx, unk_7FF72D32BB44
+00007FF72188D1EF  lea     r8, aHdr; "hdr"
+00007FF72188D1F6  mov     edx, 0E1h
+00007FF72188D1FB  call    sub_7FF721890CD0
+00007FF72188D200  lea     rcx, [rsp+298h+var_EB]
+00007FF72188D208  call    sub_7FF7218BDDF0
+00007FF72188D20D  lea     rcx, unk_7FF72D32BB68
+00007FF72188D214  lea     r8, aHwAdapter; "hw_adapter"
+00007FF72188D21B  mov     edx, 0E2h
+00007FF72188D220  call    sub_7FF721890CD0
+00007FF72188D225  lea     rcx, [rsp+298h+var_EC]
+00007FF72188D22D  call    sub_7FF7218BE110
+00007FF72188D232  lea     rcx, unk_7FF72D32BB8C
+00007FF72188D239  lea     r8, aHwAdapterError; "hw_adapter_error"
+00007FF72188D240  mov     edx, 0E3h
+00007FF72188D245  call    sub_7FF721890CD0
+00007FF72188D24A  lea     rcx, [rsp+298h+var_ED]
+00007FF72188D252  call    sub_7FF7218BE440
+00007FF72188D257  lea     rcx, unk_7FF72D32BBB0
+00007FF72188D25E  lea     r8, aHwAdapterError_0; "hw_adapter_error_hr"
+00007FF72188D265  mov     edx, 0E4h
+00007FF72188D26A  call    sub_7FF721890CD0
+00007FF72188D26F  lea     rcx, [rsp+298h+var_EE]
+00007FF72188D277  call    sub_7FF7218BE770
+00007FF72188D27C  lea     rcx, unk_7FF72D32BBD4
+00007FF72188D283  lea     r8, aHwBiosManufact; "hw_bios_manufacturer"
+00007FF72188D28A  mov     edx, 0E5h
+00007FF72188D28F  call    sub_7FF721890CD0
+00007FF72188D294  lea     rcx, [rsp+298h+var_EF]
+00007FF72188D29C  call    sub_7FF7218BEAA0
+00007FF72188D2A1  lea     rcx, unk_7FF72D32BBF8
+00007FF72188D2A8  lea     r8, aHwBiosMicrocod; "hw_bios_microcode"
+00007FF72188D2AF  mov     edx, 0E6h
+00007FF72188D2B4  call    sub_7FF721890CD0
+00007FF72188D2B9  lea     rcx, [rsp+298h+var_F0]
+00007FF72188D2C1  call    sub_7FF7218BEDD0
+00007FF72188D2C6  lea     rcx, unk_7FF72D32BC1C
+00007FF72188D2CD  lea     r8, aHwBiosVersion; "hw_bios_version"
+00007FF72188D2D4  mov     edx, 0E7h
+00007FF72188D2D9  call    sub_7FF721890CD0
+00007FF72188D2DE  lea     rcx, [rsp+298h+var_F1]
+00007FF72188D2E6  call    sub_7FF7218BF0F0
+00007FF72188D2EB  lea     rcx, unk_7FF72D32BC40
+00007FF72188D2F2  lea     r8, aHwBiosVersionR; "hw_bios_version_release_date"
+00007FF72188D2F9  mov     edx, 0E8h
+00007FF72188D2FE  call    sub_7FF721890CD0
+00007FF72188D303  lea     rcx, [rsp+298h+var_F2]
+00007FF72188D30B  call    sub_7FF7218BF430
+00007FF72188D310  lea     rcx, unk_7FF72D32BC64
+00007FF72188D317  lea     r8, aHwCpuAmdPhysMu; "hw_cpu_amd_phys_multi_thread"
+00007FF72188D31E  mov     edx, 0E9h
+00007FF72188D323  call    sub_7FF721890CD0
+00007FF72188D328  lea     rcx, [rsp+298h+var_F3]
+00007FF72188D330  call    sub_7FF7218BF770
+00007FF72188D335  lea     rcx, unk_7FF72D32BC88
+00007FF72188D33C  lea     r8, aHwCpuCoresLogi; "hw_cpu_cores_logical"
+00007FF72188D343  mov     edx, 0EAh
+00007FF72188D348  call    sub_7FF721890CD0
+00007FF72188D34D  lea     rcx, [rsp+298h+var_F4]
+00007FF72188D355  call    sub_7FF7218BFAA0
+00007FF72188D35A  lea     rcx, unk_7FF72D32BCAC
+00007FF72188D361  lea     r8, aHwCpuCoresPhys; "hw_cpu_cores_physical"
+00007FF72188D368  mov     edx, 0EBh
+00007FF72188D36D  call    sub_7FF721890CD0
+00007FF72188D372  lea     rcx, [rsp+298h+var_F5]
+00007FF72188D37A  call    sub_7FF7218BFDD0
+00007FF72188D37F  lea     rcx, unk_7FF72D32BCD0
+00007FF72188D386  lea     r8, aHwCpuFamily; "hw_cpu_family"
+00007FF72188D38D  mov     edx, 0ECh
+00007FF72188D392  call    sub_7FF721890CD0
+00007FF72188D397  lea     rcx, [rsp+298h+var_F6]
+00007FF72188D39F  call    sub_7FF7218C00F0
+00007FF72188D3A4  lea     rcx, unk_7FF72D32BCF4
+00007FF72188D3AB  lea     r8, aHwCpuModel; "hw_cpu_model"
+00007FF72188D3B2  mov     edx, 0EDh
+00007FF72188D3B7  call    sub_7FF721890CD0
+00007FF72188D3BC  lea     rcx, [rsp+298h+var_F7]
+00007FF72188D3C4  call    sub_7FF7218C0410
+00007FF72188D3C9  lea     rcx, unk_7FF72D32BD18
+00007FF72188D3D0  lea     r8, aHwCpuName; "hw_cpu_name"
+00007FF72188D3D7  mov     edx, 0EEh
+00007FF72188D3DC  call    sub_7FF721890CD0
+00007FF72188D3E1  lea     rcx, [rsp+298h+var_F8]
+00007FF72188D3E9  call    sub_7FF7218C0730
+00007FF72188D3EE  lea     rcx, unk_7FF72D32BD3C
+00007FF72188D3F5  lea     r8, aHwCpuRaptorLak; "hw_cpu_raptor_lake"
+00007FF72188D3FC  mov     edx, 0EFh
+00007FF72188D401  call    sub_7FF721890CD0
+00007FF72188D406  lea     rcx, [rsp+298h+var_F9]
+00007FF72188D40E  call    sub_7FF7218C0A60
+00007FF72188D413  lea     rcx, unk_7FF72D32BD60
+00007FF72188D41A  lea     r8, aHwCpuVendor; "hw_cpu_vendor"
+00007FF72188D421  mov     edx, 0F0h
+00007FF72188D426  call    sub_7FF721890CD0
+00007FF72188D42B  lea     rcx, [rsp+298h+var_FA]
+00007FF72188D433  call    sub_7FF7218C0D80
+00007FF72188D438  lea     rcx, unk_7FF72D32BD84
+00007FF72188D43F  lea     r8, aHwFirmwareVers; "hw_firmware_version"
+00007FF72188D446  mov     edx, 0F1h
+00007FF72188D44B  call    sub_7FF721890CD0
+00007FF72188D450  lea     rcx, [rsp+298h+var_FB]
+00007FF72188D458  call    sub_7FF7218C10B0
+00007FF72188D45D  lea     rcx, unk_7FF72D32BDA8
+00007FF72188D464  lea     r8, aHwGpuCoreMaxFc; "hw_gpu_core_max_fcty_clock"
+00007FF72188D46B  mov     edx, 0F2h
+00007FF72188D470  call    sub_7FF721890CD0
+00007FF72188D475  lea     rcx, [rsp+298h+var_FC]
+00007FF72188D47D  call    sub_7FF7218C13F0
+00007FF72188D482  lea     rcx, unk_7FF72D32BDCC
+00007FF72188D489  lea     r8, aHwGpuCoreMaxMe; "hw_gpu_core_max_meas_clock"
+00007FF72188D490  mov     edx, 0F3h
+00007FF72188D495  call    sub_7FF721890CD0
+00007FF72188D49A  lea     rcx, [rsp+298h+var_FD]
+00007FF72188D4A2  call    sub_7FF7218C1730
+00007FF72188D4A7  lea     rcx, unk_7FF72D32BDF0
+00007FF72188D4AE  lea     r8, aHwGpuDediSyste; "hw_gpu_dedi_system_memory"
+00007FF72188D4B5  mov     edx, 0F4h
+00007FF72188D4BA  call    sub_7FF721890CD0
+00007FF72188D4BF  lea     rcx, [rsp+298h+var_FE]
+00007FF72188D4C7  call    sub_7FF7218C1A70
+00007FF72188D4CC  lea     rcx, unk_7FF72D32BE14
+00007FF72188D4D3  lea     r8, aHwGpuDediVideo; "hw_gpu_dedi_video_memory"
+00007FF72188D4DA  mov     edx, 0F5h
+00007FF72188D4DF  call    sub_7FF721890CD0
+00007FF72188D4E4  lea     rcx, [rsp+298h+var_FF]
+00007FF72188D4EC  call    sub_7FF7218C1DB0
+00007FF72188D4F1  lea     rcx, unk_7FF72D32BE38
+00007FF72188D4F8  lea     r8, aHwGpuDescripti; "hw_gpu_description"
+00007FF72188D4FF  mov     edx, 0F6h
+00007FF72188D504  call    sub_7FF721890CD0
+00007FF72188D509  lea     rcx, [rsp+298h+var_100]
+00007FF72188D511  call    sub_7FF7218C20E0
+00007FF72188D516  lea     rcx, unk_7FF72D32BE5C
+00007FF72188D51D  lea     r8, aHwGpuDeviceId; "hw_gpu_device_id"
+00007FF72188D524  mov     edx, 0F7h
+00007FF72188D529  call    sub_7FF721890CD0
+00007FF72188D52E  lea     rcx, [rsp+298h+var_101]
+00007FF72188D536  call    sub_7FF7218C2410
+00007FF72188D53B  lea     rcx, unk_7FF72D32BE80
+00007FF72188D542  lea     r8, aHwGpuDriverVer; "hw_gpu_driver_version"
+00007FF72188D549  mov     edx, 0F8h
+00007FF72188D54E  call    sub_7FF721890CD0
+00007FF72188D553  lea     rcx, [rsp+298h+var_102]
+00007FF72188D55B  call    sub_7FF7218C2740
+00007FF72188D560  lea     rcx, unk_7FF72D32BEA4
+00007FF72188D567  lea     r8, aHwGpuMemoryMax; "hw_gpu_memory_max_fcty_clock"
+00007FF72188D56E  mov     edx, 0F9h
+00007FF72188D573  call    sub_7FF721890CD0
+00007FF72188D578  lea     rcx, [rsp+298h+var_103]
+00007FF72188D580  call    sub_7FF7218C2A80
+00007FF72188D585  lea     rcx, unk_7FF72D32BEC8
+00007FF72188D58C  lea     r8, aHwGpuMemoryMax_0; "hw_gpu_memory_max_meas_clock"
+00007FF72188D593  mov     edx, 0FAh
+00007FF72188D598  call    sub_7FF721890CD0
+00007FF72188D59D  lea     rcx, [rsp+298h+var_104]
+00007FF72188D5A5  call    sub_7FF7218C2DC0
+00007FF72188D5AA  lea     rcx, unk_7FF72D32BEEC
+00007FF72188D5B1  lea     r8, aHwGpuOverclock; "hw_gpu_overclocked"
+00007FF72188D5B8  mov     edx, 0FBh
+00007FF72188D5BD  call    sub_7FF721890CD0
+00007FF72188D5C2  lea     rcx, [rsp+298h+var_105]
+00007FF72188D5CA  call    sub_7FF7218C30F0
+00007FF72188D5CF  lea     rcx, unk_7FF72D32BF10
+00007FF72188D5D6  lea     r8, aHwGpuOverclock_0; "hw_gpu_overclock_args_modif"
+00007FF72188D5DD  mov     edx, 0FCh
+00007FF72188D5E2  call    sub_7FF721890CD0
+00007FF72188D5E7  lea     rcx, [rsp+298h+var_106]
+00007FF72188D5EF  call    sub_7FF7218C3430
+00007FF72188D5F4  lea     rcx, unk_7FF72D32BF34
+00007FF72188D5FB  lea     r8, aHwGpuRevisionI; "hw_gpu_revision_id"
+00007FF72188D602  mov     edx, 0FDh
+00007FF72188D607  call    sub_7FF721890CD0
+00007FF72188D60C  lea     rcx, [rsp+298h+var_107]
+00007FF72188D614  call    sub_7FF7218C3760
+00007FF72188D619  lea     rcx, unk_7FF72D32BF58
+00007FF72188D620  lea     r8, aHwGpuSharedSys; "hw_gpu_shared_system_memory"
+00007FF72188D627  mov     edx, 0FEh
+00007FF72188D62C  call    sub_7FF721890CD0
+00007FF72188D631  lea     rcx, [rsp+298h+var_108]
+00007FF72188D639  call    sub_7FF7218C3AA0
+00007FF72188D63E  lea     rcx, unk_7FF72D32BF7C
+00007FF72188D645  lea     r8, aHwGpuSubsysId; "hw_gpu_subsys_id"
+00007FF72188D64C  mov     edx, 0FFh
+00007FF72188D651  call    sub_7FF721890CD0
+00007FF72188D656  lea     rcx, [rsp+298h+var_109]
+00007FF72188D65E  call    sub_7FF7218C3DD0
+00007FF72188D663  lea     rcx, unk_7FF72D32BFA0
+00007FF72188D66A  lea     r8, aHwGpuVendor; "hw_gpu_vendor"
+00007FF72188D671  mov     edx, 100h
+00007FF72188D676  call    sub_7FF721890CD0
+00007FF72188D67B  lea     rcx, [rsp+298h+var_10A]
+00007FF72188D683  call    sub_7FF7218C40F0
+00007FF72188D688  lea     rcx, unk_7FF72D32BFC4
+00007FF72188D68F  lea     r8, aHwGpuVendorId; "hw_gpu_vendor_id"
+00007FF72188D696  mov     edx, 101h
+00007FF72188D69B  call    sub_7FF721890CD0
+00007FF72188D6A0  lea     rcx, [rsp+298h+var_10B]
+00007FF72188D6A8  call    sub_7FF7218C4420
+00007FF72188D6AD  lea     rcx, unk_7FF72D32BFE8
+00007FF72188D6B4  lea     r8, aHwGpuVramMb; "hw_gpu_vram_mb"
+00007FF72188D6BB  mov     edx, 102h
+00007FF72188D6C0  call    sub_7FF721890CD0
+00007FF72188D6C5  lea     rcx, [rsp+298h+var_10C]
+00007FF72188D6CD  call    sub_7FF7218C4740
+00007FF72188D6D2  lea     rcx, unk_7FF72D32C00C
+00007FF72188D6D9  lea     r8, aHwHandheldPc; "hw_handheld_pc"
+00007FF72188D6E0  mov     edx, 103h
+00007FF72188D6E5  call    sub_7FF721890CD0
+00007FF72188D6EA  lea     rcx, [rsp+298h+var_10D]
+00007FF72188D6F2  call    sub_7FF7218C4A60
+00007FF72188D6F7  lea     rcx, unk_7FF72D32C030
+00007FF72188D6FE  lea     r8, aHwRamMb; "hw_ram_mb"
+00007FF72188D705  mov     edx, 104h
+00007FF72188D70A  call    sub_7FF721890CD0
+00007FF72188D70F  lea     rcx, [rsp+298h+var_10E]
+00007FF72188D717  call    sub_7FF7218C4D80
+00007FF72188D71C  lea     rcx, unk_7FF72D32C054
+00007FF72188D723  lea     r8, aHwStorageType; "hw_storage_type"
+00007FF72188D72A  mov     edx, 105h
+00007FF72188D72F  call    sub_7FF721890CD0
+00007FF72188D734  lea     rcx, [rsp+298h+var_10F]
+00007FF72188D73C  call    sub_7FF7218C50A0
+00007FF72188D741  lea     rcx, unk_7FF72D32C078
+00007FF72188D748  lea     r8, aIncidentId; "incident_id"
+00007FF72188D74F  mov     edx, 106h
+00007FF72188D754  call    sub_7FF721890CD0
+00007FF72188D759  lea     rcx, [rsp+298h+var_110]
+00007FF72188D761  call    sub_7FF7218C53C0
+00007FF72188D766  lea     rcx, unk_7FF72D32C09C
+00007FF72188D76D  lea     r8, aInEarlyGame; "in_early_game"
+00007FF72188D774  mov     edx, 107h
+00007FF72188D779  call    sub_7FF721890CD0
+00007FF72188D77E  lea     rcx, [rsp+298h+var_111]
+00007FF72188D786  call    sub_7FF7218C56E0
+00007FF72188D78B  lea     rcx, unk_7FF72D32C0C0
+00007FF72188D792  lea     r8, aInFrontend; "in_frontend"
+00007FF72188D799  mov     edx, 108h
+00007FF72188D79E  call    sub_7FF721890CD0
+00007FF72188D7A3  lea     rcx, [rsp+298h+var_112]
+00007FF72188D7AB  call    sub_7FF7218C5A00
+00007FF72188D7B0  lea     rcx, unk_7FF72D32C0E4
+00007FF72188D7B7  lea     r8, aInPreEngine; "in_pre_engine"
+00007FF72188D7BE  mov     edx, 109h
+00007FF72188D7C3  call    sub_7FF721890CD0
+00007FF72188D7C8  lea     rcx, [rsp+298h+var_113]
+00007FF72188D7D0  call    sub_7FF7218C5D20
+00007FF72188D7D5  lea     rcx, unk_7FF72D32C108
+00007FF72188D7DC  lea     r8, aInputMode; "input_mode"
+00007FF72188D7E3  mov     edx, 10Ah
+00007FF72188D7E8  call    sub_7FF721890CD0
+00007FF72188D7ED  lea     rcx, [rsp+298h+var_114]
+00007FF72188D7F5  call    sub_7FF7218C6040
+00007FF72188D7FA  lea     rcx, unk_7FF72D32C12C
+00007FF72188D801  lea     r8, aInvalidLocalCl; "invalid_local_client_num"
+00007FF72188D808  mov     edx, 10Bh
+00007FF72188D80D  call    sub_7FF721890CD0
+00007FF72188D812  lea     rcx, [rsp+298h+var_115]
+00007FF72188D81A  call    sub_7FF7218C6380
+00007FF72188D81F  lea     rcx, unk_7FF72D32C150
+00007FF72188D826  lea     r8, aIsBootcrash; "is_bootcrash"
+00007FF72188D82D  mov     edx, 10Ch
+00007FF72188D832  call    sub_7FF721890CD0
+00007FF72188D837  lea     rcx, [rsp+298h+var_116]
+00007FF72188D83F  call    sub_7FF7218C66A0
+00007FF72188D844  lea     rcx, unk_7FF72D32C174
+00007FF72188D84B  lea     r8, aIsCheckingForH; "is_checking_for_hang"
+00007FF72188D852  mov     edx, 10Dh
+00007FF72188D857  call    sub_7FF721890CD0
+00007FF72188D85C  lea     rcx, [rsp+298h+var_117]
+00007FF72188D864  call    sub_7FF7218C69D0
+00007FF72188D869  lea     rcx, unk_7FF72D32C198
+00007FF72188D870  lea     r8, aIsPreloading; "is_preloading"
+00007FF72188D877  mov     edx, 10Eh
+00007FF72188D87C  call    sub_7FF721890CD0
+00007FF72188D881  lea     rcx, [rsp+298h+var_118]
+00007FF72188D889  call    sub_7FF7218C6CF0
+00007FF72188D88E  lea     rcx, unk_7FF72D32C1BC
+00007FF72188D895  lea     r8, aIsRsu; "is_RSU"
+00007FF72188D89C  mov     edx, 10Fh
+00007FF72188D8A1  call    sub_7FF721890CD0
+00007FF72188D8A6  lea     rcx, [rsp+298h+var_119]
+00007FF72188D8AE  call    sub_7FF7218C7000
+00007FF72188D8B3  lea     rcx, unk_7FF72D32C1E0
+00007FF72188D8BA  lea     r8, aKernelHwStackP; "kernel_hw_stack_protect"
+00007FF72188D8C1  mov     edx, 110h
+00007FF72188D8C6  call    sub_7FF721890CD0
+00007FF72188D8CB  lea     rcx, [rsp+298h+var_11A]
+00007FF72188D8D3  call    sub_7FF7218C7330
+00007FF72188D8D8  lea     rcx, unk_7FF72D32C204
+00007FF72188D8DF  lea     r8, aLanguage; "language"
+00007FF72188D8E6  mov     edx, 111h
+00007FF72188D8EB  call    sub_7FF721890CD0
+00007FF72188D8F0  lea     rcx, [rsp+298h+var_11B]
+00007FF72188D8F8  call    sub_7FF7218C7650
+00007FF72188D8FD  lea     rcx, unk_7FF72D32C228
+00007FF72188D904  lea     r8, aLanguageCode; "language_code"
+00007FF72188D90B  mov     edx, 112h
+00007FF72188D910  call    sub_7FF721890CD0
+00007FF72188D915  lea     rcx, [rsp+298h+var_11C]
+00007FF72188D91D  call    sub_7FF7218C7970
+00007FF72188D922  lea     rcx, unk_7FF72D32C24C
+00007FF72188D929  lea     r8, aLanguageDesire; "language_desired_code"
+00007FF72188D930  mov     edx, 113h
+00007FF72188D935  call    sub_7FF721890CD0
+00007FF72188D93A  lea     rcx, [rsp+298h+var_11D]
+00007FF72188D942  call    sub_7FF7218C7CA0
+00007FF72188D947  lea     rcx, unk_7FF72D32C270
+00007FF72188D94E  lea     r8, aLanguageFromFp; "language_from_fp"
+00007FF72188D955  mov     edx, 114h
+00007FF72188D95A  call    sub_7FF721890CD0
+00007FF72188D95F  lea     rcx, [rsp+298h+var_11E]
+00007FF72188D967  call    sub_7FF7218C7FD0
+00007FF72188D96C  lea     rcx, unk_7FF72D32C294
+00007FF72188D973  lea     r8, aLanguageFromOs; "language_from_os"
+00007FF72188D97A  mov     edx, 115h
+00007FF72188D97F  call    sub_7FF721890CD0
+00007FF72188D984  lea     rcx, [rsp+298h+var_11F]
+00007FF72188D98C  call    sub_7FF7218C8300
+00007FF72188D991  lea     rcx, unk_7FF72D32C2B8
+00007FF72188D998  lea     r8, aLastComError; "last_com_error"
+00007FF72188D99F  mov     edx, 116h
+00007FF72188D9A4  call    sub_7FF721890CD0
+00007FF72188D9A9  lea     rcx, [rsp+298h+var_120]
+00007FF72188D9B1  call    sub_7FF7218C8620
+00007FF72188D9B6  lea     rcx, unk_7FF72D32C2DC
+00007FF72188D9BD  lea     r8, aLastComErrorTi; "last_com_error_time"
+00007FF72188D9C4  mov     edx, 117h
+00007FF72188D9C9  call    sub_7FF721890CD0
+00007FF72188D9CE  lea     rcx, [rsp+298h+var_121]
+00007FF72188D9D6  call    sub_7FF7218C8950
+00007FF72188D9DB  lea     rcx, unk_7FF72D32C300
+00007FF72188D9E2  lea     r8, aLastErrorMessa; "last_error_message"
+00007FF72188D9E9  mov     edx, 118h
+00007FF72188D9EE  call    sub_7FF721890CD0
+00007FF72188D9F3  lea     rcx, [rsp+298h+var_122]
+00007FF72188D9FB  call    sub_7FF7218C8C80
+00007FF72188DA00  lea     rcx, unk_7FF72D32C324
+00007FF72188DA07  lea     r8, aLastErrorTitle; "last_error_title"
+00007FF72188DA0E  mov     edx, 119h
+00007FF72188DA13  call    sub_7FF721890CD0
+00007FF72188DA18  lea     rcx, [rsp+298h+var_123]
+00007FF72188DA20  call    sub_7FF7218C8FB0
+00007FF72188DA25  lea     rcx, unk_7FF72D32C348
+00007FF72188DA2C  lea     r8, aLastFrameDrawB; "last_frame_draw_basic_cur"
+00007FF72188DA33  mov     edx, 11Ah
+00007FF72188DA38  call    sub_7FF721890CD0
+00007FF72188DA3D  lea     rcx, [rsp+298h+var_124]
+00007FF72188DA45  call    sub_7FF7218C92F0
+00007FF72188DA4A  lea     rcx, unk_7FF72D32C36C
+00007FF72188DA51  lea     r8, aLastFrameDrawB_0; "last_frame_draw_basic_last"
+00007FF72188DA58  mov     edx, 11Bh
+00007FF72188DA5D  call    sub_7FF721890CD0
+00007FF72188DA62  lea     rcx, [rsp+298h+var_125]
+00007FF72188DA6A  call    sub_7FF7218C9630
+00007FF72188DA6F  lea     rcx, unk_7FF72D32C390
+00007FF72188DA76  lea     r8, aLastPatchSysEr; "last_patch_sys_error"
+00007FF72188DA7D  mov     edx, 11Ch
+00007FF72188DA82  call    sub_7FF721890CD0
+00007FF72188DA87  lea     rcx, [rsp+298h+var_126]
+00007FF72188DA8F  call    sub_7FF7218C9960
+00007FF72188DA94  lea     rcx, unk_7FF72D32C3B4
+00007FF72188DA9B  lea     r8, aLastPatchSysEr_0; "last_patch_sys_error_context"
+00007FF72188DAA2  mov     edx, 11Dh
+00007FF72188DAA7  call    sub_7FF721890CD0
+00007FF72188DAAC  lea     rcx, [rsp+298h+var_127]
+00007FF72188DAB4  call    sub_7FF7218C9CA0
+00007FF72188DAB9  lea     rcx, unk_7FF72D32C3D8
+00007FF72188DAC0  lea     r8, aLastOnlineSyst; "last_online_system_name"
+00007FF72188DAC7  mov     edx, 11Eh
+00007FF72188DACC  call    sub_7FF721890CD0
+00007FF72188DAD1  lea     rcx, [rsp+298h+var_128]
+00007FF72188DAD9  call    sub_7FF7218C9FD0
+00007FF72188DADE  lea     rcx, unk_7FF72D32C3FC
+00007FF72188DAE5  lea     r8, aLastOsError; "last_os_error"
+00007FF72188DAEC  mov     edx, 11Fh
+00007FF72188DAF1  call    sub_7FF721890CD0
+00007FF72188DAF6  lea     rcx, [rsp+298h+var_129]
+00007FF72188DAFE  call    sub_7FF7218CA2F0
+00007FF72188DB03  lea     rcx, unk_7FF72D32C420
+00007FF72188DB0A  lea     r8, aLastOsErrorMes; "last_os_error_message"
+00007FF72188DB11  mov     edx, 120h
+00007FF72188DB16  call    sub_7FF721890CD0
+00007FF72188DB1B  lea     rcx, [rsp+298h+var_12A]
+00007FF72188DB23  call    sub_7FF7218CA620
+00007FF72188DB28  lea     rcx, unk_7FF72D32C444
+00007FF72188DB2F  lea     r8, aLastResizeBuff; "last_resize_buffers_result"
+00007FF72188DB36  mov     edx, 121h
+00007FF72188DB3B  call    sub_7FF721890CD0
+00007FF72188DB40  lea     rcx, [rsp+298h+var_12B]
+00007FF72188DB48  call    sub_7FF7218CA960
+00007FF72188DB4D  lea     rcx, unk_7FF72D32C468
+00007FF72188DB54  lea     r8, aLastSysErrorCo; "last_sys_error_code"
+00007FF72188DB5B  mov     edx, 122h
+00007FF72188DB60  call    sub_7FF721890CD0
+00007FF72188DB65  lea     rcx, [rsp+298h+var_12C]
+00007FF72188DB6D  call    sub_7FF7218CAC90
+00007FF72188DB72  lea     rcx, unk_7FF72D32C48C
+00007FF72188DB79  lea     r8, aLastSysErrorCo_0; "last_sys_error_code_hex"
+00007FF72188DB80  mov     edx, 123h
+00007FF72188DB85  call    sub_7FF721890CD0
+00007FF72188DB8A  lea     rcx, [rsp+298h+var_12D]
+00007FF72188DB92  call    sub_7FF7218CAFC0
+00007FF72188DB97  lea     rcx, unk_7FF72D32C4B0
+00007FF72188DB9E  lea     r8, aLastSysErrorMs; "last_sys_error_msg"
+00007FF72188DBA5  mov     edx, 124h
+00007FF72188DBAA  call    sub_7FF721890CD0
+00007FF72188DBAF  lea     rcx, [rsp+298h+var_12E]
+00007FF72188DBB7  call    sub_7FF7218CB2F0
+00007FF72188DBBC  lea     rcx, unk_7FF72D32C4D4
+00007FF72188DBC3  lea     r8, aLiveBnetCountr; "live_bnet_country_code"
+00007FF72188DBCA  mov     edx, 125h
+00007FF72188DBCF  call    sub_7FF721890CD0
+00007FF72188DBD4  lea     rcx, [rsp+298h+var_12F]
+00007FF72188DBDC  call    sub_7FF7218CB620
+00007FF72188DBE1  lea     rcx, unk_7FF72D32C4F8
+00007FF72188DBE8  lea     r8, aLiveIgr; "live_igr"
+00007FF72188DBEF  mov     edx, 126h
+00007FF72188DBF4  call    sub_7FF721890CD0
+00007FF72188DBF9  lea     rcx, [rsp+298h+var_130]
+00007FF72188DC01  call    sub_7FF7218CB940
+00007FF72188DC06  lea     rcx, unk_7FF72D32C51C
+00007FF72188DC0D  lea     r8, aLiveIgrPaid; "live_igr_paid"
+00007FF72188DC14  mov     edx, 127h
+00007FF72188DC19  call    sub_7FF721890CD0
+00007FF72188DC1E  lea     rcx, [rsp+298h+var_131]
+00007FF72188DC26  call    sub_7FF7218CBC60
+00007FF72188DC2B  lea     rcx, unk_7FF72D32C540
+00007FF72188DC32  lea     r8, aLocalClientCou; "local_client_count"
+00007FF72188DC39  mov     edx, 128h
+00007FF72188DC3E  call    sub_7FF721890CD0
+00007FF72188DC43  lea     rcx, [rsp+298h+var_132]
+00007FF72188DC4B  call    sub_7FF7218CBF90
+00007FF72188DC50  lea     rcx, unk_7FF72D32C564
+00007FF72188DC57  lea     r8, aLocalGamertag; "local_gamertag"
+00007FF72188DC5E  mov     edx, 129h
+00007FF72188DC63  call    sub_7FF721890CD0
+00007FF72188DC68  lea     rcx, [rsp+298h+var_133]
+00007FF72188DC70  call    sub_7FF7218CC2B0
+00007FF72188DC75  lea     rcx, unk_7FF72D32C588
+00007FF72188DC7C  lea     r8, aLocalPlatformI; "local_platform_id"
+00007FF72188DC83  mov     edx, 12Ah
+00007FF72188DC88  call    sub_7FF721890CD0
+00007FF72188DC8D  lea     rcx, [rsp+298h+var_134]
+00007FF72188DC95  call    sub_7FF7218CC5E0
+00007FF72188DC9A  lea     rcx, unk_7FF72D32C5AC
+00007FF72188DCA1  lea     r8, aLocalServerRun; "local_server_running"
+00007FF72188DCA8  mov     edx, 12Bh
+00007FF72188DCAD  call    sub_7FF721890CD0
+00007FF72188DCB2  lea     rcx, [rsp+298h+var_135]
+00007FF72188DCBA  call    sub_7FF7218CC910
+00007FF72188DCBF  lea     rcx, unk_7FF72D32C5D0
+00007FF72188DCC6  lea     r8, aLogExceptionLa; "log_exception_last_step"
+00007FF72188DCCD  mov     edx, 12Ch
+00007FF72188DCD2  call    sub_7FF721890CD0
+00007FF72188DCD7  lea     rcx, [rsp+298h+var_136]
+00007FF72188DCDF  call    sub_7FF7218CCC40
+00007FF72188DCE4  lea     rcx, unk_7FF72D32C5F4
+00007FF72188DCEB  lea     r8, aLuaStrackTrace; "lua_strack_trace"
+00007FF72188DCF2  mov     edx, 12Dh
+00007FF72188DCF7  call    sub_7FF721890CD0
+00007FF72188DCFC  lea     rcx, [rsp+298h+var_137]
+00007FF72188DD04  call    sub_7FF7218CCF70
+00007FF72188DD09  lea     rcx, unk_7FF72D32C618
+00007FF72188DD10  lea     r8, aLuaStrackTrace_0; "lua_strack_trace_sig"
+00007FF72188DD17  mov     edx, 12Eh
+00007FF72188DD1C  call    sub_7FF721890CD0
+00007FF72188DD21  lea     rcx, [rsp+298h+var_138]
+00007FF72188DD29  call    sub_7FF7218CD2A0
+00007FF72188DD2E  lea     rcx, unk_7FF72D32C63C
+00007FF72188DD35  lea     r8, aLuiBuildandser; "lui_buildAndServerNumbers"
+00007FF72188DD3C  mov     edx, 12Fh
+00007FF72188DD41  call    sub_7FF721890CD0
+00007FF72188DD46  lea     rcx, [rsp+298h+var_139]
+00007FF72188DD4E  call    sub_7FF7218CD5E0
+00007FF72188DD53  lea     rcx, unk_7FF72D32C660
+00007FF72188DD5A  lea     r8, aLuiErrorCode; "lui_error_code"
+00007FF72188DD61  mov     edx, 130h
+00007FF72188DD66  call    sub_7FF721890CD0
+00007FF72188DD6B  lea     rcx, [rsp+298h+var_13A]
+00007FF72188DD73  call    sub_7FF7218CD900
+00007FF72188DD78  lea     rcx, unk_7FF72D32C684
+00007FF72188DD7F  lea     r8, aLuiErrorData; "lui_error_data"
+00007FF72188DD86  mov     edx, 131h
+00007FF72188DD8B  call    sub_7FF721890CD0
+00007FF72188DD90  lea     rcx, [rsp+298h+var_13B]
+00007FF72188DD98  call    sub_7FF7218CDC20
+00007FF72188DD9D  lea     rcx, unk_7FF72D32C6A8
+00007FF72188DDA4  lea     r8, aLuiErrorLastTi; "lui_error_last_time_ms"
+00007FF72188DDAB  mov     edx, 132h
+00007FF72188DDB0  call    sub_7FF721890CD0
+00007FF72188DDB5  lea     rcx, [rsp+298h+var_13C]
+00007FF72188DDBD  call    sub_7FF7218CDF50
+00007FF72188DDC2  lea     rcx, unk_7FF72D32C6CC
+00007FF72188DDC9  lea     r8, aLuiErrorOccurr; "lui_error_occurrence_count"
+00007FF72188DDD0  mov     edx, 133h
+00007FF72188DDD5  call    sub_7FF721890CD0
+00007FF72188DDDA  lea     rcx, [rsp+298h+var_13D]
+00007FF72188DDE2  call    sub_7FF7218CE290
+00007FF72188DDE7  lea     rcx, unk_7FF72D32C6F0
+00007FF72188DDEE  lea     r8, aLuiErrorSignat; "lui_error_signature"
+00007FF72188DDF5  mov     edx, 134h
+00007FF72188DDFA  call    sub_7FF721890CD0
+00007FF72188DDFF  lea     rcx, [rsp+298h+var_13E]
+00007FF72188DE07  call    sub_7FF7218CE5C0
+00007FF72188DE0C  lea     rcx, unk_7FF72D32C714
+00007FF72188DE13  lea     r8, aLuiGceLastTime; "lui_gce_last_time_ms"
+00007FF72188DE1A  mov     edx, 135h
+00007FF72188DE1F  call    sub_7FF721890CD0
+00007FF72188DE24  lea     rcx, [rsp+298h+var_13F]
+00007FF72188DE2C  call    sub_7FF7218CE8F0
+00007FF72188DE31  lea     rcx, unk_7FF72D32C738
+00007FF72188DE38  lea     r8, aLuiGceOccurren; "lui_gce_occurrence_count"
+00007FF72188DE3F  mov     edx, 136h
+00007FF72188DE44  call    sub_7FF721890CD0
+00007FF72188DE49  lea     rcx, [rsp+298h+var_140]
+00007FF72188DE51  call    sub_7FF7218CEC30
+00007FF72188DE56  lea     rcx, unk_7FF72D32C75C
+00007FF72188DE5D  lea     r8, aLuiGcLastTimeM; "lui_gc_last_time_ms"
+00007FF72188DE64  mov     edx, 137h
+00007FF72188DE69  call    sub_7FF721890CD0
+00007FF72188DE6E  lea     rcx, [rsp+298h+var_141]
+00007FF72188DE76  call    sub_7FF7218CEF60
+00007FF72188DE7B  lea     rcx, unk_7FF72D32C780
+00007FF72188DE82  lea     r8, aLuiGcOccurrenc; "lui_gc_occurrence_count"
+00007FF72188DE89  mov     edx, 138h
+00007FF72188DE8E  call    sub_7FF721890CD0
+00007FF72188DE93  lea     rcx, [rsp+298h+var_142]
+00007FF72188DE9B  call    sub_7FF7218CF290
+00007FF72188DEA0  lea     rcx, unk_7FF72D32C7A4
+00007FF72188DEA7  lea     r8, aLuiInit; "lui_init"
+00007FF72188DEAE  mov     edx, 139h
+00007FF72188DEB3  call    sub_7FF721890CD0
+00007FF72188DEB8  lea     rcx, [rsp+298h+var_143]
+00007FF72188DEC0  call    sub_7FF7218CF5B0
+00007FF72188DEC5  lea     rcx, unk_7FF72D32C7C8
+00007FF72188DECC  lea     r8, aMap; "map"
+00007FF72188DED3  mov     edx, 13Ah
+00007FF72188DED8  call    sub_7FF721890CD0
+00007FF72188DEDD  lea     rcx, [rsp+298h+var_144]
+00007FF72188DEE5  call    sub_7FF7218CF8C0
+00007FF72188DEEA  lea     rcx, unk_7FF72D32C7EC
+00007FF72188DEF1  lea     r8, aMapName; "map_name"
+00007FF72188DEF8  mov     edx, 13Bh
+00007FF72188DEFD  call    sub_7FF721890CD0
+00007FF72188DF02  lea     rcx, [rsp+298h+var_145]
+00007FF72188DF0A  call    sub_7FF7218CFBE0
+00007FF72188DF0F  lea     rcx, unk_7FF72D32C810
+00007FF72188DF16  lea     r8, aMvsHasWrapped; "mvs_has_wrapped"
+00007FF72188DF1D  mov     edx, 13Ch
+00007FF72188DF22  call    sub_7FF721890CD0
+00007FF72188DF27  lea     rcx, [rsp+298h+var_146]
+00007FF72188DF2F  call    sub_7FF7218CFF00
+00007FF72188DF34  lea     rcx, unk_7FF72D32C834
+00007FF72188DF3B  lea     r8, aMvsLastSnapsho; "mvs_last_snapshot_time"
+00007FF72188DF42  mov     edx, 13Dh
+00007FF72188DF47  call    sub_7FF721890CD0
+00007FF72188DF4C  lea     rcx, [rsp+298h+var_147]
+00007FF72188DF54  call    sub_7FF7218D0230
+00007FF72188DF59  lea     rcx, unk_7FF72D32C858
+00007FF72188DF60  lea     r8, aMvsWriterIndex; "mvs_writer_index"
+00007FF72188DF67  mov     edx, 13Eh
+00007FF72188DF6C  call    sub_7FF721890CD0
+00007FF72188DF71  lea     rcx, [rsp+298h+var_148]
+00007FF72188DF79  call    sub_7FF7218D0560
+00007FF72188DF7E  lea     rcx, unk_7FF72D32C87C
+00007FF72188DF85  lea     r8, aMempagFlushCtx; "mempag_flush_ctxt_map_fail"
+00007FF72188DF8C  mov     edx, 13Fh
+00007FF72188DF91  call    sub_7FF721890CD0
+00007FF72188DF96  lea     rcx, [rsp+298h+var_149]
+00007FF72188DF9E  call    sub_7FF7218D08A0
+00007FF72188DFA3  lea     rcx, unk_7FF72D32C8A0
+00007FF72188DFAA  lea     r8, aMempagFlushCtx_0; "mempag_flush_ctxt_unmap_fail"
+00007FF72188DFB1  mov     edx, 140h
+00007FF72188DFB6  call    sub_7FF721890CD0
+00007FF72188DFBB  lea     rcx, [rsp+298h+var_14A]
+00007FF72188DFC3  call    sub_7FF7218D0BE0
+00007FF72188DFC8  lea     rcx, unk_7FF72D32C8C4
+00007FF72188DFCF  lea     r8, aMempagFlushPea; "mempag_flush_peak_alloc_sz"
+00007FF72188DFD6  mov     edx, 141h
+00007FF72188DFDB  call    sub_7FF721890CD0
+00007FF72188DFE0  lea     rcx, [rsp+298h+var_14B]
+00007FF72188DFE8  call    sub_7FF7218D0F20
+00007FF72188DFED  lea     rcx, unk_7FF72D32C8E8
+00007FF72188DFF4  lea     r8, aMempagPageFile; "mempag_page_file_is_custom"
+00007FF72188DFFB  mov     edx, 142h
+00007FF72188E000  call    sub_7FF721890CD0
+00007FF72188E005  lea     rcx, [rsp+298h+var_14C]
+00007FF72188E00D  call    sub_7FF7218D1260
+00007FF72188E012  lea     rcx, unk_7FF72D32C90C
+00007FF72188E019  lea     r8, aMempagPageFile_0; "mempag_page_file_peak_usage"
+00007FF72188E020  mov     edx, 143h
+00007FF72188E025  call    sub_7FF721890CD0
+00007FF72188E02A  lea     rcx, [rsp+298h+var_14D]
+00007FF72188E032  call    sub_7FF7218D15A0
+00007FF72188E037  lea     rcx, unk_7FF72D32C930
+00007FF72188E03E  lea     r8, aMempagPageNull; "mempag_page_null_pte_count"
+00007FF72188E045  mov     edx, 144h
+00007FF72188E04A  call    sub_7FF721890CD0
+00007FF72188E04F  lea     rcx, [rsp+298h+var_14E]
+00007FF72188E057  call    sub_7FF7218D18E0
+00007FF72188E05C  lea     rcx, unk_7FF72D32C954
+00007FF72188E063  lea     r8, aMempagVrAllocF; "mempag_vr_alloc_fail_size"
+00007FF72188E06A  mov     edx, 145h
+00007FF72188E06F  call    sub_7FF721890CD0
+00007FF72188E074  lea     rcx, [rsp+298h+var_14F]
+00007FF72188E07C  call    sub_7FF7218D1C20
+00007FF72188E081  lea     rcx, unk_7FF72D32C978
+00007FF72188E088  lea     r8, aMicrosoftDredL; "microsoft_dred_level"
+00007FF72188E08F  mov     edx, 146h
+00007FF72188E094  call    sub_7FF721890CD0
+00007FF72188E099  lea     rcx, [rsp+298h+var_150]
+00007FF72188E0A1  call    sub_7FF7218D1F50
+00007FF72188E0A6  lea     rcx, unk_7FF72D32C99C
+00007FF72188E0AD  lea     r8, aMobileAppState; "mobile_app_state"
+00007FF72188E0B4  mov     edx, 147h
+00007FF72188E0B9  call    sub_7FF721890CD0
+00007FF72188E0BE  lea     rcx, [rsp+298h+var_151]
+00007FF72188E0C6  call    sub_7FF7218D2280
+00007FF72188E0CB  lea     rcx, unk_7FF72D32C9C0
+00007FF72188E0D2  lea     r8, aMobileBackgrou; "mobile_background_time"
+00007FF72188E0D9  mov     edx, 148h
+00007FF72188E0DE  call    sub_7FF721890CD0
+00007FF72188E0E3  lea     rcx, [rsp+298h+var_152]
+00007FF72188E0EB  call    sub_7FF7218D25B0
+00007FF72188E0F0  lea     rcx, unk_7FF72D32C9E4
+00007FF72188E0F7  lea     r8, aMobileBatteryP; "mobile_battery_percentage"
+00007FF72188E0FE  mov     edx, 149h
+00007FF72188E103  call    sub_7FF721890CD0
+00007FF72188E108  lea     rcx, [rsp+298h+var_153]
+00007FF72188E110  call    sub_7FF7218D28F0
+00007FF72188E115  lea     rcx, unk_7FF72D32CA08
+00007FF72188E11C  lea     r8, aMobileBatteryT; "mobile_battery_temp_degree"
+00007FF72188E123  mov     edx, 14Ah
+00007FF72188E128  call    sub_7FF721890CD0
+00007FF72188E12D  lea     rcx, [rsp+298h+var_154]
+00007FF72188E135  call    sub_7FF7218D2C30
+00007FF72188E13A  lea     rcx, unk_7FF72D32CA2C
+00007FF72188E141  lea     r8, aMobileConnecti; "mobile_connection_type"
+00007FF72188E148  mov     edx, 14Bh
+00007FF72188E14D  call    sub_7FF721890CD0
+00007FF72188E152  lea     rcx, [rsp+298h+var_155]
+00007FF72188E15A  call    sub_7FF7218D2F60
+00007FF72188E15F  lea     rcx, unk_7FF72D32CA50
+00007FF72188E166  lea     r8, aMobileWndwCrit; "mobile_wndw_critsec_thread_id"
+00007FF72188E16D  mov     edx, 14Ch
+00007FF72188E172  call    sub_7FF721890CD0
+00007FF72188E177  lea     rcx, [rsp+298h+var_156]
+00007FF72188E17F  call    sub_7FF7218D32A0
+00007FF72188E184  lea     rcx, unk_7FF72D32CA74
+00007FF72188E18B  lea     r8, aMobileStrmFron; "mobile_strm_front_update_tid"
+00007FF72188E192  mov     edx, 14Dh
+00007FF72188E197  call    sub_7FF721890CD0
+00007FF72188E19C  lea     rcx, [rsp+298h+var_157]
+00007FF72188E1A4  call    sub_7FF7218D35E0
+00007FF72188E1A9  lea     rcx, unk_7FF72D32CA98
+00007FF72188E1B0  lea     r8, aMobileDlogLast; "mobile_dlog_last_event_name"
+00007FF72188E1B7  mov     edx, 14Eh
+00007FF72188E1BC  call    sub_7FF721890CD0
+00007FF72188E1C1  lea     rcx, [rsp+298h+var_158]
+00007FF72188E1C9  call    sub_7FF7218D3920
+00007FF72188E1CE  lea     rcx, unk_7FF72D32CABC
+00007FF72188E1D5  lea     r8, aMobileFreeDisk; "mobile_free_disk_space_crash"
+00007FF72188E1DC  mov     edx, 14Fh
+00007FF72188E1E1  call    sub_7FF721890CD0
+00007FF72188E1E6  lea     rcx, [rsp+298h+var_159]
+00007FF72188E1EE  call    sub_7FF7218D3C60
+00007FF72188E1F3  lea     rcx, unk_7FF72D32CAE0
+00007FF72188E1FA  lea     r8, aMobileFrontend; "mobile_frontend_delay"
+00007FF72188E201  mov     edx, 150h
+00007FF72188E206  call    sub_7FF721890CD0
+00007FF72188E20B  lea     rcx, [rsp+298h+var_15A]
+00007FF72188E213  call    sub_7FF7218D3F90
+00007FF72188E218  lea     rcx, unk_7FF72D32CB04
+00007FF72188E21F  lea     r8, aMobileFrontend_0; "mobile_frontend_delay_fixed"
+00007FF72188E226  mov     edx, 151h
+00007FF72188E22B  call    sub_7FF721890CD0
+00007FF72188E230  lea     rcx, [rsp+298h+var_15B]
+00007FF72188E238  call    sub_7FF7218D42D0
+00007FF72188E23D  lea     rcx, unk_7FF72D32CB28
+00007FF72188E244  lea     r8, aMobileGpuModel; "mobile_gpu_model"
+00007FF72188E24B  mov     edx, 152h
+00007FF72188E250  call    sub_7FF721890CD0
+00007FF72188E255  lea     rcx, [rsp+298h+var_15C]
+00007FF72188E25D  call    sub_7FF7218D4600
+00007FF72188E262  lea     rcx, unk_7FF72D32CB4C
+00007FF72188E269  lea     r8, aMobileGpuslopD; "mobile_gpuslop_delay"
+00007FF72188E270  mov     edx, 153h
+00007FF72188E275  call    sub_7FF721890CD0
+00007FF72188E27A  lea     rcx, [rsp+298h+var_15D]
+00007FF72188E282  call    sub_7FF7218D4930
+00007FF72188E287  lea     rcx, unk_7FF72D32CB70
+00007FF72188E28E  lea     r8, aMobileGpuSubmo; "mobile_gpu_submodel"
+00007FF72188E295  mov     edx, 154h
+00007FF72188E29A  call    sub_7FF721890CD0
+00007FF72188E29F  lea     rcx, [rsp+298h+var_15E]
+00007FF72188E2A7  call    sub_7FF7218D4C60
+00007FF72188E2AC  lea     rcx, unk_7FF72D32CB94
+00007FF72188E2B3  lea     r8, aMobileGpuVendo; "mobile_gpu_vendor"
+00007FF72188E2BA  mov     edx, 155h
+00007FF72188E2BF  call    sub_7FF721890CD0
+00007FF72188E2C4  lea     rcx, [rsp+298h+var_15F]
+00007FF72188E2CC  call    sub_7FF7218D4F90
+00007FF72188E2D1  lea     rcx, unk_7FF72D32CBB8
+00007FF72188E2D8  lea     r8, aMobileHwcAntiA; "mobile_hwc_anti_aliasing"
+00007FF72188E2DF  mov     edx, 156h
+00007FF72188E2E4  call    sub_7FF721890CD0
+00007FF72188E2E9  lea     rcx, [rsp+298h+var_160]
+00007FF72188E2F1  call    sub_7FF7218D52D0
+00007FF72188E2F6  lea     rcx, unk_7FF72D32CBDC
+00007FF72188E2FD  lea     r8, aMobileHwcConst; "mobile_hwc_const_preset"
+00007FF72188E304  mov     edx, 157h
+00007FF72188E309  call    sub_7FF721890CD0
+00007FF72188E30E  lea     rcx, [rsp+298h+var_161]
+00007FF72188E316  call    sub_7FF7218D5600
+00007FF72188E31B  lea     rcx, unk_7FF72D32CC00
+00007FF72188E322  lea     r8, aMobileHwcFps; "mobile_hwc_fps"
+00007FF72188E329  mov     edx, 158h
+00007FF72188E32E  call    sub_7FF721890CD0
+00007FF72188E333  lea     rcx, [rsp+298h+var_162]
+00007FF72188E33B  call    sub_7FF7218D5920
+00007FF72188E340  lea     rcx, unk_7FF72D32CC24
+00007FF72188E347  lea     r8, aMobileHwcGraph; "mobile_hwc_graphics_preset"
+00007FF72188E34E  mov     edx, 159h
+00007FF72188E353  call    sub_7FF721890CD0
+00007FF72188E358  lea     rcx, [rsp+298h+var_163]
+00007FF72188E360  call    sub_7FF7218D5C60
+00007FF72188E365  lea     rcx, unk_7FF72D32CC48
+00007FF72188E36C  lea     r8, aMobileHwcGraph_0; "mobile_hwc_graphics_quality"
+00007FF72188E373  mov     edx, 15Ah
+00007FF72188E378  call    sub_7FF721890CD0
+00007FF72188E37D  lea     rcx, [rsp+298h+var_164]
+00007FF72188E385  call    sub_7FF7218D5FA0
+00007FF72188E38A  lea     rcx, unk_7FF72D32CC6C
+00007FF72188E391  lea     r8, aMobileHwcLastA; "mobile_hwc_last_analyzed"
+00007FF72188E398  mov     edx, 15Bh
+00007FF72188E39D  call    sub_7FF721890CD0
+00007FF72188E3A2  lea     rcx, [rsp+298h+var_165]
+00007FF72188E3AA  call    sub_7FF7218D62E0
+00007FF72188E3AF  lea     rcx, unk_7FF72D32CC90
+00007FF72188E3B6  lea     r8, aMobileHwcMemor; "mobile_hwc_memory_preset"
+00007FF72188E3BD  mov     edx, 15Ch
+00007FF72188E3C2  call    sub_7FF721890CD0
+00007FF72188E3C7  lea     rcx, [rsp+298h+var_166]
+00007FF72188E3CF  call    sub_7FF7218D6620
+00007FF72188E3D4  lea     rcx, unk_7FF72D32CCB4
+00007FF72188E3DB  lea     r8, aMobileHwcResol; "mobile_hwc_resolution"
+00007FF72188E3E2  mov     edx, 15Dh
+00007FF72188E3E7  call    sub_7FF721890CD0
+00007FF72188E3EC  lea     rcx, [rsp+298h+var_167]
+00007FF72188E3F4  call    sub_7FF7218D6950
+00007FF72188E3F9  lea     rcx, unk_7FF72D32CCD8
+00007FF72188E400  lea     r8, aMobileHwcShado; "mobile_hwc_shadow_quality"
+00007FF72188E407  mov     edx, 15Eh
+00007FF72188E40C  call    sub_7FF721890CD0
+00007FF72188E411  lea     rcx, [rsp+298h+var_168]
+00007FF72188E419  call    sub_7FF7218D6C90
+00007FF72188E41E  lea     rcx, unk_7FF72D32CCFC
+00007FF72188E425  lea     r8, aMobileHwcUpsca; "mobile_hwc_upscaling_quality"
+00007FF72188E42C  mov     edx, 15Fh
+00007FF72188E431  call    sub_7FF721890CD0
+00007FF72188E436  lea     rcx, [rsp+298h+var_169]
+00007FF72188E43E  call    sub_7FF7218D6FD0
+00007FF72188E443  lea     rcx, unk_7FF72D32CD20
+00007FF72188E44A  lea     r8, aMobileLastSetT; "mobile_last_set_texture"
+00007FF72188E451  mov     edx, 160h
+00007FF72188E456  call    sub_7FF721890CD0
+00007FF72188E45B  lea     rcx, [rsp+298h+var_16A]
+00007FF72188E463  call    sub_7FF7218D7300
+00007FF72188E468  lea     rcx, unk_7FF72D32CD44
+00007FF72188E46F  lea     r8, aMobileMainInst; "mobile_main_instances"
+00007FF72188E476  mov     edx, 161h
+00007FF72188E47B  call    sub_7FF721890CD0
+00007FF72188E480  lea     rcx, [rsp+298h+var_16B]
+00007FF72188E488  call    sub_7FF7218D7630
+00007FF72188E48D  lea     rcx, unk_7FF72D32CD68
+00007FF72188E494  lea     r8, aMobileMaliShad; "mobile_mali_shader_core_count"
+00007FF72188E49B  mov     edx, 162h
+00007FF72188E4A0  call    sub_7FF721890CD0
+00007FF72188E4A5  lea     rcx, [rsp+298h+var_16C]
+00007FF72188E4AD  call    sub_7FF7218D7970
+00007FF72188E4B2  lea     rcx, unk_7FF72D32CD8C
+00007FF72188E4B9  lea     r8, aMobileMemAvail; "mobile_mem_available"
+00007FF72188E4C0  mov     edx, 163h
+00007FF72188E4C5  call    sub_7FF721890CD0
+00007FF72188E4CA  lea     rcx, [rsp+298h+var_16D]
+00007FF72188E4D2  call    sub_7FF7218D7CA0
+00007FF72188E4D7  lea     rcx, unk_7FF72D32CDB0
+00007FF72188E4DE  lea     r8, aMobileMemAvail_0; "mobile_mem_avail_on_boot"
+00007FF72188E4E5  mov     edx, 164h
+00007FF72188E4EA  call    sub_7FF721890CD0
+00007FF72188E4EF  lea     rcx, [rsp+298h+var_16E]
+00007FF72188E4F7  call    sub_7FF7218D7FE0
+00007FF72188E4FC  lea     rcx, unk_7FF72D32CDD4
+00007FF72188E503  lea     r8, aMobileMemAvail_1; "mobile_mem_avail_on_boot_jni"
+00007FF72188E50A  mov     edx, 165h
+00007FF72188E50F  call    sub_7FF721890CD0
+00007FF72188E514  lea     rcx, [rsp+298h+var_16F]
+00007FF72188E51C  call    sub_7FF7218D8320
+00007FF72188E521  lea     rcx, unk_7FF72D32CDF8
+00007FF72188E528  lea     r8, aMobileMemAvail_2; "mobile_mem_available_precise"
+00007FF72188E52F  mov     edx, 166h
+00007FF72188E534  call    sub_7FF721890CD0
+00007FF72188E539  lea     rcx, [rsp+298h+var_170]
+00007FF72188E541  call    sub_7FF7218D8660
+00007FF72188E546  lea     rcx, unk_7FF72D32CE1C
+00007FF72188E54D  lea     r8, aMobileMemGpuAl; "mobile_mem_gpu_allocated"
+00007FF72188E554  mov     edx, 167h
+00007FF72188E559  call    sub_7FF721890CD0
+00007FF72188E55E  lea     rcx, [rsp+298h+var_171]
+00007FF72188E566  call    sub_7FF7218D89A0
+00007FF72188E56B  lea     rcx, unk_7FF72D32CE40
+00007FF72188E572  lea     r8, aMobileMempagMe; "mobile_mempag_memory_free"
+00007FF72188E579  mov     edx, 168h
+00007FF72188E57E  call    sub_7FF721890CD0
+00007FF72188E583  lea     rcx, [rsp+298h+var_172]
+00007FF72188E58B  call    sub_7FF7218D8CE0
+00007FF72188E590  lea     rcx, unk_7FF72D32CE64
+00007FF72188E597  lea     r8, aMobileMempagMe_0; "mobile_mempag_memory_total"
+00007FF72188E59E  mov     edx, 169h
+00007FF72188E5A3  call    sub_7FF721890CD0
+00007FF72188E5A8  lea     rcx, [rsp+298h+var_173]
+00007FF72188E5B0  call    sub_7FF7218D9020
+00007FF72188E5B5  lea     rcx, unk_7FF72D32CE88
+00007FF72188E5BC  lea     r8, aMobileMempagMe_1; "mobile_mempag_memory_used"
+00007FF72188E5C3  mov     edx, 16Ah
+00007FF72188E5C8  call    sub_7FF721890CD0
+00007FF72188E5CD  lea     rcx, [rsp+298h+var_174]
+00007FF72188E5D5  call    sub_7FF7218D9360
+00007FF72188E5DA  lea     rcx, unk_7FF72D32CEAC
+00007FF72188E5E1  lea     r8, aMobileMemPss; "mobile_mem_pss"
+00007FF72188E5E8  mov     edx, 16Bh
+00007FF72188E5ED  call    sub_7FF721890CD0
+00007FF72188E5F2  lea     rcx, [rsp+298h+var_175]
+00007FF72188E5FA  call    sub_7FF7218D9680
+00007FF72188E5FF  lea     rcx, unk_7FF72D32CED0
+00007FF72188E606  lea     r8, aMobileMemRss; "mobile_mem_rss"
+00007FF72188E60D  mov     edx, 16Ch
+00007FF72188E612  call    sub_7FF721890CD0
+00007FF72188E617  lea     rcx, [rsp+298h+var_176]
+00007FF72188E61F  call    sub_7FF7218D99A0
+00007FF72188E624  lea     rcx, unk_7FF72D32CEF4
+00007FF72188E62B  lea     r8, aMobileMemSwap; "mobile_mem_swap"
+00007FF72188E632  mov     edx, 16Dh
+00007FF72188E637  call    sub_7FF721890CD0
+00007FF72188E63C  lea     rcx, [rsp+298h+var_177]
+00007FF72188E644  call    sub_7FF7218D9CC0
+00007FF72188E649  lea     rcx, unk_7FF72D32CF18
+00007FF72188E650  lea     r8, aMobileMemTotal; "mobile_mem_total"
+00007FF72188E657  mov     edx, 16Eh
+00007FF72188E65C  call    sub_7FF721890CD0
+00007FF72188E661  lea     rcx, [rsp+298h+var_178]
+00007FF72188E669  call    sub_7FF7218D9FF0
+00007FF72188E66E  lea     rcx, unk_7FF72D32CF3C
+00007FF72188E675  lea     r8, aMobileMemUsed; "mobile_mem_used"
+00007FF72188E67C  mov     edx, 16Fh
+00007FF72188E681  call    sub_7FF721890CD0
+00007FF72188E686  lea     rcx, [rsp+298h+var_179]
+00007FF72188E68E  call    sub_7FF7218DA310
+00007FF72188E693  lea     rcx, unk_7FF72D32CF60
+00007FF72188E69A  lea     r8, aMobileMemUsedP; "mobile_mem_used_precise"
+00007FF72188E6A1  mov     edx, 170h
+00007FF72188E6A6  call    sub_7FF721890CD0
+00007FF72188E6AB  lea     rcx, [rsp+298h+var_17A]
+00007FF72188E6B3  call    sub_7FF7218DA640
+00007FF72188E6B8  lea     rcx, unk_7FF72D32CF84
+00007FF72188E6BF  lea     r8, aMobileMemUss; "mobile_mem_uss"
+00007FF72188E6C6  mov     edx, 171h
+00007FF72188E6CB  call    sub_7FF721890CD0
+00007FF72188E6D0  lea     rcx, [rsp+298h+var_17B]
+00007FF72188E6D8  call    sub_7FF7218DA960
+00007FF72188E6DD  lea     rcx, unk_7FF72D32CFA8
+00007FF72188E6E4  lea     r8, aMobilePeakMemU; "mobile_peak_mem_used"
+00007FF72188E6EB  mov     edx, 172h
+00007FF72188E6F0  call    sub_7FF721890CD0
+00007FF72188E6F5  lea     rcx, [rsp+298h+var_17C]
+00007FF72188E6FD  call    sub_7FF7218DAC90
+00007FF72188E702  lea     rcx, unk_7FF72D32CFCC
+00007FF72188E709  lea     r8, aMobilePsoInfli; "mobile_pso_inflight"
+00007FF72188E710  mov     edx, 173h
+00007FF72188E715  call    sub_7FF721890CD0
+00007FF72188E71A  lea     rcx, [rsp+298h+var_17D]
+00007FF72188E722  call    sub_7FF7218DAFC0
+00007FF72188E727  lea     rcx, unk_7FF72D32CFF0
+00007FF72188E72E  lea     r8, aNetMode; "net_mode"
+00007FF72188E735  mov     edx, 174h
+00007FF72188E73A  call    sub_7FF721890CD0
+00007FF72188E73F  lea     rcx, [rsp+298h+var_17E]
+00007FF72188E747  call    sub_7FF7218DB2E0
+00007FF72188E74C  lea     rcx, unk_7FF72D32D014
+00007FF72188E753  lea     r8, aNvidiaAnselAct; "nvidia_ansel_active"
+00007FF72188E75A  mov     edx, 175h
+00007FF72188E75F  call    sub_7FF721890CD0
+00007FF72188E764  lea     rcx, [rsp+298h+var_17F]
+00007FF72188E76C  call    sub_7FF7218DB610
+00007FF72188E771  lea     rcx, unk_7FF72D32D038
+00007FF72188E778  lea     r8, aNvidiaAnselAct_0; "nvidia_ansel_active_prev"
+00007FF72188E77F  mov     edx, 176h
+00007FF72188E784  call    sub_7FF721890CD0
+00007FF72188E789  lea     rcx, [rsp+298h+var_180]
+00007FF72188E791  call    sub_7FF7218DB950
+00007FF72188E796  lea     rcx, unk_7FF72D32D05C
+00007FF72188E79D  lea     r8, aNvidiaAnselAva; "nvidia_ansel_available"
+00007FF72188E7A4  mov     edx, 177h
+00007FF72188E7A9  call    sub_7FF721890CD0
+00007FF72188E7AE  lea     rcx, [rsp+298h+var_181]
+00007FF72188E7B6  call    sub_7FF7218DBC80
+00007FF72188E7BB  lea     rcx, unk_7FF72D32D080
+00007FF72188E7C2  lea     r8, aNvidiaCreateCv; "nvidia_create_cvv_heap_result"
+00007FF72188E7C9  mov     edx, 178h
+00007FF72188E7CE  call    sub_7FF721890CD0
+00007FF72188E7D3  lea     rcx, [rsp+298h+var_182]
+00007FF72188E7DB  call    sub_7FF7218DBFC0
+00007FF72188E7E0  lea     rcx, unk_7FF72D32D0A4
+00007FF72188E7E7  lea     r8, aOfflineGameUpd; "offline_game_updater_run"
+00007FF72188E7EE  mov     edx, 179h
+00007FF72188E7F3  call    sub_7FF721890CD0
+00007FF72188E7F8  lea     rcx, [rsp+298h+var_183]
+00007FF72188E800  call    sub_7FF7218DC300
+00007FF72188E805  lea     rcx, unk_7FF72D32D0C8
+00007FF72188E80C  lea     r8, aOnlineMatchmak; "online_matchmaking_restrict"
+00007FF72188E813  mov     edx, 17Ah
+00007FF72188E818  call    sub_7FF721890CD0
+00007FF72188E81D  lea     rcx, [rsp+298h+var_184]
+00007FF72188E825  call    sub_7FF7218DC640
+00007FF72188E82A  lea     rcx, unk_7FF72D32D0EC
+00007FF72188E831  lea     r8, aOnlineUser; "online_user"
+00007FF72188E838  mov     edx, 17Bh
+00007FF72188E83D  call    sub_7FF721890CD0
+00007FF72188E842  lea     rcx, [rsp+298h+var_185]
+00007FF72188E84A  call    sub_7FF7218DC960
+00007FF72188E84F  lea     rcx, unk_7FF72D32D110
+00007FF72188E856  lea     r8, aOsWindowsVidme; "os_windows_vidmem_manager_fix"
+00007FF72188E85D  mov     edx, 17Ch
+00007FF72188E862  call    sub_7FF721890CD0
+00007FF72188E867  lea     rcx, [rsp+298h+var_186]
+00007FF72188E86F  call    sub_7FF7218DCCA0
+00007FF72188E874  lea     rcx, unk_7FF72D32D134
+00007FF72188E87B  lea     r8, aOwnBaseGame; "own_base_game"
+00007FF72188E882  mov     edx, 17Dh
+00007FF72188E887  call    sub_7FF721890CD0
+00007FF72188E88C  lea     rcx, [rsp+298h+var_187]
+00007FF72188E894  call    sub_7FF7218DCFC0
+00007FF72188E899  lea     rcx, unk_7FF72D32D158
+00007FF72188E8A0  lea     r8, aPagefileError; "pagefile_error"
+00007FF72188E8A7  mov     edx, 17Eh
+00007FF72188E8AC  call    sub_7FF721890CD0
+00007FF72188E8B1  lea     rcx, [rsp+298h+var_188]
+00007FF72188E8B9  call    sub_7FF7218DD2E0
+00007FF72188E8BE  lea     rcx, unk_7FF72D32D17C
+00007FF72188E8C5  lea     r8, aPaidUser; "paid_user"
+00007FF72188E8CC  mov     edx, 17Fh
+00007FF72188E8D1  call    sub_7FF721890CD0
+00007FF72188E8D6  lea     rcx, [rsp+298h+var_189]
+00007FF72188E8DE  call    sub_7FF7218DD600
+00007FF72188E8E3  lea     rcx, unk_7FF72D32D1A0
+00007FF72188E8EA  lea     r8, aPartySize; "party_size"
+00007FF72188E8F1  mov     edx, 180h
+00007FF72188E8F6  call    sub_7FF721890CD0
+00007FF72188E8FB  lea     rcx, [rsp+298h+var_18A]
+00007FF72188E903  call    sub_7FF7218DD920
+00007FF72188E908  lea     rcx, unk_7FF72D32D1C4
+00007FF72188E90F  lea     r8, aPcBootLastStep; "pc_boot_last_step"
+00007FF72188E916  mov     edx, 181h
+00007FF72188E91B  call    sub_7FF721890CD0
+00007FF72188E920  lea     rcx, [rsp+298h+var_18B]
+00007FF72188E928  call    sub_7FF7218DDC50
+00007FF72188E92D  lea     rcx, unk_7FF72D32D1E8
+00007FF72188E934  lea     r8, aPcFirstparty; "pc_firstparty"
+00007FF72188E93B  mov     edx, 182h
+00007FF72188E940  call    sub_7FF721890CD0
+00007FF72188E945  lea     rcx, [rsp+298h+var_18C]
+00007FF72188E94D  call    sub_7FF7218DDF70
+00007FF72188E952  lea     rcx, unk_7FF72D32D20C
+00007FF72188E959  lea     r8, aPdbDownloadErr; "pdb_download_error"
+00007FF72188E960  mov     edx, 183h
+00007FF72188E965  call    sub_7FF721890CD0
+00007FF72188E96A  lea     rcx, [rsp+298h+var_18D]
+00007FF72188E972  call    sub_7FF7218DE2A0
+00007FF72188E977  lea     rcx, unk_7FF72D32D230
+00007FF72188E97E  lea     r8, aPerfinfoHandle; "perfinfo_handle_count"
+00007FF72188E985  mov     edx, 184h
+00007FF72188E98A  call    sub_7FF721890CD0
+00007FF72188E98F  lea     rcx, [rsp+298h+var_18E]
+00007FF72188E997  call    sub_7FF7218DE5D0
+00007FF72188E99C  lea     rcx, unk_7FF72D32D254
+00007FF72188E9A3  lea     r8, aPerforceBranch; "perforce_branch"
+00007FF72188E9AA  mov     edx, 185h
+00007FF72188E9AF  call    sub_7FF721890CD0
+00007FF72188E9B4  lea     rcx, [rsp+298h+var_18F]
+00007FF72188E9BC  call    sub_7FF7218DE8F0
+00007FF72188E9C1  lea     rcx, unk_7FF72D32D278
+00007FF72188E9C8  lea     r8, aPerforceDepot; "perforce_depot"
+00007FF72188E9CF  mov     edx, 186h
+00007FF72188E9D4  call    sub_7FF721890CD0
+00007FF72188E9D9  lea     rcx, [rsp+298h+var_190]
+00007FF72188E9E1  call    sub_7FF7218DEC10
+00007FF72188E9E6  lea     rcx, unk_7FF72D32D29C
+00007FF72188E9ED  lea     r8, aPerformanceMod; "performance_mode"
+00007FF72188E9F4  mov     edx, 187h
+00007FF72188E9F9  call    sub_7FF721890CD0
+00007FF72188E9FE  lea     rcx, [rsp+298h+var_191]
+00007FF72188EA06  call    sub_7FF7218DEF40
+00007FF72188EA0B  lea     rcx, unk_7FF72D32D2C0
+00007FF72188EA12  lea     r8, aPinAllocBuddyA; "pin_alloc_buddy_arena_size"
+00007FF72188EA19  mov     edx, 188h
+00007FF72188EA1E  call    sub_7FF721890CD0
+00007FF72188EA23  lea     rcx, [rsp+298h+var_192]
+00007FF72188EA2B  call    sub_7FF7218DF280
+00007FF72188EA30  lea     rcx, unk_7FF72D32D2E4
+00007FF72188EA37  lea     r8, aPinAllocBuddyA_0; "pin_alloc_buddy_arena_used"
+00007FF72188EA3E  mov     edx, 189h
+00007FF72188EA43  call    sub_7FF721890CD0
+00007FF72188EA48  lea     rcx, [rsp+298h+var_193]
+00007FF72188EA50  call    sub_7FF7218DF5C0
+00007FF72188EA55  lea     rcx, unk_7FF72D32D308
+00007FF72188EA5C  lea     r8, aPinAllocSubpag; "pin_alloc_subpage_arena_size"
+00007FF72188EA63  mov     edx, 18Ah
+00007FF72188EA68  call    sub_7FF721890CD0
+00007FF72188EA6D  lea     rcx, [rsp+298h+var_194]
+00007FF72188EA75  call    sub_7FF7218DF900
+00007FF72188EA7A  lea     rcx, unk_7FF72D32D32C
+00007FF72188EA81  lea     r8, aPinAllocSubpag_0; "pin_alloc_subpage_arena_used"
+00007FF72188EA88  mov     edx, 18Bh
+00007FF72188EA8D  call    sub_7FF721890CD0
+00007FF72188EA92  lea     rcx, [rsp+298h+var_195]
+00007FF72188EA9A  call    sub_7FF7218DFC40
+00007FF72188EA9F  lea     rcx, unk_7FF72D32D350
+00007FF72188EAA6  lea     r8, aPinAllocTotalA; "pin_alloc_total_arena_size"
+00007FF72188EAAD  mov     edx, 18Ch
+00007FF72188EAB2  call    sub_7FF721890CD0
+00007FF72188EAB7  lea     rcx, [rsp+298h+var_196]
+00007FF72188EABF  call    sub_7FF7218DFF80
+00007FF72188EAC4  lea     rcx, unk_7FF72D32D374
+00007FF72188EACB  lea     r8, aPinAllocTotalA_0; "pin_alloc_total_arena_used"
+00007FF72188EAD2  mov     edx, 18Dh
+00007FF72188EAD7  call    sub_7FF721890CD0
+00007FF72188EADC  lea     rcx, [rsp+298h+var_197]
+00007FF72188EAE4  call    sub_7FF7218E02C0
+00007FF72188EAE9  lea     rcx, unk_7FF72D32D398
+00007FF72188EAF0  lea     r8, aPlatformId; "platform_id"
+00007FF72188EAF7  mov     edx, 18Eh
+00007FF72188EAFC  call    sub_7FF721890CD0
+00007FF72188EB01  lea     rcx, [rsp+298h+var_198]
+00007FF72188EB09  call    sub_7FF7218E05E0
+00007FF72188EB0E  lea     rcx, unk_7FF72D32D3BC
+00007FF72188EB15  lea     r8, aPlayerHandInde; "player_hand_index"
+00007FF72188EB1C  mov     edx, 18Fh
+00007FF72188EB21  call    sub_7FF721890CD0
+00007FF72188EB26  lea     rcx, [rsp+298h+var_199]
+00007FF72188EB2E  call    sub_7FF7218E0910
+00007FF72188EB33  lea     rcx, unk_7FF72D32D3E0
+00007FF72188EB3A  lea     r8, aPlaylistsVersi; "playlists_version"
+00007FF72188EB41  mov     edx, 190h
+00007FF72188EB46  call    sub_7FF721890CD0
+00007FF72188EB4B  lea     rcx, [rsp+298h+var_19A]
+00007FF72188EB53  call    sub_7FF7218E0C40
+00007FF72188EB58  lea     rcx, unk_7FF72D32D404
+00007FF72188EB5F  lea     r8, aPreFfLoop; "pre_ff_loop"
+00007FF72188EB66  mov     edx, 191h
+00007FF72188EB6B  call    sub_7FF721890CD0
+00007FF72188EB70  lea     rcx, [rsp+298h+var_19B]
+00007FF72188EB78  call    sub_7FF7218E0F60
+00007FF72188EB7D  lea     rcx, unk_7FF72D32D428
+00007FF72188EB84  lea     r8, aProtocolVersio; "protocol_version"
+00007FF72188EB8B  mov     edx, 192h
+00007FF72188EB90  call    sub_7FF721890CD0
+00007FF72188EB95  lea     rcx, [rsp+298h+var_19C]
+00007FF72188EB9D  call    sub_7FF7218E1290
+00007FF72188EBA2  lea     rcx, unk_7FF72D32D44C
+00007FF72188EBA9  lea     r8, aPsoCacheMechan; "pso_cache_mechanism"
+00007FF72188EBB0  mov     edx, 193h
+00007FF72188EBB5  call    sub_7FF721890CD0
+00007FF72188EBBA  lea     rcx, [rsp+298h+var_19D]
+00007FF72188EBC2  call    sub_7FF7218E15C0
+00007FF72188EBC7  lea     rcx, unk_7FF72D32D470
+00007FF72188EBCE  lea     r8, aPsoCacheSaveCo; "pso_cache_save_count"
+00007FF72188EBD5  mov     edx, 194h
+00007FF72188EBDA  call    sub_7FF721890CD0
+00007FF72188EBDF  lea     rcx, [rsp+298h+var_19E]
+00007FF72188EBE7  call    sub_7FF7218E18F0
+00007FF72188EBEC  lea     rcx, unk_7FF72D32D494
+00007FF72188EBF3  lea     r8, aPsoCacheSize; "pso_cache_size"
+00007FF72188EBFA  mov     edx, 195h
+00007FF72188EBFF  call    sub_7FF721890CD0
+00007FF72188EC04  lea     rcx, [rsp+298h+var_19F]
+00007FF72188EC0C  call    sub_7FF7218E1C10
+00007FF72188EC11  lea     rcx, unk_7FF72D32D4B8
+00007FF72188EC18  lea     r8, aPsoLibraryLoad; "pso_library_load_last_error"
+00007FF72188EC1F  mov     edx, 196h
+00007FF72188EC24  call    sub_7FF721890CD0
+00007FF72188EC29  lea     rcx, [rsp+298h+var_1A0]
+00007FF72188EC31  call    sub_7FF7218E1F50
+00007FF72188EC36  lea     rcx, unk_7FF72D32D4DC
+00007FF72188EC3D  lea     r8, aPsoPreloadBuil; "pso_preload_built_flags"
+00007FF72188EC44  mov     edx, 197h
+00007FF72188EC49  call    sub_7FF721890CD0
+00007FF72188EC4E  lea     rcx, [rsp+298h+var_1A1]
+00007FF72188EC56  call    sub_7FF7218E2280
+00007FF72188EC5B  lea     rcx, unk_7FF72D32D500
+00007FF72188EC62  lea     r8, aPsoPreloadCurr; "pso_preload_curr_build_flags"
+00007FF72188EC69  mov     edx, 198h
+00007FF72188EC6E  call    sub_7FF721890CD0
+00007FF72188EC73  lea     rcx, [rsp+298h+var_1A2]
+00007FF72188EC7B  call    sub_7FF7218E25C0
+00007FF72188EC80  lea     rcx, unk_7FF72D32D524
+00007FF72188EC87  lea     r8, aPsoPreloadGame; "pso_preload_game_mode"
+00007FF72188EC8E  mov     edx, 199h
+00007FF72188EC93  call    sub_7FF721890CD0
+00007FF72188EC98  lea     rcx, [rsp+298h+var_1A3]
+00007FF72188ECA0  call    sub_7FF7218E28F0
+00007FF72188ECA5  lea     rcx, unk_7FF72D32D548
+00007FF72188ECAC  lea     r8, aPsoPreloadReas; "pso_preload_reason"
+00007FF72188ECB3  mov     edx, 19Ah
+00007FF72188ECB8  call    sub_7FF721890CD0
+00007FF72188ECBD  lea     rcx, [rsp+298h+var_1A4]
+00007FF72188ECC5  call    sub_7FF7218E2C20
+00007FF72188ECCA  lea     rcx, unk_7FF72D32D56C
+00007FF72188ECD1  lea     r8, aPsoPreloadRema; "pso_preload_remaining"
+00007FF72188ECD8  mov     edx, 19Bh
+00007FF72188ECDD  call    sub_7FF721890CD0
+00007FF72188ECE2  lea     rcx, [rsp+298h+var_1A5]
+00007FF72188ECEA  call    sub_7FF7218E2F50
+00007FF72188ECEF  lea     rcx, unk_7FF72D32D590
+00007FF72188ECF6  lea     r8, aPsoPreloadStat; "pso_preload_state"
+00007FF72188ECFD  mov     edx, 19Ch
+00007FF72188ED02  call    sub_7FF721890CD0
+00007FF72188ED07  lea     rcx, [rsp+298h+var_1A6]
+00007FF72188ED0F  call    sub_7FF7218E3280
+00007FF72188ED14  lea     rcx, unk_7FF72D32D5B4
+00007FF72188ED1B  lea     r8, aPsoRecreationC; "pso_recreation_count"
+00007FF72188ED22  mov     edx, 19Dh
+00007FF72188ED27  call    sub_7FF721890CD0
+00007FF72188ED2C  lea     rcx, [rsp+298h+var_1A7]
+00007FF72188ED34  call    sub_7FF7218E35B0
+00007FF72188ED39  lea     rcx, unk_7FF72D32D5D8
+00007FF72188ED40  lea     r8, aPsoRecreationL; "pso_recreation_last_error"
+00007FF72188ED47  mov     edx, 19Eh
+00007FF72188ED4C  call    sub_7FF721890CD0
+00007FF72188ED51  lea     rcx, [rsp+298h+var_1A8]
+00007FF72188ED59  call    sub_7FF7218E38F0
+00007FF72188ED5E  lea     rcx, unk_7FF72D32D5FC
+00007FF72188ED65  lea     r8, aPublicAddress; "public_address"
+00007FF72188ED6C  mov     edx, 19Fh
+00007FF72188ED71  call    sub_7FF721890CD0
+00007FF72188ED76  lea     rcx, [rsp+298h+var_1A9]
+00007FF72188ED7E  call    sub_7FF7218E3C10
+00007FF72188ED83  lea     rcx, unk_7FF72D32D620
+00007FF72188ED8A  lea     r8, aRegionCode; "region_code"
+00007FF72188ED91  mov     edx, 1A0h
+00007FF72188ED96  call    sub_7FF721890CD0
+00007FF72188ED9B  lea     rcx, [rsp+298h+var_1AA]
+00007FF72188EDA3  call    sub_7FF7218E3F30
+00007FF72188EDA8  lea     rcx, unk_7FF72D32D644
+00007FF72188EDAF  lea     r8, aRReleasequeueL; "r_releasequeue_last_flushtime"
+00007FF72188EDB6  mov     edx, 1A1h
+00007FF72188EDBB  call    sub_7FF721890CD0
+00007FF72188EDC0  lea     rcx, [rsp+298h+var_1AB]
+00007FF72188EDC8  call    sub_7FF7218E4270
+00007FF72188EDCD  lea     rcx, unk_7FF72D32D668
+00007FF72188EDD4  lea     r8, aScrClientError; "scr_client_error_last_time"
+00007FF72188EDDB  mov     edx, 1A2h
+00007FF72188EDE0  call    sub_7FF721890CD0
+00007FF72188EDE5  lea     rcx, [rsp+298h+var_1AC]
+00007FF72188EDED  call    sub_7FF7218E45B0
+00007FF72188EDF2  lea     rcx, unk_7FF72D32D68C
+00007FF72188EDF9  lea     r8, aScrClientError_0; "scr_client_error_stacktrace"
+00007FF72188EE00  mov     edx, 1A3h
+00007FF72188EE05  call    sub_7FF721890CD0
+00007FF72188EE0A  lea     rcx, [rsp+298h+var_1AD]
+00007FF72188EE12  call    sub_7FF7218E48F0
+00007FF72188EE17  lea     rcx, unk_7FF72D32D6B0
+00007FF72188EE1E  lea     r8, aScrClientError_1; "scr_client_error_total_count"
+00007FF72188EE25  mov     edx, 1A4h
+00007FF72188EE2A  call    sub_7FF721890CD0
+00007FF72188EE2F  lea     rcx, [rsp+298h+var_1AE]
+00007FF72188EE37  call    sub_7FF7218E4C30
+00007FF72188EE3C  lea     rcx, unk_7FF72D32D6D4
+00007FF72188EE43  lea     r8, aScrServerError; "scr_server_error_last_time"
+00007FF72188EE4A  mov     edx, 1A5h
+00007FF72188EE4F  call    sub_7FF721890CD0
+00007FF72188EE54  lea     rcx, [rsp+298h+var_1AF]
+00007FF72188EE5C  call    sub_7FF7218E4F70
+00007FF72188EE61  lea     rcx, unk_7FF72D32D6F8
+00007FF72188EE68  lea     r8, aScrServerError_0; "scr_server_error_stacktrace"
+00007FF72188EE6F  mov     edx, 1A6h
+00007FF72188EE74  call    sub_7FF721890CD0
+00007FF72188EE79  lea     rcx, [rsp+298h+var_1B0]
+00007FF72188EE81  call    sub_7FF7218E52B0
+00007FF72188EE86  lea     rcx, unk_7FF72D32D71C
+00007FF72188EE8D  lea     r8, aScrServerError_1; "scr_server_error_total_count"
+00007FF72188EE94  mov     edx, 1A7h
+00007FF72188EE99  call    sub_7FF721890CD0
+00007FF72188EE9E  lea     rcx, [rsp+298h+var_1B1]
+00007FF72188EEA6  call    sub_7FF7218E55F0
+00007FF72188EEAB  lea     rcx, unk_7FF72D32D740
+00007FF72188EEB2  lea     r8, aScrWorker1Erro; "scr_worker1_error_last_time"
+00007FF72188EEB9  mov     edx, 1A8h
+00007FF72188EEBE  call    sub_7FF721890CD0
+00007FF72188EEC3  lea     rcx, [rsp+298h+var_1B2]
+00007FF72188EECB  call    sub_7FF7218E5930
+00007FF72188EED0  lea     rcx, unk_7FF72D32D764
+00007FF72188EED7  lea     r8, aScrWorker1Erro_0; "scr_worker1_error_stacktrace"
+00007FF72188EEDE  mov     edx, 1A9h
+00007FF72188EEE3  call    sub_7FF721890CD0
+00007FF72188EEE8  lea     rcx, [rsp+298h+var_1B3]
+00007FF72188EEF0  call    sub_7FF7218E5C70
+00007FF72188EEF5  lea     rcx, unk_7FF72D32D788
+00007FF72188EEFC  lea     r8, aScrWorker1Erro_1; "scr_worker1_error_total_count"
+00007FF72188EF03  mov     edx, 1AAh
+00007FF72188EF08  call    sub_7FF721890CD0
+00007FF72188EF0D  lea     rcx, [rsp+298h+var_1B4]
+00007FF72188EF15  call    sub_7FF7218E5FB0
+00007FF72188EF1A  lea     rcx, unk_7FF72D32D7AC
+00007FF72188EF21  lea     r8, aSdStreamBufRea; "sd_stream_buf_read_file_err"
+00007FF72188EF28  mov     edx, 1ABh
+00007FF72188EF2D  call    sub_7FF721890CD0
+00007FF72188EF32  lea     rcx, [rsp+298h+var_1B5]
+00007FF72188EF3A  call    sub_7FF7218E62F0
+00007FF72188EF3F  lea     rcx, unk_7FF72D32D7D0
+00007FF72188EF46  lea     r8, aSdStreamBufRea_0; "sd_stream_buf_read_not_open"
+00007FF72188EF4D  mov     edx, 1ACh
+00007FF72188EF52  call    sub_7FF721890CD0
+00007FF72188EF57  lea     rcx, [rsp+298h+var_1B6]
+00007FF72188EF5F  call    sub_7FF7218E6630
+00007FF72188EF64  lea     rcx, unk_7FF72D32D7F4
+00007FF72188EF6B  lea     r8, aSignedIn; "signed_in"
+00007FF72188EF72  mov     edx, 1ADh
+00007FF72188EF77  call    sub_7FF721890CD0
+00007FF72188EF7C  lea     rcx, [rsp+298h+var_1B7]
+00007FF72188EF84  call    sub_7FF7218E6950
+00007FF72188EF89  lea     rcx, unk_7FF72D32D818
+00007FF72188EF90  lea     r8, aSonyLowEnergyM; "sony_low_energy_mode"
+00007FF72188EF97  mov     edx, 1AEh
+00007FF72188EF9C  call    sub_7FF721890CD0
+00007FF72188EFA1  lea     rcx, [rsp+298h+var_1B8]
+00007FF72188EFA9  call    sub_7FF7218E6C80
+00007FF72188EFAE  lea     rcx, unk_7FF72D32D83C
+00007FF72188EFB5  lea     r8, aSpwExecOnMaint; "spw_exec_on_mainthread"
+00007FF72188EFBC  mov     edx, 1AFh
+00007FF72188EFC1  call    sub_7FF721890CD0
+00007FF72188EFC6  lea     rcx, [rsp+298h+var_1B9]
+00007FF72188EFCE  call    sub_7FF7218E6FB0
+00007FF72188EFD3  lea     rcx, unk_7FF72D32D860
+00007FF72188EFDA  lea     r8, aSpwFileioStatu; "spw_fileio_status"
+00007FF72188EFE1  mov     edx, 1B0h
+00007FF72188EFE6  call    sub_7FF721890CD0
+00007FF72188EFEB  lea     rcx, [rsp+298h+var_1BA]
+00007FF72188EFF3  call    sub_7FF7218E72E0
+00007FF72188EFF8  lea     rcx, unk_7FF72D32D884
+00007FF72188EFFF  lea     r8, aSpwIsGameQuitt; "spw_is_game_quitting"
+00007FF72188F006  mov     edx, 1B1h
+00007FF72188F00B  call    sub_7FF721890CD0
+00007FF72188F010  lea     rcx, [rsp+298h+var_1BB]
+00007FF72188F018  call    sub_7FF7218E7610
+00007FF72188F01D  lea     rcx, unk_7FF72D32D8A8
+00007FF72188F024  lea     r8, aSpwStartTime; "spw_start_time"
+00007FF72188F02B  mov     edx, 1B2h
+00007FF72188F030  call    sub_7FF721890CD0
+00007FF72188F035  lea     rcx, [rsp+298h+var_1BC]
+00007FF72188F03D  call    sub_7FF7218E7930
+00007FF72188F042  lea     rcx, unk_7FF72D32D8CC
+00007FF72188F049  lea     r8, aSreSignature; "sre_signature"
+00007FF72188F050  mov     edx, 1B3h
+00007FF72188F055  call    sub_7FF721890CD0
+00007FF72188F05A  lea     rcx, [rsp+298h+var_1BD]
+00007FF72188F062  call    sub_7FF7218E7C50
+00007FF72188F067  lea     rcx, unk_7FF72D32D8F0
+00007FF72188F06E  lea     r8, aSreStack; "sre_stack"
+00007FF72188F075  mov     edx, 1B4h
+00007FF72188F07A  call    sub_7FF721890CD0
+00007FF72188F07F  lea     rcx, [rsp+298h+var_1BE]
+00007FF72188F087  call    sub_7FF7218E7F70
+00007FF72188F08C  lea     rcx, unk_7FF72D32D914
+00007FF72188F093  lea     r8, aSteamOverlayAc; "steam_overlay_active"
+00007FF72188F09A  mov     edx, 1B5h
+00007FF72188F09F  call    sub_7FF721890CD0
+00007FF72188F0A4  lea     rcx, [rsp+298h+var_1BF]
+00007FF72188F0AC  call    sub_7FF7218E82A0
+00007FF72188F0B1  lea     rcx, unk_7FF72D32D938
+00007FF72188F0B8  lea     r8, aSteamRegDepots; "steam_reg_depots"
+00007FF72188F0BF  mov     edx, 1B6h
+00007FF72188F0C4  call    sub_7FF721890CD0
+00007FF72188F0C9  lea     rcx, [rsp+298h+var_1C0]
+00007FF72188F0D1  call    sub_7FF7218E85D0
+00007FF72188F0D6  lea     rcx, unk_7FF72D32D95C
+00007FF72188F0DD  lea     r8, aStreamFreePage; "stream_free_pages"
+00007FF72188F0E4  mov     edx, 1B7h
+00007FF72188F0E9  call    sub_7FF721890CD0
+00007FF72188F0EE  lea     rcx, [rsp+298h+var_1C1]
+00007FF72188F0F6  call    sub_7FF7218E8900
+00007FF72188F0FB  lea     rcx, unk_7FF72D32D980
+00007FF72188F102  lea     r8, aStreamLoadFile; "stream_load_filesystem"
+00007FF72188F109  mov     edx, 1B8h
+00007FF72188F10E  call    sub_7FF721890CD0
+00007FF72188F113  lea     rcx, [rsp+298h+var_1C2]
+00007FF72188F11B  call    sub_7FF7218E8C30
+00007FF72188F120  lea     rcx, unk_7FF72D32D9A4
+00007FF72188F127  lea     r8, aStreamLoadResu; "stream_load_result_error"
+00007FF72188F12E  mov     edx, 1B9h
+00007FF72188F133  call    sub_7FF721890CD0
+00007FF72188F138  lea     rcx, [rsp+298h+var_1C3]
+00007FF72188F140  call    sub_7FF7218E8F70
+00007FF72188F145  lea     rcx, unk_7FF72D32D9C8
+00007FF72188F14C  lea     r8, aStreamLoadResu_0; "stream_load_result_type"
+00007FF72188F153  mov     edx, 1BAh
+00007FF72188F158  call    sub_7FF721890CD0
+00007FF72188F15D  lea     rcx, [rsp+298h+var_1C4]
+00007FF72188F165  call    sub_7FF7218E92A0
+00007FF72188F16A  lea     rcx, unk_7FF72D32D9EC
+00007FF72188F171  lea     r8, aStreamLoadXpak; "stream_load_xpak_key"
+00007FF72188F178  mov     edx, 1BBh
+00007FF72188F17D  call    sub_7FF721890CD0
+00007FF72188F182  lea     rcx, [rsp+298h+var_1C5]
+00007FF72188F18A  call    sub_7FF7218E95D0
+00007FF72188F18F  lea     rcx, unk_7FF72D32DA10
+00007FF72188F196  lea     r8, aStreamLoadXpak_0; "stream_load_xpak_name"
+00007FF72188F19D  mov     edx, 1BCh
+00007FF72188F1A2  call    sub_7FF721890CD0
+00007FF72188F1A7  lea     rcx, [rsp+298h+var_1C6]
+00007FF72188F1AF  call    sub_7FF7218E9900
+00007FF72188F1B4  lea     rcx, unk_7FF72D32DA34
+00007FF72188F1BB  lea     r8, aStreamPrimerIm; "stream_primer_img_fail_data"
+00007FF72188F1C2  mov     edx, 1BDh
+00007FF72188F1C7  call    sub_7FF721890CD0
+00007FF72188F1CC  lea     rcx, [rsp+298h+var_1C7]
+00007FF72188F1D4  call    sub_7FF7218E9C40
+00007FF72188F1D9  lea     rcx, unk_7FF72D32DA58
+00007FF72188F1E0  lea     r8, aStreamPrimerIm_0; "stream_primer_img_fail_flags"
+00007FF72188F1E7  mov     edx, 1BEh
+00007FF72188F1EC  call    sub_7FF721890CD0
+00007FF72188F1F1  lea     rcx, [rsp+298h+var_1C8]
+00007FF72188F1F9  call    sub_7FF7218E9F80
+00007FF72188F1FE  lea     rcx, unk_7FF72D32DA7C
+00007FF72188F205  lea     r8, aStreamPrimerIm_1; "stream_primer_img_fail_hash"
+00007FF72188F20C  mov     edx, 1BFh
+00007FF72188F211  call    sub_7FF721890CD0
+00007FF72188F216  lea     rcx, [rsp+298h+var_1C9]
+00007FF72188F21E  call    sub_7FF7218EA2C0
+00007FF72188F223  lea     rcx, unk_7FF72D32DAA0
+00007FF72188F22A  lea     r8, aStreamReadCont; "stream_read_content_hash"
+00007FF72188F231  mov     edx, 1C0h
+00007FF72188F236  call    sub_7FF721890CD0
+00007FF72188F23B  lea     rcx, [rsp+298h+var_1CA]
+00007FF72188F243  call    sub_7FF7218EA600
+00007FF72188F248  lea     rcx, unk_7FF72D32DAC4
+00007FF72188F24F  lea     r8, aStreamReadData; "stream_read_datasize"
+00007FF72188F256  mov     edx, 1C1h
+00007FF72188F25B  call    sub_7FF721890CD0
+00007FF72188F260  lea     rcx, [rsp+298h+var_1CB]
+00007FF72188F268  call    sub_7FF7218EA930
+00007FF72188F26D  lea     rcx, unk_7FF72D32DAE8
+00007FF72188F274  lea     r8, aStreamReadEndB; "stream_read_end_bytes"
+00007FF72188F27B  mov     edx, 1C2h
+00007FF72188F280  call    sub_7FF721890CD0
+00007FF72188F285  lea     rcx, [rsp+298h+var_1CC]
+00007FF72188F28D  call    sub_7FF7218EAC60
+00007FF72188F292  lea     rcx, unk_7FF72D32DB0C
+00007FF72188F299  lea     r8, aStreamReadNoBu; "stream_read_no_buf_hash"
+00007FF72188F2A0  mov     edx, 1C3h
+00007FF72188F2A5  call    sub_7FF721890CD0
+00007FF72188F2AA  lea     rcx, [rsp+298h+var_1CD]
+00007FF72188F2B2  call    sub_7FF7218EAF90
+00007FF72188F2B7  lea     rcx, unk_7FF72D32DB30
+00007FF72188F2BE  lea     r8, aStreamReadNoBu_0; "stream_read_no_buf_reco_count"
+00007FF72188F2C5  mov     edx, 1C4h
+00007FF72188F2CA  call    sub_7FF721890CD0
+00007FF72188F2CF  lea     rcx, [rsp+298h+var_1CE]
+00007FF72188F2D7  call    sub_7FF7218EB2D0
+00007FF72188F2DC  lea     rcx, unk_7FF72D32DB54
+00007FF72188F2E3  lea     r8, aStreamReadStar; "stream_read_start_bytes"
+00007FF72188F2EA  mov     edx, 1C5h
+00007FF72188F2EF  call    sub_7FF721890CD0
+00007FF72188F2F4  lea     rcx, [rsp+298h+var_1CF]
+00007FF72188F2FC  call    sub_7FF7218EB600
+00007FF72188F301  lea     rcx, unk_7FF72D32DB78
+00007FF72188F308  lea     r8, aStreamReadStar_0; "stream_read_start_offset"
+00007FF72188F30F  mov     edx, 1C6h
+00007FF72188F314  call    sub_7FF721890CD0
+00007FF72188F319  lea     rcx, [rsp+298h+var_1D0]
+00007FF72188F321  call    sub_7FF7218EB940
+00007FF72188F326  lea     rcx, unk_7FF72D32DB9C
+00007FF72188F32D  lea     r8, aStreamReadXpak; "stream_read_xpak_name"
+00007FF72188F334  mov     edx, 1C7h
+00007FF72188F339  call    sub_7FF721890CD0
+00007FF72188F33E  lea     rcx, [rsp+298h+var_1D1]
+00007FF72188F346  call    sub_7FF7218EBC70
+00007FF72188F34B  lea     rcx, unk_7FF72D32DBC0
+00007FF72188F352  lea     r8, aStreamResFailD; "stream_res_fail_datasize"
+00007FF72188F359  mov     edx, 1C8h
+00007FF72188F35E  call    sub_7FF721890CD0
+00007FF72188F363  lea     rcx, [rsp+298h+var_1D2]
+00007FF72188F36B  call    sub_7FF7218EBFB0
+00007FF72188F370  lea     rcx, unk_7FF72D32DBE4
+00007FF72188F377  lea     r8, aStreamResFailF; "stream_res_fail_free_blocks"
+00007FF72188F37E  mov     edx, 1C9h
+00007FF72188F383  call    sub_7FF721890CD0
+00007FF72188F388  lea     rcx, [rsp+298h+var_1D3]
+00007FF72188F390  call    sub_7FF7218EC2F0
+00007FF72188F395  lea     rcx, unk_7FF72D32DC08
+00007FF72188F39C  lea     r8, aStreamResFailL; "stream_res_fail_lgt_free_blk"
+00007FF72188F3A3  mov     edx, 1CAh
+00007FF72188F3A8  call    sub_7FF721890CD0
+00007FF72188F3AD  lea     rcx, [rsp+298h+var_1D4]
+00007FF72188F3B5  call    sub_7FF7218EC630
+00007FF72188F3BA  lea     rcx, unk_7FF72D32DC2C
+00007FF72188F3C1  lea     r8, aStreamResFailT; "stream_res_fail_type"
+00007FF72188F3C8  mov     edx, 1CBh
+00007FF72188F3CD  call    sub_7FF721890CD0
+00007FF72188F3D2  lea     rcx, [rsp+298h+var_1D5]
+00007FF72188F3DA  call    sub_7FF7218EC960
+00007FF72188F3DF  lea     rcx, unk_7FF72D32DC50
+00007FF72188F3E6  lea     r8, aStreamResFailU; "stream_res_fail_used_blocks"
+00007FF72188F3ED  mov     edx, 1CCh
+00007FF72188F3F2  call    sub_7FF721890CD0
+00007FF72188F3F7  lea     rcx, [rsp+298h+var_1D6]
+00007FF72188F3FF  call    sub_7FF7218ECCA0
+00007FF72188F404  lea     rcx, unk_7FF72D32DC74
+00007FF72188F40B  lea     r8, aStreamResFailU_0; "stream_res_fail_used_size"
+00007FF72188F412  mov     edx, 1CDh
+00007FF72188F417  call    sub_7FF721890CD0
+00007FF72188F41C  lea     rcx, [rsp+298h+var_1D7]
+00007FF72188F424  call    sub_7FF7218ECFE0
+00007FF72188F429  lea     rcx, unk_7FF72D32DC98
+00007FF72188F430  lea     r8, aStreamReserveP; "stream_reserve_pages"
+00007FF72188F437  mov     edx, 1CEh
+00007FF72188F43C  call    sub_7FF721890CD0
+00007FF72188F441  lea     rcx, [rsp+298h+var_1D8]
+00007FF72188F449  call    sub_7FF7218ED310
+00007FF72188F44E  lea     rcx, unk_7FF72D32DCBC
+00007FF72188F455  lea     r8, aStreamTotalLoa; "stream_total_loan"
+00007FF72188F45C  mov     edx, 1CFh
+00007FF72188F461  call    sub_7FF721890CD0
+00007FF72188F466  lea     rcx, [rsp+298h+var_1D9]
+00007FF72188F46E  call    sub_7FF7218ED640
+00007FF72188F473  lea     rcx, unk_7FF72D32DCE0
+00007FF72188F47A  lea     r8, aStreamTotalPag; "stream_total_pages"
+00007FF72188F481  mov     edx, 1D0h
+00007FF72188F486  call    sub_7FF721890CD0
+00007FF72188F48B  lea     rcx, [rsp+298h+var_1DA]
+00007FF72188F493  call    sub_7FF7218ED970
+00007FF72188F498  lea     rcx, unk_7FF72D32DD04
+00007FF72188F49F  lea     r8, aStrmTexcreatGe; "strm_texcreat_getlaststrm"
+00007FF72188F4A6  mov     edx, 1D1h
+00007FF72188F4AB  call    sub_7FF721890CD0
+00007FF72188F4B0  lea     rcx, [rsp+298h+var_1DB]
+00007FF72188F4B8  call    sub_7FF7218EDCB0
+00007FF72188F4BD  lea     rcx, unk_7FF72D32DD28
+00007FF72188F4C4  lea     r8, aStrmTexcreatIm; "strm_texcreat_img_name"
+00007FF72188F4CB  mov     edx, 1D2h
+00007FF72188F4D0  call    sub_7FF721890CD0
+00007FF72188F4D5  lea     rcx, [rsp+298h+var_1DC]
+00007FF72188F4DD  call    sub_7FF7218EDFE0
+00007FF72188F4E2  lea     rcx, unk_7FF72D32DD4C
+00007FF72188F4E9  lea     r8, aStrmTexcreatSt; "strm_texcreat_strm_info_sz"
+00007FF72188F4F0  mov     edx, 1D3h
+00007FF72188F4F5  call    sub_7FF721890CD0
+00007FF72188F4FA  lea     rcx, [rsp+298h+var_1DD]
+00007FF72188F502  call    sub_7FF7218EE320
+00007FF72188F507  lea     rcx, unk_7FF72D32DD70
+00007FF72188F50E  lea     r8, aStrmTexcreatPa; "strm_texcreat_part_inuse_bfr"
+00007FF72188F515  mov     edx, 1D4h
+00007FF72188F51A  call    sub_7FF721890CD0
+00007FF72188F51F  lea     rcx, [rsp+298h+var_1DE]
+00007FF72188F527  call    sub_7FF7218EE660
+00007FF72188F52C  lea     rcx, unk_7FF72D32DD94
+00007FF72188F533  lea     r8, aStrmTimeSinceE; "strm_time_since_emerg_fflush"
+00007FF72188F53A  mov     edx, 1D5h
+00007FF72188F53F  call    sub_7FF721890CD0
+00007FF72188F544  lea     rcx, [rsp+298h+var_1DF]
+00007FF72188F54C  call    sub_7FF7218EE9A0
+00007FF72188F551  lea     rcx, unk_7FF72D32DDB8
+00007FF72188F558  lea     r8, aStrmTimeSinceN; "strm_time_since_norm_update"
+00007FF72188F55F  mov     edx, 1D6h
+00007FF72188F564  call    sub_7FF721890CD0
+00007FF72188F569  lea     rcx, [rsp+298h+var_1E0]
+00007FF72188F571  call    sub_7FF7218EECE0
+00007FF72188F576  lea     rcx, unk_7FF72D32DDDC
+00007FF72188F57D  lea     r8, aSysErrorCode; "sys_error_code"
+00007FF72188F584  mov     edx, 1D7h
+00007FF72188F589  call    sub_7FF721890CD0
+00007FF72188F58E  lea     rcx, [rsp+298h+var_1E1]
+00007FF72188F596  call    sub_7FF7218EF000
+00007FF72188F59B  lea     rcx, unk_7FF72D32DE00
+00007FF72188F5A2  lea     r8, aSysErrorCodeHe; "sys_error_code_hex"
+00007FF72188F5A9  mov     edx, 1D8h
+00007FF72188F5AE  call    sub_7FF721890CD0
+00007FF72188F5B3  lea     rcx, [rsp+298h+var_1E2]
+00007FF72188F5BB  call    sub_7FF7218EF330
+00007FF72188F5C0  lea     rcx, unk_7FF72D32DE24
+00007FF72188F5C7  lea     r8, aSysErrorDevArg; "sys_error_dev_arguments"
+00007FF72188F5CE  mov     edx, 1D9h
+00007FF72188F5D3  call    sub_7FF721890CD0
+00007FF72188F5D8  lea     rcx, [rsp+298h+var_1E3]
+00007FF72188F5E0  call    sub_7FF7218EF660
+00007FF72188F5E5  lea     rcx, unk_7FF72D32DE48
+00007FF72188F5EC  lea     r8, aSysErrorParams; "sys_error_params"
+00007FF72188F5F3  mov     edx, 1DAh
+00007FF72188F5F8  call    sub_7FF721890CD0
+00007FF72188F5FD  lea     rcx, [rsp+298h+var_1E4]
+00007FF72188F605  call    sub_7FF7218EF990
+00007FF72188F60A  lea     rcx, unk_7FF72D32DE6C
+00007FF72188F611  lea     r8, aTactBranch; "tact_branch"
+00007FF72188F618  mov     edx, 1DBh
+00007FF72188F61D  call    sub_7FF721890CD0
+00007FF72188F622  lea     rcx, [rsp+298h+var_1E5]
+00007FF72188F62A  call    sub_7FF7218EFCB0
+00007FF72188F62F  lea     rcx, unk_7FF72D32DE90
+00007FF72188F636  lea     r8, aTactBuildVersi; "tact_build_version"
+00007FF72188F63D  mov     edx, 1DCh
+00007FF72188F642  call    sub_7FF721890CD0
+00007FF72188F647  lea     rcx, [rsp+298h+var_1E6]
+00007FF72188F64F  call    sub_7FF7218EFFE0
+00007FF72188F654  lea     rcx, unk_7FF72D32DEB4
+00007FF72188F65B  lea     r8, aTactErrorClien; "tact_error_client_create"
+00007FF72188F662  mov     edx, 1DDh
+00007FF72188F667  call    sub_7FF721890CD0
+00007FF72188F66C  lea     rcx, [rsp+298h+var_1E7]
+00007FF72188F674  call    sub_7FF7218F0320
+00007FF72188F679  lea     rcx, unk_7FF72D32DED8
+00007FF72188F680  lea     r8, aTactInstallTag; "tact_install_tags"
+00007FF72188F687  mov     edx, 1DEh
+00007FF72188F68C  call    sub_7FF721890CD0
+00007FF72188F691  lea     rcx, [rsp+298h+var_1E8]
+00007FF72188F699  call    sub_7FF7218F0650
+00007FF72188F69E  lea     rcx, unk_7FF72D32DEFC
+00007FF72188F6A5  lea     r8, aTactIsPackaged; "tact_is_packaged"
+00007FF72188F6AC  mov     edx, 1DFh
+00007FF72188F6B1  call    sub_7FF721890CD0
+00007FF72188F6B6  lea     rcx, [rsp+298h+var_1E9]
+00007FF72188F6BE  call    sub_7FF7218F0980
+00007FF72188F6C3  lea     rcx, unk_7FF72D32DF20
+00007FF72188F6CA  lea     r8, aTactIsSharedCo; "tact_is_shared_container"
+00007FF72188F6D1  mov     edx, 1E0h
+00007FF72188F6D6  call    sub_7FF721890CD0
+00007FF72188F6DB  lea     rcx, [rsp+298h+var_1EA]
+00007FF72188F6E3  call    sub_7FF7218F0CC0
+00007FF72188F6E8  lea     rcx, unk_7FF72D32DF44
+00007FF72188F6EF  lea     r8, aTactIsUsingArm; "tact_is_using_armadillo"
+00007FF72188F6F6  mov     edx, 1E1h
+00007FF72188F6FB  call    sub_7FF721890CD0
+00007FF72188F700  lea     rcx, [rsp+298h+var_1EB]
+00007FF72188F708  call    sub_7FF7218F0FF0
+00007FF72188F70D  lea     rcx, unk_7FF72D32DF68
+00007FF72188F714  lea     r8, aTactProduct; "tact_product"
+00007FF72188F71B  mov     edx, 1E2h
+00007FF72188F720  call    sub_7FF721890CD0
+00007FF72188F725  lea     rcx, [rsp+298h+var_1EC]
+00007FF72188F72D  call    sub_7FF7218F1310
+00007FF72188F732  lea     rcx, unk_7FF72D32DF8C
+00007FF72188F739  lea     r8, aTactvfsBuildVe; "tactvfs_build_version"
+00007FF72188F740  mov     edx, 1E3h
+00007FF72188F745  call    sub_7FF721890CD0
+00007FF72188F74A  lea     rcx, [rsp+298h+var_1ED]
+00007FF72188F752  call    sub_7FF7218F1640
+00007FF72188F757  lea     rcx, unk_7FF72D32DFB0
+00007FF72188F75E  lea     r8, aTactvfsErrorAs; "tactvfs_error_async_read"
+00007FF72188F765  mov     edx, 1E4h
+00007FF72188F76A  call    sub_7FF721890CD0
+00007FF72188F76F  lea     rcx, [rsp+298h+var_1EE]
+00007FF72188F777  call    sub_7FF7218F1980
+00007FF72188F77C  lea     rcx, unk_7FF72D32DFD4
+00007FF72188F783  lea     r8, aTactvfsErrorAs_0; "tactvfs_error_async_read_file"
+00007FF72188F78A  mov     edx, 1E5h
+00007FF72188F78F  call    sub_7FF721890CD0
+00007FF72188F794  lea     rcx, [rsp+298h+var_1EF]
+00007FF72188F79C  call    sub_7FF7218F1CC0
+00007FF72188F7A1  lea     rcx, unk_7FF72D32DFF8
+00007FF72188F7A8  lea     r8, aTactvfsErrorEx; "tactvfs_error_exists"
+00007FF72188F7AF  mov     edx, 1E6h
+00007FF72188F7B4  call    sub_7FF721890CD0
+00007FF72188F7B9  lea     rcx, [rsp+298h+var_1F0]
+00007FF72188F7C1  call    sub_7FF7218F1FF0
+00007FF72188F7C6  lea     rcx, unk_7FF72D32E01C
+00007FF72188F7CD  lea     r8, aTactvfsErrorGe; "tactvfs_error_get_last_error"
+00007FF72188F7D4  mov     edx, 1E7h
+00007FF72188F7D9  call    sub_7FF721890CD0
+00007FF72188F7DE  lea     rcx, [rsp+298h+var_1F1]
+00007FF72188F7E6  call    sub_7FF7218F2330
+00007FF72188F7EB  lea     rcx, unk_7FF72D32E040
+00007FF72188F7F2  lea     r8, aTactvfsErrorGe_0; "tactvfs_error_get_root"
+00007FF72188F7F9  mov     edx, 1E8h
+00007FF72188F7FE  call    sub_7FF721890CD0
+00007FF72188F803  lea     rcx, [rsp+298h+var_1F2]
+00007FF72188F80B  call    sub_7FF7218F2660
+00007FF72188F810  lea     rcx, unk_7FF72D32E064
+00007FF72188F817  lea     r8, aTactvfsErrorOp; "tactvfs_error_open"
+00007FF72188F81E  mov     edx, 1E9h
+00007FF72188F823  call    sub_7FF721890CD0
+00007FF72188F828  lea     rcx, [rsp+298h+var_1F3]
+00007FF72188F830  call    sub_7FF7218F2990
+00007FF72188F835  lea     rcx, unk_7FF72D32E088
+00007FF72188F83C  lea     r8, aTactvfsErrorOp_0; "tactvfs_error_open_path"
+00007FF72188F843  mov     edx, 1EAh
+00007FF72188F848  call    sub_7FF721890CD0
+00007FF72188F84D  lea     rcx, [rsp+298h+var_1F4]
+00007FF72188F855  call    sub_7FF7218F2CC0
+00007FF72188F85A  lea     rcx, unk_7FF72D32E0AC
+00007FF72188F861  lea     r8, aTactvfsErrorOp_1; "tactvfs_error_open_meta"
+00007FF72188F868  mov     edx, 1EBh
+00007FF72188F86D  call    sub_7FF721890CD0
+00007FF72188F872  lea     rcx, [rsp+298h+var_1F5]
+00007FF72188F87A  call    sub_7FF7218F2FF0
+00007FF72188F87F  lea     rcx, unk_7FF72D32E0D0
+00007FF72188F886  lea     r8, aTactvfsErrorOp_2; "tactvfs_error_open_meta_file"
+00007FF72188F88D  mov     edx, 1ECh
+00007FF72188F892  call    sub_7FF721890CD0
+00007FF72188F897  lea     rcx, [rsp+298h+var_1F6]
+00007FF72188F89F  call    sub_7FF7218F3330
+00007FF72188F8A4  lea     rcx, unk_7FF72D32E0F4
+00007FF72188F8AB  lea     r8, aTactvfsErrorOp_3; "tactvfs_error_open_meta_path"
+00007FF72188F8B2  mov     edx, 1EDh
+00007FF72188F8B7  call    sub_7FF721890CD0
+00007FF72188F8BC  lea     rcx, [rsp+298h+var_1F7]
+00007FF72188F8C4  call    sub_7FF7218F3670
+00007FF72188F8C9  lea     rcx, unk_7FF72D32E118
+00007FF72188F8D0  lea     r8, aTactvfsErrorRe; "tactvfs_error_resident_file"
+00007FF72188F8D7  mov     edx, 1EEh
+00007FF72188F8DC  call    sub_7FF721890CD0
+00007FF72188F8E1  lea     rcx, [rsp+298h+var_1F8]
+00007FF72188F8E9  call    sub_7FF7218F39B0
+00007FF72188F8EE  lea     rcx, unk_7FF72D32E13C
+00007FF72188F8F5  lea     r8, aTactvfsErrorRe_0; "tactvfs_error_resident_path"
+00007FF72188F8FC  mov     edx, 1EFh
+00007FF72188F901  call    sub_7FF721890CD0
+00007FF72188F906  lea     rcx, [rsp+298h+var_1F9]
+00007FF72188F90E  call    sub_7FF7218F3CF0
+00007FF72188F913  lea     rcx, unk_7FF72D32E160
+00007FF72188F91A  lea     r8, aTactvfsErrorRe_1; "tactvfs_error_resident_reason"
+00007FF72188F921  mov     edx, 1F0h
+00007FF72188F926  call    sub_7FF721890CD0
+00007FF72188F92B  lea     rcx, [rsp+298h+var_1FA]
+00007FF72188F933  call    sub_7FF7218F4030
+00007FF72188F938  lea     rcx, unk_7FF72D32E184
+00007FF72188F93F  lea     r8, aTactvfsErrorSy; "tactvfs_error_sync_read"
+00007FF72188F946  mov     edx, 1F1h
+00007FF72188F94B  call    sub_7FF721890CD0
+00007FF72188F950  lea     rcx, [rsp+298h+var_1FB]
+00007FF72188F958  call    sub_7FF7218F4360
+00007FF72188F95D  lea     rcx, unk_7FF72D32E1A8
+00007FF72188F964  lea     r8, aTactvfsErrorSy_0; "tactvfs_error_sync_read_file"
+00007FF72188F96B  mov     edx, 1F2h
+00007FF72188F970  call    sub_7FF721890CD0
+00007FF72188F975  lea     rcx, [rsp+298h+var_1FC]
+00007FF72188F97D  call    sub_7FF7218F46A0
+00007FF72188F982  lea     rcx, unk_7FF72D32E1CC
+00007FF72188F989  lea     r8, aTactvfsInterfa; "tactvfs_interfaces_control"
+00007FF72188F990  mov     edx, 1F3h
+00007FF72188F995  call    sub_7FF721890CD0
+00007FF72188F99A  lea     rcx, [rsp+298h+var_1FD]
+00007FF72188F9A2  call    sub_7FF7218F49E0
+00007FF72188F9A7  lea     rcx, unk_7FF72D32E1F0
+00007FF72188F9AE  lea     r8, aTactvfsInUse; "tactvfs_in_use"
+00007FF72188F9B5  mov     edx, 1F4h
+00007FF72188F9BA  call    sub_7FF721890CD0
+00007FF72188F9BF  lea     rcx, [rsp+298h+var_1FE]
+00007FF72188F9C7  call    sub_7FF7218F4D00
+00007FF72188F9CC  lea     rcx, unk_7FF72D32E214
+00007FF72188F9D3  lea     r8, aTactvfsIsActiv; "tactvfs_is_active"
+00007FF72188F9DA  mov     edx, 1F5h
+00007FF72188F9DF  call    sub_7FF721890CD0
+00007FF72188F9E4  lea     rcx, [rsp+298h+var_1FF]
+00007FF72188F9EC  call    sub_7FF7218F5030
+00007FF72188F9F1  lea     rcx, unk_7FF72D32E238
+00007FF72188F9F8  lea     r8, aTdrDdiDelay; "tdr_ddi_delay"
+00007FF72188F9FF  mov     edx, 1F6h
+00007FF72188FA04  call    sub_7FF721890CD0
+00007FF72188FA09  lea     rcx, [rsp+298h+var_200]
+00007FF72188FA11  call    sub_7FF7218F5350
+00007FF72188FA16  lea     rcx, unk_7FF72D32E25C
+00007FF72188FA1D  lea     r8, aTdrDebugMode; "tdr_debug_mode"
+00007FF72188FA24  mov     edx, 1F7h
+00007FF72188FA29  call    sub_7FF721890CD0
+00007FF72188FA2E  lea     rcx, [rsp+298h+var_201]
+00007FF72188FA36  call    sub_7FF7218F5670
+00007FF72188FA3B  lea     rcx, unk_7FF72D32E280
+00007FF72188FA42  lea     r8, aTdrDelay; "tdr_delay"
+00007FF72188FA49  mov     edx, 1F8h
+00007FF72188FA4E  call    sub_7FF721890CD0
+00007FF72188FA53  lea     rcx, [rsp+298h+var_202]
+00007FF72188FA5B  call    sub_7FF7218F5990
+00007FF72188FA60  lea     rcx, unk_7FF72D32E2A4
+00007FF72188FA67  lea     r8, aTdrLevel; "tdr_level"
+00007FF72188FA6E  mov     edx, 1F9h
+00007FF72188FA73  call    sub_7FF721890CD0
+00007FF72188FA78  lea     rcx, [rsp+298h+var_203]
+00007FF72188FA80  call    sub_7FF7218F5CB0
+00007FF72188FA85  lea     rcx, unk_7FF72D32E2C8
+00007FF72188FA8C  lea     r8, aTdrLimitCount; "tdr_limit_count"
+00007FF72188FA93  mov     edx, 1FAh
+00007FF72188FA98  call    sub_7FF721890CD0
+00007FF72188FA9D  lea     rcx, [rsp+298h+var_204]
+00007FF72188FAA5  call    sub_7FF7218F5FD0
+00007FF72188FAAA  lea     rcx, unk_7FF72D32E2EC
+00007FF72188FAB1  lea     r8, aTdrLimitTime; "tdr_limit_time"
+00007FF72188FAB8  mov     edx, 1FBh
+00007FF72188FABD  call    sub_7FF721890CD0
+00007FF72188FAC2  lea     rcx, [rsp+298h+var_205]
+00007FF72188FACA  call    sub_7FF7218F62F0
+00007FF72188FACF  lea     rcx, unk_7FF72D32E310
+00007FF72188FAD6  lea     r8, aTdrTestMode; "tdr_test_mode"
+00007FF72188FADD  mov     edx, 1FCh
+00007FF72188FAE2  call    sub_7FF721890CD0
+00007FF72188FAE7  lea     rcx, [rsp+298h+var_206]
+00007FF72188FAEF  call    sub_7FF7218F6610
+00007FF72188FAF4  lea     rcx, unk_7FF72D32E334
+00007FF72188FAFB  lea     r8, aTelescopeConte; "telescope_content"
+00007FF72188FB02  mov     edx, 1FDh
+00007FF72188FB07  call    sub_7FF721890CD0
+00007FF72188FB0C  lea     rcx, [rsp+298h+var_207]
+00007FF72188FB14  call    sub_7FF7218F6940
+00007FF72188FB19  lea     rcx, unk_7FF72D32E358
+00007FF72188FB20  lea     r8, aTimeSinceLastC; "time_since_last_com_error"
+00007FF72188FB27  mov     edx, 1FEh
+00007FF72188FB2C  call    sub_7FF721890CD0
+00007FF72188FB31  lea     rcx, [rsp+298h+var_208]
+00007FF72188FB39  call    sub_7FF7218F6C80
+00007FF72188FB3E  lea     rcx, unk_7FF72D32E37C
+00007FF72188FB45  lea     r8, aTimeSinceLastF; "time_since_last_focus_change"
+00007FF72188FB4C  mov     edx, 1FFh
+00007FF72188FB51  call    sub_7FF721890CD0
+00007FF72188FB56  lea     rcx, [rsp+298h+var_209]
+00007FF72188FB5E  call    sub_7FF7218F6FC0
+00007FF72188FB63  lea     rcx, unk_7FF72D32E3A0
+00007FF72188FB6A  lea     r8, aTimeSinceLastR; "time_since_last_reconfig"
+00007FF72188FB71  mov     edx, 200h
+00007FF72188FB76  call    sub_7FF721890CD0
+00007FF72188FB7B  lea     rcx, [rsp+298h+var_20A]
+00007FF72188FB83  call    sub_7FF7218F7300
+00007FF72188FB88  lea     rcx, unk_7FF72D32E3C4
+00007FF72188FB8F  lea     r8, aTimeSinceLastT; "time_since_last_tg_compile"
+00007FF72188FB96  mov     edx, 201h
+00007FF72188FB9B  call    sub_7FF721890CD0
+00007FF72188FBA0  lea     rcx, [rsp+298h+var_20B]
+00007FF72188FBA8  call    sub_7FF7218F7640
+00007FF72188FBAD  lea     rcx, unk_7FF72D32E3E8
+00007FF72188FBB4  lea     r8, aUbiAddon; "ubi_addon"
+00007FF72188FBBB  mov     edx, 202h
+00007FF72188FBC0  call    sub_7FF721890CD0
+00007FF72188FBC5  lea     rcx, [rsp+298h+var_20C]
+00007FF72188FBCD  call    sub_7FF7218F7960
+00007FF72188FBD2  lea     rcx, unk_7FF72D32E40C
+00007FF72188FBD9  lea     r8, aUbiEnv; "ubi_env"
+00007FF72188FBE0  mov     edx, 203h
+00007FF72188FBE5  call    sub_7FF721890CD0
+00007FF72188FBEA  lea     rcx, [rsp+298h+var_20D]
+00007FF72188FBF2  call    sub_7FF7218F7C70
+00007FF72188FBF7  lea     rcx, unk_7FF72D32E430
+00007FF72188FBFE  lea     r8, aUbiLogFileErro; "ubi_log_file_error"
+00007FF72188FC05  mov     edx, 204h
+00007FF72188FC0A  call    sub_7FF721890CD0
+00007FF72188FC0F  lea     rcx, [rsp+298h+var_20E]
+00007FF72188FC17  call    sub_7FF7218F7FA0
+00007FF72188FC1C  lea     rcx, unk_7FF72D32E454
+00007FF72188FC23  lea     r8, aUbiLogPathErro; "ubi_log_path_error"
+00007FF72188FC2A  mov     edx, 205h
+00007FF72188FC2F  call    sub_7FF721890CD0
+00007FF72188FC34  lea     rcx, [rsp+298h+var_20F]
+00007FF72188FC3C  call    sub_7FF7218F82D0
+00007FF72188FC41  lea     rcx, unk_7FF72D32E478
+00007FF72188FC48  lea     r8, aUiMenuStack; "ui_menu_stack"
+00007FF72188FC4F  mov     edx, 206h
+00007FF72188FC54  call    sub_7FF721890CD0
+00007FF72188FC59  lea     rcx, [rsp+298h+var_210]
+00007FF72188FC61  call    sub_7FF7218F85F0
+00007FF72188FC66  lea     rcx, unk_7FF72D32E49C
+00007FF72188FC6D  lea     r8, aUiPlaylistId; "ui_playlist_id"
+00007FF72188FC74  mov     edx, 207h
+00007FF72188FC79  call    sub_7FF721890CD0
+00007FF72188FC7E  lea     rcx, [rsp+298h+var_211]
+00007FF72188FC86  call    sub_7FF7218F8910
+00007FF72188FC8B  lea     rcx, unk_7FF72D32E4C0
+00007FF72188FC92  lea     r8, aUiDrawListMaxS; "ui_draw_list_max_size"
+00007FF72188FC99  mov     edx, 208h
+00007FF72188FC9E  call    sub_7FF721890CD0
+00007FF72188FCA3  lea     rcx, [rsp+298h+var_212]
+00007FF72188FCAB  call    sub_7FF7218F8C40
+00007FF72188FCB0  lea     rcx, unk_7FF72D32E4E4
+00007FF72188FCB7  lea     r8, aUiDrawListSize; "ui_draw_list_size"
+00007FF72188FCBE  mov     edx, 209h
+00007FF72188FCC3  call    sub_7FF721890CD0
+00007FF72188FCC8  lea     rcx, [rsp+298h+var_213]
+00007FF72188FCD0  call    sub_7FF7218F8F70
+00007FF72188FCD5  lea     rcx, unk_7FF72D32E508
+00007FF72188FCDC  lea     r8, aUiDrawListUsag; "ui_draw_list_usage"
+00007FF72188FCE3  mov     edx, 20Ah
+00007FF72188FCE8  call    sub_7FF721890CD0
+00007FF72188FCED  lea     rcx, [rsp+298h+var_214]
+00007FF72188FCF5  call    sub_7FF7218F92A0
+00007FF72188FCFA  lea     rcx, unk_7FF72D32E52C
+00007FF72188FD01  lea     r8, aUiElementsCoun; "ui_elements_count"
+00007FF72188FD08  mov     edx, 20Bh
+00007FF72188FD0D  call    sub_7FF721890CD0
+00007FF72188FD12  lea     rcx, [rsp+298h+var_215]
+00007FF72188FD1A  call    sub_7FF7218F95D0
+00007FF72188FD1F  lea     rcx, unk_7FF72D32E550
+00007FF72188FD26  lea     r8, aUiElementsLimi; "ui_elements_limit"
+00007FF72188FD2D  mov     edx, 20Ch
+00007FF72188FD32  call    sub_7FF721890CD0
+00007FF72188FD37  lea     rcx, [rsp+298h+var_216]
+00007FF72188FD3F  call    sub_7FF7218F9900
+00007FF72188FD44  lea     rcx, unk_7FF72D32E574
+00007FF72188FD4B  lea     r8, aUiElementUsage; "ui_element_usage"
+00007FF72188FD52  mov     edx, 20Dh
+00007FF72188FD57  call    sub_7FF721890CD0
+00007FF72188FD5C  lea     rcx, [rsp+298h+var_217]
+00007FF72188FD64  call    sub_7FF7218F9C30
+00007FF72188FD69  lea     rcx, unk_7FF72D32E598
+00007FF72188FD70  lea     r8, aUiFocusHistory; "ui_focus_history"
+00007FF72188FD77  mov     edx, 20Eh
+00007FF72188FD7C  call    sub_7FF721890CD0
+00007FF72188FD81  lea     rcx, [rsp+298h+var_218]
+00007FF72188FD89  call    sub_7FF7218F9F60
+00007FF72188FD8E  lea     rcx, unk_7FF72D32E5BC
+00007FF72188FD95  lea     r8, aUiFocusHistory_0; "ui_focus_history_timestamps"
+00007FF72188FD9C  mov     edx, 20Fh
+00007FF72188FDA1  call    sub_7FF721890CD0
+00007FF72188FDA6  lea     rcx, [rsp+298h+var_219]
+00007FF72188FDAB  call    sub_7FF7218FA2A0
+00007FF72188FDB0  lea     rcx, unk_7FF72D32E5E0
+00007FF72188FDB7  lea     r8, aUiLastEvent; "ui_last_event"
+00007FF72188FDBE  mov     edx, 210h
+00007FF72188FDC3  call    sub_7FF721890CD0
+00007FF72188FDC8  lea     rcx, [rsp+298h+var_21A]
+00007FF72188FDCD  call    sub_7FF7218FA5C0
+00007FF72188FDD2  lea     rcx, unk_7FF72D32E604
+00007FF72188FDD9  lea     r8, aUiLastEventEle; "ui_last_event_element"
+00007FF72188FDE0  mov     edx, 211h
+00007FF72188FDE5  call    sub_7FF721890CD0
+00007FF72188FDEA  lea     rcx, [rsp+298h+var_21B]
+00007FF72188FDEF  call    sub_7FF7218FA8F0
+00007FF72188FDF4  lea     rcx, unk_7FF72D32E628
+00007FF72188FDFB  lea     r8, aUiLastFocusSta; "ui_last_focus_stack"
+00007FF72188FE02  mov     edx, 212h
+00007FF72188FE07  call    sub_7FF721890CD0
+00007FF72188FE0C  lea     rcx, [rsp+298h+var_21C]
+00007FF72188FE11  call    sub_7FF7218FAC20
+00007FF72188FE16  lea     rcx, unk_7FF72D32E64C
+00007FF72188FE1D  lea     r8, aUiLastModelNot; "ui_last_model_notify"
+00007FF72188FE24  mov     edx, 213h
+00007FF72188FE29  call    sub_7FF721890CD0
+00007FF72188FE2E  lea     rcx, [rsp+298h+var_21D]
+00007FF72188FE33  call    sub_7FF7218FAF50
+00007FF72188FE38  lea     rcx, unk_7FF72D32E670
+00007FF72188FE3F  lea     r8, aUiLastModelUpd; "ui_last_model_update_searched"
+00007FF72188FE46  mov     edx, 214h
+00007FF72188FE4B  call    sub_7FF721890CD0
+00007FF72188FE50  lea     rcx, [rsp+298h+var_21E]
+00007FF72188FE55  call    sub_7FF7218FB290
+00007FF72188FE5A  lea     rcx, unk_7FF72D32E694
+00007FF72188FE61  lea     r8, aUiLastMenu; "ui_last_menu"
+00007FF72188FE68  mov     edx, 215h
+00007FF72188FE6D  call    sub_7FF721890CD0
+00007FF72188FE72  lea     rcx, [rsp+298h+var_21F]
+00007FF72188FE77  call    sub_7FF7218FB5B0
+00007FF72188FE7C  lea     rcx, unk_7FF72D32E6B8
+00007FF72188FE83  lea     r8, aUiLastPcall; "ui_last_pcall"
+00007FF72188FE8A  mov     edx, 216h
+00007FF72188FE8F  call    sub_7FF721890CD0
+00007FF72188FE94  lea     rcx, [rsp+298h+var_220]
+00007FF72188FE99  call    sub_7FF7218FB8D0
+00007FF72188FE9E  lea     rcx, unk_7FF72D32E6DC
+00007FF72188FEA5  lea     r8, aUiMemoryLimit; "ui_memory_limit"
+00007FF72188FEAC  mov     edx, 217h
+00007FF72188FEB1  call    sub_7FF721890CD0
+00007FF72188FEB6  lea     rcx, [rsp+298h+var_221]
+00007FF72188FEBB  call    sub_7FF7218FBBF0
+00007FF72188FEC0  lea     rcx, unk_7FF72D32E700
+00007FF72188FEC7  lea     r8, aUiMemoryLuaLim; "ui_memory_lua_limit"
+00007FF72188FECE  mov     edx, 218h
+00007FF72188FED3  call    sub_7FF721890CD0
+00007FF72188FED8  lea     rcx, [rsp+298h+var_222]
+00007FF72188FEDD  call    sub_7FF7218FBF20
+00007FF72188FEE2  lea     rcx, unk_7FF72D32E724
+00007FF72188FEE9  lea     r8, aUiMemoryLuaUsa; "ui_memory_lua_usage"
+00007FF72188FEF0  mov     edx, 219h
+00007FF72188FEF5  call    sub_7FF721890CD0
+00007FF72188FEFA  lea     rcx, [rsp+298h+var_223]
+00007FF72188FEFF  call    sub_7FF7218FC250
+00007FF72188FF04  lea     rcx, unk_7FF72D32E748
+00007FF72188FF0B  lea     r8, aUiMemoryLuaUse; "ui_memory_lua_used"
+00007FF72188FF12  mov     edx, 21Ah
+00007FF72188FF17  call    sub_7FF721890CD0
+00007FF72188FF1C  lea     rcx, [rsp+298h+var_224]
+00007FF72188FF21  call    sub_7FF7218FC580
+00007FF72188FF26  lea     rcx, unk_7FF72D32E76C
+00007FF72188FF2D  lea     r8, aUiMemoryLuaUse_0; "ui_memory_lua_used_max"
+00007FF72188FF34  mov     edx, 21Bh
+00007FF72188FF39  call    sub_7FF721890CD0
+00007FF72188FF3E  lea     rcx, [rsp+298h+var_225]
+00007FF72188FF43  call    sub_7FF7218FC8B0
+00007FF72188FF48  lea     rcx, unk_7FF72D32E790
+00007FF72188FF4F  lea     r8, aUiMemoryUsage; "ui_memory_usage"
+00007FF72188FF56  mov     edx, 21Ch
+00007FF72188FF5B  call    sub_7FF721890CD0
+00007FF72188FF60  lea     rcx, [rsp+298h+var_226]
+00007FF72188FF65  call    sub_7FF7218FCBD0
+00007FF72188FF6A  lea     rcx, unk_7FF72D32E7B4
+00007FF72188FF71  lea     r8, aUiMemoryUsed; "ui_memory_used"
+00007FF72188FF78  mov     edx, 21Dh
+00007FF72188FF7D  call    sub_7FF721890CD0
+00007FF72188FF82  lea     rcx, [rsp+298h+var_227]
+00007FF72188FF87  call    sub_7FF7218FCEF0
+00007FF72188FF8C  lea     rcx, unk_7FF72D32E7D8
+00007FF72188FF93  lea     r8, aUiMemoryUsedMa; "ui_memory_used_max"
+00007FF72188FF9A  mov     edx, 21Eh
+00007FF72188FF9F  call    sub_7FF721890CD0
+00007FF72188FFA4  lea     rcx, [rsp+298h+var_228]
+00007FF72188FFA9  call    sub_7FF7218FD220
+00007FF72188FFAE  lea     rcx, unk_7FF72D32E7FC
+00007FF72188FFB5  lea     r8, aUiMenuHistory; "ui_menu_history"
+00007FF72188FFBC  mov     edx, 21Fh
+00007FF72188FFC1  call    sub_7FF721890CD0
+00007FF72188FFC6  lea     rcx, [rsp+298h+var_229]
+00007FF72188FFCB  call    sub_7FF7218FD540
+00007FF72188FFD0  lea     rcx, unk_7FF72D32E820
+00007FF72188FFD7  lea     r8, aUiMenuHistoryT; "ui_menu_history_timestamps"
+00007FF72188FFDE  mov     edx, 220h
+00007FF72188FFE3  call    sub_7FF721890CD0
+00007FF72188FFE8  lea     rcx, [rsp+298h+var_22A]
+00007FF72188FFED  call    sub_7FF7218FD880
+00007FF72188FFF2  lea     rcx, unk_7FF72D32E844
+00007FF72188FFF9  lea     r8, aUiModelsCount; "ui_models_count"
+00007FF721890000  mov     edx, 221h
+00007FF721890005  call    sub_7FF721890CD0
+00007FF72189000A  lea     rcx, [rsp+298h+var_22B]
+00007FF72189000F  call    sub_7FF7218FDBA0
+00007FF721890014  lea     rcx, unk_7FF72D32E868
+00007FF72189001B  lea     r8, aUiModelsLimit; "ui_models_limit"
+00007FF721890022  mov     edx, 222h
+00007FF721890027  call    sub_7FF721890CD0
+00007FF72189002C  lea     rcx, [rsp+298h+var_22C]
+00007FF721890031  call    sub_7FF7218FDEC0
+00007FF721890036  lea     rcx, unk_7FF72D32E88C
+00007FF72189003D  lea     r8, aUiModelsSubsCo; "ui_models_subs_count"
+00007FF721890044  mov     edx, 223h
+00007FF721890049  call    sub_7FF721890CD0
+00007FF72189004E  lea     rcx, [rsp+298h+var_22D]
+00007FF721890053  call    sub_7FF7218FE1F0
+00007FF721890058  lea     rcx, unk_7FF72D32E8B0
+00007FF72189005F  lea     r8, aUiModelsSubsHo; "ui_models_subs_holder_count"
+00007FF721890066  mov     edx, 224h
+00007FF72189006B  call    sub_7FF721890CD0
+00007FF721890070  lea     rcx, [rsp+298h+var_22E]
+00007FF721890075  call    sub_7FF7218FE530
+00007FF72189007A  lea     rcx, unk_7FF72D32E8D4
+00007FF721890081  lea     r8, aUiModelsSubsHo_0; "ui_models_subs_holder_limit"
+00007FF721890088  mov     edx, 225h
+00007FF72189008D  call    sub_7FF721890CD0
+00007FF721890092  lea     rcx, [rsp+298h+var_22F]
+00007FF721890097  call    sub_7FF7218FE870
+00007FF72189009C  lea     rcx, unk_7FF72D32E8F8
+00007FF7218900A3  lea     r8, aUiModelsSubsHo_1; "ui_models_subs_holder_usage"
+00007FF7218900AA  mov     edx, 226h
+00007FF7218900AF  call    sub_7FF721890CD0
+00007FF7218900B4  lea     rcx, [rsp+298h+var_230]
+00007FF7218900B9  call    sub_7FF7218FEBB0
+00007FF7218900BE  lea     rcx, unk_7FF72D32E91C
+00007FF7218900C5  lea     r8, aUiModelsSubsLi; "ui_models_subs_limit"
+00007FF7218900CC  mov     edx, 227h
+00007FF7218900D1  call    sub_7FF721890CD0
+00007FF7218900D6  lea     rcx, [rsp+298h+var_231]
+00007FF7218900DB  call    sub_7FF7218FEEE0
+00007FF7218900E0  lea     rcx, unk_7FF72D32E940
+00007FF7218900E7  lea     r8, aUiModelsSubsUs; "ui_models_subs_usage"
+00007FF7218900EE  mov     edx, 228h
+00007FF7218900F3  call    sub_7FF721890CD0
+00007FF7218900F8  lea     rcx, [rsp+298h+var_232]
+00007FF7218900FD  call    sub_7FF7218FF210
+00007FF721890102  lea     rcx, unk_7FF72D32E964
+00007FF721890109  lea     r8, aUiModelsUsage; "ui_models_usage"
+00007FF721890110  mov     edx, 229h
+00007FF721890115  call    sub_7FF721890CD0
+00007FF72189011A  lea     rcx, [rsp+298h+var_233]
+00007FF72189011F  call    sub_7FF7218FF530
+00007FF721890124  lea     rcx, unk_7FF72D32E988
+00007FF72189012B  lea     r8, aUiRoot; "ui_root"
+00007FF721890132  mov     edx, 22Ah
+00007FF721890137  call    sub_7FF721890CD0
+00007FF72189013C  lea     rcx, [rsp+298h+var_234]
+00007FF721890141  call    sub_7FF7218FF840
+00007FF721890146  lea     rcx, unk_7FF72D32E9AC
+00007FF72189014D  lea     r8, aUiTweenCount; "ui_tween_count"
+00007FF721890154  mov     edx, 22Bh
+00007FF721890159  call    sub_7FF721890CD0
+00007FF72189015E  lea     rcx, [rsp+298h+var_235]
+00007FF721890163  call    sub_7FF7218FFB60
+00007FF721890168  lea     rcx, unk_7FF72D32E9D0
+00007FF72189016F  lea     r8, aUiTweenLimit; "ui_tween_limit"
+00007FF721890176  mov     edx, 22Ch
+00007FF72189017B  call    sub_7FF721890CD0
+00007FF721890180  lea     rcx, [rsp+298h+var_236]
+00007FF721890185  call    sub_7FF7218FFE80
+00007FF72189018A  lea     rcx, unk_7FF72D32E9F4
+00007FF721890191  lea     r8, aUiTweenUsage; "ui_tween_usage"
+00007FF721890198  mov     edx, 22Dh
+00007FF72189019D  call    sub_7FF721890CD0
+00007FF7218901A2  lea     rcx, [rsp+298h+var_237]
+00007FF7218901A7  call    sub_7FF7219001A0
+00007FF7218901AC  lea     rcx, unk_7FF72D32EA18
+00007FF7218901B3  lea     r8, aUnoid; "unoid"
+00007FF7218901BA  mov     edx, 22Eh
+00007FF7218901BF  call    sub_7FF721890CD0
+00007FF7218901C4  lea     rcx, [rsp+298h+var_238]
+00007FF7218901C9  call    sub_7FF7219004B0
+00007FF7218901CE  lea     rcx, unk_7FF72D32EA3C
+00007FF7218901D5  lea     r8, aUptime; "uptime"
+00007FF7218901DC  mov     edx, 22Fh
+00007FF7218901E1  call    sub_7FF721890CD0
+00007FF7218901E6  lea     rcx, [rsp+298h+var_239]
+00007FF7218901EB  call    sub_7FF7219007C0
+00007FF7218901F0  lea     rcx, unk_7FF72D32EA60
+00007FF7218901F7  lea     r8, aUserBattleTag; "user_battle_tag"
+00007FF7218901FE  mov     edx, 230h
+00007FF721890203  call    sub_7FF721890CD0
+00007FF721890208  lea     rcx, [rsp+298h+var_23A]
+00007FF72189020D  call    sub_7FF721900AE0
+00007FF721890212  lea     rcx, unk_7FF72D32EA84
+00007FF721890219  lea     r8, aUserPublicAddr; "user_public_address"
+00007FF721890220  mov     edx, 231h
+00007FF721890225  call    sub_7FF721890CD0
+00007FF72189022A  lea     rcx, [rsp+298h+var_23B]
+00007FF72189022F  call    sub_7FF721900E10
+00007FF721890234  lea     rcx, unk_7FF72D32EAA8
+00007FF72189023B  lea     r8, aUserXuid; "user_xuid"
+00007FF721890242  mov     edx, 232h
+00007FF721890247  call    sub_7FF721890CD0
+00007FF72189024C  lea     rcx, [rsp+298h+var_23C]
+00007FF721890251  call    sub_7FF721901130
+00007FF721890256  lea     rcx, unk_7FF72D32EACC
+00007FF72189025D  lea     r8, aVersionCrashha; "version_crashhandling_exec"
+00007FF721890264  mov     edx, 233h
+00007FF721890269  call    sub_7FF721890CD0
+00007FF72189026E  lea     rcx, [rsp+298h+var_23D]
+00007FF721890273  call    sub_7FF721901470
+00007FF721890278  lea     rcx, unk_7FF72D32EAF0
+00007FF72189027F  lea     r8, aVersionCrashha_0; "version_crashhandling_lib"
+00007FF721890286  mov     edx, 234h
+00007FF72189028B  call    sub_7FF721890CD0
+00007FF721890290  lea     rcx, [rsp+298h+var_23E]
+00007FF721890295  call    sub_7FF7219017B0
+00007FF72189029A  lea     rcx, unk_7FF72D32EB14
+00007FF7218902A1  lea     r8, aVidmemAvailabl; "vidmem_available_mb"
+00007FF7218902A8  mov     edx, 235h
+00007FF7218902AD  call    sub_7FF721890CD0
+00007FF7218902B2  lea     rcx, [rsp+298h+var_23F]
+00007FF7218902B7  call    sub_7FF721901AE0
+00007FF7218902BC  lea     rcx, unk_7FF72D32EB38
+00007FF7218902C3  lea     r8, aVidmemBudgetMb; "vidmem_budget_mb"
+00007FF7218902CA  mov     edx, 236h
+00007FF7218902CF  call    sub_7FF721890CD0
+00007FF7218902D4  lea     rcx, [rsp+298h+var_240]
+00007FF7218902D9  call    sub_7FF721901E10
+00007FF7218902DE  lea     rcx, unk_7FF72D32EB5C
+00007FF7218902E5  lea     r8, aVidmemDeficitM; "vidmem_deficit_mb"
+00007FF7218902EC  mov     edx, 237h
+00007FF7218902F1  call    sub_7FF721890CD0
+00007FF7218902F6  lea     rcx, [rsp+298h+var_241]
+00007FF7218902FB  call    sub_7FF721902140
+00007FF721890300  lea     rcx, unk_7FF72D32EB80
+00007FF721890307  lea     r8, aVidmemExpected; "vidmem_expected_dedicated_mb"
+00007FF72189030E  mov     edx, 238h
+00007FF721890313  call    sub_7FF721890CD0
+00007FF721890318  lea     rcx, [rsp+298h+var_242]
+00007FF72189031D  call    sub_7FF721902480
+00007FF721890322  lea     rcx, unk_7FF72D32EBA4
+00007FF721890329  lea     r8, aVidmemExpected_0; "vidmem_expected_reserved_mb"
+00007FF721890330  mov     edx, 239h
+00007FF721890335  call    sub_7FF721890CD0
+00007FF72189033A  lea     rcx, [rsp+298h+var_243]
+00007FF72189033F  call    sub_7FF7219027C0
+00007FF721890344  lea     rcx, unk_7FF72D32EBC8
+00007FF72189034B  lea     r8, aVidmemExpected_1; "vidmem_expected_system_mb"
+00007FF721890352  mov     edx, 23Ah
+00007FF721890357  call    sub_7FF721890CD0
+00007FF72189035C  lea     rcx, [rsp+298h+var_244]
+00007FF721890361  call    sub_7FF721902B00
+00007FF721890366  lea     rcx, unk_7FF72D32EBEC
+00007FF72189036D  lea     r8, aVidmemSysAvail; "vidmem_sys_available_mb"
+00007FF721890374  mov     edx, 23Bh
+00007FF721890379  call    sub_7FF721890CD0
+00007FF72189037E  lea     rcx, [rsp+298h+var_245]
+00007FF721890383  call    sub_7FF721902E30
+00007FF721890388  lea     rcx, unk_7FF72D32EC10
+00007FF72189038F  lea     r8, aVidmemSysBudge; "vidmem_sys_budget_mb"
+00007FF721890396  mov     edx, 23Ch
+00007FF72189039B  call    sub_7FF721890CD0
+00007FF7218903A0  lea     rcx, [rsp+298h+var_246]
+00007FF7218903A5  call    sub_7FF721903160
+00007FF7218903AA  lea     rcx, unk_7FF72D32EC34
+00007FF7218903B1  lea     r8, aVidmemSysDefic; "vidmem_sys_deficit_mb"
+00007FF7218903B8  mov     edx, 23Dh
+00007FF7218903BD  call    sub_7FF721890CD0
+00007FF7218903C2  lea     rcx, [rsp+298h+var_247]
+00007FF7218903C7  call    sub_7FF721903490
+00007FF7218903CC  lea     rcx, unk_7FF72D32EC58
+00007FF7218903D3  lea     r8, aVidmemSysHighW; "vidmem_sys_high_watermark_mb"
+00007FF7218903DA  mov     edx, 23Eh
+00007FF7218903DF  call    sub_7FF721890CD0
+00007FF7218903E4  lea     rcx, [rsp+298h+var_248]
+00007FF7218903E9  call    sub_7FF7219037D0
+00007FF7218903EE  lea     rcx, unk_7FF72D32EC7C
+00007FF7218903F5  lea     r8, aVidmemSysUsedM; "vidmem_sys_used_mb"
+00007FF7218903FC  mov     edx, 23Fh
+00007FF721890401  call    sub_7FF721890CD0
+00007FF721890406  lea     rcx, [rsp+298h+var_249]
+00007FF72189040B  call    sub_7FF721903B00
+00007FF721890410  lea     rcx, unk_7FF72D32ECA0
+00007FF721890417  lea     r8, aVidmemUsedHigh; "vidmem_used_high_watermark_mb"
+00007FF72189041E  mov     edx, 240h
+00007FF721890423  call    sub_7FF721890CD0
+00007FF721890428  lea     rcx, [rsp+298h+var_24A]
+00007FF72189042D  call    sub_7FF721903E40
+00007FF721890432  lea     rcx, unk_7FF72D32ECC4
+00007FF721890439  lea     r8, aVidmemUsedMb; "vidmem_used_mb"
+00007FF721890440  mov     edx, 241h
+00007FF721890445  call    sub_7FF721890CD0
+00007FF72189044A  lea     rcx, [rsp+298h+var_24B]
+00007FF72189044F  call    sub_7FF721904160
+00007FF721890454  lea     rcx, unk_7FF72D32ECE8
+00007FF72189045B  lea     r8, aVkDeviceFaultA; "vk_device_fault_addr_types"
+00007FF721890462  mov     edx, 242h
+00007FF721890467  call    sub_7FF721890CD0
+00007FF72189046C  lea     rcx, [rsp+298h+var_24C]
+00007FF721890471  call    sub_7FF7219044A0
+00007FF721890476  lea     rcx, unk_7FF72D32ED0C
+00007FF72189047D  lea     r8, aVkDeviceFaultD; "vk_device_fault_desc"
+00007FF721890484  mov     edx, 243h
+00007FF721890489  call    sub_7FF721890CD0
+00007FF72189048E  lea     rcx, [rsp+298h+var_24D]
+00007FF721890493  call    sub_7FF7219047D0
+00007FF721890498  lea     rcx, unk_7FF72D32ED30
+00007FF72189049F  lea     r8, aVkInvImgBarrie; "vk_inv_img_barriers"
+00007FF7218904A6  mov     edx, 244h
+00007FF7218904AB  call    sub_7FF721890CD0
+00007FF7218904B0  lea     rcx, [rsp+298h+var_24E]
+00007FF7218904B5  call    sub_7FF721904B00
+00007FF7218904BA  lea     rcx, unk_7FF72D32ED54
+00007FF7218904C1  lea     r8, aWaitedWorkerNa; "waited_worker_name"
+00007FF7218904C8  mov     edx, 245h
+00007FF7218904CD  call    sub_7FF721890CD0
+00007FF7218904D2  lea     rcx, [rsp+298h+var_24F]
+00007FF7218904D7  call    sub_7FF721904E30
+00007FF7218904DC  lea     rcx, unk_7FF72D32ED78
+00007FF7218904E3  lea     r8, aWatchdogTimeou; "watchdog_timeout_ms"
+00007FF7218904EA  mov     edx, 246h
+00007FF7218904EF  call    sub_7FF721890CD0
+00007FF7218904F4  lea     rcx, [rsp+298h+var_250]
+00007FF7218904F9  call    sub_7FF721905160
+00007FF7218904FE  lea     rcx, unk_7FF72D32ED9C
+00007FF721890505  lea     r8, aWatchdogTrigge; "watchdog_trigger_thread"
+00007FF72189050C  mov     edx, 247h
+00007FF721890511  call    sub_7FF721890CD0
+00007FF721890516  lea     rcx, [rsp+298h+var_251]
+00007FF72189051B  call    sub_7FF721905490
+00007FF721890520  lea     rcx, unk_7FF72D32EDC0
+00007FF721890527  lea     r8, aWinErrorReport; "win_error_report_status"
+00007FF72189052E  mov     edx, 248h
+00007FF721890533  call    sub_7FF721890CD0
+00007FF721890538  lea     rcx, [rsp+298h+var_252]
+00007FF72189053D  call    sub_7FF7219057C0
+00007FF721890542  lea     rcx, unk_7FF72D32EDE4
+00007FF721890549  lea     r8, aWindowState; "window_state"
+00007FF721890550  mov     edx, 249h
+00007FF721890555  call    sub_7FF721890CD0
+00007FF72189055A  lea     rcx, [rsp+298h+var_253]
+00007FF72189055F  call    sub_7FF721905AE0
+00007FF721890564  lea     rcx, unk_7FF72D32EE08
+00007FF72189056B  lea     r8, aWinWorkingSetM; "win_working_set_min_kb"
+00007FF721890572  mov     edx, 24Ah
+00007FF721890577  call    sub_7FF721890CD0
+00007FF72189057C  lea     rcx, [rsp+298h+var_254]
+00007FF721890581  call    sub_7FF721905E10
+00007FF721890586  lea     rcx, unk_7FF72D32EE2C
+00007FF72189058D  lea     r8, aXboxGameBarOve; "xbox_game_bar_overlay_active"
+00007FF721890594  mov     edx, 24Bh
+00007FF721890599  call    sub_7FF721890CD0
+00007FF72189059E  lea     rcx, [rsp+298h+var_255]
+00007FF7218905A3  call    sub_7FF721906150
+00007FF7218905A8  lea     rcx, unk_7FF72D32EE50
+00007FF7218905AF  lea     r8, aXfileVer; "xfile_ver"
+00007FF7218905B6  mov     edx, 24Ch
+00007FF7218905BB  call    sub_7FF721890CD0
+00007FF7218905C0  lea     rcx, [rsp+298h+var_256]
+00007FF7218905C5  call    sub_7FF721906470
+00007FF7218905CA  lea     rcx, unk_7FF72D32EE74
+00007FF7218905D1  lea     r8, aXfileVerMismat; "xfile_ver_mismatch_actual"
+00007FF7218905D8  mov     edx, 24Dh
+00007FF7218905DD  call    sub_7FF721890CD0
+00007FF7218905E2  lea     rcx, [rsp+298h+var_257]
+00007FF7218905E7  call    sub_7FF7219067B0
+00007FF7218905EC  lea     rcx, unk_7FF72D32EE98
+00007FF7218905F3  lea     r8, aXfileVerMismat_0; "xfile_ver_mismatch_expected"
+00007FF7218905FA  mov     edx, 24Eh
+00007FF7218905FF  call    sub_7FF721890CD0
+00007FF721890604  lea     rcx, [rsp+298h+var_258]
+00007FF721890609  call    sub_7FF721906AF0
+00007FF72189060E  lea     rcx, unk_7FF72D32EEBC
+00007FF721890615  lea     r8, aXpakActFailInW; "xpak_act_fail_in_window"
+00007FF72189061C  mov     edx, 24Fh
+00007FF721890621  call    sub_7FF721890CD0
+00007FF721890626  lea     rcx, [rsp+298h+var_259]
+00007FF72189062B  call    sub_7FF721906E20
+00007FF721890630  lea     rcx, unk_7FF72D32EEE0
+00007FF721890637  lea     r8, aXpakActFailInW_0; "xpak_act_fail_in_window_hwm"
+00007FF72189063E  mov     edx, 250h
+00007FF721890643  call    sub_7FF721890CD0
+00007FF721890648  lea     rcx, [rsp+298h+var_25A]
+00007FF72189064D  call    sub_7FF721907160
+00007FF721890652  lea     rcx, unk_7FF72D32EF04
+00007FF721890659  lea     r8, aXpakCalculated; "xpak_calculated_key"
+00007FF721890660  mov     edx, 251h
+00007FF721890665  call    sub_7FF721890CD0
+00007FF72189066A  lea     rcx, [rsp+298h+var_25B]
+00007FF72189066F  call    sub_7FF721907490
+00007FF721890674  lea     rcx, unk_7FF72D32EF28
+00007FF72189067B  lea     r8, aXpakCompressed; "xpak_compressed_retry_count"
+00007FF721890682  mov     edx, 252h
+00007FF721890687  call    sub_7FF721890CD0
+00007FF72189068C  lea     rcx, [rsp+298h+var_25C]
+00007FF721890691  call    sub_7FF7219077D0
+00007FF721890696  lea     rcx, unk_7FF72D32EF4C
+00007FF72189069D  lea     r8, aXpakDstAddress; "xpak_dst_address"
+00007FF7218906A4  mov     edx, 253h
+00007FF7218906A9  call    sub_7FF721890CD0
+00007FF7218906AE  lea     rcx, [rsp+298h+var_25D]
+00007FF7218906B3  call    sub_7FF721907B00
+00007FF7218906B8  lea     rcx, unk_7FF72D32EF70
+00007FF7218906BF  lea     r8, aXpakDstBytes; "xpak_dst_bytes"
+00007FF7218906C6  mov     edx, 254h
+00007FF7218906CB  call    sub_7FF721890CD0
+00007FF7218906D0  lea     rcx, [rsp+298h+var_25E]
+00007FF7218906D5  call    sub_7FF721907E20
+00007FF7218906DA  lea     rcx, unk_7FF72D32EF94
+00007FF7218906E1  lea     r8, aXpakEndBytes; "xpak_end_bytes"
+00007FF7218906E8  mov     edx, 255h
+00007FF7218906ED  call    sub_7FF721890CD0
+00007FF7218906F2  lea     rcx, [rsp+298h+var_25F]
+00007FF7218906F7  call    sub_7FF721908140
+00007FF7218906FC  lea     rcx, unk_7FF72D32EFB8
+00007FF721890703  lea     r8, aXpakItemType; "xpak_item_type"
+00007FF72189070A  mov     edx, 256h
+00007FF72189070F  call    sub_7FF721890CD0
+00007FF721890714  lea     rcx, [rsp+298h+var_260]
+00007FF721890719  call    sub_7FF721908460
+00007FF72189071E  lea     rcx, unk_7FF72D32EFDC
+00007FF721890725  lea     r8, aXpakMissingIte; "xpak_missing_item_count"
+00007FF72189072C  mov     edx, 257h
+00007FF721890731  call    sub_7FF721890CD0
+00007FF721890736  lea     rcx, [rsp+298h+var_261]
+00007FF72189073B  call    sub_7FF721908790
+00007FF721890740  lea     rcx, unk_7FF72D32F000
+00007FF721890747  lea     r8, aXpakNodeRetryC; "xpak_node_retry_count_hwm"
+00007FF72189074E  mov     edx, 258h
+00007FF721890753  call    sub_7FF721890CD0
+00007FF721890758  lea     rcx, [rsp+298h+var_262]
+00007FF72189075D  call    sub_7FF721908AD0
+00007FF721890762  lea     rcx, unk_7FF72D32F024
+00007FF721890769  lea     r8, aXpakOutRetryCo; "xpak_out_retry_count"
+00007FF721890770  mov     edx, 259h
+00007FF721890775  call    sub_7FF721890CD0
+00007FF72189077A  lea     rcx, [rsp+298h+var_263]
+00007FF72189077F  call    sub_7FF721908E00
+00007FF721890784  lea     rcx, unk_7FF72D32F048
+00007FF72189078B  lea     r8, aXpakOutRetryCo_0; "xpak_out_retry_count_hwm"
+00007FF721890792  mov     edx, 25Ah
+00007FF721890797  call    sub_7FF721890CD0
+00007FF72189079C  lea     rcx, [rsp+298h+var_264]
+00007FF7218907A1  call    sub_7FF721909140
+00007FF7218907A6  lea     rcx, unk_7FF72D32F06C
+00007FF7218907AD  lea     r8, aXpakRequestedK; "xpak_requested_key"
+00007FF7218907B4  mov     edx, 25Bh
+00007FF7218907B9  call    sub_7FF721890CD0
+00007FF7218907BE  lea     rcx, [rsp+298h+var_265]
+00007FF7218907C3  call    sub_7FF721909470
+00007FF7218907C8  lea     rcx, unk_7FF72D32F090
+00007FF7218907CF  lea     r8, aXpakStartBytes; "xpak_start_bytes"
+00007FF7218907D6  mov     edx, 25Ch
+00007FF7218907DB  call    sub_7FF721890CD0
+00007FF7218907E0  lea     rcx, [rsp+298h+var_266]
+00007FF7218907E5  call    sub_7FF7219097A0
+00007FF7218907EA  lea     rcx, unk_7FF72D32F0B4
+00007FF7218907F1  lea     r8, aXpakStoredKey; "xpak_stored_key"
+00007FF7218907F8  mov     edx, 25Dh
+00007FF7218907FD  call    sub_7FF721890CD0
+00007FF721890802  lea     rcx, [rsp+298h+var_267]
+00007FF721890807  call    sub_7FF721909AC0
+00007FF72189080C  lea     rcx, unk_7FF72D32F0D8
+00007FF721890813  lea     r8, aXpakSuccessful; "xpak_successful_retry_count"
+00007FF72189081A  mov     edx, 25Eh
+00007FF72189081F  call    sub_7FF721890CD0
+00007FF721890824  lea     rcx, [rsp+298h+var_268]
+00007FF721890829  call    sub_7FF721909E00
+00007FF72189082E  lea     rcx, unk_7FF72D32F0FC
+00007FF721890835  lea     r8, aXpakTotalRetry; "xpak_total_retry_count"
+00007FF72189083C  mov     edx, 25Fh
+00007FF721890841  call    sub_7FF721890CD0
+00007FF721890846  lea     rcx, [rsp+298h+var_269]
+00007FF72189084B  call    sub_7FF72190A130
+00007FF721890850  lea     rcx, unk_7FF72D32F120
+00007FF721890857  lea     r8, aXpakUncompress; "xpak_uncompressed_retry_count"
+00007FF72189085E  mov     edx, 260h
+00007FF721890863  call    sub_7FF721890CD0
+00007FF721890868  lea     rcx, [rsp+298h+var_26A]
+00007FF72189086D  call    sub_7FF72190A470
+00007FF721890872  lea     rcx, unk_7FF72D32F144
+00007FF721890879  lea     r8, aXpakWrkDatAllo; "xpak_wrk_dat_alloct_ptr"
+00007FF721890880  mov     edx, 261h
+00007FF721890885  call    sub_7FF721890CD0
+00007FF72189088A  lea     rcx, [rsp+298h+var_26B]
+00007FF72189088F  call    sub_7FF72190A7A0
+00007FF721890894  lea     rcx, unk_7FF72D32F168
+00007FF72189089B  lea     r8, aXpakWrkDatAllo_0; "xpak_wrk_dat_alloct_size"
+00007FF7218908A2  mov     edx, 262h
+00007FF7218908A7  call    sub_7FF721890CD0
+00007FF7218908AC  lea     rcx, [rsp+298h+var_26C]
+00007FF7218908B1  call    sub_7FF72190AAE0
+00007FF7218908B6  lea     rcx, unk_7FF72D32F18C
+00007FF7218908BD  lea     r8, aXpakWrkDatItem; "xpak_wrk_dat_item_count"
+00007FF7218908C4  mov     edx, 263h
+00007FF7218908C9  call    sub_7FF721890CD0
+00007FF7218908CE  lea     rcx, [rsp+298h+var_26D]
+00007FF7218908D3  call    sub_7FF72190AE10
+00007FF7218908D8  lea     rcx, unk_7FF72D32F1B0
+00007FF7218908DF  lea     r8, aXpakWrkDatLast; "xpak_wrk_dat_last_proc_item"
+00007FF7218908E6  mov     edx, 264h
+00007FF7218908EB  call    sub_7FF721890CD0
+00007FF7218908F0  lea     rcx, [rsp+298h+var_26E]
+00007FF7218908F5  call    sub_7FF72190B150
+00007FF7218908FA  lea     rcx, unk_7FF72D32F1D4
+00007FF721890901  lea     r8, aXpakWrkDatLast_0; "xpak_wrk_dat_last_item_add"
+00007FF721890908  mov     edx, 265h
+00007FF72189090D  call    sub_7FF721890CD0
+00007FF721890912  lea     rcx, [rsp+298h+var_26F]
+00007FF721890917  call    sub_7FF72190B490
+00007FF72189091C  lea     rcx, unk_7FF72D32F1F8
+00007FF721890923  lea     r8, aXpakWrkDatWrkA; "xpak_wrk_dat_wrk_address"
+00007FF72189092A  mov     edx, 266h
+00007FF72189092F  call    sub_7FF721890CD0
+00007FF721890934  lea     rcx, [rsp+298h+var_270]
+00007FF721890939  call    sub_7FF72190B7D0
+00007FF72189093E  lea     rcx, unk_7FF72D32F21C
+00007FF721890945  lea     r8, aKvpLastErrors; "kvp_last_errors"
+00007FF72189094C  mov     edx, 267h
+00007FF721890951  call    sub_7FF721890CD0
+00007FF721890956  lea     rcx, [rsp+298h+var_271]
+00007FF72189095B  call    sub_7FF72190BAF0
+00007FF721890960  lea     rcx, unk_7FF72D32F240
+00007FF721890967  lea     r8, aKvpNumberError; "kvp_number_errors"
+00007FF72189096E  mov     edx, 268h
+00007FF721890973  call    sub_7FF721890CD0
+00007FF721890978  mov     rax, [rsp+298h+var_8]
+00007FF721890980  xor     rax, rsp
+00007FF721890983  mov     rcx, cs:__security_cookie
+00007FF72189098A  cmp     rcx, rax
+00007FF72189098D  jnz     short loc_7FF721890997
+00007FF72189098F  add     rsp, 298h
+00007FF721890996  retn
+00007FF721890997  mov     rcx, [rsp+298h+var_8]
+00007FF72189099F  xor     rcx, rsp; StackCookie
+00007FF7218909A2  call    __security_check_cookie
+00007FF7218909A7  int     3; Trap to Debugger
+

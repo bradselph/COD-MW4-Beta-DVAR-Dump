@@ -1,0 +1,41 @@
+00007FF72B472DA0  push    rsi
+00007FF72B472DA1  push    rdi
+00007FF72B472DA2  sub     rsp, 28h
+00007FF72B472DA6  mov     rsi, rcx
+00007FF72B472DA9  lea     rax, [rcx+10h]
+00007FF72B472DAD  mov     [rcx], rax
+00007FF72B472DB0  mov     rax, 8000000400000000h
+00007FF72B472DBA  mov     [rcx+8], rax
+00007FF72B472DBE  mov     byte ptr [rcx+50h], 0
+00007FF72B472DC2  mov     word ptr [rcx+52h], 1
+00007FF72B472DC8  lea     rdi, [rcx+58h]
+00007FF72B472DCC  mov     rcx, rdi
+00007FF72B472DCF  call    sub_7FF72B3BEEB0
+00007FF72B472DD4  mov     rax, cs:off_7FF734C28148
+00007FF72B472DDB  mov     [rsi+0F0h], rax
+00007FF72B472DE2  mov     rcx, rdi
+00007FF72B472DE5  mov     dl, 5Fh ; '_'
+00007FF72B472DE7  mov     r8b, 2Eh ; '.'
+00007FF72B472DEA  mov     r9d, 1
+00007FF72B472DF0  call    sub_7FF72B3C0D00
+00007FF72B472DF5  movsxd  rax, dword ptr [rsi+60h]
+00007FF72B472DF9  mov     rcx, [rsi+58h]
+00007FF72B472DFD  movzx   eax, byte ptr [rcx+rax-2]
+00007FF72B472E02  add     al, 0D0h
+00007FF72B472E04  cmp     al, 9
+00007FF72B472E06  ja      short loc_7FF72B472E28
+00007FF72B472E08  mov     rcx, rdi
+00007FF72B472E0B  mov     dl, 2Eh ; '.'
+00007FF72B472E0D  xor     r8d, r8d
+00007FF72B472E10  mov     r9d, 7FFFFFFFh
+00007FF72B472E16  call    sub_7FF72B3BF480
+00007FF72B472E1B  mov     rcx, rdi
+00007FF72B472E1E  xor     edx, edx
+00007FF72B472E20  mov     r8d, eax
+00007FF72B472E23  call    sub_7FF72B3C01F0
+00007FF72B472E28  mov     cs:off_7FF734C28148, rsi
+00007FF72B472E2F  mov     rax, rsi
+00007FF72B472E32  add     rsp, 28h
+00007FF72B472E36  pop     rdi
+00007FF72B472E37  pop     rsi
+00007FF72B472E38  retn

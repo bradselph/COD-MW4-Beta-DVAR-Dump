@@ -1,0 +1,12 @@
+00007FF72677BDA0  sub     rsp, 28h
+00007FF72677BDA4  mov     r9, rdx
+00007FF72677BDA7  mov     rax, cs:off_7FF72CB01990
+00007FF72677BDAE  add     rax, 10h
+00007FF72677BDB2  movsx   edx, word ptr [rcx]
+00007FF72677BDB5  mov     [rsp+28h+var_8], r8d
+00007FF72677BDBA  mov     rcx, rax
+00007FF72677BDBD  xor     r8d, r8d
+00007FF72677BDC0  call    sub_7FF72A330900
+00007FF72677BDC5  nop
+00007FF72677BDC6  add     rsp, 28h
+00007FF72677BDCA  retn

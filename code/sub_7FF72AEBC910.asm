@@ -1,0 +1,129 @@
+00007FF72AEBC910  push    rsi
+00007FF72AEBC911  push    rdi
+00007FF72AEBC912  push    rbx
+00007FF72AEBC913  sub     rsp, 30h
+00007FF72AEBC917  mov     rsi, rcx
+00007FF72AEBC91A  mov     rax, cs:__security_cookie
+00007FF72AEBC921  xor     rax, rsp
+00007FF72AEBC924  mov     [rsp+48h+var_20], rax
+00007FF72AEBC929  mov     rax, [rsp+48h]
+00007FF72AEBC92E  lea     rcx, __ImageBase
+00007FF72AEBC935  cmp     rax, rcx
+00007FF72AEBC938  setb    r9b
+00007FF72AEBC93C  add     rcx, 20000000h
+00007FF72AEBC943  cmp     rax, rcx
+00007FF72AEBC946  setnbe  cl
+00007FF72AEBC949  or      cl, r9b
+00007FF72AEBC94C  jnz     loc_7FF72AEBCAE6
+00007FF72AEBC952  cmp     byte ptr [rax-5], 0E8h
+00007FF72AEBC956  jz      short loc_7FF72AEBC97A
+00007FF72AEBC958  cmp     byte ptr [rax-2], 0FFh
+00007FF72AEBC95C  jz      short loc_7FF72AEBC97A
+00007FF72AEBC95E  cmp     byte ptr [rax-3], 0FFh
+00007FF72AEBC962  jz      short loc_7FF72AEBC97A
+00007FF72AEBC964  cmp     byte ptr [rax-4], 0FFh
+00007FF72AEBC968  jz      short loc_7FF72AEBC97A
+00007FF72AEBC96A  cmp     byte ptr [rax-6], 0FFh
+00007FF72AEBC96E  jz      short loc_7FF72AEBC97A
+00007FF72AEBC970  cmp     byte ptr [rax-7], 0FFh
+00007FF72AEBC974  jnz     loc_7FF72AEBCAE6
+00007FF72AEBC97A  test    edx, edx
+00007FF72AEBC97C  jle     short loc_7FF72AEBC9A4
+00007FF72AEBC97E  mov     rax, [rsi+50h]
+00007FF72AEBC982  mov     ecx, edx
+00007FF72AEBC984  lea     rdi, [rax+rcx*8]
+00007FF72AEBC988  add     rdi, 0FFFFFFFFFFFFFFF8h
+00007FF72AEBC98C  cmp     rdi, [rsi+38h]
+00007FF72AEBC990  jb      loc_7FF72AEBCA5C
+00007FF72AEBC996  mov     edi, 208h
+00007FF72AEBC99B  add     rdi, [rsi+18h]
+00007FF72AEBC99F  jmp     loc_7FF72AEBCA5C
+00007FF72AEBC9A4  cmp     edx, 0FFFFD8F1h
+00007FF72AEBC9AA  jl      short loc_7FF72AEBC9BC
+00007FF72AEBC9AC  movsxd  rdi, edx
+00007FF72AEBC9AF  shl     rdi, 3
+00007FF72AEBC9B3  add     rdi, [rsi+38h]
+00007FF72AEBC9B7  jmp     loc_7FF72AEBCA5C
+00007FF72AEBC9BC  cmp     edx, 0FFFFD8F0h
+00007FF72AEBC9C2  jz      short loc_7FF72AEBC9EE
+00007FF72AEBC9C4  cmp     edx, 0FFFFD8EEh
+00007FF72AEBC9CA  jnz     short loc_7FF72AEBC9F9
+00007FF72AEBC9CC  mov     rdi, [rsi+18h]
+00007FF72AEBC9D0  mov     rax, 0FFF9800000000000h
+00007FF72AEBC9DA  or      rax, [rsi+30h]
+00007FF72AEBC9DE  mov     [rdi+1F8h], rax
+00007FF72AEBC9E5  add     rdi, 1F8h
+00007FF72AEBC9EC  jmp     short loc_7FF72AEBCA5C
+00007FF72AEBC9EE  mov     edi, 1F0h
+00007FF72AEBC9F3  add     rdi, [rsi+18h]
+00007FF72AEBC9F7  jmp     short loc_7FF72AEBCA5C
+00007FF72AEBC9F9  mov     rcx, [rsi+50h]
+00007FF72AEBC9FD  mov     rax, 7FFFFFFFFFFFh
+00007FF72AEBCA07  and     rax, [rcx-10h]
+00007FF72AEBCA0B  cmp     edx, 0FFFFD8EFh
+00007FF72AEBCA11  jnz     short loc_7FF72AEBCA35
+00007FF72AEBCA13  mov     rdi, [rsi+18h]
+00007FF72AEBCA17  mov     rcx, 0FFF9800000000000h
+00007FF72AEBCA21  or      rcx, [rax+18h]
+00007FF72AEBCA25  mov     [rdi+1F8h], rcx
+00007FF72AEBCA2C  add     rdi, 1F8h
+00007FF72AEBCA33  jmp     short loc_7FF72AEBCA5C
+00007FF72AEBCA35  mov     ecx, 0FFFFD8EEh
+00007FF72AEBCA3A  sub     ecx, edx
+00007FF72AEBCA3C  movzx   r9d, byte ptr [rax+0Ah]
+00007FF72AEBCA41  cmp     ecx, r9d
+00007FF72AEBCA44  ja      loc_7FF72AEBC996
+00007FF72AEBCA4A  mov     ecx, 0FFFFD8EDh
+00007FF72AEBCA4F  sub     ecx, edx
+00007FF72AEBCA51  movsxd  rcx, ecx
+00007FF72AEBCA54  lea     rdi, [rax+rcx*8]
+00007FF72AEBCA58  add     rdi, 30h ; '0'
+00007FF72AEBCA5C  mov     rcx, r8; Destination
+00007FF72AEBCA5F  mov     rbx, r8
+00007FF72AEBCA62  call    strcpy
+00007FF72AEBCA67  mov     rcx, rsi
+00007FF72AEBCA6A  mov     rdx, rbx
+00007FF72AEBCA6D  mov     r8, rax
+00007FF72AEBCA70  call    sub_7FF72AE467B0
+00007FF72AEBCA75  mov     rcx, 0FFFD800000000000h
+00007FF72AEBCA7F  or      rcx, rax
+00007FF72AEBCA82  mov     [rsp+48h+var_28], rcx
+00007FF72AEBCA87  lea     r8, [rsp+48h+var_28]
+00007FF72AEBCA8C  mov     rcx, rsi
+00007FF72AEBCA8F  mov     rdx, rdi
+00007FF72AEBCA92  call    sub_7FF72AE3CF70
+00007FF72AEBCA97  mov     rdx, [rsi+38h]
+00007FF72AEBCA9B  test    rax, rax
+00007FF72AEBCA9E  jnz     short loc_7FF72AEBCAC6
+00007FF72AEBCAA0  lea     rax, [rdx+10h]
+00007FF72AEBCAA4  mov     [rsi+38h], rax
+00007FF72AEBCAA8  mov     rcx, rsi
+00007FF72AEBCAAB  mov     r8d, 2
+00007FF72AEBCAB1  call    loc_7FF71FBE2DF3
+00007FF72AEBCAB6  mov     rax, [rsi+38h]
+00007FF72AEBCABA  lea     rdx, [rax-18h]
+00007FF72AEBCABE  mov     [rsi+38h], rdx
+00007FF72AEBCAC2  add     rax, 0FFFFFFFFFFFFFFF8h
+00007FF72AEBCAC6  mov     rax, [rax]
+00007FF72AEBCAC9  mov     [rdx], rax
+00007FF72AEBCACC  mov     rax, [rsi+38h]
+00007FF72AEBCAD0  add     rax, 8
+00007FF72AEBCAD4  mov     [rsi+38h], rax
+00007FF72AEBCAD8  cmp     rax, [rsi+28h]
+00007FF72AEBCADC  jb      short loc_7FF72AEBCAE6
+00007FF72AEBCADE  mov     rcx, rsi
+00007FF72AEBCAE1  call    sub_7FF72AE40720
+00007FF72AEBCAE6  mov     rax, [rsp+48h+var_20]
+00007FF72AEBCAEB  xor     rax, rsp
+00007FF72AEBCAEE  mov     rcx, cs:__security_cookie
+00007FF72AEBCAF5  cmp     rcx, rax
+00007FF72AEBCAF8  jnz     short loc_7FF72AEBCB02
+00007FF72AEBCAFA  add     rsp, 30h
+00007FF72AEBCAFE  pop     rbx
+00007FF72AEBCAFF  pop     rdi
+00007FF72AEBCB00  pop     rsi
+00007FF72AEBCB01  retn
+00007FF72AEBCB02  mov     rcx, [rsp+48h+var_20]
+00007FF72AEBCB07  xor     rcx, rsp; StackCookie
+00007FF72AEBCB0A  call    __security_check_cookie
+00007FF72AEBCB0F  int     3; Trap to Debugger

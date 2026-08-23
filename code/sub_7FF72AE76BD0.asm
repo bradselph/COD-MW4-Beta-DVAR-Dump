@@ -1,0 +1,39 @@
+00007FF72AE76BD0  push    rsi
+00007FF72AE76BD1  push    rbx
+00007FF72AE76BD2  cmp     byte ptr [rcx], 0
+00007FF72AE76BD5  jz      short loc_7FF72AE76C37
+00007FF72AE76BD7  movzx   r8d, byte ptr [rdx]
+00007FF72AE76BDB  test    r8b, r8b
+00007FF72AE76BDE  jz      short loc_7FF72AE76C3C
+00007FF72AE76BE0  xor     eax, eax
+00007FF72AE76BE2  mov     r9, rcx
+00007FF72AE76BE5  xor     r10d, r10d
+00007FF72AE76BE8  lea     r11, [rcx+r10]
+00007FF72AE76BEC  mov     ebx, r8d
+00007FF72AE76BEF  xor     esi, esi
+00007FF72AE76BF1  nop     word ptr [rax+rax+00000000h]
+00007FF72AE76C00  cmp     [r9+rsi], bl
+00007FF72AE76C04  jnz     short loc_7FF72AE76C20
+00007FF72AE76C06  movzx   ebx, byte ptr [rdx+rsi+1]
+00007FF72AE76C0B  inc     rsi
+00007FF72AE76C0E  test    bl, bl
+00007FF72AE76C10  jnz     short loc_7FF72AE76C00
+00007FF72AE76C12  jmp     short loc_7FF72AE76C31
+00007FF72AE76C14  align 20h
+00007FF72AE76C20  inc     r9
+00007FF72AE76C23  cmp     byte ptr [rcx+r10+1], 0
+00007FF72AE76C29  lea     r10, [r10+1]
+00007FF72AE76C2D  jnz     short loc_7FF72AE76BE8
+00007FF72AE76C2F  jmp     short loc_7FF72AE76C34
+00007FF72AE76C31  mov     rax, r11
+00007FF72AE76C34  pop     rbx
+00007FF72AE76C35  pop     rsi
+00007FF72AE76C36  retn
+00007FF72AE76C37  xor     eax, eax
+00007FF72AE76C39  pop     rbx
+00007FF72AE76C3A  pop     rsi
+00007FF72AE76C3B  retn
+00007FF72AE76C3C  mov     rax, rcx
+00007FF72AE76C3F  pop     rbx
+00007FF72AE76C40  pop     rsi
+00007FF72AE76C41  retn

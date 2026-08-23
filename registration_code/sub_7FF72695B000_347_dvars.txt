@@ -1,0 +1,2447 @@
+// sub_7FF72695B000 @ rva 0x6D7B000 - registers 347 dvars
+
+00007FF72695B000  sub     rsp, 38h
+00007FF72695B004  mov     rax, cs:__security_cookie
+00007FF72695B00B  xor     rax, rsp
+00007FF72695B00E  mov     [rsp+38h+var_8], rax
+00007FF72695B013  lea     rdx, aAutoChange; "auto_change"
+00007FF72695B01A  lea     rcx, [rsp+38h+var_C]
+00007FF72695B01F  mov     r8d, 20h ; ' '
+00007FF72695B025  mov     r9b, 1
+00007FF72695B028  call    sub_7FF72A2FA400
+00007FF72695B02D  mov     eax, [rsp+38h+var_C]
+00007FF72695B031  mov     cs:dword_7FF72ED3232C, eax
+00007FF72695B037  lea     rdx, aBegin_0; "begin"
+00007FF72695B03E  lea     rcx, [rsp+38h+var_C]
+00007FF72695B043  mov     r8d, 20h ; ' '
+00007FF72695B049  mov     r9b, 1
+00007FF72695B04C  call    sub_7FF72A2FA400
+00007FF72695B051  mov     eax, [rsp+38h+var_C]
+00007FF72695B055  mov     cs:dword_7FF72ED32330, eax
+00007FF72695B05B  lea     rdx, aFreelook; "freelook"
+00007FF72695B062  lea     rcx, [rsp+38h+var_C]
+00007FF72695B067  mov     r8d, 20h ; ' '
+00007FF72695B06D  mov     r9b, 1
+00007FF72695B070  call    sub_7FF72A2FA400
+00007FF72695B075  mov     eax, [rsp+38h+var_C]
+00007FF72695B079  mov     cs:dword_7FF72ED32334, eax
+00007FF72695B07F  lea     rdx, aIntermission; "intermission"
+00007FF72695B086  lea     rcx, [rsp+38h+var_C]
+00007FF72695B08B  mov     r8d, 20h ; ' '
+00007FF72695B091  mov     r9b, 1
+00007FF72695B094  call    sub_7FF72A2FA400
+00007FF72695B099  mov     eax, [rsp+38h+var_C]
+00007FF72695B09D  mov     cs:dword_7FF72ED32338, eax
+00007FF72695B0A3  lea     rdx, aPlayingButSpec; "playing_but_spectating"
+00007FF72695B0AA  lea     rcx, [rsp+38h+var_C]
+00007FF72695B0AF  mov     r8d, 20h ; ' '
+00007FF72695B0B5  mov     r9b, 1
+00007FF72695B0B8  call    sub_7FF72A2FA400
+00007FF72695B0BD  mov     eax, [rsp+38h+var_C]
+00007FF72695B0C1  mov     cs:dword_7FF72ED3233C, eax
+00007FF72695B0C7  lea     rdx, aManualChange; "manual_change"
+00007FF72695B0CE  lea     rcx, [rsp+38h+var_C]
+00007FF72695B0D3  mov     r8d, 20h ; ' '
+00007FF72695B0D9  mov     r9b, 1
+00007FF72695B0DC  call    sub_7FF72A2FA400
+00007FF72695B0E1  mov     eax, [rsp+38h+var_C]
+00007FF72695B0E5  mov     cs:dword_7FF72ED32340, eax
+00007FF72695B0EB  lea     rdx, aPlaying; "playing"
+00007FF72695B0F2  lea     rcx, [rsp+38h+var_C]
+00007FF72695B0F7  mov     r8d, 20h ; ' '
+00007FF72695B0FD  mov     r9b, 1
+00007FF72695B100  call    sub_7FF72A2FA400
+00007FF72695B105  mov     eax, [rsp+38h+var_C]
+00007FF72695B109  mov     cs:dword_7FF72ED32344, eax
+00007FF72695B10F  lea     rdx, aProxyControlle; "proxy_controlled"
+00007FF72695B116  lea     rcx, [rsp+38h+var_C]
+00007FF72695B11B  mov     r8d, 20h ; ' '
+00007FF72695B121  mov     r9b, 1
+00007FF72695B124  call    sub_7FF72A2FA400
+00007FF72695B129  mov     eax, [rsp+38h+var_C]
+00007FF72695B12D  mov     cs:dword_7FF72ED32348, eax
+00007FF72695B133  lea     rdx, aTeamThree; "team_three"
+00007FF72695B13A  lea     rcx, [rsp+38h+var_C]
+00007FF72695B13F  mov     r8d, 20h ; ' '
+00007FF72695B145  mov     r9b, 1
+00007FF72695B148  call    sub_7FF72A2FA400
+00007FF72695B14D  mov     eax, [rsp+38h+var_C]
+00007FF72695B151  mov     cs:dword_7FF72ED3234C, eax
+00007FF72695B157  lea     rdx, aTeamFour; "team_four"
+00007FF72695B15E  lea     rcx, [rsp+38h+var_C]
+00007FF72695B163  mov     r8d, 20h ; ' '
+00007FF72695B169  mov     r9b, 1
+00007FF72695B16C  call    sub_7FF72A2FA400
+00007FF72695B171  mov     eax, [rsp+38h+var_C]
+00007FF72695B175  mov     cs:dword_7FF72ED32350, eax
+00007FF72695B17B  lea     rdx, aTeamFive; "team_five"
+00007FF72695B182  lea     rcx, [rsp+38h+var_C]
+00007FF72695B187  mov     r8d, 20h ; ' '
+00007FF72695B18D  mov     r9b, 1
+00007FF72695B190  call    sub_7FF72A2FA400
+00007FF72695B195  mov     eax, [rsp+38h+var_C]
+00007FF72695B199  mov     cs:dword_7FF72ED32354, eax
+00007FF72695B19F  lea     rdx, aTeamSix; "team_six"
+00007FF72695B1A6  lea     rcx, [rsp+38h+var_C]
+00007FF72695B1AB  mov     r8d, 20h ; ' '
+00007FF72695B1B1  mov     r9b, 1
+00007FF72695B1B4  call    sub_7FF72A2FA400
+00007FF72695B1B9  mov     eax, [rsp+38h+var_C]
+00007FF72695B1BD  mov     cs:dword_7FF72ED32358, eax
+00007FF72695B1C3  lea     rdx, aTeamSeven; "team_seven"
+00007FF72695B1CA  lea     rcx, [rsp+38h+var_C]
+00007FF72695B1CF  mov     r8d, 20h ; ' '
+00007FF72695B1D5  mov     r9b, 1
+00007FF72695B1D8  call    sub_7FF72A2FA400
+00007FF72695B1DD  mov     eax, [rsp+38h+var_C]
+00007FF72695B1E1  mov     cs:dword_7FF72ED3235C, eax
+00007FF72695B1E7  lea     rdx, aTeamEight; "team_eight"
+00007FF72695B1EE  lea     rcx, [rsp+38h+var_C]
+00007FF72695B1F3  mov     r8d, 20h ; ' '
+00007FF72695B1F9  mov     r9b, 1
+00007FF72695B1FC  call    sub_7FF72A2FA400
+00007FF72695B201  mov     eax, [rsp+38h+var_C]
+00007FF72695B205  mov     cs:dword_7FF72ED32360, eax
+00007FF72695B20B  lea     rdx, aTeamNine; "team_nine"
+00007FF72695B212  lea     rcx, [rsp+38h+var_C]
+00007FF72695B217  mov     r8d, 20h ; ' '
+00007FF72695B21D  mov     r9b, 1
+00007FF72695B220  call    sub_7FF72A2FA400
+00007FF72695B225  mov     eax, [rsp+38h+var_C]
+00007FF72695B229  mov     cs:dword_7FF72ED32364, eax
+00007FF72695B22F  lea     rdx, aTeamTen; "team_ten"
+00007FF72695B236  lea     rcx, [rsp+38h+var_C]
+00007FF72695B23B  mov     r8d, 20h ; ' '
+00007FF72695B241  mov     r9b, 1
+00007FF72695B244  call    sub_7FF72A2FA400
+00007FF72695B249  mov     eax, [rsp+38h+var_C]
+00007FF72695B24D  mov     cs:dword_7FF72ED32368, eax
+00007FF72695B253  lea     rdx, aTeamEleven; "team_eleven"
+00007FF72695B25A  lea     rcx, [rsp+38h+var_C]
+00007FF72695B25F  mov     r8d, 20h ; ' '
+00007FF72695B265  mov     r9b, 1
+00007FF72695B268  call    sub_7FF72A2FA400
+00007FF72695B26D  mov     eax, [rsp+38h+var_C]
+00007FF72695B271  mov     cs:dword_7FF72ED3236C, eax
+00007FF72695B277  lea     rdx, aTeamTwelve; "team_twelve"
+00007FF72695B27E  lea     rcx, [rsp+38h+var_C]
+00007FF72695B283  mov     r8d, 20h ; ' '
+00007FF72695B289  mov     r9b, 1
+00007FF72695B28C  call    sub_7FF72A2FA400
+00007FF72695B291  mov     eax, [rsp+38h+var_C]
+00007FF72695B295  mov     cs:dword_7FF72ED32370, eax
+00007FF72695B29B  lea     rdx, aTeamThirteen; "team_thirteen"
+00007FF72695B2A2  lea     rcx, [rsp+38h+var_C]
+00007FF72695B2A7  mov     r8d, 20h ; ' '
+00007FF72695B2AD  mov     r9b, 1
+00007FF72695B2B0  call    sub_7FF72A2FA400
+00007FF72695B2B5  mov     eax, [rsp+38h+var_C]
+00007FF72695B2B9  mov     cs:dword_7FF72ED32374, eax
+00007FF72695B2BF  lea     rdx, aTeamFourteen; "team_fourteen"
+00007FF72695B2C6  lea     rcx, [rsp+38h+var_C]
+00007FF72695B2CB  mov     r8d, 20h ; ' '
+00007FF72695B2D1  mov     r9b, 1
+00007FF72695B2D4  call    sub_7FF72A2FA400
+00007FF72695B2D9  mov     eax, [rsp+38h+var_C]
+00007FF72695B2DD  mov     cs:dword_7FF72ED32378, eax
+00007FF72695B2E3  lea     rdx, aTeamFifteen; "team_fifteen"
+00007FF72695B2EA  lea     rcx, [rsp+38h+var_C]
+00007FF72695B2EF  mov     r8d, 20h ; ' '
+00007FF72695B2F5  mov     r9b, 1
+00007FF72695B2F8  call    sub_7FF72A2FA400
+00007FF72695B2FD  mov     eax, [rsp+38h+var_C]
+00007FF72695B301  mov     cs:dword_7FF72ED3237C, eax
+00007FF72695B307  lea     rdx, aTeamSixteen; "team_sixteen"
+00007FF72695B30E  lea     rcx, [rsp+38h+var_C]
+00007FF72695B313  mov     r8d, 20h ; ' '
+00007FF72695B319  mov     r9b, 1
+00007FF72695B31C  call    sub_7FF72A2FA400
+00007FF72695B321  mov     eax, [rsp+38h+var_C]
+00007FF72695B325  mov     cs:dword_7FF72ED32380, eax
+00007FF72695B32B  lea     rdx, aTeamSeventeen; "team_seventeen"
+00007FF72695B332  lea     rcx, [rsp+38h+var_C]
+00007FF72695B337  mov     r8d, 20h ; ' '
+00007FF72695B33D  mov     r9b, 1
+00007FF72695B340  call    sub_7FF72A2FA400
+00007FF72695B345  mov     eax, [rsp+38h+var_C]
+00007FF72695B349  mov     cs:dword_7FF72ED32384, eax
+00007FF72695B34F  lea     rdx, aTeamEighteen; "team_eighteen"
+00007FF72695B356  lea     rcx, [rsp+38h+var_C]
+00007FF72695B35B  mov     r8d, 20h ; ' '
+00007FF72695B361  mov     r9b, 1
+00007FF72695B364  call    sub_7FF72A2FA400
+00007FF72695B369  mov     eax, [rsp+38h+var_C]
+00007FF72695B36D  mov     cs:dword_7FF72ED32388, eax
+00007FF72695B373  lea     rdx, aTeamNineteen; "team_nineteen"
+00007FF72695B37A  lea     rcx, [rsp+38h+var_C]
+00007FF72695B37F  mov     r8d, 20h ; ' '
+00007FF72695B385  mov     r9b, 1
+00007FF72695B388  call    sub_7FF72A2FA400
+00007FF72695B38D  mov     eax, [rsp+38h+var_C]
+00007FF72695B391  mov     cs:dword_7FF72ED3238C, eax
+00007FF72695B397  lea     rdx, aTeamTwenty; "team_twenty"
+00007FF72695B39E  lea     rcx, [rsp+38h+var_C]
+00007FF72695B3A3  mov     r8d, 20h ; ' '
+00007FF72695B3A9  mov     r9b, 1
+00007FF72695B3AC  call    sub_7FF72A2FA400
+00007FF72695B3B1  mov     eax, [rsp+38h+var_C]
+00007FF72695B3B5  mov     cs:dword_7FF72ED32390, eax
+00007FF72695B3BB  lea     rdx, aTeamTwentyOne; "team_twenty_one"
+00007FF72695B3C2  lea     rcx, [rsp+38h+var_C]
+00007FF72695B3C7  mov     r8d, 20h ; ' '
+00007FF72695B3CD  mov     r9b, 1
+00007FF72695B3D0  call    sub_7FF72A2FA400
+00007FF72695B3D5  mov     eax, [rsp+38h+var_C]
+00007FF72695B3D9  mov     cs:dword_7FF72ED32394, eax
+00007FF72695B3DF  lea     rdx, aTeamTwentyTwo; "team_twenty_two"
+00007FF72695B3E6  lea     rcx, [rsp+38h+var_C]
+00007FF72695B3EB  mov     r8d, 20h ; ' '
+00007FF72695B3F1  mov     r9b, 1
+00007FF72695B3F4  call    sub_7FF72A2FA400
+00007FF72695B3F9  mov     eax, [rsp+38h+var_C]
+00007FF72695B3FD  mov     cs:dword_7FF72ED32398, eax
+00007FF72695B403  lea     rdx, aTeamTwentyThre; "team_twenty_three"
+00007FF72695B40A  lea     rcx, [rsp+38h+var_C]
+00007FF72695B40F  mov     r8d, 20h ; ' '
+00007FF72695B415  mov     r9b, 1
+00007FF72695B418  call    sub_7FF72A2FA400
+00007FF72695B41D  mov     eax, [rsp+38h+var_C]
+00007FF72695B421  mov     cs:dword_7FF72ED3239C, eax
+00007FF72695B427  lea     rdx, aTeamTwentyFour; "team_twenty_four"
+00007FF72695B42E  lea     rcx, [rsp+38h+var_C]
+00007FF72695B433  mov     r8d, 20h ; ' '
+00007FF72695B439  mov     r9b, 1
+00007FF72695B43C  call    sub_7FF72A2FA400
+00007FF72695B441  mov     eax, [rsp+38h+var_C]
+00007FF72695B445  mov     cs:dword_7FF72ED323A0, eax
+00007FF72695B44B  lea     rdx, aTeamTwentyFive; "team_twenty_five"
+00007FF72695B452  lea     rcx, [rsp+38h+var_C]
+00007FF72695B457  mov     r8d, 20h ; ' '
+00007FF72695B45D  mov     r9b, 1
+00007FF72695B460  call    sub_7FF72A2FA400
+00007FF72695B465  mov     eax, [rsp+38h+var_C]
+00007FF72695B469  mov     cs:dword_7FF72ED323A4, eax
+00007FF72695B46F  lea     rdx, aTeamTwentySix; "team_twenty_six"
+00007FF72695B476  lea     rcx, [rsp+38h+var_C]
+00007FF72695B47B  mov     r8d, 20h ; ' '
+00007FF72695B481  mov     r9b, 1
+00007FF72695B484  call    sub_7FF72A2FA400
+00007FF72695B489  mov     eax, [rsp+38h+var_C]
+00007FF72695B48D  mov     cs:dword_7FF72ED323A8, eax
+00007FF72695B493  lea     rdx, aTeamTwentySeve; "team_twenty_seven"
+00007FF72695B49A  lea     rcx, [rsp+38h+var_C]
+00007FF72695B49F  mov     r8d, 20h ; ' '
+00007FF72695B4A5  mov     r9b, 1
+00007FF72695B4A8  call    sub_7FF72A2FA400
+00007FF72695B4AD  mov     eax, [rsp+38h+var_C]
+00007FF72695B4B1  mov     cs:dword_7FF72ED323AC, eax
+00007FF72695B4B7  lea     rdx, aTeamTwentyEigh; "team_twenty_eight"
+00007FF72695B4BE  lea     rcx, [rsp+38h+var_C]
+00007FF72695B4C3  mov     r8d, 20h ; ' '
+00007FF72695B4C9  mov     r9b, 1
+00007FF72695B4CC  call    sub_7FF72A2FA400
+00007FF72695B4D1  mov     eax, [rsp+38h+var_C]
+00007FF72695B4D5  mov     cs:dword_7FF72ED323B0, eax
+00007FF72695B4DB  lea     rdx, aTeamTwentyNine; "team_twenty_nine"
+00007FF72695B4E2  lea     rcx, [rsp+38h+var_C]
+00007FF72695B4E7  mov     r8d, 20h ; ' '
+00007FF72695B4ED  mov     r9b, 1
+00007FF72695B4F0  call    sub_7FF72A2FA400
+00007FF72695B4F5  mov     eax, [rsp+38h+var_C]
+00007FF72695B4F9  mov     cs:dword_7FF72ED323B4, eax
+00007FF72695B4FF  lea     rdx, aTeamThirty; "team_thirty"
+00007FF72695B506  lea     rcx, [rsp+38h+var_C]
+00007FF72695B50B  mov     r8d, 20h ; ' '
+00007FF72695B511  mov     r9b, 1
+00007FF72695B514  call    sub_7FF72A2FA400
+00007FF72695B519  mov     eax, [rsp+38h+var_C]
+00007FF72695B51D  mov     cs:dword_7FF72ED323B8, eax
+00007FF72695B523  lea     rdx, aTeamThirtyOne; "team_thirty_one"
+00007FF72695B52A  lea     rcx, [rsp+38h+var_C]
+00007FF72695B52F  mov     r8d, 20h ; ' '
+00007FF72695B535  mov     r9b, 1
+00007FF72695B538  call    sub_7FF72A2FA400
+00007FF72695B53D  mov     eax, [rsp+38h+var_C]
+00007FF72695B541  mov     cs:dword_7FF72ED323BC, eax
+00007FF72695B547  lea     rdx, aTeamThirtyTwo; "team_thirty_two"
+00007FF72695B54E  lea     rcx, [rsp+38h+var_C]
+00007FF72695B553  mov     r8d, 20h ; ' '
+00007FF72695B559  mov     r9b, 1
+00007FF72695B55C  call    sub_7FF72A2FA400
+00007FF72695B561  mov     eax, [rsp+38h+var_C]
+00007FF72695B565  mov     cs:dword_7FF72ED323C0, eax
+00007FF72695B56B  lea     rdx, aTeamThirtyThre; "team_thirty_three"
+00007FF72695B572  lea     rcx, [rsp+38h+var_C]
+00007FF72695B577  mov     r8d, 20h ; ' '
+00007FF72695B57D  mov     r9b, 1
+00007FF72695B580  call    sub_7FF72A2FA400
+00007FF72695B585  mov     eax, [rsp+38h+var_C]
+00007FF72695B589  mov     cs:dword_7FF72ED323C4, eax
+00007FF72695B58F  lea     rdx, aTeamThirtyFour; "team_thirty_four"
+00007FF72695B596  lea     rcx, [rsp+38h+var_C]
+00007FF72695B59B  mov     r8d, 20h ; ' '
+00007FF72695B5A1  mov     r9b, 1
+00007FF72695B5A4  call    sub_7FF72A2FA400
+00007FF72695B5A9  mov     eax, [rsp+38h+var_C]
+00007FF72695B5AD  mov     cs:dword_7FF72ED323C8, eax
+00007FF72695B5B3  lea     rdx, aTeamThirtyFive; "team_thirty_five"
+00007FF72695B5BA  lea     rcx, [rsp+38h+var_C]
+00007FF72695B5BF  mov     r8d, 20h ; ' '
+00007FF72695B5C5  mov     r9b, 1
+00007FF72695B5C8  call    sub_7FF72A2FA400
+00007FF72695B5CD  mov     eax, [rsp+38h+var_C]
+00007FF72695B5D1  mov     cs:dword_7FF72ED323CC, eax
+00007FF72695B5D7  lea     rdx, aTeamThirtySix; "team_thirty_six"
+00007FF72695B5DE  lea     rcx, [rsp+38h+var_C]
+00007FF72695B5E3  mov     r8d, 20h ; ' '
+00007FF72695B5E9  mov     r9b, 1
+00007FF72695B5EC  call    sub_7FF72A2FA400
+00007FF72695B5F1  mov     eax, [rsp+38h+var_C]
+00007FF72695B5F5  mov     cs:dword_7FF72ED323D0, eax
+00007FF72695B5FB  lea     rdx, aTeamThirtySeve; "team_thirty_seven"
+00007FF72695B602  lea     rcx, [rsp+38h+var_C]
+00007FF72695B607  mov     r8d, 20h ; ' '
+00007FF72695B60D  mov     r9b, 1
+00007FF72695B610  call    sub_7FF72A2FA400
+00007FF72695B615  mov     eax, [rsp+38h+var_C]
+00007FF72695B619  mov     cs:dword_7FF72ED323D4, eax
+00007FF72695B61F  lea     rdx, aTeamThirtyEigh; "team_thirty_eight"
+00007FF72695B626  lea     rcx, [rsp+38h+var_C]
+00007FF72695B62B  mov     r8d, 20h ; ' '
+00007FF72695B631  mov     r9b, 1
+00007FF72695B634  call    sub_7FF72A2FA400
+00007FF72695B639  mov     eax, [rsp+38h+var_C]
+00007FF72695B63D  mov     cs:dword_7FF72ED323D8, eax
+00007FF72695B643  lea     rdx, aTeamThirtyNine; "team_thirty_nine"
+00007FF72695B64A  lea     rcx, [rsp+38h+var_C]
+00007FF72695B64F  mov     r8d, 20h ; ' '
+00007FF72695B655  mov     r9b, 1
+00007FF72695B658  call    sub_7FF72A2FA400
+00007FF72695B65D  mov     eax, [rsp+38h+var_C]
+00007FF72695B661  mov     cs:dword_7FF72ED323DC, eax
+00007FF72695B667  lea     rdx, aTeamForty; "team_forty"
+00007FF72695B66E  lea     rcx, [rsp+38h+var_C]
+00007FF72695B673  mov     r8d, 20h ; ' '
+00007FF72695B679  mov     r9b, 1
+00007FF72695B67C  call    sub_7FF72A2FA400
+00007FF72695B681  mov     eax, [rsp+38h+var_C]
+00007FF72695B685  mov     cs:dword_7FF72ED323E0, eax
+00007FF72695B68B  lea     rdx, aTeamFortyOne; "team_forty_one"
+00007FF72695B692  lea     rcx, [rsp+38h+var_C]
+00007FF72695B697  mov     r8d, 20h ; ' '
+00007FF72695B69D  mov     r9b, 1
+00007FF72695B6A0  call    sub_7FF72A2FA400
+00007FF72695B6A5  mov     eax, [rsp+38h+var_C]
+00007FF72695B6A9  mov     cs:dword_7FF72ED323E4, eax
+00007FF72695B6AF  lea     rdx, aTeamFortyTwo; "team_forty_two"
+00007FF72695B6B6  lea     rcx, [rsp+38h+var_C]
+00007FF72695B6BB  mov     r8d, 20h ; ' '
+00007FF72695B6C1  mov     r9b, 1
+00007FF72695B6C4  call    sub_7FF72A2FA400
+00007FF72695B6C9  mov     eax, [rsp+38h+var_C]
+00007FF72695B6CD  mov     cs:dword_7FF72ED323E8, eax
+00007FF72695B6D3  lea     rdx, aTeamFortyThree; "team_forty_three"
+00007FF72695B6DA  lea     rcx, [rsp+38h+var_C]
+00007FF72695B6DF  mov     r8d, 20h ; ' '
+00007FF72695B6E5  mov     r9b, 1
+00007FF72695B6E8  call    sub_7FF72A2FA400
+00007FF72695B6ED  mov     eax, [rsp+38h+var_C]
+00007FF72695B6F1  mov     cs:dword_7FF72ED323EC, eax
+00007FF72695B6F7  lea     rdx, aTeamFortyFour; "team_forty_four"
+00007FF72695B6FE  lea     rcx, [rsp+38h+var_C]
+00007FF72695B703  mov     r8d, 20h ; ' '
+00007FF72695B709  mov     r9b, 1
+00007FF72695B70C  call    sub_7FF72A2FA400
+00007FF72695B711  mov     eax, [rsp+38h+var_C]
+00007FF72695B715  mov     cs:dword_7FF72ED323F0, eax
+00007FF72695B71B  lea     rdx, aTeamFortyFive; "team_forty_five"
+00007FF72695B722  lea     rcx, [rsp+38h+var_C]
+00007FF72695B727  mov     r8d, 20h ; ' '
+00007FF72695B72D  mov     r9b, 1
+00007FF72695B730  call    sub_7FF72A2FA400
+00007FF72695B735  mov     eax, [rsp+38h+var_C]
+00007FF72695B739  mov     cs:dword_7FF72ED323F4, eax
+00007FF72695B73F  lea     rdx, aTeamFortySix; "team_forty_six"
+00007FF72695B746  lea     rcx, [rsp+38h+var_C]
+00007FF72695B74B  mov     r8d, 20h ; ' '
+00007FF72695B751  mov     r9b, 1
+00007FF72695B754  call    sub_7FF72A2FA400
+00007FF72695B759  mov     eax, [rsp+38h+var_C]
+00007FF72695B75D  mov     cs:dword_7FF72ED323F8, eax
+00007FF72695B763  lea     rdx, aTeamFortySeven; "team_forty_seven"
+00007FF72695B76A  lea     rcx, [rsp+38h+var_C]
+00007FF72695B76F  mov     r8d, 20h ; ' '
+00007FF72695B775  mov     r9b, 1
+00007FF72695B778  call    sub_7FF72A2FA400
+00007FF72695B77D  mov     eax, [rsp+38h+var_C]
+00007FF72695B781  mov     cs:dword_7FF72ED323FC, eax
+00007FF72695B787  lea     rdx, aTeamFortyEight; "team_forty_eight"
+00007FF72695B78E  lea     rcx, [rsp+38h+var_C]
+00007FF72695B793  mov     r8d, 20h ; ' '
+00007FF72695B799  mov     r9b, 1
+00007FF72695B79C  call    sub_7FF72A2FA400
+00007FF72695B7A1  mov     eax, [rsp+38h+var_C]
+00007FF72695B7A5  mov     cs:dword_7FF72ED32400, eax
+00007FF72695B7AB  lea     rdx, aTeamFortyNine; "team_forty_nine"
+00007FF72695B7B2  lea     rcx, [rsp+38h+var_C]
+00007FF72695B7B7  mov     r8d, 20h ; ' '
+00007FF72695B7BD  mov     r9b, 1
+00007FF72695B7C0  call    sub_7FF72A2FA400
+00007FF72695B7C5  mov     eax, [rsp+38h+var_C]
+00007FF72695B7C9  mov     cs:dword_7FF72ED32404, eax
+00007FF72695B7CF  lea     rdx, aTeamFifty; "team_fifty"
+00007FF72695B7D6  lea     rcx, [rsp+38h+var_C]
+00007FF72695B7DB  mov     r8d, 20h ; ' '
+00007FF72695B7E1  mov     r9b, 1
+00007FF72695B7E4  call    sub_7FF72A2FA400
+00007FF72695B7E9  mov     eax, [rsp+38h+var_C]
+00007FF72695B7ED  mov     cs:dword_7FF72ED32408, eax
+00007FF72695B7F3  lea     rdx, aTeamFiftyOne; "team_fifty_one"
+00007FF72695B7FA  lea     rcx, [rsp+38h+var_C]
+00007FF72695B7FF  mov     r8d, 20h ; ' '
+00007FF72695B805  mov     r9b, 1
+00007FF72695B808  call    sub_7FF72A2FA400
+00007FF72695B80D  mov     eax, [rsp+38h+var_C]
+00007FF72695B811  mov     cs:dword_7FF72ED3240C, eax
+00007FF72695B817  lea     rdx, aTeamFiftyTwo; "team_fifty_two"
+00007FF72695B81E  lea     rcx, [rsp+38h+var_C]
+00007FF72695B823  mov     r8d, 20h ; ' '
+00007FF72695B829  mov     r9b, 1
+00007FF72695B82C  call    sub_7FF72A2FA400
+00007FF72695B831  mov     eax, [rsp+38h+var_C]
+00007FF72695B835  mov     cs:dword_7FF72ED32410, eax
+00007FF72695B83B  lea     rdx, aTeamFiftyThree; "team_fifty_three"
+00007FF72695B842  lea     rcx, [rsp+38h+var_C]
+00007FF72695B847  mov     r8d, 20h ; ' '
+00007FF72695B84D  mov     r9b, 1
+00007FF72695B850  call    sub_7FF72A2FA400
+00007FF72695B855  mov     eax, [rsp+38h+var_C]
+00007FF72695B859  mov     cs:dword_7FF72ED32414, eax
+00007FF72695B85F  lea     rdx, aTeamFiftyFour; "team_fifty_four"
+00007FF72695B866  lea     rcx, [rsp+38h+var_C]
+00007FF72695B86B  mov     r8d, 20h ; ' '
+00007FF72695B871  mov     r9b, 1
+00007FF72695B874  call    sub_7FF72A2FA400
+00007FF72695B879  mov     eax, [rsp+38h+var_C]
+00007FF72695B87D  mov     cs:dword_7FF72ED32418, eax
+00007FF72695B883  lea     rdx, aTeamFiftyFive; "team_fifty_five"
+00007FF72695B88A  lea     rcx, [rsp+38h+var_C]
+00007FF72695B88F  mov     r8d, 20h ; ' '
+00007FF72695B895  mov     r9b, 1
+00007FF72695B898  call    sub_7FF72A2FA400
+00007FF72695B89D  mov     eax, [rsp+38h+var_C]
+00007FF72695B8A1  mov     cs:dword_7FF72ED3241C, eax
+00007FF72695B8A7  lea     rdx, aTeamFiftySix; "team_fifty_six"
+00007FF72695B8AE  lea     rcx, [rsp+38h+var_C]
+00007FF72695B8B3  mov     r8d, 20h ; ' '
+00007FF72695B8B9  mov     r9b, 1
+00007FF72695B8BC  call    sub_7FF72A2FA400
+00007FF72695B8C1  mov     eax, [rsp+38h+var_C]
+00007FF72695B8C5  mov     cs:dword_7FF72ED32420, eax
+00007FF72695B8CB  lea     rdx, aTeamFiftySeven; "team_fifty_seven"
+00007FF72695B8D2  lea     rcx, [rsp+38h+var_C]
+00007FF72695B8D7  mov     r8d, 20h ; ' '
+00007FF72695B8DD  mov     r9b, 1
+00007FF72695B8E0  call    sub_7FF72A2FA400
+00007FF72695B8E5  mov     eax, [rsp+38h+var_C]
+00007FF72695B8E9  mov     cs:dword_7FF72ED32424, eax
+00007FF72695B8EF  lea     rdx, aTeamFiftyEight; "team_fifty_eight"
+00007FF72695B8F6  lea     rcx, [rsp+38h+var_C]
+00007FF72695B8FB  mov     r8d, 20h ; ' '
+00007FF72695B901  mov     r9b, 1
+00007FF72695B904  call    sub_7FF72A2FA400
+00007FF72695B909  mov     eax, [rsp+38h+var_C]
+00007FF72695B90D  mov     cs:dword_7FF72ED32428, eax
+00007FF72695B913  lea     rdx, aTeamFiftyNine; "team_fifty_nine"
+00007FF72695B91A  lea     rcx, [rsp+38h+var_C]
+00007FF72695B91F  mov     r8d, 20h ; ' '
+00007FF72695B925  mov     r9b, 1
+00007FF72695B928  call    sub_7FF72A2FA400
+00007FF72695B92D  mov     eax, [rsp+38h+var_C]
+00007FF72695B931  mov     cs:dword_7FF72ED3242C, eax
+00007FF72695B937  lea     rdx, aTeamSixty; "team_sixty"
+00007FF72695B93E  lea     rcx, [rsp+38h+var_C]
+00007FF72695B943  mov     r8d, 20h ; ' '
+00007FF72695B949  mov     r9b, 1
+00007FF72695B94C  call    sub_7FF72A2FA400
+00007FF72695B951  mov     eax, [rsp+38h+var_C]
+00007FF72695B955  mov     cs:dword_7FF72ED32430, eax
+00007FF72695B95B  lea     rdx, aTeamSixtyOne; "team_sixty_one"
+00007FF72695B962  lea     rcx, [rsp+38h+var_C]
+00007FF72695B967  mov     r8d, 20h ; ' '
+00007FF72695B96D  mov     r9b, 1
+00007FF72695B970  call    sub_7FF72A2FA400
+00007FF72695B975  mov     eax, [rsp+38h+var_C]
+00007FF72695B979  mov     cs:dword_7FF72ED32434, eax
+00007FF72695B97F  lea     rdx, aTeamSixtyTwo; "team_sixty_two"
+00007FF72695B986  lea     rcx, [rsp+38h+var_C]
+00007FF72695B98B  mov     r8d, 20h ; ' '
+00007FF72695B991  mov     r9b, 1
+00007FF72695B994  call    sub_7FF72A2FA400
+00007FF72695B999  mov     eax, [rsp+38h+var_C]
+00007FF72695B99D  mov     cs:dword_7FF72ED32438, eax
+00007FF72695B9A3  lea     rdx, aTeamSixtyThree; "team_sixty_three"
+00007FF72695B9AA  lea     rcx, [rsp+38h+var_C]
+00007FF72695B9AF  mov     r8d, 20h ; ' '
+00007FF72695B9B5  mov     r9b, 1
+00007FF72695B9B8  call    sub_7FF72A2FA400
+00007FF72695B9BD  mov     eax, [rsp+38h+var_C]
+00007FF72695B9C1  mov     cs:dword_7FF72ED3243C, eax
+00007FF72695B9C7  lea     rdx, aTeamSixtyFour; "team_sixty_four"
+00007FF72695B9CE  lea     rcx, [rsp+38h+var_C]
+00007FF72695B9D3  mov     r8d, 20h ; ' '
+00007FF72695B9D9  mov     r9b, 1
+00007FF72695B9DC  call    sub_7FF72A2FA400
+00007FF72695B9E1  mov     eax, [rsp+38h+var_C]
+00007FF72695B9E5  mov     cs:dword_7FF72ED32440, eax
+00007FF72695B9EB  lea     rdx, aTeamSixtyFive; "team_sixty_five"
+00007FF72695B9F2  lea     rcx, [rsp+38h+var_C]
+00007FF72695B9F7  mov     r8d, 20h ; ' '
+00007FF72695B9FD  mov     r9b, 1
+00007FF72695BA00  call    sub_7FF72A2FA400
+00007FF72695BA05  mov     eax, [rsp+38h+var_C]
+00007FF72695BA09  mov     cs:dword_7FF72ED32444, eax
+00007FF72695BA0F  lea     rdx, aTeamSixtySix; "team_sixty_six"
+00007FF72695BA16  lea     rcx, [rsp+38h+var_C]
+00007FF72695BA1B  mov     r8d, 20h ; ' '
+00007FF72695BA21  mov     r9b, 1
+00007FF72695BA24  call    sub_7FF72A2FA400
+00007FF72695BA29  mov     eax, [rsp+38h+var_C]
+00007FF72695BA2D  mov     cs:dword_7FF72ED32448, eax
+00007FF72695BA33  lea     rdx, aTeamSixtySeven; "team_sixty_seven"
+00007FF72695BA3A  lea     rcx, [rsp+38h+var_C]
+00007FF72695BA3F  mov     r8d, 20h ; ' '
+00007FF72695BA45  mov     r9b, 1
+00007FF72695BA48  call    sub_7FF72A2FA400
+00007FF72695BA4D  mov     eax, [rsp+38h+var_C]
+00007FF72695BA51  mov     cs:dword_7FF72ED3244C, eax
+00007FF72695BA57  lea     rdx, aTeamSixtyEight; "team_sixty_eight"
+00007FF72695BA5E  lea     rcx, [rsp+38h+var_C]
+00007FF72695BA63  mov     r8d, 20h ; ' '
+00007FF72695BA69  mov     r9b, 1
+00007FF72695BA6C  call    sub_7FF72A2FA400
+00007FF72695BA71  mov     eax, [rsp+38h+var_C]
+00007FF72695BA75  mov     cs:dword_7FF72ED32450, eax
+00007FF72695BA7B  lea     rdx, aTeamSixtyNine; "team_sixty_nine"
+00007FF72695BA82  lea     rcx, [rsp+38h+var_C]
+00007FF72695BA87  mov     r8d, 20h ; ' '
+00007FF72695BA8D  mov     r9b, 1
+00007FF72695BA90  call    sub_7FF72A2FA400
+00007FF72695BA95  mov     eax, [rsp+38h+var_C]
+00007FF72695BA99  mov     cs:dword_7FF72ED32454, eax
+00007FF72695BA9F  lea     rdx, aTeamSeventy; "team_seventy"
+00007FF72695BAA6  lea     rcx, [rsp+38h+var_C]
+00007FF72695BAAB  mov     r8d, 20h ; ' '
+00007FF72695BAB1  mov     r9b, 1
+00007FF72695BAB4  call    sub_7FF72A2FA400
+00007FF72695BAB9  mov     eax, [rsp+38h+var_C]
+00007FF72695BABD  mov     cs:dword_7FF72ED32458, eax
+00007FF72695BAC3  lea     rdx, aTeamSeventyOne; "team_seventy_one"
+00007FF72695BACA  lea     rcx, [rsp+38h+var_C]
+00007FF72695BACF  mov     r8d, 20h ; ' '
+00007FF72695BAD5  mov     r9b, 1
+00007FF72695BAD8  call    sub_7FF72A2FA400
+00007FF72695BADD  mov     eax, [rsp+38h+var_C]
+00007FF72695BAE1  mov     cs:dword_7FF72ED3245C, eax
+00007FF72695BAE7  lea     rdx, aTeamSeventyTwo; "team_seventy_two"
+00007FF72695BAEE  lea     rcx, [rsp+38h+var_C]
+00007FF72695BAF3  mov     r8d, 20h ; ' '
+00007FF72695BAF9  mov     r9b, 1
+00007FF72695BAFC  call    sub_7FF72A2FA400
+00007FF72695BB01  mov     eax, [rsp+38h+var_C]
+00007FF72695BB05  mov     cs:dword_7FF72ED32460, eax
+00007FF72695BB0B  lea     rdx, aTeamSeventyThr; "team_seventy_three"
+00007FF72695BB12  lea     rcx, [rsp+38h+var_C]
+00007FF72695BB17  mov     r8d, 20h ; ' '
+00007FF72695BB1D  mov     r9b, 1
+00007FF72695BB20  call    sub_7FF72A2FA400
+00007FF72695BB25  mov     eax, [rsp+38h+var_C]
+00007FF72695BB29  mov     cs:dword_7FF72ED32464, eax
+00007FF72695BB2F  lea     rdx, aTeamSeventyFou; "team_seventy_four"
+00007FF72695BB36  lea     rcx, [rsp+38h+var_C]
+00007FF72695BB3B  mov     r8d, 20h ; ' '
+00007FF72695BB41  mov     r9b, 1
+00007FF72695BB44  call    sub_7FF72A2FA400
+00007FF72695BB49  mov     eax, [rsp+38h+var_C]
+00007FF72695BB4D  mov     cs:dword_7FF72ED32468, eax
+00007FF72695BB53  lea     rdx, aTeamSeventyFiv; "team_seventy_five"
+00007FF72695BB5A  lea     rcx, [rsp+38h+var_C]
+00007FF72695BB5F  mov     r8d, 20h ; ' '
+00007FF72695BB65  mov     r9b, 1
+00007FF72695BB68  call    sub_7FF72A2FA400
+00007FF72695BB6D  mov     eax, [rsp+38h+var_C]
+00007FF72695BB71  mov     cs:dword_7FF72ED3246C, eax
+00007FF72695BB77  lea     rdx, aTeamSeventySix; "team_seventy_six"
+00007FF72695BB7E  lea     rcx, [rsp+38h+var_C]
+00007FF72695BB83  mov     r8d, 20h ; ' '
+00007FF72695BB89  mov     r9b, 1
+00007FF72695BB8C  call    sub_7FF72A2FA400
+00007FF72695BB91  mov     eax, [rsp+38h+var_C]
+00007FF72695BB95  mov     cs:dword_7FF72ED32470, eax
+00007FF72695BB9B  lea     rdx, aTeamSeventySev; "team_seventy_seven"
+00007FF72695BBA2  lea     rcx, [rsp+38h+var_C]
+00007FF72695BBA7  mov     r8d, 20h ; ' '
+00007FF72695BBAD  mov     r9b, 1
+00007FF72695BBB0  call    sub_7FF72A2FA400
+00007FF72695BBB5  mov     eax, [rsp+38h+var_C]
+00007FF72695BBB9  mov     cs:dword_7FF72ED32474, eax
+00007FF72695BBBF  lea     rdx, aTeamSeventyEig; "team_seventy_eight"
+00007FF72695BBC6  lea     rcx, [rsp+38h+var_C]
+00007FF72695BBCB  mov     r8d, 20h ; ' '
+00007FF72695BBD1  mov     r9b, 1
+00007FF72695BBD4  call    sub_7FF72A2FA400
+00007FF72695BBD9  mov     eax, [rsp+38h+var_C]
+00007FF72695BBDD  mov     cs:dword_7FF72ED32478, eax
+00007FF72695BBE3  lea     rdx, aTeamSeventyNin; "team_seventy_nine"
+00007FF72695BBEA  lea     rcx, [rsp+38h+var_C]
+00007FF72695BBEF  mov     r8d, 20h ; ' '
+00007FF72695BBF5  mov     r9b, 1
+00007FF72695BBF8  call    sub_7FF72A2FA400
+00007FF72695BBFD  mov     eax, [rsp+38h+var_C]
+00007FF72695BC01  mov     cs:dword_7FF72ED3247C, eax
+00007FF72695BC07  lea     rdx, aTeamEighty; "team_eighty"
+00007FF72695BC0E  lea     rcx, [rsp+38h+var_C]
+00007FF72695BC13  mov     r8d, 20h ; ' '
+00007FF72695BC19  mov     r9b, 1
+00007FF72695BC1C  call    sub_7FF72A2FA400
+00007FF72695BC21  mov     eax, [rsp+38h+var_C]
+00007FF72695BC25  mov     cs:dword_7FF72ED32480, eax
+00007FF72695BC2B  lea     rdx, aTeamEightyOne; "team_eighty_one"
+00007FF72695BC32  lea     rcx, [rsp+38h+var_C]
+00007FF72695BC37  mov     r8d, 20h ; ' '
+00007FF72695BC3D  mov     r9b, 1
+00007FF72695BC40  call    sub_7FF72A2FA400
+00007FF72695BC45  mov     eax, [rsp+38h+var_C]
+00007FF72695BC49  mov     cs:dword_7FF72ED32484, eax
+00007FF72695BC4F  lea     rdx, aTeamEightyTwo; "team_eighty_two"
+00007FF72695BC56  lea     rcx, [rsp+38h+var_C]
+00007FF72695BC5B  mov     r8d, 20h ; ' '
+00007FF72695BC61  mov     r9b, 1
+00007FF72695BC64  call    sub_7FF72A2FA400
+00007FF72695BC69  mov     eax, [rsp+38h+var_C]
+00007FF72695BC6D  mov     cs:dword_7FF72ED32488, eax
+00007FF72695BC73  lea     rdx, aTeamEightyThre; "team_eighty_three"
+00007FF72695BC7A  lea     rcx, [rsp+38h+var_C]
+00007FF72695BC7F  mov     r8d, 20h ; ' '
+00007FF72695BC85  mov     r9b, 1
+00007FF72695BC88  call    sub_7FF72A2FA400
+00007FF72695BC8D  mov     eax, [rsp+38h+var_C]
+00007FF72695BC91  mov     cs:dword_7FF72ED3248C, eax
+00007FF72695BC97  lea     rdx, aTeamEightyFour; "team_eighty_four"
+00007FF72695BC9E  lea     rcx, [rsp+38h+var_C]
+00007FF72695BCA3  mov     r8d, 20h ; ' '
+00007FF72695BCA9  mov     r9b, 1
+00007FF72695BCAC  call    sub_7FF72A2FA400
+00007FF72695BCB1  mov     eax, [rsp+38h+var_C]
+00007FF72695BCB5  mov     cs:dword_7FF72ED32490, eax
+00007FF72695BCBB  lea     rdx, aTeamEightyFive; "team_eighty_five"
+00007FF72695BCC2  lea     rcx, [rsp+38h+var_C]
+00007FF72695BCC7  mov     r8d, 20h ; ' '
+00007FF72695BCCD  mov     r9b, 1
+00007FF72695BCD0  call    sub_7FF72A2FA400
+00007FF72695BCD5  mov     eax, [rsp+38h+var_C]
+00007FF72695BCD9  mov     cs:dword_7FF72ED32494, eax
+00007FF72695BCDF  lea     rdx, aTeamEightySix; "team_eighty_six"
+00007FF72695BCE6  lea     rcx, [rsp+38h+var_C]
+00007FF72695BCEB  mov     r8d, 20h ; ' '
+00007FF72695BCF1  mov     r9b, 1
+00007FF72695BCF4  call    sub_7FF72A2FA400
+00007FF72695BCF9  mov     eax, [rsp+38h+var_C]
+00007FF72695BCFD  mov     cs:dword_7FF72ED32498, eax
+00007FF72695BD03  lea     rdx, aTeamEightySeve; "team_eighty_seven"
+00007FF72695BD0A  lea     rcx, [rsp+38h+var_C]
+00007FF72695BD0F  mov     r8d, 20h ; ' '
+00007FF72695BD15  mov     r9b, 1
+00007FF72695BD18  call    sub_7FF72A2FA400
+00007FF72695BD1D  mov     eax, [rsp+38h+var_C]
+00007FF72695BD21  mov     cs:dword_7FF72ED3249C, eax
+00007FF72695BD27  lea     rdx, aTeamEightyEigh; "team_eighty_eight"
+00007FF72695BD2E  lea     rcx, [rsp+38h+var_C]
+00007FF72695BD33  mov     r8d, 20h ; ' '
+00007FF72695BD39  mov     r9b, 1
+00007FF72695BD3C  call    sub_7FF72A2FA400
+00007FF72695BD41  mov     eax, [rsp+38h+var_C]
+00007FF72695BD45  mov     cs:dword_7FF72ED324A0, eax
+00007FF72695BD4B  lea     rdx, aTeamEightyNine; "team_eighty_nine"
+00007FF72695BD52  lea     rcx, [rsp+38h+var_C]
+00007FF72695BD57  mov     r8d, 20h ; ' '
+00007FF72695BD5D  mov     r9b, 1
+00007FF72695BD60  call    sub_7FF72A2FA400
+00007FF72695BD65  mov     eax, [rsp+38h+var_C]
+00007FF72695BD69  mov     cs:dword_7FF72ED324A4, eax
+00007FF72695BD6F  lea     rdx, aTeamNinety; "team_ninety"
+00007FF72695BD76  lea     rcx, [rsp+38h+var_C]
+00007FF72695BD7B  mov     r8d, 20h ; ' '
+00007FF72695BD81  mov     r9b, 1
+00007FF72695BD84  call    sub_7FF72A2FA400
+00007FF72695BD89  mov     eax, [rsp+38h+var_C]
+00007FF72695BD8D  mov     cs:dword_7FF72ED324A8, eax
+00007FF72695BD93  lea     rdx, aTeamNinetyOne; "team_ninety_one"
+00007FF72695BD9A  lea     rcx, [rsp+38h+var_C]
+00007FF72695BD9F  mov     r8d, 20h ; ' '
+00007FF72695BDA5  mov     r9b, 1
+00007FF72695BDA8  call    sub_7FF72A2FA400
+00007FF72695BDAD  mov     eax, [rsp+38h+var_C]
+00007FF72695BDB1  mov     cs:dword_7FF72ED324AC, eax
+00007FF72695BDB7  lea     rdx, aTeamNinetyTwo; "team_ninety_two"
+00007FF72695BDBE  lea     rcx, [rsp+38h+var_C]
+00007FF72695BDC3  mov     r8d, 20h ; ' '
+00007FF72695BDC9  mov     r9b, 1
+00007FF72695BDCC  call    sub_7FF72A2FA400
+00007FF72695BDD1  mov     eax, [rsp+38h+var_C]
+00007FF72695BDD5  mov     cs:dword_7FF72ED324B0, eax
+00007FF72695BDDB  lea     rdx, aTeamNinetyThre; "team_ninety_three"
+00007FF72695BDE2  lea     rcx, [rsp+38h+var_C]
+00007FF72695BDE7  mov     r8d, 20h ; ' '
+00007FF72695BDED  mov     r9b, 1
+00007FF72695BDF0  call    sub_7FF72A2FA400
+00007FF72695BDF5  mov     eax, [rsp+38h+var_C]
+00007FF72695BDF9  mov     cs:dword_7FF72ED324B4, eax
+00007FF72695BDFF  lea     rdx, aTeamNinetyFour; "team_ninety_four"
+00007FF72695BE06  lea     rcx, [rsp+38h+var_C]
+00007FF72695BE0B  mov     r8d, 20h ; ' '
+00007FF72695BE11  mov     r9b, 1
+00007FF72695BE14  call    sub_7FF72A2FA400
+00007FF72695BE19  mov     eax, [rsp+38h+var_C]
+00007FF72695BE1D  mov     cs:dword_7FF72ED324B8, eax
+00007FF72695BE23  lea     rdx, aTeamNinetyFive; "team_ninety_five"
+00007FF72695BE2A  lea     rcx, [rsp+38h+var_C]
+00007FF72695BE2F  mov     r8d, 20h ; ' '
+00007FF72695BE35  mov     r9b, 1
+00007FF72695BE38  call    sub_7FF72A2FA400
+00007FF72695BE3D  mov     eax, [rsp+38h+var_C]
+00007FF72695BE41  mov     cs:dword_7FF72ED324BC, eax
+00007FF72695BE47  lea     rdx, aTeamNinetySix; "team_ninety_six"
+00007FF72695BE4E  lea     rcx, [rsp+38h+var_C]
+00007FF72695BE53  mov     r8d, 20h ; ' '
+00007FF72695BE59  mov     r9b, 1
+00007FF72695BE5C  call    sub_7FF72A2FA400
+00007FF72695BE61  mov     eax, [rsp+38h+var_C]
+00007FF72695BE65  mov     cs:dword_7FF72ED324C0, eax
+00007FF72695BE6B  lea     rdx, aTeamNinetySeve; "team_ninety_seven"
+00007FF72695BE72  lea     rcx, [rsp+38h+var_C]
+00007FF72695BE77  mov     r8d, 20h ; ' '
+00007FF72695BE7D  mov     r9b, 1
+00007FF72695BE80  call    sub_7FF72A2FA400
+00007FF72695BE85  mov     eax, [rsp+38h+var_C]
+00007FF72695BE89  mov     cs:dword_7FF72ED324C4, eax
+00007FF72695BE8F  lea     rdx, aTeamNinetyEigh; "team_ninety_eight"
+00007FF72695BE96  lea     rcx, [rsp+38h+var_C]
+00007FF72695BE9B  mov     r8d, 20h ; ' '
+00007FF72695BEA1  mov     r9b, 1
+00007FF72695BEA4  call    sub_7FF72A2FA400
+00007FF72695BEA9  mov     eax, [rsp+38h+var_C]
+00007FF72695BEAD  mov     cs:dword_7FF72ED324C8, eax
+00007FF72695BEB3  lea     rdx, aTeamNinetyNine; "team_ninety_nine"
+00007FF72695BEBA  lea     rcx, [rsp+38h+var_C]
+00007FF72695BEBF  mov     r8d, 20h ; ' '
+00007FF72695BEC5  mov     r9b, 1
+00007FF72695BEC8  call    sub_7FF72A2FA400
+00007FF72695BECD  mov     eax, [rsp+38h+var_C]
+00007FF72695BED1  mov     cs:dword_7FF72ED324CC, eax
+00007FF72695BED7  lea     rdx, aTeamHundred; "team_hundred"
+00007FF72695BEDE  lea     rcx, [rsp+38h+var_C]
+00007FF72695BEE3  mov     r8d, 20h ; ' '
+00007FF72695BEE9  mov     r9b, 1
+00007FF72695BEEC  call    sub_7FF72A2FA400
+00007FF72695BEF1  mov     eax, [rsp+38h+var_C]
+00007FF72695BEF5  mov     cs:dword_7FF72ED324D0, eax
+00007FF72695BEFB  lea     rdx, aTeamHundredOne; "team_hundred_one"
+00007FF72695BF02  lea     rcx, [rsp+38h+var_C]
+00007FF72695BF07  mov     r8d, 20h ; ' '
+00007FF72695BF0D  mov     r9b, 1
+00007FF72695BF10  call    sub_7FF72A2FA400
+00007FF72695BF15  mov     eax, [rsp+38h+var_C]
+00007FF72695BF19  mov     cs:dword_7FF72ED324D4, eax
+00007FF72695BF1F  lea     rdx, aTeamHundredTwo; "team_hundred_two"
+00007FF72695BF26  lea     rcx, [rsp+38h+var_C]
+00007FF72695BF2B  mov     r8d, 20h ; ' '
+00007FF72695BF31  mov     r9b, 1
+00007FF72695BF34  call    sub_7FF72A2FA400
+00007FF72695BF39  mov     eax, [rsp+38h+var_C]
+00007FF72695BF3D  mov     cs:dword_7FF72ED324D8, eax
+00007FF72695BF43  lea     rdx, aTeamHundredThr; "team_hundred_three"
+00007FF72695BF4A  lea     rcx, [rsp+38h+var_C]
+00007FF72695BF4F  mov     r8d, 20h ; ' '
+00007FF72695BF55  mov     r9b, 1
+00007FF72695BF58  call    sub_7FF72A2FA400
+00007FF72695BF5D  mov     eax, [rsp+38h+var_C]
+00007FF72695BF61  mov     cs:dword_7FF72ED324DC, eax
+00007FF72695BF67  lea     rdx, aTeamHundredFou; "team_hundred_four"
+00007FF72695BF6E  lea     rcx, [rsp+38h+var_C]
+00007FF72695BF73  mov     r8d, 20h ; ' '
+00007FF72695BF79  mov     r9b, 1
+00007FF72695BF7C  call    sub_7FF72A2FA400
+00007FF72695BF81  mov     eax, [rsp+38h+var_C]
+00007FF72695BF85  mov     cs:dword_7FF72ED324E0, eax
+00007FF72695BF8B  lea     rdx, aTeamHundredFiv; "team_hundred_five"
+00007FF72695BF92  lea     rcx, [rsp+38h+var_C]
+00007FF72695BF97  mov     r8d, 20h ; ' '
+00007FF72695BF9D  mov     r9b, 1
+00007FF72695BFA0  call    sub_7FF72A2FA400
+00007FF72695BFA5  mov     eax, [rsp+38h+var_C]
+00007FF72695BFA9  mov     cs:dword_7FF72ED324E4, eax
+00007FF72695BFAF  lea     rdx, aTeamHundredSix; "team_hundred_six"
+00007FF72695BFB6  lea     rcx, [rsp+38h+var_C]
+00007FF72695BFBB  mov     r8d, 20h ; ' '
+00007FF72695BFC1  mov     r9b, 1
+00007FF72695BFC4  call    sub_7FF72A2FA400
+00007FF72695BFC9  mov     eax, [rsp+38h+var_C]
+00007FF72695BFCD  mov     cs:dword_7FF72ED324E8, eax
+00007FF72695BFD3  lea     rdx, aTeamHundredSev; "team_hundred_seven"
+00007FF72695BFDA  lea     rcx, [rsp+38h+var_C]
+00007FF72695BFDF  mov     r8d, 20h ; ' '
+00007FF72695BFE5  mov     r9b, 1
+00007FF72695BFE8  call    sub_7FF72A2FA400
+00007FF72695BFED  mov     eax, [rsp+38h+var_C]
+00007FF72695BFF1  mov     cs:dword_7FF72ED324EC, eax
+00007FF72695BFF7  lea     rdx, aTeamHundredEig; "team_hundred_eight"
+00007FF72695BFFE  lea     rcx, [rsp+38h+var_C]
+00007FF72695C003  mov     r8d, 20h ; ' '
+00007FF72695C009  mov     r9b, 1
+00007FF72695C00C  call    sub_7FF72A2FA400
+00007FF72695C011  mov     eax, [rsp+38h+var_C]
+00007FF72695C015  mov     cs:dword_7FF72ED324F0, eax
+00007FF72695C01B  lea     rdx, aTeamHundredNin; "team_hundred_nine"
+00007FF72695C022  lea     rcx, [rsp+38h+var_C]
+00007FF72695C027  mov     r8d, 20h ; ' '
+00007FF72695C02D  mov     r9b, 1
+00007FF72695C030  call    sub_7FF72A2FA400
+00007FF72695C035  mov     eax, [rsp+38h+var_C]
+00007FF72695C039  mov     cs:dword_7FF72ED324F4, eax
+00007FF72695C03F  lea     rdx, aTeamHundredTen; "team_hundred_ten"
+00007FF72695C046  lea     rcx, [rsp+38h+var_C]
+00007FF72695C04B  mov     r8d, 20h ; ' '
+00007FF72695C051  mov     r9b, 1
+00007FF72695C054  call    sub_7FF72A2FA400
+00007FF72695C059  mov     eax, [rsp+38h+var_C]
+00007FF72695C05D  mov     cs:dword_7FF72ED324F8, eax
+00007FF72695C063  lea     rdx, aTeamHundredEle; "team_hundred_eleven"
+00007FF72695C06A  lea     rcx, [rsp+38h+var_C]
+00007FF72695C06F  mov     r8d, 20h ; ' '
+00007FF72695C075  mov     r9b, 1
+00007FF72695C078  call    sub_7FF72A2FA400
+00007FF72695C07D  mov     eax, [rsp+38h+var_C]
+00007FF72695C081  mov     cs:dword_7FF72ED324FC, eax
+00007FF72695C087  lea     rdx, aTeamHundredTwe; "team_hundred_twelve"
+00007FF72695C08E  lea     rcx, [rsp+38h+var_C]
+00007FF72695C093  mov     r8d, 20h ; ' '
+00007FF72695C099  mov     r9b, 1
+00007FF72695C09C  call    sub_7FF72A2FA400
+00007FF72695C0A1  mov     eax, [rsp+38h+var_C]
+00007FF72695C0A5  mov     cs:dword_7FF72ED32500, eax
+00007FF72695C0AB  lea     rdx, aTeamHundredThi; "team_hundred_thirteen"
+00007FF72695C0B2  lea     rcx, [rsp+38h+var_C]
+00007FF72695C0B7  mov     r8d, 20h ; ' '
+00007FF72695C0BD  mov     r9b, 1
+00007FF72695C0C0  call    sub_7FF72A2FA400
+00007FF72695C0C5  mov     eax, [rsp+38h+var_C]
+00007FF72695C0C9  mov     cs:dword_7FF72ED32504, eax
+00007FF72695C0CF  lea     rdx, aTeamHundredFou_0; "team_hundred_fourteen"
+00007FF72695C0D6  lea     rcx, [rsp+38h+var_C]
+00007FF72695C0DB  mov     r8d, 20h ; ' '
+00007FF72695C0E1  mov     r9b, 1
+00007FF72695C0E4  call    sub_7FF72A2FA400
+00007FF72695C0E9  mov     eax, [rsp+38h+var_C]
+00007FF72695C0ED  mov     cs:dword_7FF72ED32508, eax
+00007FF72695C0F3  lea     rdx, aTeamHundredFif; "team_hundred_fifteen"
+00007FF72695C0FA  lea     rcx, [rsp+38h+var_C]
+00007FF72695C0FF  mov     r8d, 20h ; ' '
+00007FF72695C105  mov     r9b, 1
+00007FF72695C108  call    sub_7FF72A2FA400
+00007FF72695C10D  mov     eax, [rsp+38h+var_C]
+00007FF72695C111  mov     cs:dword_7FF72ED3250C, eax
+00007FF72695C117  lea     rdx, aTeamHundredSix_0; "team_hundred_sixteen"
+00007FF72695C11E  lea     rcx, [rsp+38h+var_C]
+00007FF72695C123  mov     r8d, 20h ; ' '
+00007FF72695C129  mov     r9b, 1
+00007FF72695C12C  call    sub_7FF72A2FA400
+00007FF72695C131  mov     eax, [rsp+38h+var_C]
+00007FF72695C135  mov     cs:dword_7FF72ED32510, eax
+00007FF72695C13B  lea     rdx, aTeamHundredSev_0; "team_hundred_seventeen"
+00007FF72695C142  lea     rcx, [rsp+38h+var_C]
+00007FF72695C147  mov     r8d, 20h ; ' '
+00007FF72695C14D  mov     r9b, 1
+00007FF72695C150  call    sub_7FF72A2FA400
+00007FF72695C155  mov     eax, [rsp+38h+var_C]
+00007FF72695C159  mov     cs:dword_7FF72ED32514, eax
+00007FF72695C15F  lea     rdx, aTeamHundredEig_0; "team_hundred_eightteen"
+00007FF72695C166  lea     rcx, [rsp+38h+var_C]
+00007FF72695C16B  mov     r8d, 20h ; ' '
+00007FF72695C171  mov     r9b, 1
+00007FF72695C174  call    sub_7FF72A2FA400
+00007FF72695C179  mov     eax, [rsp+38h+var_C]
+00007FF72695C17D  mov     cs:dword_7FF72ED32518, eax
+00007FF72695C183  lea     rdx, aTeamHundredNin_0; "team_hundred_nineteen"
+00007FF72695C18A  lea     rcx, [rsp+38h+var_C]
+00007FF72695C18F  mov     r8d, 20h ; ' '
+00007FF72695C195  mov     r9b, 1
+00007FF72695C198  call    sub_7FF72A2FA400
+00007FF72695C19D  mov     eax, [rsp+38h+var_C]
+00007FF72695C1A1  mov     cs:dword_7FF72ED3251C, eax
+00007FF72695C1A7  lea     rdx, aTeamHundredTwe_0; "team_hundred_twenty"
+00007FF72695C1AE  lea     rcx, [rsp+38h+var_C]
+00007FF72695C1B3  mov     r8d, 20h ; ' '
+00007FF72695C1B9  mov     r9b, 1
+00007FF72695C1BC  call    sub_7FF72A2FA400
+00007FF72695C1C1  mov     eax, [rsp+38h+var_C]
+00007FF72695C1C5  mov     cs:dword_7FF72ED32520, eax
+00007FF72695C1CB  lea     rdx, aTeamHundredTwe_1; "team_hundred_twenty_one"
+00007FF72695C1D2  lea     rcx, [rsp+38h+var_C]
+00007FF72695C1D7  mov     r8d, 20h ; ' '
+00007FF72695C1DD  mov     r9b, 1
+00007FF72695C1E0  call    sub_7FF72A2FA400
+00007FF72695C1E5  mov     eax, [rsp+38h+var_C]
+00007FF72695C1E9  mov     cs:dword_7FF72ED32524, eax
+00007FF72695C1EF  lea     rdx, aTeamHundredTwe_2; "team_hundred_twenty_two"
+00007FF72695C1F6  lea     rcx, [rsp+38h+var_C]
+00007FF72695C1FB  mov     r8d, 20h ; ' '
+00007FF72695C201  mov     r9b, 1
+00007FF72695C204  call    sub_7FF72A2FA400
+00007FF72695C209  mov     eax, [rsp+38h+var_C]
+00007FF72695C20D  mov     cs:dword_7FF72ED32528, eax
+00007FF72695C213  lea     rdx, aTeamHundredTwe_3; "team_hundred_twenty_three"
+00007FF72695C21A  lea     rcx, [rsp+38h+var_C]
+00007FF72695C21F  mov     r8d, 20h ; ' '
+00007FF72695C225  mov     r9b, 1
+00007FF72695C228  call    sub_7FF72A2FA400
+00007FF72695C22D  mov     eax, [rsp+38h+var_C]
+00007FF72695C231  mov     cs:dword_7FF72ED3252C, eax
+00007FF72695C237  lea     rdx, aTeamHundredTwe_4; "team_hundred_twenty_four"
+00007FF72695C23E  lea     rcx, [rsp+38h+var_C]
+00007FF72695C243  mov     r8d, 20h ; ' '
+00007FF72695C249  mov     r9b, 1
+00007FF72695C24C  call    sub_7FF72A2FA400
+00007FF72695C251  mov     eax, [rsp+38h+var_C]
+00007FF72695C255  mov     cs:dword_7FF72ED32530, eax
+00007FF72695C25B  lea     rdx, aTeamHundredTwe_5; "team_hundred_twenty_five"
+00007FF72695C262  lea     rcx, [rsp+38h+var_C]
+00007FF72695C267  mov     r8d, 20h ; ' '
+00007FF72695C26D  mov     r9b, 1
+00007FF72695C270  call    sub_7FF72A2FA400
+00007FF72695C275  mov     eax, [rsp+38h+var_C]
+00007FF72695C279  mov     cs:dword_7FF72ED32534, eax
+00007FF72695C27F  lea     rdx, aTeamHundredTwe_6; "team_hundred_twenty_six"
+00007FF72695C286  lea     rcx, [rsp+38h+var_C]
+00007FF72695C28B  mov     r8d, 20h ; ' '
+00007FF72695C291  mov     r9b, 1
+00007FF72695C294  call    sub_7FF72A2FA400
+00007FF72695C299  mov     eax, [rsp+38h+var_C]
+00007FF72695C29D  mov     cs:dword_7FF72ED32538, eax
+00007FF72695C2A3  lea     rdx, aTeamHundredTwe_7; "team_hundred_twenty_seven"
+00007FF72695C2AA  lea     rcx, [rsp+38h+var_C]
+00007FF72695C2AF  mov     r8d, 20h ; ' '
+00007FF72695C2B5  mov     r9b, 1
+00007FF72695C2B8  call    sub_7FF72A2FA400
+00007FF72695C2BD  mov     eax, [rsp+38h+var_C]
+00007FF72695C2C1  mov     cs:dword_7FF72ED3253C, eax
+00007FF72695C2C7  lea     rdx, aTeamHundredTwe_8; "team_hundred_twenty_eight"
+00007FF72695C2CE  lea     rcx, [rsp+38h+var_C]
+00007FF72695C2D3  mov     r8d, 20h ; ' '
+00007FF72695C2D9  mov     r9b, 1
+00007FF72695C2DC  call    sub_7FF72A2FA400
+00007FF72695C2E1  mov     eax, [rsp+38h+var_C]
+00007FF72695C2E5  mov     cs:dword_7FF72ED32540, eax
+00007FF72695C2EB  lea     rdx, aTeamHundredTwe_9; "team_hundred_twenty_nine"
+00007FF72695C2F2  lea     rcx, [rsp+38h+var_C]
+00007FF72695C2F7  mov     r8d, 20h ; ' '
+00007FF72695C2FD  mov     r9b, 1
+00007FF72695C300  call    sub_7FF72A2FA400
+00007FF72695C305  mov     eax, [rsp+38h+var_C]
+00007FF72695C309  mov     cs:dword_7FF72ED32544, eax
+00007FF72695C30F  lea     rdx, aTeamHundredThi_0; "team_hundred_thirty"
+00007FF72695C316  lea     rcx, [rsp+38h+var_C]
+00007FF72695C31B  mov     r8d, 20h ; ' '
+00007FF72695C321  mov     r9b, 1
+00007FF72695C324  call    sub_7FF72A2FA400
+00007FF72695C329  mov     eax, [rsp+38h+var_C]
+00007FF72695C32D  mov     cs:dword_7FF72ED32548, eax
+00007FF72695C333  lea     rdx, aTeamHundredThi_1; "team_hundred_thirty_one"
+00007FF72695C33A  lea     rcx, [rsp+38h+var_C]
+00007FF72695C33F  mov     r8d, 20h ; ' '
+00007FF72695C345  mov     r9b, 1
+00007FF72695C348  call    sub_7FF72A2FA400
+00007FF72695C34D  mov     eax, [rsp+38h+var_C]
+00007FF72695C351  mov     cs:dword_7FF72ED3254C, eax
+00007FF72695C357  lea     rdx, aTeamHundredThi_2; "team_hundred_thirty_two"
+00007FF72695C35E  lea     rcx, [rsp+38h+var_C]
+00007FF72695C363  mov     r8d, 20h ; ' '
+00007FF72695C369  mov     r9b, 1
+00007FF72695C36C  call    sub_7FF72A2FA400
+00007FF72695C371  mov     eax, [rsp+38h+var_C]
+00007FF72695C375  mov     cs:dword_7FF72ED32550, eax
+00007FF72695C37B  lea     rdx, aTeamHundredThi_3; "team_hundred_thirty_three"
+00007FF72695C382  lea     rcx, [rsp+38h+var_C]
+00007FF72695C387  mov     r8d, 20h ; ' '
+00007FF72695C38D  mov     r9b, 1
+00007FF72695C390  call    sub_7FF72A2FA400
+00007FF72695C395  mov     eax, [rsp+38h+var_C]
+00007FF72695C399  mov     cs:dword_7FF72ED32554, eax
+00007FF72695C39F  lea     rdx, aTeamHundredThi_4; "team_hundred_thirty_four"
+00007FF72695C3A6  lea     rcx, [rsp+38h+var_C]
+00007FF72695C3AB  mov     r8d, 20h ; ' '
+00007FF72695C3B1  mov     r9b, 1
+00007FF72695C3B4  call    sub_7FF72A2FA400
+00007FF72695C3B9  mov     eax, [rsp+38h+var_C]
+00007FF72695C3BD  mov     cs:dword_7FF72ED32558, eax
+00007FF72695C3C3  lea     rdx, aTeamHundredThi_5; "team_hundred_thirty_five"
+00007FF72695C3CA  lea     rcx, [rsp+38h+var_C]
+00007FF72695C3CF  mov     r8d, 20h ; ' '
+00007FF72695C3D5  mov     r9b, 1
+00007FF72695C3D8  call    sub_7FF72A2FA400
+00007FF72695C3DD  mov     eax, [rsp+38h+var_C]
+00007FF72695C3E1  mov     cs:dword_7FF72ED3255C, eax
+00007FF72695C3E7  lea     rdx, aTeamHundredThi_6; "team_hundred_thirty_six"
+00007FF72695C3EE  lea     rcx, [rsp+38h+var_C]
+00007FF72695C3F3  mov     r8d, 20h ; ' '
+00007FF72695C3F9  mov     r9b, 1
+00007FF72695C3FC  call    sub_7FF72A2FA400
+00007FF72695C401  mov     eax, [rsp+38h+var_C]
+00007FF72695C405  mov     cs:dword_7FF72ED32560, eax
+00007FF72695C40B  lea     rdx, aTeamHundredThi_7; "team_hundred_thirty_seven"
+00007FF72695C412  lea     rcx, [rsp+38h+var_C]
+00007FF72695C417  mov     r8d, 20h ; ' '
+00007FF72695C41D  mov     r9b, 1
+00007FF72695C420  call    sub_7FF72A2FA400
+00007FF72695C425  mov     eax, [rsp+38h+var_C]
+00007FF72695C429  mov     cs:dword_7FF72ED32564, eax
+00007FF72695C42F  lea     rdx, aTeamHundredThi_8; "team_hundred_thirty_eight"
+00007FF72695C436  lea     rcx, [rsp+38h+var_C]
+00007FF72695C43B  mov     r8d, 20h ; ' '
+00007FF72695C441  mov     r9b, 1
+00007FF72695C444  call    sub_7FF72A2FA400
+00007FF72695C449  mov     eax, [rsp+38h+var_C]
+00007FF72695C44D  mov     cs:dword_7FF72ED32568, eax
+00007FF72695C453  lea     rdx, aTeamHundredThi_9; "team_hundred_thirty_nine"
+00007FF72695C45A  lea     rcx, [rsp+38h+var_C]
+00007FF72695C45F  mov     r8d, 20h ; ' '
+00007FF72695C465  mov     r9b, 1
+00007FF72695C468  call    sub_7FF72A2FA400
+00007FF72695C46D  mov     eax, [rsp+38h+var_C]
+00007FF72695C471  mov     cs:dword_7FF72ED3256C, eax
+00007FF72695C477  lea     rdx, aTeamHundredFor; "team_hundred_forty"
+00007FF72695C47E  lea     rcx, [rsp+38h+var_C]
+00007FF72695C483  mov     r8d, 20h ; ' '
+00007FF72695C489  mov     r9b, 1
+00007FF72695C48C  call    sub_7FF72A2FA400
+00007FF72695C491  mov     eax, [rsp+38h+var_C]
+00007FF72695C495  mov     cs:dword_7FF72ED32570, eax
+00007FF72695C49B  lea     rdx, aTeamHundredFor_0; "team_hundred_forty_one"
+00007FF72695C4A2  lea     rcx, [rsp+38h+var_C]
+00007FF72695C4A7  mov     r8d, 20h ; ' '
+00007FF72695C4AD  mov     r9b, 1
+00007FF72695C4B0  call    sub_7FF72A2FA400
+00007FF72695C4B5  mov     eax, [rsp+38h+var_C]
+00007FF72695C4B9  mov     cs:dword_7FF72ED32574, eax
+00007FF72695C4BF  lea     rdx, aTeamHundredFor_1; "team_hundred_forty_two"
+00007FF72695C4C6  lea     rcx, [rsp+38h+var_C]
+00007FF72695C4CB  mov     r8d, 20h ; ' '
+00007FF72695C4D1  mov     r9b, 1
+00007FF72695C4D4  call    sub_7FF72A2FA400
+00007FF72695C4D9  mov     eax, [rsp+38h+var_C]
+00007FF72695C4DD  mov     cs:dword_7FF72ED32578, eax
+00007FF72695C4E3  lea     rdx, aTeamHundredFor_2; "team_hundred_forty_three"
+00007FF72695C4EA  lea     rcx, [rsp+38h+var_C]
+00007FF72695C4EF  mov     r8d, 20h ; ' '
+00007FF72695C4F5  mov     r9b, 1
+00007FF72695C4F8  call    sub_7FF72A2FA400
+00007FF72695C4FD  mov     eax, [rsp+38h+var_C]
+00007FF72695C501  mov     cs:dword_7FF72ED3257C, eax
+00007FF72695C507  lea     rdx, aTeamHundredFor_3; "team_hundred_forty_four"
+00007FF72695C50E  lea     rcx, [rsp+38h+var_C]
+00007FF72695C513  mov     r8d, 20h ; ' '
+00007FF72695C519  mov     r9b, 1
+00007FF72695C51C  call    sub_7FF72A2FA400
+00007FF72695C521  mov     eax, [rsp+38h+var_C]
+00007FF72695C525  mov     cs:dword_7FF72ED32580, eax
+00007FF72695C52B  lea     rdx, aTeamHundredFor_4; "team_hundred_forty_five"
+00007FF72695C532  lea     rcx, [rsp+38h+var_C]
+00007FF72695C537  mov     r8d, 20h ; ' '
+00007FF72695C53D  mov     r9b, 1
+00007FF72695C540  call    sub_7FF72A2FA400
+00007FF72695C545  mov     eax, [rsp+38h+var_C]
+00007FF72695C549  mov     cs:dword_7FF72ED32584, eax
+00007FF72695C54F  lea     rdx, aTeamHundredFor_5; "team_hundred_forty_six"
+00007FF72695C556  lea     rcx, [rsp+38h+var_C]
+00007FF72695C55B  mov     r8d, 20h ; ' '
+00007FF72695C561  mov     r9b, 1
+00007FF72695C564  call    sub_7FF72A2FA400
+00007FF72695C569  mov     eax, [rsp+38h+var_C]
+00007FF72695C56D  mov     cs:dword_7FF72ED32588, eax
+00007FF72695C573  lea     rdx, aTeamHundredFor_6; "team_hundred_forty_seven"
+00007FF72695C57A  lea     rcx, [rsp+38h+var_C]
+00007FF72695C57F  mov     r8d, 20h ; ' '
+00007FF72695C585  mov     r9b, 1
+00007FF72695C588  call    sub_7FF72A2FA400
+00007FF72695C58D  mov     eax, [rsp+38h+var_C]
+00007FF72695C591  mov     cs:dword_7FF72ED3258C, eax
+00007FF72695C597  lea     rdx, aTeamHundredFor_7; "team_hundred_forty_eight"
+00007FF72695C59E  lea     rcx, [rsp+38h+var_C]
+00007FF72695C5A3  mov     r8d, 20h ; ' '
+00007FF72695C5A9  mov     r9b, 1
+00007FF72695C5AC  call    sub_7FF72A2FA400
+00007FF72695C5B1  mov     eax, [rsp+38h+var_C]
+00007FF72695C5B5  mov     cs:dword_7FF72ED32590, eax
+00007FF72695C5BB  lea     rdx, aTeamHundredFor_8; "team_hundred_forty_nine"
+00007FF72695C5C2  lea     rcx, [rsp+38h+var_C]
+00007FF72695C5C7  mov     r8d, 20h ; ' '
+00007FF72695C5CD  mov     r9b, 1
+00007FF72695C5D0  call    sub_7FF72A2FA400
+00007FF72695C5D5  mov     eax, [rsp+38h+var_C]
+00007FF72695C5D9  mov     cs:dword_7FF72ED32594, eax
+00007FF72695C5DF  lea     rdx, aTeamHundredFif_0; "team_hundred_fifty"
+00007FF72695C5E6  lea     rcx, [rsp+38h+var_C]
+00007FF72695C5EB  mov     r8d, 20h ; ' '
+00007FF72695C5F1  mov     r9b, 1
+00007FF72695C5F4  call    sub_7FF72A2FA400
+00007FF72695C5F9  mov     eax, [rsp+38h+var_C]
+00007FF72695C5FD  mov     cs:dword_7FF72ED32598, eax
+00007FF72695C603  lea     rdx, aTeamHundredFif_1; "team_hundred_fifty_one"
+00007FF72695C60A  lea     rcx, [rsp+38h+var_C]
+00007FF72695C60F  mov     r8d, 20h ; ' '
+00007FF72695C615  mov     r9b, 1
+00007FF72695C618  call    sub_7FF72A2FA400
+00007FF72695C61D  mov     eax, [rsp+38h+var_C]
+00007FF72695C621  mov     cs:dword_7FF72ED3259C, eax
+00007FF72695C627  lea     rdx, aTeamHundredFif_2; "team_hundred_fifty_two"
+00007FF72695C62E  lea     rcx, [rsp+38h+var_C]
+00007FF72695C633  mov     r8d, 20h ; ' '
+00007FF72695C639  mov     r9b, 1
+00007FF72695C63C  call    sub_7FF72A2FA400
+00007FF72695C641  mov     eax, [rsp+38h+var_C]
+00007FF72695C645  mov     cs:dword_7FF72ED325A0, eax
+00007FF72695C64B  lea     rdx, aTeamHundredFif_3; "team_hundred_fifty_three"
+00007FF72695C652  lea     rcx, [rsp+38h+var_C]
+00007FF72695C657  mov     r8d, 20h ; ' '
+00007FF72695C65D  mov     r9b, 1
+00007FF72695C660  call    sub_7FF72A2FA400
+00007FF72695C665  mov     eax, [rsp+38h+var_C]
+00007FF72695C669  mov     cs:dword_7FF72ED325A4, eax
+00007FF72695C66F  lea     rdx, aTeamHundredFif_4; "team_hundred_fifty_four"
+00007FF72695C676  lea     rcx, [rsp+38h+var_C]
+00007FF72695C67B  mov     r8d, 20h ; ' '
+00007FF72695C681  mov     r9b, 1
+00007FF72695C684  call    sub_7FF72A2FA400
+00007FF72695C689  mov     eax, [rsp+38h+var_C]
+00007FF72695C68D  mov     cs:dword_7FF72ED325A8, eax
+00007FF72695C693  lea     rdx, aTeamHundredFif_5; "team_hundred_fifty_five"
+00007FF72695C69A  lea     rcx, [rsp+38h+var_C]
+00007FF72695C69F  mov     r8d, 20h ; ' '
+00007FF72695C6A5  mov     r9b, 1
+00007FF72695C6A8  call    sub_7FF72A2FA400
+00007FF72695C6AD  mov     eax, [rsp+38h+var_C]
+00007FF72695C6B1  mov     cs:dword_7FF72ED325AC, eax
+00007FF72695C6B7  lea     rdx, aTeamHundredFif_6; "team_hundred_fifty_six"
+00007FF72695C6BE  lea     rcx, [rsp+38h+var_C]
+00007FF72695C6C3  mov     r8d, 20h ; ' '
+00007FF72695C6C9  mov     r9b, 1
+00007FF72695C6CC  call    sub_7FF72A2FA400
+00007FF72695C6D1  mov     eax, [rsp+38h+var_C]
+00007FF72695C6D5  mov     cs:dword_7FF72ED325B0, eax
+00007FF72695C6DB  lea     rdx, aTeamHundredFif_7; "team_hundred_fifty_seven"
+00007FF72695C6E2  lea     rcx, [rsp+38h+var_C]
+00007FF72695C6E7  mov     r8d, 20h ; ' '
+00007FF72695C6ED  mov     r9b, 1
+00007FF72695C6F0  call    sub_7FF72A2FA400
+00007FF72695C6F5  mov     eax, [rsp+38h+var_C]
+00007FF72695C6F9  mov     cs:dword_7FF72ED325B4, eax
+00007FF72695C6FF  lea     rdx, aTeamHundredFif_8; "team_hundred_fifty_eight"
+00007FF72695C706  lea     rcx, [rsp+38h+var_C]
+00007FF72695C70B  mov     r8d, 20h ; ' '
+00007FF72695C711  mov     r9b, 1
+00007FF72695C714  call    sub_7FF72A2FA400
+00007FF72695C719  mov     eax, [rsp+38h+var_C]
+00007FF72695C71D  mov     cs:dword_7FF72ED325B8, eax
+00007FF72695C723  lea     rdx, aTeamHundredFif_9; "team_hundred_fifty_nine"
+00007FF72695C72A  lea     rcx, [rsp+38h+var_C]
+00007FF72695C72F  mov     r8d, 20h ; ' '
+00007FF72695C735  mov     r9b, 1
+00007FF72695C738  call    sub_7FF72A2FA400
+00007FF72695C73D  mov     eax, [rsp+38h+var_C]
+00007FF72695C741  mov     cs:dword_7FF72ED325BC, eax
+00007FF72695C747  lea     rdx, aTeamHundredSix_1; "team_hundred_sixty"
+00007FF72695C74E  lea     rcx, [rsp+38h+var_C]
+00007FF72695C753  mov     r8d, 20h ; ' '
+00007FF72695C759  mov     r9b, 1
+00007FF72695C75C  call    sub_7FF72A2FA400
+00007FF72695C761  mov     eax, [rsp+38h+var_C]
+00007FF72695C765  mov     cs:dword_7FF72ED325C0, eax
+00007FF72695C76B  lea     rdx, aTeamHundredSix_2; "team_hundred_sixty_one"
+00007FF72695C772  lea     rcx, [rsp+38h+var_C]
+00007FF72695C777  mov     r8d, 20h ; ' '
+00007FF72695C77D  mov     r9b, 1
+00007FF72695C780  call    sub_7FF72A2FA400
+00007FF72695C785  mov     eax, [rsp+38h+var_C]
+00007FF72695C789  mov     cs:dword_7FF72ED325C4, eax
+00007FF72695C78F  lea     rdx, aTeamHundredSix_3; "team_hundred_sixty_two"
+00007FF72695C796  lea     rcx, [rsp+38h+var_C]
+00007FF72695C79B  mov     r8d, 20h ; ' '
+00007FF72695C7A1  mov     r9b, 1
+00007FF72695C7A4  call    sub_7FF72A2FA400
+00007FF72695C7A9  mov     eax, [rsp+38h+var_C]
+00007FF72695C7AD  mov     cs:dword_7FF72ED325C8, eax
+00007FF72695C7B3  lea     rdx, aTeamHundredSix_4; "team_hundred_sixty_three"
+00007FF72695C7BA  lea     rcx, [rsp+38h+var_C]
+00007FF72695C7BF  mov     r8d, 20h ; ' '
+00007FF72695C7C5  mov     r9b, 1
+00007FF72695C7C8  call    sub_7FF72A2FA400
+00007FF72695C7CD  mov     eax, [rsp+38h+var_C]
+00007FF72695C7D1  mov     cs:dword_7FF72ED325CC, eax
+00007FF72695C7D7  lea     rdx, aTeamHundredSix_5; "team_hundred_sixty_four"
+00007FF72695C7DE  lea     rcx, [rsp+38h+var_C]
+00007FF72695C7E3  mov     r8d, 20h ; ' '
+00007FF72695C7E9  mov     r9b, 1
+00007FF72695C7EC  call    sub_7FF72A2FA400
+00007FF72695C7F1  mov     eax, [rsp+38h+var_C]
+00007FF72695C7F5  mov     cs:dword_7FF72ED325D0, eax
+00007FF72695C7FB  lea     rdx, aTeamHundredSix_6; "team_hundred_sixty_five"
+00007FF72695C802  lea     rcx, [rsp+38h+var_C]
+00007FF72695C807  mov     r8d, 20h ; ' '
+00007FF72695C80D  mov     r9b, 1
+00007FF72695C810  call    sub_7FF72A2FA400
+00007FF72695C815  mov     eax, [rsp+38h+var_C]
+00007FF72695C819  mov     cs:dword_7FF72ED325D4, eax
+00007FF72695C81F  lea     rdx, aTeamHundredSix_7; "team_hundred_sixty_six"
+00007FF72695C826  lea     rcx, [rsp+38h+var_C]
+00007FF72695C82B  mov     r8d, 20h ; ' '
+00007FF72695C831  mov     r9b, 1
+00007FF72695C834  call    sub_7FF72A2FA400
+00007FF72695C839  mov     eax, [rsp+38h+var_C]
+00007FF72695C83D  mov     cs:dword_7FF72ED325D8, eax
+00007FF72695C843  lea     rdx, aTeamHundredSix_8; "team_hundred_sixty_seven"
+00007FF72695C84A  lea     rcx, [rsp+38h+var_C]
+00007FF72695C84F  mov     r8d, 20h ; ' '
+00007FF72695C855  mov     r9b, 1
+00007FF72695C858  call    sub_7FF72A2FA400
+00007FF72695C85D  mov     eax, [rsp+38h+var_C]
+00007FF72695C861  mov     cs:dword_7FF72ED325DC, eax
+00007FF72695C867  lea     rdx, aTeamHundredSix_9; "team_hundred_sixty_eight"
+00007FF72695C86E  lea     rcx, [rsp+38h+var_C]
+00007FF72695C873  mov     r8d, 20h ; ' '
+00007FF72695C879  mov     r9b, 1
+00007FF72695C87C  call    sub_7FF72A2FA400
+00007FF72695C881  mov     eax, [rsp+38h+var_C]
+00007FF72695C885  mov     cs:dword_7FF72ED325E0, eax
+00007FF72695C88B  lea     rdx, aTeamHundredSix_10; "team_hundred_sixty_nine"
+00007FF72695C892  lea     rcx, [rsp+38h+var_C]
+00007FF72695C897  mov     r8d, 20h ; ' '
+00007FF72695C89D  mov     r9b, 1
+00007FF72695C8A0  call    sub_7FF72A2FA400
+00007FF72695C8A5  mov     eax, [rsp+38h+var_C]
+00007FF72695C8A9  mov     cs:dword_7FF72ED325E4, eax
+00007FF72695C8AF  lea     rdx, aTeamHundredSev_1; "team_hundred_seventy"
+00007FF72695C8B6  lea     rcx, [rsp+38h+var_C]
+00007FF72695C8BB  mov     r8d, 20h ; ' '
+00007FF72695C8C1  mov     r9b, 1
+00007FF72695C8C4  call    sub_7FF72A2FA400
+00007FF72695C8C9  mov     eax, [rsp+38h+var_C]
+00007FF72695C8CD  mov     cs:dword_7FF72ED325E8, eax
+00007FF72695C8D3  lea     rdx, aTeamHundredSev_2; "team_hundred_seventy_one"
+00007FF72695C8DA  lea     rcx, [rsp+38h+var_C]
+00007FF72695C8DF  mov     r8d, 20h ; ' '
+00007FF72695C8E5  mov     r9b, 1
+00007FF72695C8E8  call    sub_7FF72A2FA400
+00007FF72695C8ED  mov     eax, [rsp+38h+var_C]
+00007FF72695C8F1  mov     cs:dword_7FF72ED325EC, eax
+00007FF72695C8F7  lea     rdx, aTeamHundredSev_3; "team_hundred_seventy_two"
+00007FF72695C8FE  lea     rcx, [rsp+38h+var_C]
+00007FF72695C903  mov     r8d, 20h ; ' '
+00007FF72695C909  mov     r9b, 1
+00007FF72695C90C  call    sub_7FF72A2FA400
+00007FF72695C911  mov     eax, [rsp+38h+var_C]
+00007FF72695C915  mov     cs:dword_7FF72ED325F0, eax
+00007FF72695C91B  lea     rdx, aTeamHundredSev_4; "team_hundred_seventy_three"
+00007FF72695C922  lea     rcx, [rsp+38h+var_C]
+00007FF72695C927  mov     r8d, 20h ; ' '
+00007FF72695C92D  mov     r9b, 1
+00007FF72695C930  call    sub_7FF72A2FA400
+00007FF72695C935  mov     eax, [rsp+38h+var_C]
+00007FF72695C939  mov     cs:dword_7FF72ED325F4, eax
+00007FF72695C93F  lea     rdx, aTeamHundredSev_5; "team_hundred_seventy_four"
+00007FF72695C946  lea     rcx, [rsp+38h+var_C]
+00007FF72695C94B  mov     r8d, 20h ; ' '
+00007FF72695C951  mov     r9b, 1
+00007FF72695C954  call    sub_7FF72A2FA400
+00007FF72695C959  mov     eax, [rsp+38h+var_C]
+00007FF72695C95D  mov     cs:dword_7FF72ED325F8, eax
+00007FF72695C963  lea     rdx, aTeamHundredSev_6; "team_hundred_seventy_five"
+00007FF72695C96A  lea     rcx, [rsp+38h+var_C]
+00007FF72695C96F  mov     r8d, 20h ; ' '
+00007FF72695C975  mov     r9b, 1
+00007FF72695C978  call    sub_7FF72A2FA400
+00007FF72695C97D  mov     eax, [rsp+38h+var_C]
+00007FF72695C981  mov     cs:dword_7FF72ED325FC, eax
+00007FF72695C987  lea     rdx, aTeamHundredSev_7; "team_hundred_seventy_six"
+00007FF72695C98E  lea     rcx, [rsp+38h+var_C]
+00007FF72695C993  mov     r8d, 20h ; ' '
+00007FF72695C999  mov     r9b, 1
+00007FF72695C99C  call    sub_7FF72A2FA400
+00007FF72695C9A1  mov     eax, [rsp+38h+var_C]
+00007FF72695C9A5  mov     cs:dword_7FF72ED32600, eax
+00007FF72695C9AB  lea     rdx, aTeamHundredSev_8; "team_hundred_seventy_seven"
+00007FF72695C9B2  lea     rcx, [rsp+38h+var_C]
+00007FF72695C9B7  mov     r8d, 20h ; ' '
+00007FF72695C9BD  mov     r9b, 1
+00007FF72695C9C0  call    sub_7FF72A2FA400
+00007FF72695C9C5  mov     eax, [rsp+38h+var_C]
+00007FF72695C9C9  mov     cs:dword_7FF72ED32604, eax
+00007FF72695C9CF  lea     rdx, aTeamHundredSev_9; "team_hundred_seventy_eight"
+00007FF72695C9D6  lea     rcx, [rsp+38h+var_C]
+00007FF72695C9DB  mov     r8d, 20h ; ' '
+00007FF72695C9E1  mov     r9b, 1
+00007FF72695C9E4  call    sub_7FF72A2FA400
+00007FF72695C9E9  mov     eax, [rsp+38h+var_C]
+00007FF72695C9ED  mov     cs:dword_7FF72ED32608, eax
+00007FF72695C9F3  lea     rdx, aTeamHundredSev_10; "team_hundred_seventy_nine"
+00007FF72695C9FA  lea     rcx, [rsp+38h+var_C]
+00007FF72695C9FF  mov     r8d, 20h ; ' '
+00007FF72695CA05  mov     r9b, 1
+00007FF72695CA08  call    sub_7FF72A2FA400
+00007FF72695CA0D  mov     eax, [rsp+38h+var_C]
+00007FF72695CA11  mov     cs:dword_7FF72ED3260C, eax
+00007FF72695CA17  lea     rdx, aTeamHundredEig_1; "team_hundred_eighty"
+00007FF72695CA1E  lea     rcx, [rsp+38h+var_C]
+00007FF72695CA23  mov     r8d, 20h ; ' '
+00007FF72695CA29  mov     r9b, 1
+00007FF72695CA2C  call    sub_7FF72A2FA400
+00007FF72695CA31  mov     eax, [rsp+38h+var_C]
+00007FF72695CA35  mov     cs:dword_7FF72ED32610, eax
+00007FF72695CA3B  lea     rdx, aTeamHundredEig_2; "team_hundred_eighty_one"
+00007FF72695CA42  lea     rcx, [rsp+38h+var_C]
+00007FF72695CA47  mov     r8d, 20h ; ' '
+00007FF72695CA4D  mov     r9b, 1
+00007FF72695CA50  call    sub_7FF72A2FA400
+00007FF72695CA55  mov     eax, [rsp+38h+var_C]
+00007FF72695CA59  mov     cs:dword_7FF72ED32614, eax
+00007FF72695CA5F  lea     rdx, aTeamHundredEig_3; "team_hundred_eighty_two"
+00007FF72695CA66  lea     rcx, [rsp+38h+var_C]
+00007FF72695CA6B  mov     r8d, 20h ; ' '
+00007FF72695CA71  mov     r9b, 1
+00007FF72695CA74  call    sub_7FF72A2FA400
+00007FF72695CA79  mov     eax, [rsp+38h+var_C]
+00007FF72695CA7D  mov     cs:dword_7FF72ED32618, eax
+00007FF72695CA83  lea     rdx, aTeamHundredEig_4; "team_hundred_eighty_three"
+00007FF72695CA8A  lea     rcx, [rsp+38h+var_C]
+00007FF72695CA8F  mov     r8d, 20h ; ' '
+00007FF72695CA95  mov     r9b, 1
+00007FF72695CA98  call    sub_7FF72A2FA400
+00007FF72695CA9D  mov     eax, [rsp+38h+var_C]
+00007FF72695CAA1  mov     cs:dword_7FF72ED3261C, eax
+00007FF72695CAA7  lea     rdx, aTeamHundredEig_5; "team_hundred_eighty_four"
+00007FF72695CAAE  lea     rcx, [rsp+38h+var_C]
+00007FF72695CAB3  mov     r8d, 20h ; ' '
+00007FF72695CAB9  mov     r9b, 1
+00007FF72695CABC  call    sub_7FF72A2FA400
+00007FF72695CAC1  mov     eax, [rsp+38h+var_C]
+00007FF72695CAC5  mov     cs:dword_7FF72ED32620, eax
+00007FF72695CACB  lea     rdx, aTeamHundredEig_6; "team_hundred_eighty_five"
+00007FF72695CAD2  lea     rcx, [rsp+38h+var_C]
+00007FF72695CAD7  mov     r8d, 20h ; ' '
+00007FF72695CADD  mov     r9b, 1
+00007FF72695CAE0  call    sub_7FF72A2FA400
+00007FF72695CAE5  mov     eax, [rsp+38h+var_C]
+00007FF72695CAE9  mov     cs:dword_7FF72ED32624, eax
+00007FF72695CAEF  lea     rdx, aTeamHundredEig_7; "team_hundred_eighty_six"
+00007FF72695CAF6  lea     rcx, [rsp+38h+var_C]
+00007FF72695CAFB  mov     r8d, 20h ; ' '
+00007FF72695CB01  mov     r9b, 1
+00007FF72695CB04  call    sub_7FF72A2FA400
+00007FF72695CB09  mov     eax, [rsp+38h+var_C]
+00007FF72695CB0D  mov     cs:dword_7FF72ED32628, eax
+00007FF72695CB13  lea     rdx, aTeamHundredEig_8; "team_hundred_eighty_seven"
+00007FF72695CB1A  lea     rcx, [rsp+38h+var_C]
+00007FF72695CB1F  mov     r8d, 20h ; ' '
+00007FF72695CB25  mov     r9b, 1
+00007FF72695CB28  call    sub_7FF72A2FA400
+00007FF72695CB2D  mov     eax, [rsp+38h+var_C]
+00007FF72695CB31  mov     cs:dword_7FF72ED3262C, eax
+00007FF72695CB37  lea     rdx, aTeamHundredEig_9; "team_hundred_eighty_eight"
+00007FF72695CB3E  lea     rcx, [rsp+38h+var_C]
+00007FF72695CB43  mov     r8d, 20h ; ' '
+00007FF72695CB49  mov     r9b, 1
+00007FF72695CB4C  call    sub_7FF72A2FA400
+00007FF72695CB51  mov     eax, [rsp+38h+var_C]
+00007FF72695CB55  mov     cs:dword_7FF72ED32630, eax
+00007FF72695CB5B  lea     rdx, aTeamHundredEig_10; "team_hundred_eighty_nine"
+00007FF72695CB62  lea     rcx, [rsp+38h+var_C]
+00007FF72695CB67  mov     r8d, 20h ; ' '
+00007FF72695CB6D  mov     r9b, 1
+00007FF72695CB70  call    sub_7FF72A2FA400
+00007FF72695CB75  mov     eax, [rsp+38h+var_C]
+00007FF72695CB79  mov     cs:dword_7FF72ED32634, eax
+00007FF72695CB7F  lea     rdx, aTeamHundredNin_1; "team_hundred_ninety"
+00007FF72695CB86  lea     rcx, [rsp+38h+var_C]
+00007FF72695CB8B  mov     r8d, 20h ; ' '
+00007FF72695CB91  mov     r9b, 1
+00007FF72695CB94  call    sub_7FF72A2FA400
+00007FF72695CB99  mov     eax, [rsp+38h+var_C]
+00007FF72695CB9D  mov     cs:dword_7FF72ED32638, eax
+00007FF72695CBA3  lea     rdx, aTeamHundredNin_2; "team_hundred_ninety_one"
+00007FF72695CBAA  lea     rcx, [rsp+38h+var_C]
+00007FF72695CBAF  mov     r8d, 20h ; ' '
+00007FF72695CBB5  mov     r9b, 1
+00007FF72695CBB8  call    sub_7FF72A2FA400
+00007FF72695CBBD  mov     eax, [rsp+38h+var_C]
+00007FF72695CBC1  mov     cs:dword_7FF72ED3263C, eax
+00007FF72695CBC7  lea     rdx, aTeamHundredNin_3; "team_hundred_ninety_two"
+00007FF72695CBCE  lea     rcx, [rsp+38h+var_C]
+00007FF72695CBD3  mov     r8d, 20h ; ' '
+00007FF72695CBD9  mov     r9b, 1
+00007FF72695CBDC  call    sub_7FF72A2FA400
+00007FF72695CBE1  mov     eax, [rsp+38h+var_C]
+00007FF72695CBE5  mov     cs:dword_7FF72ED32640, eax
+00007FF72695CBEB  lea     rdx, aTeamHundredNin_4; "team_hundred_ninety_three"
+00007FF72695CBF2  lea     rcx, [rsp+38h+var_C]
+00007FF72695CBF7  mov     r8d, 20h ; ' '
+00007FF72695CBFD  mov     r9b, 1
+00007FF72695CC00  call    sub_7FF72A2FA400
+00007FF72695CC05  mov     eax, [rsp+38h+var_C]
+00007FF72695CC09  mov     cs:dword_7FF72ED32644, eax
+00007FF72695CC0F  lea     rdx, aTeamHundredNin_5; "team_hundred_ninety_four"
+00007FF72695CC16  lea     rcx, [rsp+38h+var_C]
+00007FF72695CC1B  mov     r8d, 20h ; ' '
+00007FF72695CC21  mov     r9b, 1
+00007FF72695CC24  call    sub_7FF72A2FA400
+00007FF72695CC29  mov     eax, [rsp+38h+var_C]
+00007FF72695CC2D  mov     cs:dword_7FF72ED32648, eax
+00007FF72695CC33  lea     rdx, aTeamHundredNin_6; "team_hundred_ninety_five"
+00007FF72695CC3A  lea     rcx, [rsp+38h+var_C]
+00007FF72695CC3F  mov     r8d, 20h ; ' '
+00007FF72695CC45  mov     r9b, 1
+00007FF72695CC48  call    sub_7FF72A2FA400
+00007FF72695CC4D  mov     eax, [rsp+38h+var_C]
+00007FF72695CC51  mov     cs:dword_7FF72ED3264C, eax
+00007FF72695CC57  lea     rdx, aTeamHundredNin_7; "team_hundred_ninety_six"
+00007FF72695CC5E  lea     rcx, [rsp+38h+var_C]
+00007FF72695CC63  mov     r8d, 20h ; ' '
+00007FF72695CC69  mov     r9b, 1
+00007FF72695CC6C  call    sub_7FF72A2FA400
+00007FF72695CC71  mov     eax, [rsp+38h+var_C]
+00007FF72695CC75  mov     cs:dword_7FF72ED32650, eax
+00007FF72695CC7B  lea     rdx, aTeamHundredNin_8; "team_hundred_ninety_seven"
+00007FF72695CC82  lea     rcx, [rsp+38h+var_C]
+00007FF72695CC87  mov     r8d, 20h ; ' '
+00007FF72695CC8D  mov     r9b, 1
+00007FF72695CC90  call    sub_7FF72A2FA400
+00007FF72695CC95  mov     eax, [rsp+38h+var_C]
+00007FF72695CC99  mov     cs:dword_7FF72ED32654, eax
+00007FF72695CC9F  lea     rdx, aTeamHundredNin_9; "team_hundred_ninety_eight"
+00007FF72695CCA6  lea     rcx, [rsp+38h+var_C]
+00007FF72695CCAB  mov     r8d, 20h ; ' '
+00007FF72695CCB1  mov     r9b, 1
+00007FF72695CCB4  call    sub_7FF72A2FA400
+00007FF72695CCB9  mov     eax, [rsp+38h+var_C]
+00007FF72695CCBD  mov     cs:dword_7FF72ED32658, eax
+00007FF72695CCC3  lea     rdx, aTeamHundredNin_10; "team_hundred_ninety_nine"
+00007FF72695CCCA  lea     rcx, [rsp+38h+var_C]
+00007FF72695CCCF  mov     r8d, 20h ; ' '
+00007FF72695CCD5  mov     r9b, 1
+00007FF72695CCD8  call    sub_7FF72A2FA400
+00007FF72695CCDD  mov     eax, [rsp+38h+var_C]
+00007FF72695CCE1  mov     cs:dword_7FF72ED3265C, eax
+00007FF72695CCE7  lea     rdx, aTeamTwoHundred; "team_two_hundred"
+00007FF72695CCEE  lea     rcx, [rsp+38h+var_C]
+00007FF72695CCF3  mov     r8d, 20h ; ' '
+00007FF72695CCF9  mov     r9b, 1
+00007FF72695CCFC  call    sub_7FF72A2FA400
+00007FF72695CD01  mov     eax, [rsp+38h+var_C]
+00007FF72695CD05  mov     cs:dword_7FF72ED32660, eax
+00007FF72695CD0B  lea     rdx, aSpectator; "spectator"
+00007FF72695CD12  lea     rcx, [rsp+38h+var_C]
+00007FF72695CD17  mov     r8d, 20h ; ' '
+00007FF72695CD1D  mov     r9b, 1
+00007FF72695CD20  call    sub_7FF72A2FA400
+00007FF72695CD25  mov     eax, [rsp+38h+var_C]
+00007FF72695CD29  mov     cs:dword_7FF72ED32664, eax
+00007FF72695CD2F  lea     rdx, aCodcaster; "codcaster"
+00007FF72695CD36  lea     rcx, [rsp+38h+var_C]
+00007FF72695CD3B  mov     r8d, 20h ; ' '
+00007FF72695CD41  mov     r9b, 1
+00007FF72695CD44  call    sub_7FF72A2FA400
+00007FF72695CD49  mov     eax, [rsp+38h+var_C]
+00007FF72695CD4D  mov     cs:dword_7FF72ED32668, eax
+00007FF72695CD53  lea     rdx, aTeamBigMapAgen; "team_big_map_agent"
+00007FF72695CD5A  lea     rcx, [rsp+38h+var_C]
+00007FF72695CD5F  mov     r8d, 20h ; ' '
+00007FF72695CD65  mov     r9b, 1
+00007FF72695CD68  call    sub_7FF72A2FA400
+00007FF72695CD6D  mov     eax, [rsp+38h+var_C]
+00007FF72695CD71  mov     cs:dword_7FF72ED3266C, eax
+00007FF72695CD77  lea     rdx, aTeamRandom; "team_random"
+00007FF72695CD7E  lea     rcx, [rsp+38h+var_C]
+00007FF72695CD83  mov     r8d, 20h ; ' '
+00007FF72695CD89  mov     r9b, 1
+00007FF72695CD8C  call    sub_7FF72A2FA400
+00007FF72695CD91  mov     eax, [rsp+38h+var_C]
+00007FF72695CD95  mov     cs:dword_7FF72ED32670, eax
+00007FF72695CD9B  lea     rdx, aSlowRadar; "slow_radar"
+00007FF72695CDA2  lea     rcx, [rsp+38h+var_C]
+00007FF72695CDA7  mov     r8d, 20h ; ' '
+00007FF72695CDAD  mov     r9b, 1
+00007FF72695CDB0  call    sub_7FF72A2FA400
+00007FF72695CDB5  mov     eax, [rsp+38h+var_C]
+00007FF72695CDB9  mov     cs:dword_7FF72ED32674, eax
+00007FF72695CDBF  lea     rdx, aNormalRadar; "normal_radar"
+00007FF72695CDC6  lea     rcx, [rsp+38h+var_C]
+00007FF72695CDCB  mov     r8d, 20h ; ' '
+00007FF72695CDD1  mov     r9b, 1
+00007FF72695CDD4  call    sub_7FF72A2FA400
+00007FF72695CDD9  mov     eax, [rsp+38h+var_C]
+00007FF72695CDDD  mov     cs:dword_7FF72ED32678, eax
+00007FF72695CDE3  lea     rdx, aFastRadar; "fast_radar"
+00007FF72695CDEA  lea     rcx, [rsp+38h+var_C]
+00007FF72695CDEF  mov     r8d, 20h ; ' '
+00007FF72695CDF5  mov     r9b, 1
+00007FF72695CDF8  call    sub_7FF72A2FA400
+00007FF72695CDFD  mov     eax, [rsp+38h+var_C]
+00007FF72695CE01  mov     cs:dword_7FF72ED3267C, eax
+00007FF72695CE07  lea     rdx, aConstantRadar; "constant_radar"
+00007FF72695CE0E  lea     rcx, [rsp+38h+var_C]
+00007FF72695CE13  mov     r8d, 20h ; ' '
+00007FF72695CE19  mov     r9b, 1
+00007FF72695CE1C  call    sub_7FF72A2FA400
+00007FF72695CE21  mov     eax, [rsp+38h+var_C]
+00007FF72695CE25  mov     cs:dword_7FF72ED32680, eax
+00007FF72695CE2B  lea     rdx, aGrenadeOn; "grenade_on"
+00007FF72695CE32  lea     rcx, [rsp+38h+var_C]
+00007FF72695CE37  mov     r8d, 20h ; ' '
+00007FF72695CE3D  mov     r9b, 1
+00007FF72695CE40  call    sub_7FF72A2FA400
+00007FF72695CE45  mov     eax, [rsp+38h+var_C]
+00007FF72695CE49  mov     cs:dword_7FF72ED32684, eax
+00007FF72695CE4F  lea     rdx, aGrenadeOff; "grenade_off"
+00007FF72695CE56  lea     rcx, [rsp+38h+var_C]
+00007FF72695CE5B  mov     r8d, 20h ; ' '
+00007FF72695CE61  mov     r9b, 1
+00007FF72695CE64  call    sub_7FF72A2FA400
+00007FF72695CE69  mov     eax, [rsp+38h+var_C]
+00007FF72695CE6D  mov     cs:dword_7FF72ED32688, eax
+00007FF72695CE73  lea     rdx, aAkimboOn; "akimbo_on"
+00007FF72695CE7A  lea     rcx, [rsp+38h+var_C]
+00007FF72695CE7F  mov     r8d, 20h ; ' '
+00007FF72695CE85  mov     r9b, 1
+00007FF72695CE88  call    sub_7FF72A2FA400
+00007FF72695CE8D  mov     eax, [rsp+38h+var_C]
+00007FF72695CE91  mov     cs:dword_7FF72ED3268C, eax
+00007FF72695CE97  lea     rdx, aAkimboOff; "akimbo_off"
+00007FF72695CE9E  lea     rcx, [rsp+38h+var_C]
+00007FF72695CEA3  mov     r8d, 20h ; ' '
+00007FF72695CEA9  mov     r9b, 1
+00007FF72695CEAC  call    sub_7FF72A2FA400
+00007FF72695CEB1  mov     eax, [rsp+38h+var_C]
+00007FF72695CEB5  mov     cs:dword_7FF72ED32690, eax
+00007FF72695CEBB  lea     rdx, aPhoneOn; "phone_on"
+00007FF72695CEC2  lea     rcx, [rsp+38h+var_C]
+00007FF72695CEC7  mov     r8d, 20h ; ' '
+00007FF72695CECD  mov     r9b, 1
+00007FF72695CED0  call    sub_7FF72A2FA400
+00007FF72695CED5  mov     eax, [rsp+38h+var_C]
+00007FF72695CED9  mov     cs:dword_7FF72ED32694, eax
+00007FF72695CEDF  lea     rdx, aPhoneOff; "phone_off"
+00007FF72695CEE6  lea     rcx, [rsp+38h+var_C]
+00007FF72695CEEB  mov     r8d, 20h ; ' '
+00007FF72695CEF1  mov     r9b, 1
+00007FF72695CEF4  call    sub_7FF72A2FA400
+00007FF72695CEF9  mov     eax, [rsp+38h+var_C]
+00007FF72695CEFD  mov     cs:dword_7FF72ED32698, eax
+00007FF72695CF03  lea     rdx, aRocketOn; "rocket_on"
+00007FF72695CF0A  lea     rcx, [rsp+38h+var_C]
+00007FF72695CF0F  mov     r8d, 20h ; ' '
+00007FF72695CF15  mov     r9b, 1
+00007FF72695CF18  call    sub_7FF72A2FA400
+00007FF72695CF1D  mov     eax, [rsp+38h+var_C]
+00007FF72695CF21  mov     cs:dword_7FF72ED3269C, eax
+00007FF72695CF27  lea     rdx, aRocketOff; "rocket_off"
+00007FF72695CF2E  lea     rcx, [rsp+38h+var_C]
+00007FF72695CF33  mov     r8d, 20h ; ' '
+00007FF72695CF39  mov     r9b, 1
+00007FF72695CF3C  call    sub_7FF72A2FA400
+00007FF72695CF41  mov     eax, [rsp+38h+var_C]
+00007FF72695CF45  mov     cs:dword_7FF72ED326A0, eax
+00007FF72695CF4B  lea     rdx, aScore; "score"
+00007FF72695CF52  lea     rcx, [rsp+38h+var_C]
+00007FF72695CF57  mov     r8d, 20h ; ' '
+00007FF72695CF5D  mov     r9b, 1
+00007FF72695CF60  call    sub_7FF72A2FA400
+00007FF72695CF65  mov     eax, [rsp+38h+var_C]
+00007FF72695CF69  mov     cs:dword_7FF72ED326A4, eax
+00007FF72695CF6F  lea     rdx, aKills; "kills"
+00007FF72695CF76  lea     rcx, [rsp+38h+var_C]
+00007FF72695CF7B  mov     r8d, 20h ; ' '
+00007FF72695CF81  mov     r9b, 1
+00007FF72695CF84  call    sub_7FF72A2FA400
+00007FF72695CF89  mov     eax, [rsp+38h+var_C]
+00007FF72695CF8D  mov     cs:dword_7FF72ED326A8, eax
+00007FF72695CF93  lea     rdx, aAssists; "assists"
+00007FF72695CF9A  lea     rcx, [rsp+38h+var_C]
+00007FF72695CF9F  mov     r8d, 20h ; ' '
+00007FF72695CFA5  mov     r9b, 1
+00007FF72695CFA8  call    sub_7FF72A2FA400
+00007FF72695CFAD  mov     eax, [rsp+38h+var_C]
+00007FF72695CFB1  mov     cs:dword_7FF72ED326AC, eax
+00007FF72695CFB7  lea     rdx, aHardcoremodeon; "hardcoreModeOn"
+00007FF72695CFBE  lea     rcx, [rsp+38h+var_C]
+00007FF72695CFC3  mov     r8d, 20h ; ' '
+00007FF72695CFC9  mov     r9b, 1
+00007FF72695CFCC  call    sub_7FF72A2FA400
+00007FF72695CFD1  mov     eax, [rsp+38h+var_C]
+00007FF72695CFD5  mov     cs:dword_7FF72ED326B0, eax
+00007FF72695CFDB  lea     rdx, aGulag; "gulag"
+00007FF72695CFE2  lea     rcx, [rsp+38h+var_C]
+00007FF72695CFE7  mov     r8d, 20h ; ' '
+00007FF72695CFED  mov     r9b, 1
+00007FF72695CFF0  call    sub_7FF72A2FA400
+00007FF72695CFF5  mov     eax, [rsp+38h+var_C]
+00007FF72695CFF9  mov     cs:dword_7FF72ED326B4, eax
+00007FF72695CFFF  lea     rdx, aAllowwzfavorit; "allowWZFavoriteBuilds"
+00007FF72695D006  lea     rcx, [rsp+38h+var_C]
+00007FF72695D00B  mov     r8d, 20h ; ' '
+00007FF72695D011  mov     r9b, 1
+00007FF72695D014  call    sub_7FF72A2FA400
+00007FF72695D019  mov     eax, [rsp+38h+var_C]
+00007FF72695D01D  mov     cs:dword_7FF72ED326B8, eax
+00007FF72695D023  lea     rdx, aTacticalmode; "tacticalMode"
+00007FF72695D02A  lea     rcx, [rsp+38h+var_C]
+00007FF72695D02F  mov     r8d, 20h ; ' '
+00007FF72695D035  mov     r9b, 1
+00007FF72695D038  call    sub_7FF72A2FA400
+00007FF72695D03D  mov     eax, [rsp+38h+var_C]
+00007FF72695D041  mov     cs:dword_7FF72ED326BC, eax
+00007FF72695D047  lea     rdx, aActionslot5; "actionslot5"
+00007FF72695D04E  lea     rcx, [rsp+38h+var_C]
+00007FF72695D053  mov     r8d, 20h ; ' '
+00007FF72695D059  mov     r9b, 1
+00007FF72695D05C  call    sub_7FF72A2FA400
+00007FF72695D061  mov     eax, [rsp+38h+var_C]
+00007FF72695D065  mov     cs:dword_7FF72ED326C0, eax
+00007FF72695D06B  lea     rdx, aActionslot6; "actionslot6"
+00007FF72695D072  lea     rcx, [rsp+38h+var_C]
+00007FF72695D077  mov     r8d, 20h ; ' '
+00007FF72695D07D  mov     r9b, 1
+00007FF72695D080  call    sub_7FF72A2FA400
+00007FF72695D085  mov     eax, [rsp+38h+var_C]
+00007FF72695D089  mov     cs:dword_7FF72ED326C4, eax
+00007FF72695D08F  lea     rdx, aActionslot7; "actionslot7"
+00007FF72695D096  lea     rcx, [rsp+38h+var_C]
+00007FF72695D09B  mov     r8d, 20h ; ' '
+00007FF72695D0A1  mov     r9b, 1
+00007FF72695D0A4  call    sub_7FF72A2FA400
+00007FF72695D0A9  mov     eax, [rsp+38h+var_C]
+00007FF72695D0AD  mov     cs:dword_7FF72ED326C8, eax
+00007FF72695D0B3  lea     rdx, aAi; "ai"
+00007FF72695D0BA  lea     rcx, [rsp+38h+var_C]
+00007FF72695D0BF  mov     r8d, 20h ; ' '
+00007FF72695D0C5  mov     r9b, 1
+00007FF72695D0C8  call    sub_7FF72A2FA400
+00007FF72695D0CD  mov     eax, [rsp+38h+var_C]
+00007FF72695D0D1  mov     cs:dword_7FF72ED326CC, eax
+00007FF72695D0D7  lea     rdx, aAgent; "agent"
+00007FF72695D0DE  lea     rcx, [rsp+38h+var_C]
+00007FF72695D0E3  mov     r8d, 20h ; ' '
+00007FF72695D0E9  mov     r9b, 1
+00007FF72695D0EC  call    sub_7FF72A2FA400
+00007FF72695D0F1  mov     eax, [rsp+38h+var_C]
+00007FF72695D0F5  mov     cs:dword_7FF72ED326D0, eax
+00007FF72695D0FB  lea     rdx, aTime; "time"
+00007FF72695D102  lea     rcx, [rsp+38h+var_C]
+00007FF72695D107  mov     r8d, 20h ; ' '
+00007FF72695D10D  mov     r9b, 1
+00007FF72695D110  call    sub_7FF72A2FA400
+00007FF72695D115  mov     eax, [rsp+38h+var_C]
+00007FF72695D119  mov     cs:dword_7FF72ED326D4, eax
+00007FF72695D11F  lea     rdx, aDowns; "downs"
+00007FF72695D126  lea     rcx, [rsp+38h+var_C]
+00007FF72695D12B  mov     r8d, 20h ; ' '
+00007FF72695D131  mov     r9b, 1
+00007FF72695D134  call    sub_7FF72A2FA400
+00007FF72695D139  mov     eax, [rsp+38h+var_C]
+00007FF72695D13D  mov     cs:dword_7FF72ED326D8, eax
+00007FF72695D143  lea     rdx, aFriendlyfire; "friendlyFire"
+00007FF72695D14A  lea     rcx, [rsp+38h+var_C]
+00007FF72695D14F  mov     r8d, 20h ; ' '
+00007FF72695D155  mov     r9b, 1
+00007FF72695D158  call    sub_7FF72A2FA400
+00007FF72695D15D  mov     eax, [rsp+38h+var_C]
+00007FF72695D161  mov     cs:dword_7FF72ED326DC, eax
+00007FF72695D167  lea     rdx, aCodeMove; "code_move"
+00007FF72695D16E  lea     rcx, [rsp+38h+var_C]
+00007FF72695D173  mov     r8d, 20h ; ' '
+00007FF72695D179  mov     r9b, 1
+00007FF72695D17C  call    sub_7FF72A2FA400
+00007FF72695D181  mov     eax, [rsp+38h+var_C]
+00007FF72695D185  mov     cs:dword_7FF72ED326E0, eax
+00007FF72695D18B  lea     rdx, aPathBlocked; "path_blocked"
+00007FF72695D192  lea     rcx, [rsp+38h+var_C]
+00007FF72695D197  mov     r8d, 20h ; ' '
+00007FF72695D19D  mov     r9b, 1
+00007FF72695D1A0  call    sub_7FF72A2FA400
+00007FF72695D1A5  mov     eax, [rsp+38h+var_C]
+00007FF72695D1A9  mov     cs:dword_7FF72ED326E4, eax
+00007FF72695D1AF  lea     rdx, aGametype_0; "gametype"
+00007FF72695D1B6  lea     rcx, [rsp+38h+var_C]
+00007FF72695D1BB  mov     r8d, 20h ; ' '
+00007FF72695D1C1  mov     r9b, 1
+00007FF72695D1C4  call    sub_7FF72A2FA400
+00007FF72695D1C9  mov     eax, [rsp+38h+var_C]
+00007FF72695D1CD  mov     cs:dword_7FF72ED326E8, eax
+00007FF72695D1D3  lea     rdx, aRecipename; "recipeName"
+00007FF72695D1DA  lea     rcx, [rsp+38h+var_C]
+00007FF72695D1DF  mov     r8d, 20h ; ' '
+00007FF72695D1E5  mov     r9b, 1
+00007FF72695D1E8  call    sub_7FF72A2FA400
+00007FF72695D1ED  mov     eax, [rsp+38h+var_C]
+00007FF72695D1F1  mov     cs:dword_7FF72ED326EC, eax
+00007FF72695D1F7  lea     rdx, aRecipedescript; "recipeDescription"
+00007FF72695D1FE  lea     rcx, [rsp+38h+var_C]
+00007FF72695D203  mov     r8d, 20h ; ' '
+00007FF72695D209  mov     r9b, 1
+00007FF72695D20C  call    sub_7FF72A2FA400
+00007FF72695D211  mov     eax, [rsp+38h+var_C]
+00007FF72695D215  mov     cs:dword_7FF72ED326F0, eax
+00007FF72695D21B  lea     rdx, aUsedevlivereci; "useDevLiveRecipeSplit"
+00007FF72695D222  lea     rcx, [rsp+38h+var_C]
+00007FF72695D227  mov     r8d, 20h ; ' '
+00007FF72695D22D  mov     r9b, 1
+00007FF72695D230  call    sub_7FF72A2FA400
+00007FF72695D235  mov     eax, [rsp+38h+var_C]
+00007FF72695D239  mov     cs:dword_7FF72ED326F4, eax
+00007FF72695D23F  lea     rdx, aCommonoption; "commonOption"
+00007FF72695D246  lea     rcx, [rsp+38h+var_C]
+00007FF72695D24B  mov     r8d, 20h ; ' '
+00007FF72695D251  mov     r9b, 1
+00007FF72695D254  call    sub_7FF72A2FA400
+00007FF72695D259  mov     eax, [rsp+38h+var_C]
+00007FF72695D25D  mov     cs:dword_7FF72ED326F8, eax
+00007FF72695D263  lea     rdx, aEogplayer; "EoGPlayer"
+00007FF72695D26A  lea     rcx, [rsp+38h+var_C]
+00007FF72695D26F  mov     r8d, 20h ; ' '
+00007FF72695D275  mov     r9b, 1
+00007FF72695D278  call    sub_7FF72A2FA400
+00007FF72695D27D  mov     eax, [rsp+38h+var_C]
+00007FF72695D281  mov     cs:dword_7FF72ED326FC, eax
+00007FF72695D287  lea     rdx, aWeaponrestrict; "weaponRestricted"
+00007FF72695D28E  lea     rcx, [rsp+38h+var_C]
+00007FF72695D293  mov     r8d, 20h ; ' '
+00007FF72695D299  mov     r9b, 1
+00007FF72695D29C  call    sub_7FF72A2FA400
+00007FF72695D2A1  mov     eax, [rsp+38h+var_C]
+00007FF72695D2A5  mov     cs:dword_7FF72ED32700, eax
+00007FF72695D2AB  lea     rdx, aWeaponclassres; "weaponClassRestricted"
+00007FF72695D2B2  lea     rcx, [rsp+38h+var_C]
+00007FF72695D2B7  mov     r8d, 20h ; ' '
+00007FF72695D2BD  mov     r9b, 1
+00007FF72695D2C0  call    sub_7FF72A2FA400
+00007FF72695D2C5  mov     eax, [rsp+38h+var_C]
+00007FF72695D2C9  mov     cs:dword_7FF72ED32704, eax
+00007FF72695D2CF  lea     rdx, aAttachmentrest; "attachmentRestricted"
+00007FF72695D2D6  lea     rcx, [rsp+38h+var_C]
+00007FF72695D2DB  mov     r8d, 20h ; ' '
+00007FF72695D2E1  mov     r9b, 1
+00007FF72695D2E4  call    sub_7FF72A2FA400
+00007FF72695D2E9  mov     eax, [rsp+38h+var_C]
+00007FF72695D2ED  mov     cs:dword_7FF72ED32708, eax
+00007FF72695D2F3  lea     rdx, aAttachmentrest_0; "attachmentRestrictedPerWeapon"
+00007FF72695D2FA  lea     rcx, [rsp+38h+var_C]
+00007FF72695D2FF  mov     r8d, 20h ; ' '
+00007FF72695D305  mov     r9b, 1
+00007FF72695D308  call    sub_7FF72A2FA400
+00007FF72695D30D  mov     eax, [rsp+38h+var_C]
+00007FF72695D311  mov     cs:dword_7FF72ED3270C, eax
+00007FF72695D317  lea     rdx, aAttachmentclas; "attachmentClassRestricted"
+00007FF72695D31E  lea     rcx, [rsp+38h+var_C]
+00007FF72695D323  mov     r8d, 20h ; ' '
+00007FF72695D329  mov     r9b, 1
+00007FF72695D32C  call    sub_7FF72A2FA400
+00007FF72695D331  mov     eax, [rsp+38h+var_C]
+00007FF72695D335  mov     cs:dword_7FF72ED32710, eax
+00007FF72695D33B  lea     rdx, aPerkrestricted; "perkRestricted"
+00007FF72695D342  lea     rcx, [rsp+38h+var_C]
+00007FF72695D347  mov     r8d, 20h ; ' '
+00007FF72695D34D  mov     r9b, 1
+00007FF72695D350  call    sub_7FF72A2FA400
+00007FF72695D355  mov     eax, [rsp+38h+var_C]
+00007FF72695D359  mov     cs:dword_7FF72ED32714, eax
+00007FF72695D35F  lea     rdx, aEquipmentrestr; "equipmentRestricted"
+00007FF72695D366  lea     rcx, [rsp+38h+var_C]
+00007FF72695D36B  mov     r8d, 20h ; ' '
+00007FF72695D371  mov     r9b, 1
+00007FF72695D374  call    sub_7FF72A2FA400
+00007FF72695D379  mov     eax, [rsp+38h+var_C]
+00007FF72695D37D  mov     cs:dword_7FF72ED32718, eax
+00007FF72695D383  lea     rdx, aKillstreakrest; "killstreakRestricted"
+00007FF72695D38A  lea     rcx, [rsp+38h+var_C]
+00007FF72695D38F  mov     r8d, 20h ; ' '
+00007FF72695D395  mov     r9b, 1
+00007FF72695D398  call    sub_7FF72A2FA400
+00007FF72695D39D  mov     eax, [rsp+38h+var_C]
+00007FF72695D3A1  mov     cs:dword_7FF72ED3271C, eax
+00007FF72695D3A7  lea     rdx, aProkillstreakr; "proKillstreakRestricted"
+00007FF72695D3AE  lea     rcx, [rsp+38h+var_C]
+00007FF72695D3B3  mov     r8d, 20h ; ' '
+00007FF72695D3B9  mov     r9b, 1
+00007FF72695D3BC  call    sub_7FF72A2FA400
+00007FF72695D3C1  mov     eax, [rsp+38h+var_C]
+00007FF72695D3C5  mov     cs:dword_7FF72ED32720, eax
+00007FF72695D3CB  lea     rdx, aSuperrestricte; "superRestricted"
+00007FF72695D3D2  lea     rcx, [rsp+38h+var_C]
+00007FF72695D3D7  mov     r8d, 20h ; ' '
+00007FF72695D3DD  mov     r9b, 1
+00007FF72695D3E0  call    sub_7FF72A2FA400
+00007FF72695D3E5  mov     eax, [rsp+38h+var_C]
+00007FF72695D3E9  mov     cs:dword_7FF72ED32724, eax
+00007FF72695D3EF  lea     rdx, aWildcardrestri; "wildcardRestricted"
+00007FF72695D3F6  lea     rcx, [rsp+38h+var_C]
+00007FF72695D3FB  mov     r8d, 20h ; ' '
+00007FF72695D401  mov     r9b, 1
+00007FF72695D404  call    sub_7FF72A2FA400
+00007FF72695D409  mov     eax, [rsp+38h+var_C]
+00007FF72695D40D  mov     cs:dword_7FF72ED32728, eax
+00007FF72695D413  lea     rdx, aSpawntimeMsfro; "spawnTime_msFromMatchStart"
+00007FF72695D41A  lea     rcx, [rsp+38h+var_C]
+00007FF72695D41F  mov     r8d, 20h ; ' '
+00007FF72695D425  mov     r9b, 1
+00007FF72695D428  call    sub_7FF72A2FA400
+00007FF72695D42D  mov     eax, [rsp+38h+var_C]
+00007FF72695D431  mov     cs:dword_7FF72ED3272C, eax
+00007FF72695D437  lea     rdx, aAttacker; "attacker"
+00007FF72695D43E  lea     rcx, [rsp+38h+var_C]
+00007FF72695D443  mov     r8d, 20h ; ' '
+00007FF72695D449  mov     r9b, 1
+00007FF72695D44C  call    sub_7FF72A2FA400
+00007FF72695D451  mov     eax, [rsp+38h+var_C]
+00007FF72695D455  mov     cs:dword_7FF72ED32730, eax
+00007FF72695D45B  lea     rdx, aDeathtimeMsfro; "deathTime_msFromMatchStart"
+00007FF72695D462  lea     rcx, [rsp+38h+var_C]
+00007FF72695D467  mov     r8d, 20h ; ' '
+00007FF72695D46D  mov     r9b, 1
+00007FF72695D470  call    sub_7FF72A2FA400
+00007FF72695D475  mov     eax, [rsp+38h+var_C]
+00007FF72695D479  mov     cs:dword_7FF72ED32734, eax
+00007FF72695D47F  lea     rdx, aMostkilledplay; "mostKilledPlayer"
+00007FF72695D486  lea     rcx, [rsp+38h+var_C]
+00007FF72695D48B  mov     r8d, 20h ; ' '
+00007FF72695D491  mov     r9b, 1
+00007FF72695D494  call    sub_7FF72A2FA400
+00007FF72695D499  mov     eax, [rsp+38h+var_C]
+00007FF72695D49D  mov     cs:dword_7FF72ED32738, eax
+00007FF72695D4A3  lea     rdx, aMostkilledplay_0; "mostKilledPlayerKills"
+00007FF72695D4AA  lea     rcx, [rsp+38h+var_C]
+00007FF72695D4AF  mov     r8d, 20h ; ' '
+00007FF72695D4B5  mov     r9b, 1
+00007FF72695D4B8  call    sub_7FF72A2FA400
+00007FF72695D4BD  mov     eax, [rsp+38h+var_C]
+00007FF72695D4C1  mov     cs:dword_7FF72ED3273C, eax
+00007FF72695D4C7  lea     rdx, aMostkilledplay_1; "mostKilledPlayerDeaths"
+00007FF72695D4CE  lea     rcx, [rsp+38h+var_C]
+00007FF72695D4D3  mov     r8d, 20h ; ' '
+00007FF72695D4D9  mov     r9b, 1
+00007FF72695D4DC  call    sub_7FF72A2FA400
+00007FF72695D4E1  mov     eax, [rsp+38h+var_C]
+00007FF72695D4E5  mov     cs:dword_7FF72ED32740, eax
+00007FF72695D4EB  lea     rdx, aNemesis; "nemesis"
+00007FF72695D4F2  lea     rcx, [rsp+38h+var_C]
+00007FF72695D4F7  mov     r8d, 20h ; ' '
+00007FF72695D4FD  mov     r9b, 1
+00007FF72695D500  call    sub_7FF72A2FA400
+00007FF72695D505  mov     eax, [rsp+38h+var_C]
+00007FF72695D509  mov     cs:dword_7FF72ED32744, eax
+00007FF72695D50F  lea     rdx, aNemesiskills; "nemesisKills"
+00007FF72695D516  lea     rcx, [rsp+38h+var_C]
+00007FF72695D51B  mov     r8d, 20h ; ' '
+00007FF72695D521  mov     r9b, 1
+00007FF72695D524  call    sub_7FF72A2FA400
+00007FF72695D529  mov     eax, [rsp+38h+var_C]
+00007FF72695D52D  mov     cs:dword_7FF72ED32748, eax
+00007FF72695D533  lea     rdx, aNemesisdeaths; "nemesisDeaths"
+00007FF72695D53A  lea     rcx, [rsp+38h+var_C]
+00007FF72695D53F  mov     r8d, 20h ; ' '
+00007FF72695D545  mov     r9b, 1
+00007FF72695D548  call    sub_7FF72A2FA400
+00007FF72695D54D  mov     eax, [rsp+38h+var_C]
+00007FF72695D551  mov     cs:dword_7FF72ED3274C, eax
+00007FF72695D557  lea     rdx, aBoostingscore; "boostingScore"
+00007FF72695D55E  lea     rcx, [rsp+38h+var_C]
+00007FF72695D563  mov     r8d, 20h ; ' '
+00007FF72695D569  mov     r9b, 1
+00007FF72695D56C  call    sub_7FF72A2FA400
+00007FF72695D571  mov     eax, [rsp+38h+var_C]
+00007FF72695D575  mov     cs:dword_7FF72ED32750, eax
+00007FF72695D57B  lea     rdx, aEnd_0; "end"
+00007FF72695D582  lea     rcx, [rsp+38h+var_C]
+00007FF72695D587  mov     r8d, 20h ; ' '
+00007FF72695D58D  mov     r9b, 1
+00007FF72695D590  call    sub_7FF72A2FA400
+00007FF72695D595  mov     eax, [rsp+38h+var_C]
+00007FF72695D599  mov     cs:dword_7FF72ED32754, eax
+00007FF72695D59F  lea     rdx, aStart_0; "start"
+00007FF72695D5A6  lea     rcx, [rsp+38h+var_C]
+00007FF72695D5AB  mov     r8d, 20h ; ' '
+00007FF72695D5B1  mov     r9b, 1
+00007FF72695D5B4  call    sub_7FF72A2FA400
+00007FF72695D5B9  mov     eax, [rsp+38h+var_C]
+00007FF72695D5BD  mov     cs:dword_7FF72ED32758, eax
+00007FF72695D5C3  lea     rdx, aInfoVolumeGrap; "info_volume_grapple"
+00007FF72695D5CA  lea     rcx, [rsp+38h+var_C]
+00007FF72695D5CF  mov     r8d, 20h ; ' '
+00007FF72695D5D5  mov     r9b, 1
+00007FF72695D5D8  call    sub_7FF72A2FA400
+00007FF72695D5DD  mov     eax, [rsp+38h+var_C]
+00007FF72695D5E1  mov     cs:dword_7FF72ED3275C, eax
+00007FF72695D5E7  lea     rdx, aPartname; "partName"
+00007FF72695D5EE  lea     rcx, [rsp+38h+var_C]
+00007FF72695D5F3  mov     r8d, 20h ; ' '
+00007FF72695D5F9  mov     r9b, 1
+00007FF72695D5FC  call    sub_7FF72A2FA400
+00007FF72695D601  mov     eax, [rsp+38h+var_C]
+00007FF72695D605  mov     cs:dword_7FF72ED32760, eax
+00007FF72695D60B  lea     rdx, aMiscTurret; "misc_turret"
+00007FF72695D612  lea     rcx, [rsp+38h+var_C]
+00007FF72695D617  mov     r8d, 20h ; ' '
+00007FF72695D61D  mov     r9b, 1
+00007FF72695D620  call    sub_7FF72A2FA400
+00007FF72695D625  mov     eax, [rsp+38h+var_C]
+00007FF72695D629  mov     cs:dword_7FF72ED32764, eax
+00007FF72695D62F  lea     rdx, aPhysicscontent_24; "physicscontents_explosionclip"
+00007FF72695D636  lea     rcx, [rsp+38h+var_C]
+00007FF72695D63B  mov     r8d, 20h ; ' '
+00007FF72695D641  mov     r9b, 1
+00007FF72695D644  call    sub_7FF72A2FA400
+00007FF72695D649  mov     eax, [rsp+38h+var_C]
+00007FF72695D64D  mov     cs:dword_7FF72ED32768, eax
+00007FF72695D653  lea     rdx, aSeat; "seat"
+00007FF72695D65A  lea     rcx, [rsp+38h+var_C]
+00007FF72695D65F  mov     r8d, 20h ; ' '
+00007FF72695D665  mov     r9b, 1
+00007FF72695D668  call    sub_7FF72A2FA400
+00007FF72695D66D  mov     eax, [rsp+38h+var_C]
+00007FF72695D671  mov     cs:dword_7FF72ED3276C, eax
+00007FF72695D677  lea     rdx, aZipline; "zipline"
+00007FF72695D67E  lea     rcx, [rsp+38h+var_C]
+00007FF72695D683  mov     r8d, 20h ; ' '
+00007FF72695D689  mov     r9b, 1
+00007FF72695D68C  call    sub_7FF72A2FA400
+00007FF72695D691  mov     eax, [rsp+38h+var_C]
+00007FF72695D695  mov     cs:dword_7FF72ED32770, eax
+00007FF72695D69B  lea     rdx, aAxeOn; "axe_on"
+00007FF72695D6A2  lea     rcx, [rsp+38h+var_C]
+00007FF72695D6A7  mov     r8d, 20h ; ' '
+00007FF72695D6AD  mov     r9b, 1
+00007FF72695D6B0  call    sub_7FF72A2FA400
+00007FF72695D6B5  mov     eax, [rsp+38h+var_C]
+00007FF72695D6B9  mov     cs:dword_7FF72ED32774, eax
+00007FF72695D6BF  lea     rdx, aAxeOff; "axe_off"
+00007FF72695D6C6  lea     rcx, [rsp+38h+var_C]
+00007FF72695D6CB  mov     r8d, 20h ; ' '
+00007FF72695D6D1  mov     r9b, 1
+00007FF72695D6D4  call    sub_7FF72A2FA400
+00007FF72695D6D9  mov     eax, [rsp+38h+var_C]
+00007FF72695D6DD  mov     cs:dword_7FF72ED32778, eax
+00007FF72695D6E3  lea     rdx, aCombosequence; "combosequence"
+00007FF72695D6EA  lea     rcx, [rsp+38h+var_C]
+00007FF72695D6EF  mov     r8d, 20h ; ' '
+00007FF72695D6F5  mov     r9b, 1
+00007FF72695D6F8  call    sub_7FF72A2FA400
+00007FF72695D6FD  mov     eax, [rsp+38h+var_C]
+00007FF72695D701  mov     cs:dword_7FF72ED3277C, eax
+00007FF72695D707  lea     rdx, aMountNone; "mount_none"
+00007FF72695D70E  lea     rcx, [rsp+38h+var_C]
+00007FF72695D713  mov     r8d, 20h ; ' '
+00007FF72695D719  mov     r9b, 1
+00007FF72695D71C  call    sub_7FF72A2FA400
+00007FF72695D721  mov     eax, [rsp+38h+var_C]
+00007FF72695D725  mov     cs:dword_7FF72ED32780, eax
+00007FF72695D72B  lea     rdx, aMountTop; "mount_top"
+00007FF72695D732  lea     rcx, [rsp+38h+var_C]
+00007FF72695D737  mov     r8d, 20h ; ' '
+00007FF72695D73D  mov     r9b, 1
+00007FF72695D740  call    sub_7FF72A2FA400
+00007FF72695D745  mov     eax, [rsp+38h+var_C]
+00007FF72695D749  mov     cs:dword_7FF72ED32784, eax
+00007FF72695D74F  lea     rdx, aMountLeft; "mount_left"
+00007FF72695D756  lea     rcx, [rsp+38h+var_C]
+00007FF72695D75B  mov     r8d, 20h ; ' '
+00007FF72695D761  mov     r9b, 1
+00007FF72695D764  call    sub_7FF72A2FA400
+00007FF72695D769  mov     eax, [rsp+38h+var_C]
+00007FF72695D76D  mov     cs:dword_7FF72ED32788, eax
+00007FF72695D773  lea     rdx, aMountRight; "mount_right"
+00007FF72695D77A  lea     rcx, [rsp+38h+var_C]
+00007FF72695D77F  mov     r8d, 20h ; ' '
+00007FF72695D785  mov     r9b, 1
+00007FF72695D788  call    sub_7FF72A2FA400
+00007FF72695D78D  mov     eax, [rsp+38h+var_C]
+00007FF72695D791  mov     cs:dword_7FF72ED3278C, eax
+00007FF72695D797  lea     rdx, aMountBipod; "mount_bipod"
+00007FF72695D79E  lea     rcx, [rsp+38h+var_C]
+00007FF72695D7A3  mov     r8d, 20h ; ' '
+00007FF72695D7A9  mov     r9b, 1
+00007FF72695D7AC  call    sub_7FF72A2FA400
+00007FF72695D7B1  mov     eax, [rsp+38h+var_C]
+00007FF72695D7B5  mov     cs:dword_7FF72ED32790, eax
+00007FF72695D7BB  lea     rdx, aMountTopBipod; "mount_top_bipod"
+00007FF72695D7C2  lea     rcx, [rsp+38h+var_C]
+00007FF72695D7C7  mov     r8d, 20h ; ' '
+00007FF72695D7CD  mov     r9b, 1
+00007FF72695D7D0  call    sub_7FF72A2FA400
+00007FF72695D7D5  mov     eax, [rsp+38h+var_C]
+00007FF72695D7D9  mov     cs:dword_7FF72ED32794, eax
+00007FF72695D7DF  lea     rdx, aPhysicscontent_25; "physicscontents_soundclip"
+00007FF72695D7E6  lea     rcx, [rsp+38h+var_C]
+00007FF72695D7EB  mov     r8d, 20h ; ' '
+00007FF72695D7F1  mov     r9b, 1
+00007FF72695D7F4  call    sub_7FF72A2FA400
+00007FF72695D7F9  mov     eax, [rsp+38h+var_C]
+00007FF72695D7FD  mov     cs:dword_7FF72ED32798, eax
+00007FF72695D803  lea     rdx, aPhysicscontent_26; "physicscontents_soundreflect"
+00007FF72695D80A  lea     rcx, [rsp+38h+var_C]
+00007FF72695D80F  mov     r8d, 20h ; ' '
+00007FF72695D815  mov     r9b, 1
+00007FF72695D818  call    sub_7FF72A2FA400
+00007FF72695D81D  mov     eax, [rsp+38h+var_C]
+00007FF72695D821  mov     cs:dword_7FF72ED3279C, eax
+00007FF72695D827  lea     rdx, aPhysicscontent_27; "physicscontents_weatherclip"
+00007FF72695D82E  lea     rcx, [rsp+38h+var_C]
+00007FF72695D833  mov     r8d, 20h ; ' '
+00007FF72695D839  mov     r9b, 1
+00007FF72695D83C  call    sub_7FF72A2FA400
+00007FF72695D841  mov     eax, [rsp+38h+var_C]
+00007FF72695D845  mov     cs:dword_7FF72ED327A0, eax
+00007FF72695D84B  lea     rdx, aCloseBolt; "close_bolt"
+00007FF72695D852  lea     rcx, [rsp+38h+var_C]
+00007FF72695D857  mov     r8d, 20h ; ' '
+00007FF72695D85D  mov     r9b, 1
+00007FF72695D860  call    sub_7FF72A2FA400
+00007FF72695D865  mov     eax, [rsp+38h+var_C]
+00007FF72695D869  mov     cs:dword_7FF72ED327A4, eax
+00007FF72695D86F  lea     rdx, aBoltPulled; "bolt_pulled"
+00007FF72695D876  lea     rcx, [rsp+38h+var_C]
+00007FF72695D87B  mov     r8d, 20h ; ' '
+00007FF72695D881  mov     r9b, 1
+00007FF72695D884  call    sub_7FF72A2FA400
+00007FF72695D889  mov     eax, [rsp+38h+var_C]
+00007FF72695D88D  mov     cs:dword_7FF72ED327A8, eax
+00007FF72695D893  lea     rdx, aBad; "bad"
+00007FF72695D89A  lea     rcx, [rsp+38h+var_C]
+00007FF72695D89F  mov     r8d, 20h ; ' '
+00007FF72695D8A5  mov     r9b, 1
+00007FF72695D8A8  call    sub_7FF72A2FA400
+00007FF72695D8AD  mov     eax, [rsp+38h+var_C]
+00007FF72695D8B1  mov     cs:dword_7FF72ED327AC, eax
+00007FF72695D8B7  lea     rdx, aOk; "ok"
+00007FF72695D8BE  lea     rcx, [rsp+38h+var_C]
+00007FF72695D8C3  mov     r8d, 20h ; ' '
+00007FF72695D8C9  mov     r9b, 1
+00007FF72695D8CC  call    sub_7FF72A2FA400
+00007FF72695D8D1  mov     eax, [rsp+38h+var_C]
+00007FF72695D8D5  mov     cs:dword_7FF72ED327B0, eax
+00007FF72695D8DB  lea     rdx, aGood; "good"
+00007FF72695D8E2  lea     rcx, [rsp+38h+var_C]
+00007FF72695D8E7  mov     r8d, 20h ; ' '
+00007FF72695D8ED  mov     r9b, 1
+00007FF72695D8F0  call    sub_7FF72A2FA400
+00007FF72695D8F5  mov     eax, [rsp+38h+var_C]
+00007FF72695D8F9  mov     cs:dword_7FF72ED327B4, eax
+00007FF72695D8FF  lea     rdx, aXanimclothlcn; "xanimclothlcn"
+00007FF72695D906  lea     rcx, [rsp+38h+var_C]
+00007FF72695D90B  mov     r8d, 20h ; ' '
+00007FF72695D911  mov     r9b, 1
+00007FF72695D914  call    sub_7FF72A2FA400
+00007FF72695D919  mov     eax, [rsp+38h+var_C]
+00007FF72695D91D  mov     cs:dword_7FF72ED327B8, eax
+00007FF72695D923  lea     rdx, aHidecloth; "hidecloth"
+00007FF72695D92A  lea     rcx, [rsp+38h+var_C]
+00007FF72695D92F  mov     r8d, 20h ; ' '
+00007FF72695D935  mov     r9b, 1
+00007FF72695D938  call    sub_7FF72A2FA400
+00007FF72695D93D  mov     eax, [rsp+38h+var_C]
+00007FF72695D941  mov     cs:dword_7FF72ED327BC, eax
+00007FF72695D947  lea     rdx, aDegrees; "degrees"
+00007FF72695D94E  lea     rcx, [rsp+38h+var_C]
+00007FF72695D953  mov     r8d, 20h ; ' '
+00007FF72695D959  mov     r9b, 1
+00007FF72695D95C  call    sub_7FF72A2FA400
+00007FF72695D961  mov     eax, [rsp+38h+var_C]
+00007FF72695D965  mov     cs:dword_7FF72ED327C0, eax
+00007FF72695D96B  lea     rdx, aAimAnims; "aim_anims"
+00007FF72695D972  lea     rcx, [rsp+38h+var_C]
+00007FF72695D977  mov     r8d, 20h ; ' '
+00007FF72695D97D  mov     r9b, 1
+00007FF72695D980  call    sub_7FF72A2FA400
+00007FF72695D985  mov     eax, [rsp+38h+var_C]
+00007FF72695D989  mov     cs:dword_7FF72ED327C4, eax
+00007FF72695D98F  lea     rdx, aSlow; "slow"
+00007FF72695D996  lea     rcx, [rsp+38h+var_C]
+00007FF72695D99B  mov     r8d, 20h ; ' '
+00007FF72695D9A1  mov     r9b, 1
+00007FF72695D9A4  call    sub_7FF72A2FA400
+00007FF72695D9A9  mov     eax, [rsp+38h+var_C]
+00007FF72695D9AD  mov     cs:dword_7FF72ED327C8, eax
+00007FF72695D9B3  lea     rdx, aWobbleamplitud; "wobbleamplitude"
+00007FF72695D9BA  lea     rcx, [rsp+38h+var_C]
+00007FF72695D9BF  mov     r8d, 20h ; ' '
+00007FF72695D9C5  mov     r9b, 1
+00007FF72695D9C8  call    sub_7FF72A2FA400
+00007FF72695D9CD  mov     eax, [rsp+38h+var_C]
+00007FF72695D9D1  mov     cs:dword_7FF72ED327CC, eax
+00007FF72695D9D7  lea     rdx, aWobbleangledir; "wobbleangledir"
+00007FF72695D9DE  lea     rcx, [rsp+38h+var_C]
+00007FF72695D9E3  mov     r8d, 20h ; ' '
+00007FF72695D9E9  mov     r9b, 1
+00007FF72695D9EC  call    sub_7FF72A2FA400
+00007FF72695D9F1  mov     eax, [rsp+38h+var_C]
+00007FF72695D9F5  mov     cs:dword_7FF72ED327D0, eax
+00007FF72695D9FB  lea     rdx, aWobbleintensit; "wobbleintensity"
+00007FF72695DA02  lea     rcx, [rsp+38h+var_C]
+00007FF72695DA07  mov     r8d, 20h ; ' '
+00007FF72695DA0D  mov     r9b, 1
+00007FF72695DA10  call    sub_7FF72A2FA400
+00007FF72695DA15  mov     eax, [rsp+38h+var_C]
+00007FF72695DA19  mov     cs:dword_7FF72ED327D4, eax
+00007FF72695DA1F  lea     rdx, aStiffness; "stiffness"
+00007FF72695DA26  lea     rcx, [rsp+38h+var_C]
+00007FF72695DA2B  mov     r8d, 20h ; ' '
+00007FF72695DA31  mov     r9b, 1
+00007FF72695DA34  call    sub_7FF72A2FA400
+00007FF72695DA39  mov     eax, [rsp+38h+var_C]
+00007FF72695DA3D  mov     cs:dword_7FF72ED327D8, eax
+00007FF72695DA43  lea     rdx, aDamping; "damping"
+00007FF72695DA4A  lea     rcx, [rsp+38h+var_C]
+00007FF72695DA4F  mov     r8d, 20h ; ' '
+00007FF72695DA55  mov     r9b, 1
+00007FF72695DA58  call    sub_7FF72A2FA400
+00007FF72695DA5D  mov     eax, [rsp+38h+var_C]
+00007FF72695DA61  mov     cs:dword_7FF72ED327DC, eax
+00007FF72695DA67  lea     rdx, aRootbonename; "rootbonename"
+00007FF72695DA6E  lea     rcx, [rsp+38h+var_C]
+00007FF72695DA73  mov     r8d, 20h ; ' '
+00007FF72695DA79  mov     r9b, 1
+00007FF72695DA7C  call    sub_7FF72A2FA400
+00007FF72695DA81  mov     eax, [rsp+38h+var_C]
+00007FF72695DA85  mov     cs:dword_7FF72ED327E0, eax
+00007FF72695DA8B  lea     rdx, aBonename; "bonename"
+00007FF72695DA92  lea     rcx, [rsp+38h+var_C]
+00007FF72695DA97  mov     r8d, 20h ; ' '
+00007FF72695DA9D  mov     r9b, 1
+00007FF72695DAA0  call    sub_7FF72A2FA400
+00007FF72695DAA5  mov     eax, [rsp+38h+var_C]
+00007FF72695DAA9  mov     cs:dword_7FF72ED327E4, eax
+00007FF72695DAAF  lea     rdx, aBonenames; "bonenames"
+00007FF72695DAB6  lea     rcx, [rsp+38h+var_C]
+00007FF72695DABB  mov     r8d, 20h ; ' '
+00007FF72695DAC1  mov     r9b, 1
+00007FF72695DAC4  call    sub_7FF72A2FA400
+00007FF72695DAC9  mov     eax, [rsp+38h+var_C]
+00007FF72695DACD  mov     cs:dword_7FF72ED327E8, eax
+00007FF72695DAD3  lea     rdx, aBalancerpitch; "balancerpitch"
+00007FF72695DADA  lea     rcx, [rsp+38h+var_C]
+00007FF72695DADF  mov     r8d, 20h ; ' '
+00007FF72695DAE5  mov     r9b, 1
+00007FF72695DAE8  call    sub_7FF72A2FA400
+00007FF72695DAED  mov     eax, [rsp+38h+var_C]
+00007FF72695DAF1  mov     cs:dword_7FF72ED327EC, eax
+00007FF72695DAF7  lea     rdx, aBalancerroll; "balancerroll"
+00007FF72695DAFE  lea     rcx, [rsp+38h+var_C]
+00007FF72695DB03  mov     r8d, 20h ; ' '
+00007FF72695DB09  mov     r9b, 1
+00007FF72695DB0C  call    sub_7FF72A2FA400
+00007FF72695DB11  mov     eax, [rsp+38h+var_C]
+00007FF72695DB15  mov     cs:dword_7FF72ED327F0, eax
+00007FF72695DB1B  lea     rdx, aSkeletonconstr; "skeletonconstraints"
+00007FF72695DB22  lea     rcx, [rsp+38h+var_C]
+00007FF72695DB27  mov     r8d, 20h ; ' '
+00007FF72695DB2D  mov     r9b, 1
+00007FF72695DB30  call    sub_7FF72A2FA400
+00007FF72695DB35  mov     eax, [rsp+38h+var_C]
+00007FF72695DB39  mov     cs:dword_7FF72ED327F4, eax
+00007FF72695DB3F  lea     rdx, aLipflapanimtyp; "lipflapanimtype"
+00007FF72695DB46  lea     rcx, [rsp+38h+var_C]
+00007FF72695DB4B  mov     r8d, 20h ; ' '
+00007FF72695DB51  mov     r9b, 1
+00007FF72695DB54  call    sub_7FF72A2FA400
+00007FF72695DB59  mov     eax, [rsp+38h+var_C]
+00007FF72695DB5D  mov     cs:dword_7FF72ED327F8, eax
+00007FF72695DB63  lea     rdx, aEmotionanimtyp; "emotionanimtype"
+00007FF72695DB6A  lea     rcx, [rsp+38h+var_C]
+00007FF72695DB6F  mov     r8d, 20h ; ' '
+00007FF72695DB75  mov     r9b, 1
+00007FF72695DB78  call    sub_7FF72A2FA400
+00007FF72695DB7D  mov     eax, [rsp+38h+var_C]
+00007FF72695DB81  mov     cs:dword_7FF72ED327FC, eax
+00007FF72695DB87  lea     rdx, aVehicleacceler; "vehicleacceleration"
+00007FF72695DB8E  lea     rcx, [rsp+38h+var_C]
+00007FF72695DB93  mov     r8d, 20h ; ' '
+00007FF72695DB99  mov     r9b, 1
+00007FF72695DB9C  call    sub_7FF72A2FA400
+00007FF72695DBA1  mov     eax, [rsp+38h+var_C]
+00007FF72695DBA5  mov     cs:dword_7FF72ED32800, eax
+00007FF72695DBAB  lea     rdx, aZonea; "zoneA"
+00007FF72695DBB2  lea     rcx, [rsp+38h+var_C]
+00007FF72695DBB7  mov     r8d, 20h ; ' '
+00007FF72695DBBD  mov     r9b, 1
+00007FF72695DBC0  call    sub_7FF72A2FA400
+00007FF72695DBC5  mov     eax, [rsp+38h+var_C]
+00007FF72695DBC9  mov     cs:dword_7FF72ED32804, eax
+00007FF72695DBCF  lea     rdx, aZoneb; "zoneB"
+00007FF72695DBD6  lea     rcx, [rsp+38h+var_C]
+00007FF72695DBDB  mov     r8d, 20h ; ' '
+00007FF72695DBE1  mov     r9b, 1
+00007FF72695DBE4  call    sub_7FF72A2FA400
+00007FF72695DBE9  mov     eax, [rsp+38h+var_C]
+00007FF72695DBED  mov     cs:dword_7FF72ED32808, eax
+00007FF72695DBF3  lea     rdx, aLerp; "lerp"
+00007FF72695DBFA  lea     rcx, [rsp+38h+var_C]
+00007FF72695DBFF  mov     r8d, 20h ; ' '
+00007FF72695DC05  mov     r9b, 1
+00007FF72695DC08  call    sub_7FF72A2FA400
+00007FF72695DC0D  mov     eax, [rsp+38h+var_C]
+00007FF72695DC11  mov     cs:dword_7FF72ED3280C, eax
+00007FF72695DC17  lea     rdx, aGunDown; "gun_down"
+00007FF72695DC1E  lea     rcx, [rsp+38h+var_C]
+00007FF72695DC23  mov     r8d, 20h ; ' '
+00007FF72695DC29  mov     r9b, 1
+00007FF72695DC2C  call    sub_7FF72A2FA400
+00007FF72695DC31  mov     eax, [rsp+38h+var_C]
+00007FF72695DC35  mov     cs:dword_7FF72ED32810, eax
+00007FF72695DC3B  lea     rdx, aKillcamStart; "killcam_start"
+00007FF72695DC42  lea     rcx, [rsp+38h+var_C]
+00007FF72695DC47  mov     r8d, 20h ; ' '
+00007FF72695DC4D  mov     r9b, 1
+00007FF72695DC50  call    sub_7FF72A2FA400
+00007FF72695DC55  mov     eax, [rsp+38h+var_C]
+00007FF72695DC59  mov     cs:dword_7FF72ED32814, eax
+00007FF72695DC5F  lea     rdx, aKillcamEnd; "killcam_end"
+00007FF72695DC66  lea     rcx, [rsp+38h+var_C]
+00007FF72695DC6B  mov     r8d, 20h ; ' '
+00007FF72695DC71  mov     r9b, 1
+00007FF72695DC74  call    sub_7FF72A2FA400
+00007FF72695DC79  mov     eax, [rsp+38h+var_C]
+00007FF72695DC7D  mov     cs:dword_7FF72ED32818, eax
+00007FF72695DC83  lea     rdx, aGunOn; "gun_on"
+00007FF72695DC8A  lea     rcx, [rsp+38h+var_C]
+00007FF72695DC8F  mov     r8d, 20h ; ' '
+00007FF72695DC95  mov     r9b, 1
+00007FF72695DC98  call    sub_7FF72A2FA400
+00007FF72695DC9D  mov     eax, [rsp+38h+var_C]
+00007FF72695DCA1  mov     cs:dword_7FF72ED3281C, eax
+00007FF72695DCA7  lea     rdx, aGunOff; "gun_off"
+00007FF72695DCAE  lea     rcx, [rsp+38h+var_C]
+00007FF72695DCB3  mov     r8d, 20h ; ' '
+00007FF72695DCB9  mov     r9b, 1
+00007FF72695DCBC  call    sub_7FF72A2FA400
+00007FF72695DCC1  mov     eax, [rsp+38h+var_C]
+00007FF72695DCC5  mov     cs:dword_7FF72ED32820, eax
+00007FF72695DCCB  lea     rdx, aInvalid_1; "invalid"
+00007FF72695DCD2  lea     rcx, [rsp+38h+var_C]
+00007FF72695DCD7  mov     r8d, 20h ; ' '
+00007FF72695DCDD  mov     r9b, 1
+00007FF72695DCE0  call    sub_7FF72A2FA400
+00007FF72695DCE5  mov     eax, [rsp+38h+var_C]
+00007FF72695DCE9  mov     cs:dword_7FF72ED32824, eax
+00007FF72695DCEF  lea     rdx, aPathfollower; "pathfollower"
+00007FF72695DCF6  lea     rcx, [rsp+38h+var_C]
+00007FF72695DCFB  mov     r8d, 20h ; ' '
+00007FF72695DD01  mov     r9b, 1
+00007FF72695DD04  call    sub_7FF72A2FA400
+00007FF72695DD09  mov     eax, [rsp+38h+var_C]
+00007FF72695DD0D  mov     cs:dword_7FF72ED32828, eax
+00007FF72695DD13  lea     rdx, aPath_0; "path"
+00007FF72695DD1A  lea     rcx, [rsp+38h+var_C]
+00007FF72695DD1F  mov     r8d, 20h ; ' '
+00007FF72695DD25  mov     r9b, 1
+00007FF72695DD28  call    sub_7FF72A2FA400
+00007FF72695DD2D  mov     eax, [rsp+38h+var_C]
+00007FF72695DD31  mov     cs:dword_7FF72ED3282C, eax
+00007FF72695DD37  lea     rdx, aAnimator; "animator"
+00007FF72695DD3E  lea     rcx, [rsp+38h+var_C]
+00007FF72695DD43  mov     r8d, 20h ; ' '
+00007FF72695DD49  mov     r9b, 1
+00007FF72695DD4C  call    sub_7FF72A2FA400
+00007FF72695DD51  mov     eax, [rsp+38h+var_C]
+00007FF72695DD55  mov     cs:dword_7FF72ED32830, eax
+00007FF72695DD5B  lea     rdx, aP2p; "p2p"
+00007FF72695DD62  lea     rcx, [rsp+38h+var_C]
+00007FF72695DD67  mov     r8d, 20h ; ' '
+00007FF72695DD6D  mov     r9b, 1
+00007FF72695DD70  call    sub_7FF72A2FA400
+00007FF72695DD75  mov     eax, [rsp+38h+var_C]
+00007FF72695DD79  mov     cs:dword_7FF72ED32834, eax
+00007FF72695DD7F  lea     rdx, aC2p; "c2p"
+00007FF72695DD86  lea     rcx, [rsp+38h+var_C]
+00007FF72695DD8B  mov     r8d, 20h ; ' '
+00007FF72695DD91  mov     r9b, 1
+00007FF72695DD94  call    sub_7FF72A2FA400
+00007FF72695DD99  mov     eax, [rsp+38h+var_C]
+00007FF72695DD9D  mov     cs:dword_7FF72ED32838, eax
+00007FF72695DDA3  lea     rdx, aCheat; "cheat"
+00007FF72695DDAA  lea     rcx, [rsp+38h+var_C]
+00007FF72695DDAF  mov     r8d, 20h ; ' '
+00007FF72695DDB5  mov     r9b, 1
+00007FF72695DDB8  call    sub_7FF72A2FA400
+00007FF72695DDBD  mov     eax, [rsp+38h+var_C]
+00007FF72695DDC1  mov     cs:dword_7FF72ED3283C, eax
+00007FF72695DDC7  lea     rdx, aAnticheat; "anticheat"
+00007FF72695DDCE  lea     rcx, [rsp+38h+var_C]
+00007FF72695DDD3  mov     r8d, 20h ; ' '
+00007FF72695DDD9  mov     r9b, 1
+00007FF72695DDDC  call    sub_7FF72A2FA400
+00007FF72695DDE1  mov     eax, [rsp+38h+var_C]
+00007FF72695DDE5  mov     cs:dword_7FF72ED32840, eax
+00007FF72695DDEB  lea     rdx, aNetmodel; "netmodel"
+00007FF72695DDF2  lea     rcx, [rsp+38h+var_C]
+00007FF72695DDF7  mov     r8d, 20h ; ' '
+00007FF72695DDFD  mov     r9b, 1
+00007FF72695DE00  call    sub_7FF72A2FA400
+00007FF72695DE05  mov     eax, [rsp+38h+var_C]
+00007FF72695DE09  mov     cs:dword_7FF72ED32844, eax
+00007FF72695DE0F  lea     rdx, aVspFall; "vsp_fall"
+00007FF72695DE16  lea     rcx, [rsp+38h+var_C]
+00007FF72695DE1B  mov     r8d, 20h ; ' '
+00007FF72695DE21  mov     r9b, 1
+00007FF72695DE24  call    sub_7FF72A2FA400
+00007FF72695DE29  mov     eax, [rsp+38h+var_C]
+00007FF72695DE2D  mov     cs:dword_7FF72ED32848, eax
+00007FF72695DE33  lea     rdx, aVspBullet; "vsp_bullet"
+00007FF72695DE3A  lea     rcx, [rsp+38h+var_C]
+00007FF72695DE3F  mov     r8d, 20h ; ' '
+00007FF72695DE45  mov     r9b, 1
+00007FF72695DE48  call    sub_7FF72A2FA400
+00007FF72695DE4D  mov     eax, [rsp+38h+var_C]
+00007FF72695DE51  mov     cs:dword_7FF72ED3284C, eax
+00007FF72695DE57  lea     rdx, aVspFire; "vsp_fire"
+00007FF72695DE5E  lea     rcx, [rsp+38h+var_C]
+00007FF72695DE63  mov     r8d, 20h ; ' '
+00007FF72695DE69  mov     r9b, 1
+00007FF72695DE6C  call    sub_7FF72A2FA400
+00007FF72695DE71  mov     eax, [rsp+38h+var_C]
+00007FF72695DE75  mov     cs:dword_7FF72ED32850, eax
+00007FF72695DE7B  lea     rdx, aVspExplosive; "vsp_explosive"
+00007FF72695DE82  lea     rcx, [rsp+38h+var_C]
+00007FF72695DE87  mov     r8d, 20h ; ' '
+00007FF72695DE8D  mov     r9b, 1
+00007FF72695DE90  call    sub_7FF72A2FA400
+00007FF72695DE95  mov     eax, [rsp+38h+var_C]
+00007FF72695DE99  mov     cs:dword_7FF72ED32854, eax
+00007FF72695DE9F  lea     rdx, aVspRadiation; "vsp_radiation"
+00007FF72695DEA6  lea     rcx, [rsp+38h+var_C]
+00007FF72695DEAB  mov     r8d, 20h ; ' '
+00007FF72695DEB1  mov     r9b, 1
+00007FF72695DEB4  call    sub_7FF72A2FA400
+00007FF72695DEB9  mov     eax, [rsp+38h+var_C]
+00007FF72695DEBD  mov     cs:dword_7FF72ED32858, eax
+00007FF72695DEC3  lea     rdx, aVspSmall; "vsp_small"
+00007FF72695DECA  lea     rcx, [rsp+38h+var_C]
+00007FF72695DECF  mov     r8d, 20h ; ' '
+00007FF72695DED5  mov     r9b, 1
+00007FF72695DED8  call    sub_7FF72A2FA400
+00007FF72695DEDD  mov     eax, [rsp+38h+var_C]
+00007FF72695DEE1  mov     cs:dword_7FF72ED3285C, eax
+00007FF72695DEE7  lea     rdx, aVspMedium; "vsp_medium"
+00007FF72695DEEE  lea     rcx, [rsp+38h+var_C]
+00007FF72695DEF3  mov     r8d, 20h ; ' '
+00007FF72695DEF9  mov     r9b, 1
+00007FF72695DEFC  call    sub_7FF72A2FA400
+00007FF72695DF01  mov     eax, [rsp+38h+var_C]
+00007FF72695DF05  mov     cs:dword_7FF72ED32860, eax
+00007FF72695DF0B  lea     rdx, aVspLarge; "vsp_large"
+00007FF72695DF12  lea     rcx, [rsp+38h+var_C]
+00007FF72695DF17  mov     r8d, 20h ; ' '
+00007FF72695DF1D  mov     r9b, 1
+00007FF72695DF20  call    sub_7FF72A2FA400
+00007FF72695DF25  mov     eax, [rsp+38h+var_C]
+00007FF72695DF29  mov     cs:dword_7FF72ED32864, eax
+00007FF72695DF2F  lea     rdx, aEtypePlayer; "etype_player"
+00007FF72695DF36  lea     rcx, [rsp+38h+var_C]
+00007FF72695DF3B  mov     r8d, 20h ; ' '
+00007FF72695DF41  mov     r9b, 1
+00007FF72695DF44  call    sub_7FF72A2FA400
+00007FF72695DF49  mov     eax, [rsp+38h+var_C]
+00007FF72695DF4D  mov     cs:dword_7FF72ED32868, eax
+00007FF72695DF53  lea     rdx, aEtypeItem; "etype_item"
+00007FF72695DF5A  lea     rcx, [rsp+38h+var_C]
+00007FF72695DF5F  mov     r8d, 20h ; ' '
+00007FF72695DF65  mov     r9b, 1
+00007FF72695DF68  call    sub_7FF72A2FA400
+00007FF72695DF6D  mov     eax, [rsp+38h+var_C]
+00007FF72695DF71  mov     cs:dword_7FF72ED3286C, eax
+00007FF72695DF77  lea     rdx, aEtypeMissile; "etype_missile"
+00007FF72695DF7E  lea     rcx, [rsp+38h+var_C]
+00007FF72695DF83  mov     r8d, 20h ; ' '
+00007FF72695DF89  mov     r9b, 1
+00007FF72695DF8C  call    sub_7FF72A2FA400
+00007FF72695DF91  mov     eax, [rsp+38h+var_C]
+00007FF72695DF95  mov     cs:dword_7FF72ED32870, eax
+00007FF72695DF9B  lea     rdx, aEtypeScriptmov; "etype_scriptmover"
+00007FF72695DFA2  lea     rcx, [rsp+38h+var_C]
+00007FF72695DFA7  mov     r8d, 20h ; ' '
+00007FF72695DFAD  mov     r9b, 1
+00007FF72695DFB0  call    sub_7FF72A2FA400
+00007FF72695DFB5  mov     eax, [rsp+38h+var_C]
+00007FF72695DFB9  mov     cs:dword_7FF72ED32874, eax
+00007FF72695DFBF  lea     rdx, aEtypeTurret; "etype_turret"
+00007FF72695DFC6  lea     rcx, [rsp+38h+var_C]
+00007FF72695DFCB  mov     r8d, 20h ; ' '
+00007FF72695DFD1  mov     r9b, 1
+00007FF72695DFD4  call    sub_7FF72A2FA400
+00007FF72695DFD9  mov     eax, [rsp+38h+var_C]
+00007FF72695DFDD  mov     cs:dword_7FF72ED32878, eax
+00007FF72695DFE3  lea     rdx, aEtypeVehicle; "etype_vehicle"
+00007FF72695DFEA  lea     rcx, [rsp+38h+var_C]
+00007FF72695DFEF  mov     r8d, 20h ; ' '
+00007FF72695DFF5  mov     r9b, 1
+00007FF72695DFF8  call    sub_7FF72A2FA400
+00007FF72695DFFD  mov     eax, [rsp+38h+var_C]
+00007FF72695E001  mov     cs:dword_7FF72ED3287C, eax
+00007FF72695E007  lea     rdx, aEtypeAi; "etype_ai"
+00007FF72695E00E  lea     rcx, [rsp+38h+var_C]
+00007FF72695E013  mov     r8d, 20h ; ' '
+00007FF72695E019  mov     r9b, 1
+00007FF72695E01C  call    sub_7FF72A2FA400
+00007FF72695E021  mov     eax, [rsp+38h+var_C]
+00007FF72695E025  mov     cs:dword_7FF72ED32880, eax
+00007FF72695E02B  lea     rdx, aEtypeCorpse; "etype_corpse"
+00007FF72695E032  lea     rcx, [rsp+38h+var_C]
+00007FF72695E037  mov     r8d, 20h ; ' '
+00007FF72695E03D  mov     r9b, 1
+00007FF72695E040  call    sub_7FF72A2FA400
+00007FF72695E045  mov     eax, [rsp+38h+var_C]
+00007FF72695E049  mov     cs:dword_7FF72ED32884, eax
+00007FF72695E04F  lea     rdx, aSpottedByEnemy; "spotted_by_enemy_radar"
+00007FF72695E056  lea     rcx, [rsp+38h+var_C]
+00007FF72695E05B  mov     r8d, 20h ; ' '
+00007FF72695E061  mov     r9b, 1
+00007FF72695E064  call    sub_7FF72A2FA400
+00007FF72695E069  mov     eax, [rsp+38h+var_C]
+00007FF72695E06D  mov     cs:dword_7FF72ED32888, eax
+00007FF72695E073  lea     rdx, aUnspottedByEne; "unspotted_by_enemy_radar"
+00007FF72695E07A  lea     rcx, [rsp+38h+var_C]
+00007FF72695E07F  mov     r8d, 20h ; ' '
+00007FF72695E085  mov     r9b, 1
+00007FF72695E088  call    sub_7FF72A2FA400
+00007FF72695E08D  mov     eax, [rsp+38h+var_C]
+00007FF72695E091  mov     cs:dword_7FF72ED3288C, eax
+00007FF72695E097  lea     rdx, aRestrictionson; "restrictionsOnly"
+00007FF72695E09E  lea     rcx, [rsp+38h+var_C]
+00007FF72695E0A3  mov     r8d, 20h ; ' '
+00007FF72695E0A9  mov     r9b, 1
+00007FF72695E0AC  call    sub_7FF72A2FA400
+00007FF72695E0B1  mov     eax, [rsp+38h+var_C]
+00007FF72695E0B5  mov     cs:dword_7FF72ED32890, eax
+00007FF72695E0BB  lea     rdx, aScriptablesett; "scriptableSettings"
+00007FF72695E0C2  lea     rcx, [rsp+38h+var_C]
+00007FF72695E0C7  mov     r8d, 20h ; ' '
+00007FF72695E0CD  mov     r9b, 1
+00007FF72695E0D0  call    sub_7FF72A2FA400
+00007FF72695E0D5  mov     eax, [rsp+38h+var_C]
+00007FF72695E0D9  mov     cs:dword_7FF72ED32894, eax
+00007FF72695E0DF  mov     rax, [rsp+38h+var_8]
+00007FF72695E0E4  xor     rax, rsp
+00007FF72695E0E7  mov     rcx, cs:__security_cookie
+00007FF72695E0EE  cmp     rcx, rax
+00007FF72695E0F1  jnz     short loc_7FF72695E0F8
+00007FF72695E0F3  add     rsp, 38h
+00007FF72695E0F7  retn
+00007FF72695E0F8  mov     rcx, [rsp+38h+var_8]
+00007FF72695E0FD  xor     rcx, rsp; StackCookie
+00007FF72695E100  call    __security_check_cookie
+00007FF72695E105  db 0CCh
+

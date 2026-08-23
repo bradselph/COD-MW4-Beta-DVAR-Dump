@@ -1,0 +1,77 @@
+00007FF72AE4CCB0  push    r14
+00007FF72AE4CCB2  push    rsi
+00007FF72AE4CCB3  push    rdi
+00007FF72AE4CCB4  push    rbp
+00007FF72AE4CCB5  push    rbx
+00007FF72AE4CCB6  sub     rsp, 20h
+00007FF72AE4CCBA  mov     rsi, rcx
+00007FF72AE4CCBD  mov     [rcx+8], r8b
+00007FF72AE4CCC1  test    rdx, rdx
+00007FF72AE4CCC4  jz      short loc_7FF72AE4CD37
+00007FF72AE4CCC6  mov     bpl, r8b
+00007FF72AE4CCC9  mov     rdi, rdx
+00007FF72AE4CCCC  mov     rcx, rdx; Destination
+00007FF72AE4CCCF  call    strcpy
+00007FF72AE4CCD4  test    rax, rax
+00007FF72AE4CCD7  jz      short loc_7FF72AE4CD37
+00007FF72AE4CCD9  mov     rbx, rax
+00007FF72AE4CCDC  lea     rax, [rax+1]
+00007FF72AE4CCE0  xor     ecx, ecx
+00007FF72AE4CCE2  test    al, 3Fh
+00007FF72AE4CCE4  setnz   cl
+00007FF72AE4CCE7  shl     ecx, 6
+00007FF72AE4CCEA  lea     r14, [rcx+rbx+1]
+00007FF72AE4CCEF  and     r14, 0FFFFFFFFFFFFFFC0h
+00007FF72AE4CCF3  lea     rcx, [r14+18h]
+00007FF72AE4CCF7  xor     edx, edx
+00007FF72AE4CCF9  mov     r8b, bpl
+00007FF72AE4CCFC  call    sub_7FF72AE49EE0
+00007FF72AE4CD01  mov     ecx, 1
+00007FF72AE4CD06  xchg    ecx, [rax]
+00007FF72AE4CD08  mov     [rax+10h], r14
+00007FF72AE4CD0C  mov     [rax+8], rbx
+00007FF72AE4CD10  add     rax, 18h
+00007FF72AE4CD14  mov     [rsi], rax
+00007FF72AE4CD17  test    rbx, rbx
+00007FF72AE4CD1A  jz      short loc_7FF72AE4CD2E
+00007FF72AE4CD1C  xor     ecx, ecx
+00007FF72AE4CD1E  xchg    ax, ax
+00007FF72AE4CD20  mov     dl, [rdi+rcx]
+00007FF72AE4CD23  mov     [rax+rcx], dl
+00007FF72AE4CD26  inc     rcx
+00007FF72AE4CD29  cmp     rcx, rbx
+00007FF72AE4CD2C  jb      short loc_7FF72AE4CD20
+00007FF72AE4CD2E  mov     rax, [rsi]
+00007FF72AE4CD31  mov     byte ptr [rax+rbx], 0
+00007FF72AE4CD35  jmp     short loc_7FF72AE4CD69
+00007FF72AE4CD37  mov     eax, cs:dword_7FF734909B48
+00007FF72AE4CD3D  mov     ecx, cs:TlsIndex
+00007FF72AE4CD43  mov     rdx, gs:58h
+00007FF72AE4CD4C  mov     rcx, [rdx+rcx*8]
+00007FF72AE4CD50  cmp     eax, [rcx+73C0h]
+00007FF72AE4CD56  jg      short loc_7FF72AE4CD77
+00007FF72AE4CD58  lea     rax, byte_7FF734909B40
+00007FF72AE4CD5F  mov     [rsi], rax
+00007FF72AE4CD62  lock inc cs:dword_7FF734909B28
+00007FF72AE4CD69  mov     rax, rsi
+00007FF72AE4CD6C  add     rsp, 20h
+00007FF72AE4CD70  pop     rbx
+00007FF72AE4CD71  pop     rbp
+00007FF72AE4CD72  pop     rdi
+00007FF72AE4CD73  pop     rsi
+00007FF72AE4CD74  pop     r14
+00007FF72AE4CD76  retn
+00007FF72AE4CD77  lea     rcx, dword_7FF734909B48
+00007FF72AE4CD7E  call    sub_7FF72BEBA17C
+00007FF72AE4CD83  cmp     cs:dword_7FF734909B48, 0FFFFFFFFh
+00007FF72AE4CD8A  jnz     short loc_7FF72AE4CD58
+00007FF72AE4CD8C  mov     cs:dword_7FF734909B28, 0
+00007FF72AE4CD96  vxorps  xmm0, xmm0, xmm0
+00007FF72AE4CD9A  vmovdqu cs:xmmword_7FF734909B30, xmm0
+00007FF72AE4CDA2  mov     eax, 1
+00007FF72AE4CDA7  xchg    eax, cs:dword_7FF734909B28
+00007FF72AE4CDAD  vmovdqu cs:xmmword_7FF734909B30, xmm0
+00007FF72AE4CDB5  mov     cs:byte_7FF734909B40, 0
+00007FF72AE4CDBC  lea     rcx, dword_7FF734909B48
+00007FF72AE4CDC3  call    _Init_thread_footer
+00007FF72AE4CDC8  jmp     short loc_7FF72AE4CD58

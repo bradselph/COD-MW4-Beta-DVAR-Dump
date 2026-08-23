@@ -1,0 +1,189 @@
+00007FF7220C5070  push    r15
+00007FF7220C5072  push    r14
+00007FF7220C5074  push    r13
+00007FF7220C5076  push    r12
+00007FF7220C5078  push    rsi
+00007FF7220C5079  push    rdi
+00007FF7220C507A  push    rbp
+00007FF7220C507B  push    rbx
+00007FF7220C507C  sub     rsp, 48h
+00007FF7220C5080  mov     r14, r8
+00007FF7220C5083  mov     rbx, rdx
+00007FF7220C5086  mov     rsi, rcx
+00007FF7220C5089  mov     rax, cs:__security_cookie
+00007FF7220C5090  xor     rax, rsp
+00007FF7220C5093  mov     [rsp+88h+var_48], rax
+00007FF7220C5098  call    sub_7FF72AE82A50
+00007FF7220C509D  mov     rdi, rax
+00007FF7220C50A0  mov     rcx, r14; Destination
+00007FF7220C50A3  mov     dl, 1
+00007FF7220C50A5  call    sub_7FF72AE80A60
+00007FF7220C50AA  test    rax, rax
+00007FF7220C50AD  jz      loc_7FF7220C530E
+00007FF7220C50B3  mov     r14, rax
+00007FF7220C50B6  mov     [rsp+88h+var_58], rdi
+00007FF7220C50BB  mov     [rsp+88h+var_49], 0
+00007FF7220C50C0  mov     [rsp+88h+var_50], 3F800000h
+00007FF7220C50C8  mov     r13d, [rax+68h]
+00007FF7220C50CC  test    r13d, r13d
+00007FF7220C50CF  jle     short loc_7FF7220C512E
+00007FF7220C50D1  xor     edi, edi
+00007FF7220C50D3  lea     r15, aEnergon; "energon"
+00007FF7220C50DA  xor     r12d, r12d
+00007FF7220C50DD  jmp     short loc_7FF7220C50EF
+00007FF7220C50DF  align 20h
+00007FF7220C50E0  inc     r12
+00007FF7220C50E3  movsxd  rax, r13d
+00007FF7220C50E6  add     rdi, 40h ; '@'
+00007FF7220C50EA  cmp     r12, rax
+00007FF7220C50ED  jge     short loc_7FF7220C512E
+00007FF7220C50EF  mov     rbp, [r14+60h]
+00007FF7220C50F3  mov     rax, [rbp+rdi+0]
+00007FF7220C50F8  mov     rax, [rax+18h]
+00007FF7220C50FC  mov     rcx, [rax]; C
+00007FF7220C50FF  mov     rdx, r15
+00007FF7220C5102  call    iswspace
+00007FF7220C5107  test    eax, eax
+00007FF7220C5109  jnz     short loc_7FF7220C50E0
+00007FF7220C510B  add     rbp, rdi
+00007FF7220C510E  mov     rcx, [r14]
+00007FF7220C5111  mov     [rsp+88h+var_68], rbx
+00007FF7220C5116  mov     rdx, rbp
+00007FF7220C5119  lea     r8, [rsp+88h+var_49]
+00007FF7220C511E  lea     r9, [rsp+88h+var_50]
+00007FF7220C5123  call    sub_7FF72AE8F3B0
+00007FF7220C5128  mov     r13d, [r14+68h]
+00007FF7220C512C  jmp     short loc_7FF7220C50E0
+00007FF7220C512E  call    sub_7FF72AE8ED40
+00007FF7220C5133  or      byte ptr [rsi+8], 2
+00007FF7220C5137  mov     rcx, [rsi]
+00007FF7220C513A  mov     edx, 1
+00007FF7220C513F  mov     r8d, eax
+00007FF7220C5142  call    sub_7FF72AE8AE10
+00007FF7220C5147  mov     r8, [r14]
+00007FF7220C514A  or      qword ptr [rsi+8], 4
+00007FF7220C514F  mov     rcx, [rsi]
+00007FF7220C5152  test    r8, r8
+00007FF7220C5155  lea     rbx, aNull; "(null)"
+00007FF7220C515C  cmovz   r8, rbx
+00007FF7220C5160  mov     edx, 2
+00007FF7220C5165  call    sub_7FF72AE8B6A0
+00007FF7220C516A  or      byte ptr [rsi+8], 8
+00007FF7220C516E  mov     rcx, [rsi]
+00007FF7220C5171  lea     r8, aShip; "SHIP"
+00007FF7220C5178  mov     edx, 3
+00007FF7220C517D  call    sub_7FF72AE8B6A0
+00007FF7220C5182  call    sub_7FF72AE72BF0
+00007FF7220C5187  or      byte ptr [rsi+8], 10h
+00007FF7220C518B  mov     rcx, [rsi]
+00007FF7220C518E  test    rax, rax
+00007FF7220C5191  cmovz   rax, rbx
+00007FF7220C5195  mov     edx, 4
+00007FF7220C519A  mov     r8, rax
+00007FF7220C519D  call    sub_7FF72AE8B6A0
+00007FF7220C51A2  call    sub_7FF72AE72C10
+00007FF7220C51A7  or      byte ptr [rsi+8], 20h
+00007FF7220C51AB  mov     rcx, [rsi]
+00007FF7220C51AE  test    rax, rax
+00007FF7220C51B1  cmovnz  rbx, rax
+00007FF7220C51B5  mov     edx, 5
+00007FF7220C51BA  mov     r8, rbx
+00007FF7220C51BD  call    sub_7FF72AE8B6A0
+00007FF7220C51C2  call    sub_7FF722118E90
+00007FF7220C51C7  or      byte ptr [rsi+8], 40h
+00007FF7220C51CB  mov     rcx, [rsi]
+00007FF7220C51CE  mov     edx, 6
+00007FF7220C51D3  mov     r8d, eax
+00007FF7220C51D6  call    sub_7FF72AE8AA30
+00007FF7220C51DB  call    sub_7FF722118EC0
+00007FF7220C51E0  or      byte ptr [rsi+8], 80h
+00007FF7220C51E4  mov     rcx, [rsi]
+00007FF7220C51E7  mov     edx, 7
+00007FF7220C51EC  mov     r8d, eax
+00007FF7220C51EF  call    sub_7FF72AE8AA30
+00007FF7220C51F4  mov     rax, [rsp+88h+var_58]
+00007FF7220C51F9  mov     r8d, [rax]
+00007FF7220C51FC  or      qword ptr [rsi+8], 100h
+00007FF7220C5204  mov     rcx, [rsi]
+00007FF7220C5207  mov     edx, 8
+00007FF7220C520C  call    sub_7FF72AE8AE10
+00007FF7220C5211  movzx   r8d, [rsp+88h+var_49]
+00007FF7220C5217  or      qword ptr [rsi+8], 200h
+00007FF7220C521F  mov     rcx, [rsi]
+00007FF7220C5222  mov     edx, 9
+00007FF7220C5227  call    sub_7FF72AE8AE10
+00007FF7220C522C  vmovss  xmm2, [rsp+88h+var_50]
+00007FF7220C5232  or      qword ptr [rsi+8], 400h
+00007FF7220C523A  mov     rcx, [rsi]
+00007FF7220C523D  mov     edx, 0Ah
+00007FF7220C5242  call    sub_7FF72AE8B1F0
+00007FF7220C5247  call    sub_7FF722109BB0
+00007FF7220C524C  or      byte ptr [rsi+9], 8
+00007FF7220C5250  mov     rcx, [rsi]
+00007FF7220C5253  movzx   r8d, al
+00007FF7220C5257  mov     edx, 0Bh
+00007FF7220C525C  call    sub_7FF72AE8AE10
+00007FF7220C5261  call    sub_7FF722110FF0
+00007FF7220C5266  or      byte ptr [rsi+9], 10h
+00007FF7220C526A  mov     rcx, [rsi]
+00007FF7220C526D  movzx   r8d, al
+00007FF7220C5271  mov     edx, 0Ch
+00007FF7220C5276  call    sub_7FF72AE8AE10
+00007FF7220C527B  or      byte ptr [rsi+9], 20h
+00007FF7220C527F  mov     rcx, [rsi]
+00007FF7220C5282  lea     r8, a130; "13.0"
+00007FF7220C5289  mov     edx, 0Dh
+00007FF7220C528E  call    sub_7FF72AE8B6A0
+00007FF7220C5293  call    sub_7FF729F5CB30
+00007FF7220C5298  or      byte ptr [rsi+9], 40h
+00007FF7220C529C  mov     rcx, [rsi]
+00007FF7220C529F  mov     edx, 0Eh
+00007FF7220C52A4  mov     r8d, eax
+00007FF7220C52A7  call    sub_7FF72AE8AE10
+00007FF7220C52AC  call    sub_7FF729F5CB00
+00007FF7220C52B1  or      byte ptr [rsi+9], 80h
+00007FF7220C52B5  mov     rcx, [rsi]
+00007FF7220C52B8  mov     edx, 0Fh
+00007FF7220C52BD  mov     r8d, eax
+00007FF7220C52C0  call    sub_7FF72AE8AE10
+00007FF7220C52C5  or      byte ptr [rsi+0Ah], 1
+00007FF7220C52C9  mov     rcx, [rsi]
+00007FF7220C52CC  lea     r8, String
+00007FF7220C52D3  mov     edx, 10h
+00007FF7220C52D8  call    sub_7FF72AE8B6A0
+00007FF7220C52DD  or      byte ptr [rsi+0Ah], 2
+00007FF7220C52E1  mov     rcx, [rsi]
+00007FF7220C52E4  lea     r8, aCod26Beta; "cod26_beta"
+00007FF7220C52EB  mov     edx, 11h
+00007FF7220C52F0  call    sub_7FF72AE8B6A0
+00007FF7220C52F5  call    sub_7FF722118F00
+00007FF7220C52FA  or      byte ptr [rsi+0Ah], 4
+00007FF7220C52FE  mov     rcx, [rsi]
+00007FF7220C5301  mov     edx, 12h
+00007FF7220C5306  mov     r8d, eax
+00007FF7220C5309  call    sub_7FF72AE8AA30
+00007FF7220C530E  mov     rcx, [rsi]
+00007FF7220C5311  call    sub_7FF72AE8A4E0
+00007FF7220C5316  cmp     eax, 1
+00007FF7220C5319  jnz     short loc_7FF7220C5323
+00007FF7220C531B  mov     rcx, [rsi]
+00007FF7220C531E  call    sub_7FF72AE8A670
+00007FF7220C5323  mov     rax, [rsp+88h+var_48]
+00007FF7220C5328  xor     rax, rsp
+00007FF7220C532B  mov     rcx, cs:__security_cookie
+00007FF7220C5332  cmp     rcx, rax
+00007FF7220C5335  jnz     short loc_7FF7220C5348
+00007FF7220C5337  add     rsp, 48h
+00007FF7220C533B  pop     rbx
+00007FF7220C533C  pop     rbp
+00007FF7220C533D  pop     rdi
+00007FF7220C533E  pop     rsi
+00007FF7220C533F  pop     r12
+00007FF7220C5341  pop     r13
+00007FF7220C5343  pop     r14
+00007FF7220C5345  pop     r15
+00007FF7220C5347  retn
+00007FF7220C5348  mov     rcx, [rsp+88h+var_48]
+00007FF7220C534D  xor     rcx, rsp; StackCookie
+00007FF7220C5350  call    __security_check_cookie
+00007FF7220C5355  int     3; Trap to Debugger

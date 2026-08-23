@@ -1,0 +1,446 @@
+// sub_7FF72AE6EBF0 @ rva 0xB28EBF0 - registers 51 dvars
+
+00007FF72AE6EBF0  push    rsi
+00007FF72AE6EBF1  push    rdi
+00007FF72AE6EBF2  push    rbp
+00007FF72AE6EBF3  push    rbx
+00007FF72AE6EBF4  sub     rsp, 68h
+00007FF72AE6EBF8  mov     rax, cs:__security_cookie
+00007FF72AE6EBFF  xor     rax, rsp
+00007FF72AE6EC02  mov     [rsp+88h+var_28], rax
+00007FF72AE6EC07  cmp     dword ptr [rdx], 5
+00007FF72AE6EC0A  jnz     loc_7FF72AE6EC97
+00007FF72AE6EC10  mov     rdi, rdx
+00007FF72AE6EC13  mov     rsi, rcx
+00007FF72AE6EC16  lea     rdx, aAccounttype; "accountType"
+00007FF72AE6EC1D  lea     r8, [rsp+88h+var_33]
+00007FF72AE6EC22  mov     rcx, rdi
+00007FF72AE6EC25  mov     r9d, 0Bh
+00007FF72AE6EC2B  call    sub_7FF72AF0C3A0
+00007FF72AE6EC30  xor     ebx, ebx
+00007FF72AE6EC32  test    al, al
+00007FF72AE6EC34  jz      loc_7FF72AE6ECE2
+00007FF72AE6EC3A  mov     rcx, cs:off_7FF72CB360B0; C
+00007FF72AE6EC41  lea     rdx, [rsp+88h+var_33]
+00007FF72AE6EC46  call    iswspace
+00007FF72AE6EC4B  test    eax, eax
+00007FF72AE6EC4D  jz      short loc_7FF72AE6ECAA
+00007FF72AE6EC4F  mov     rcx, cs:off_7FF72CB360B8; C
+00007FF72AE6EC56  lea     rdx, [rsp+88h+var_33]
+00007FF72AE6EC5B  call    iswspace
+00007FF72AE6EC60  test    eax, eax
+00007FF72AE6EC62  jz      short loc_7FF72AE6EC9E
+00007FF72AE6EC64  mov     rcx, cs:off_7FF72CB360C0; C
+00007FF72AE6EC6B  lea     rdx, [rsp+88h+var_33]
+00007FF72AE6EC70  call    iswspace
+00007FF72AE6EC75  test    eax, eax
+00007FF72AE6EC77  jz      short loc_7FF72AE6ECA5
+00007FF72AE6EC79  mov     rcx, cs:off_7FF72CB360C8; C
+00007FF72AE6EC80  lea     rdx, [rsp+88h+var_33]
+00007FF72AE6EC85  call    iswspace
+00007FF72AE6EC8A  cmp     eax, 1
+00007FF72AE6EC8D  mov     ebx, 4
+00007FF72AE6EC92  sbb     ebx, 0
+00007FF72AE6EC95  jmp     short loc_7FF72AE6ECAA
+00007FF72AE6EC97  xor     ebx, ebx
+00007FF72AE6EC99  jmp     loc_7FF72AE6F29C
+00007FF72AE6EC9E  mov     ebx, 1
+00007FF72AE6ECA3  jmp     short loc_7FF72AE6ECAA
+00007FF72AE6ECA5  mov     ebx, 2
+00007FF72AE6ECAA  mov     [rsi+8], ebx
+00007FF72AE6ECAD  lea     rdx, aUnoid_0; "unoID"
+00007FF72AE6ECB4  mov     rcx, rdi
+00007FF72AE6ECB7  mov     r8, rsi
+00007FF72AE6ECBA  call    sub_7FF72AF0C1C0
+00007FF72AE6ECBF  test    al, al
+00007FF72AE6ECC1  jz      short loc_7FF72AE6ECE0
+00007FF72AE6ECC3  lea     r8, [rsi+0Ch]
+00007FF72AE6ECC7  lea     rdx, aUsername_1; "userName"
+00007FF72AE6ECCE  mov     rcx, rdi
+00007FF72AE6ECD1  mov     r9d, 41h ; 'A'
+00007FF72AE6ECD7  call    sub_7FF72AF0C3A0
+00007FF72AE6ECDC  mov     bl, al
+00007FF72AE6ECDE  jmp     short loc_7FF72AE6ECE2
+00007FF72AE6ECE0  xor     ebx, ebx
+00007FF72AE6ECE2  lea     rdx, aEmail; "email"
+00007FF72AE6ECE9  mov     rcx, rdi
+00007FF72AE6ECEC  call    sub_7FF72AF0E400
+00007FF72AE6ECF1  test    al, al
+00007FF72AE6ECF3  jz      short loc_7FF72AE6ED2E
+00007FF72AE6ECF5  lea     rdx, aEmail; "email"
+00007FF72AE6ECFC  mov     rcx, rdi
+00007FF72AE6ECFF  call    sub_7FF72AF0C910
+00007FF72AE6ED04  test    al, al
+00007FF72AE6ED06  jnz     short loc_7FF72AE6ED2E
+00007FF72AE6ED08  lea     r8, [rsi+0B2h]
+00007FF72AE6ED0F  lea     rdx, aEmail; "email"
+00007FF72AE6ED16  mov     rcx, rdi
+00007FF72AE6ED19  mov     r9d, 100h
+00007FF72AE6ED1F  call    sub_7FF72AF0C3A0
+00007FF72AE6ED24  movzx   ecx, bl
+00007FF72AE6ED27  xor     ebx, ebx
+00007FF72AE6ED29  test    al, al
+00007FF72AE6ED2B  cmovnz  ebx, ecx
+00007FF72AE6ED2E  lea     rdx, aAddress1; "address1"
+00007FF72AE6ED35  mov     rcx, rdi
+00007FF72AE6ED38  call    sub_7FF72AF0E400
+00007FF72AE6ED3D  test    al, al
+00007FF72AE6ED3F  jz      short loc_7FF72AE6ED67
+00007FF72AE6ED41  lea     r8, [rsi+5EBh]
+00007FF72AE6ED48  lea     rdx, aAddress1; "address1"
+00007FF72AE6ED4F  mov     rcx, rdi
+00007FF72AE6ED52  mov     r9d, 191h
+00007FF72AE6ED58  call    sub_7FF72AF0C3A0
+00007FF72AE6ED5D  movzx   ecx, bl
+00007FF72AE6ED60  xor     ebx, ebx
+00007FF72AE6ED62  test    al, al
+00007FF72AE6ED64  cmovnz  ebx, ecx
+00007FF72AE6ED67  lea     rdx, aAddress2; "address2"
+00007FF72AE6ED6E  mov     rcx, rdi
+00007FF72AE6ED71  call    sub_7FF72AF0E400
+00007FF72AE6ED76  test    al, al
+00007FF72AE6ED78  jz      short loc_7FF72AE6EDA0
+00007FF72AE6ED7A  lea     r8, [rsi+77Ch]
+00007FF72AE6ED81  lea     rdx, aAddress2; "address2"
+00007FF72AE6ED88  mov     rcx, rdi
+00007FF72AE6ED8B  mov     r9d, 191h
+00007FF72AE6ED91  call    sub_7FF72AF0C3A0
+00007FF72AE6ED96  movzx   ecx, bl
+00007FF72AE6ED99  xor     ebx, ebx
+00007FF72AE6ED9B  test    al, al
+00007FF72AE6ED9D  cmovnz  ebx, ecx
+00007FF72AE6EDA0  lea     rdx, aParentemailver; "parentEmailVerified"
+00007FF72AE6EDA7  mov     rcx, rdi
+00007FF72AE6EDAA  call    sub_7FF72AF0E400
+00007FF72AE6EDAF  test    al, al
+00007FF72AE6EDB1  jz      short loc_7FF72AE6EDD3
+00007FF72AE6EDB3  lea     r8, [rsi+5E9h]
+00007FF72AE6EDBA  lea     rdx, aParentemailver; "parentEmailVerified"
+00007FF72AE6EDC1  mov     rcx, rdi
+00007FF72AE6EDC4  call    sub_7FF72AF0B9F0
+00007FF72AE6EDC9  movzx   ecx, bl
+00007FF72AE6EDCC  xor     ebx, ebx
+00007FF72AE6EDCE  test    al, al
+00007FF72AE6EDD0  cmovnz  ebx, ecx
+00007FF72AE6EDD3  lea     rdx, aDateofbirthval; "dateOfBirthValidated"
+00007FF72AE6EDDA  mov     rcx, rdi
+00007FF72AE6EDDD  call    sub_7FF72AF0E400
+00007FF72AE6EDE2  test    al, al
+00007FF72AE6EDE4  jz      short loc_7FF72AE6EE06
+00007FF72AE6EDE6  lea     r8, [rsi+5EAh]
+00007FF72AE6EDED  lea     rdx, aDateofbirthval; "dateOfBirthValidated"
+00007FF72AE6EDF4  mov     rcx, rdi
+00007FF72AE6EDF7  call    sub_7FF72AF0B9F0
+00007FF72AE6EDFC  movzx   ecx, bl
+00007FF72AE6EDFF  xor     ebx, ebx
+00007FF72AE6EE01  test    al, al
+00007FF72AE6EE03  cmovnz  ebx, ecx
+00007FF72AE6EE06  lea     rdx, aPhone; "phone"
+00007FF72AE6EE0D  mov     rcx, rdi
+00007FF72AE6EE10  call    sub_7FF72AF0E400
+00007FF72AE6EE15  test    al, al
+00007FF72AE6EE17  jz      short loc_7FF72AE6EE3F
+00007FF72AE6EE19  lea     r8, [rsi+0D0Ch]
+00007FF72AE6EE20  lea     rdx, aPhone; "phone"
+00007FF72AE6EE27  mov     rcx, rdi
+00007FF72AE6EE2A  mov     r9d, 11h
+00007FF72AE6EE30  call    sub_7FF72AF0C3A0
+00007FF72AE6EE35  movzx   ecx, bl
+00007FF72AE6EE38  xor     ebx, ebx
+00007FF72AE6EE3A  test    al, al
+00007FF72AE6EE3C  cmovnz  ebx, ecx
+00007FF72AE6EE3F  lea     rdx, aParentemail; "parentEmail"
+00007FF72AE6EE46  mov     rcx, rdi
+00007FF72AE6EE49  call    sub_7FF72AF0E400
+00007FF72AE6EE4E  test    al, al
+00007FF72AE6EE50  jz      short loc_7FF72AE6EE78
+00007FF72AE6EE52  lea     r8, [rsi+4E3h]
+00007FF72AE6EE59  lea     rdx, aParentemail; "parentEmail"
+00007FF72AE6EE60  mov     rcx, rdi
+00007FF72AE6EE63  mov     r9d, 100h
+00007FF72AE6EE69  call    sub_7FF72AF0C3A0
+00007FF72AE6EE6E  movzx   ecx, bl
+00007FF72AE6EE71  xor     ebx, ebx
+00007FF72AE6EE73  test    al, al
+00007FF72AE6EE75  cmovnz  ebx, ecx
+00007FF72AE6EE78  lea     rdx, aIschild; "isChild"
+00007FF72AE6EE7F  mov     rcx, rdi
+00007FF72AE6EE82  call    sub_7FF72AF0E400
+00007FF72AE6EE87  test    al, al
+00007FF72AE6EE89  jz      short loc_7FF72AE6EEAB
+00007FF72AE6EE8B  lea     r8, [rsi+4E2h]
+00007FF72AE6EE92  lea     rdx, aIschild; "isChild"
+00007FF72AE6EE99  mov     rcx, rdi
+00007FF72AE6EE9C  call    sub_7FF72AF0B9F0
+00007FF72AE6EEA1  movzx   ecx, bl
+00007FF72AE6EEA4  xor     ebx, ebx
+00007FF72AE6EEA6  test    al, al
+00007FF72AE6EEA8  cmovnz  ebx, ecx
+00007FF72AE6EEAB  lea     rdx, aCity; "city"
+00007FF72AE6EEB2  mov     rcx, rdi
+00007FF72AE6EEB5  call    sub_7FF72AF0E400
+00007FF72AE6EEBA  test    al, al
+00007FF72AE6EEBC  jz      short loc_7FF72AE6EEE4
+00007FF72AE6EEBE  lea     r8, [rsi+0B67h]
+00007FF72AE6EEC5  lea     rdx, aCity; "city"
+00007FF72AE6EECC  mov     rcx, rdi
+00007FF72AE6EECF  mov     r9d, 191h
+00007FF72AE6EED5  call    sub_7FF72AF0C3A0
+00007FF72AE6EEDA  movzx   ecx, bl
+00007FF72AE6EEDD  xor     ebx, ebx
+00007FF72AE6EEDF  test    al, al
+00007FF72AE6EEE1  cmovnz  ebx, ecx
+00007FF72AE6EEE4  lea     rdx, aZip; "zip"
+00007FF72AE6EEEB  mov     rcx, rdi
+00007FF72AE6EEEE  call    sub_7FF72AF0E400
+00007FF72AE6EEF3  test    al, al
+00007FF72AE6EEF5  jz      short loc_7FF72AE6EF1D
+00007FF72AE6EEF7  lea     r8, [rsi+0A9Eh]
+00007FF72AE6EEFE  lea     rdx, aZip; "zip"
+00007FF72AE6EF05  mov     rcx, rdi
+00007FF72AE6EF08  mov     r9d, 0C9h
+00007FF72AE6EF0E  call    sub_7FF72AF0C3A0
+00007FF72AE6EF13  movzx   ecx, bl
+00007FF72AE6EF16  xor     ebx, ebx
+00007FF72AE6EF18  test    al, al
+00007FF72AE6EF1A  cmovnz  ebx, ecx
+00007FF72AE6EF1D  lea     rdx, aFirstname; "firstName"
+00007FF72AE6EF24  mov     rcx, rdi
+00007FF72AE6EF27  call    sub_7FF72AF0E400
+00007FF72AE6EF2C  test    al, al
+00007FF72AE6EF2E  jz      short loc_7FF72AE6EF56
+00007FF72AE6EF30  lea     r8, [rsi+1B2h]
+00007FF72AE6EF37  lea     rdx, aFirstname; "firstName"
+00007FF72AE6EF3E  mov     rcx, rdi
+00007FF72AE6EF41  mov     r9d, 191h
+00007FF72AE6EF47  call    sub_7FF72AF0C3A0
+00007FF72AE6EF4C  movzx   ecx, bl
+00007FF72AE6EF4F  xor     ebx, ebx
+00007FF72AE6EF51  test    al, al
+00007FF72AE6EF53  cmovnz  ebx, ecx
+00007FF72AE6EF56  lea     rdx, aLastname; "lastName"
+00007FF72AE6EF5D  mov     rcx, rdi
+00007FF72AE6EF60  call    sub_7FF72AF0E400
+00007FF72AE6EF65  test    al, al
+00007FF72AE6EF67  jz      short loc_7FF72AE6EF8F
+00007FF72AE6EF69  lea     r8, [rsi+343h]
+00007FF72AE6EF70  lea     rdx, aLastname; "lastName"
+00007FF72AE6EF77  mov     rcx, rdi
+00007FF72AE6EF7A  mov     r9d, 191h
+00007FF72AE6EF80  call    sub_7FF72AF0C3A0
+00007FF72AE6EF85  movzx   ecx, bl
+00007FF72AE6EF88  xor     ebx, ebx
+00007FF72AE6EF8A  test    al, al
+00007FF72AE6EF8C  cmovnz  ebx, ecx
+00007FF72AE6EF8F  lea     rdx, aMobile; "mobile"
+00007FF72AE6EF96  mov     rcx, rdi
+00007FF72AE6EF99  call    sub_7FF72AF0E400
+00007FF72AE6EF9E  test    al, al
+00007FF72AE6EFA0  jz      short loc_7FF72AE6EFC8
+00007FF72AE6EFA2  lea     r8, [rsi+0CFBh]
+00007FF72AE6EFA9  lea     rdx, aMobile; "mobile"
+00007FF72AE6EFB0  mov     rcx, rdi
+00007FF72AE6EFB3  mov     r9d, 11h
+00007FF72AE6EFB9  call    sub_7FF72AF0C3A0
+00007FF72AE6EFBE  movzx   ecx, bl
+00007FF72AE6EFC1  xor     ebx, ebx
+00007FF72AE6EFC3  test    al, al
+00007FF72AE6EFC5  cmovnz  ebx, ecx
+00007FF72AE6EFC8  lea     rdx, aDateofbirth; "dateOfBirth"
+00007FF72AE6EFCF  mov     rcx, rdi
+00007FF72AE6EFD2  call    sub_7FF72AF0E400
+00007FF72AE6EFD7  test    al, al
+00007FF72AE6EFD9  jz      short loc_7FF72AE6F014
+00007FF72AE6EFDB  lea     rdx, aDateofbirth; "dateOfBirth"
+00007FF72AE6EFE2  mov     rcx, rdi
+00007FF72AE6EFE5  call    sub_7FF72AF0C910
+00007FF72AE6EFEA  test    al, al
+00007FF72AE6EFEC  jnz     short loc_7FF72AE6F014
+00007FF72AE6EFEE  lea     r8, [rsi+4D4h]
+00007FF72AE6EFF5  lea     rdx, aDateofbirth; "dateOfBirth"
+00007FF72AE6EFFC  mov     rcx, rdi
+00007FF72AE6EFFF  mov     r9d, 0Dh
+00007FF72AE6F005  call    sub_7FF72AF0C3A0
+00007FF72AE6F00A  movzx   ecx, bl
+00007FF72AE6F00D  xor     ebx, ebx
+00007FF72AE6F00F  test    al, al
+00007FF72AE6F011  cmovnz  ebx, ecx
+00007FF72AE6F014  lea     rdx, stru_7FF72C0ADC2A.mbcinfo+4
+00007FF72AE6F01B  mov     rcx, rdi
+00007FF72AE6F01E  call    sub_7FF72AF0E400
+00007FF72AE6F023  test    al, al
+00007FF72AE6F025  jz      short loc_7FF72AE6F04D
+00007FF72AE6F027  lea     r8, [rsi+90Dh]
+00007FF72AE6F02E  lea     rdx, stru_7FF72C0ADC2A.mbcinfo+4
+00007FF72AE6F035  mov     rcx, rdi
+00007FF72AE6F038  mov     r9d, 191h
+00007FF72AE6F03E  call    sub_7FF72AF0C3A0
+00007FF72AE6F043  movzx   ecx, bl
+00007FF72AE6F046  xor     ebx, ebx
+00007FF72AE6F048  test    al, al
+00007FF72AE6F04A  cmovnz  ebx, ecx
+00007FF72AE6F04D  lea     rdx, aCountry; "country"
+00007FF72AE6F054  mov     rcx, rdi
+00007FF72AE6F057  call    sub_7FF72AF0E400
+00007FF72AE6F05C  test    al, al
+00007FF72AE6F05E  jz      short loc_7FF72AE6F086
+00007FF72AE6F060  lea     r8, [rsi+0CF8h]
+00007FF72AE6F067  lea     rdx, aCountry; "country"
+00007FF72AE6F06E  mov     rcx, rdi
+00007FF72AE6F071  mov     r9d, 3
+00007FF72AE6F077  call    sub_7FF72AF0C3A0
+00007FF72AE6F07C  movzx   ecx, bl
+00007FF72AE6F07F  xor     ebx, ebx
+00007FF72AE6F081  test    al, al
+00007FF72AE6F083  cmovnz  ebx, ecx
+00007FF72AE6F086  lea     rdx, aEmailverified; "emailVerified"
+00007FF72AE6F08D  mov     rcx, rdi
+00007FF72AE6F090  call    sub_7FF72AF0E400
+00007FF72AE6F095  test    al, al
+00007FF72AE6F097  jz      short loc_7FF72AE6F0B9
+00007FF72AE6F099  lea     r8, [rsi+5E8h]
+00007FF72AE6F0A0  lea     rdx, aEmailverified; "emailVerified"
+00007FF72AE6F0A7  mov     rcx, rdi
+00007FF72AE6F0AA  call    sub_7FF72AF0B9F0
+00007FF72AE6F0AF  movzx   ecx, bl
+00007FF72AE6F0B2  xor     ebx, ebx
+00007FF72AE6F0B4  test    al, al
+00007FF72AE6F0B6  cmovnz  ebx, ecx
+00007FF72AE6F0B9  lea     rdx, aCreated; "created"
+00007FF72AE6F0C0  mov     rcx, rdi
+00007FF72AE6F0C3  call    sub_7FF72AF0E400
+00007FF72AE6F0C8  test    al, al
+00007FF72AE6F0CA  jz      short loc_7FF72AE6F0F2
+00007FF72AE6F0CC  lea     r8, [rsi+0D1Eh]
+00007FF72AE6F0D3  lea     rdx, aCreated; "created"
+00007FF72AE6F0DA  mov     rcx, rdi
+00007FF72AE6F0DD  mov     r9d, 15h
+00007FF72AE6F0E3  call    sub_7FF72AF0C3A0
+00007FF72AE6F0E8  movzx   ecx, bl
+00007FF72AE6F0EB  xor     ebx, ebx
+00007FF72AE6F0ED  test    al, al
+00007FF72AE6F0EF  cmovnz  ebx, ecx
+00007FF72AE6F0F2  lea     rdx, aUpdated; "updated"
+00007FF72AE6F0F9  mov     rcx, rdi
+00007FF72AE6F0FC  call    sub_7FF72AF0E400
+00007FF72AE6F101  test    al, al
+00007FF72AE6F103  jz      short loc_7FF72AE6F12B
+00007FF72AE6F105  lea     r8, [rsi+0D33h]
+00007FF72AE6F10C  lea     rdx, aUpdated; "updated"
+00007FF72AE6F113  mov     rcx, rdi
+00007FF72AE6F116  mov     r9d, 15h
+00007FF72AE6F11C  call    sub_7FF72AF0C3A0
+00007FF72AE6F121  movzx   ecx, bl
+00007FF72AE6F124  xor     ebx, ebx
+00007FF72AE6F126  test    al, al
+00007FF72AE6F128  cmovnz  ebx, ecx
+00007FF72AE6F12B  lea     rdx, aGender; "gender"
+00007FF72AE6F132  mov     rcx, rdi
+00007FF72AE6F135  call    sub_7FF72AF0E400
+00007FF72AE6F13A  test    al, al
+00007FF72AE6F13C  jz      loc_7FF72AE6F1D9
+00007FF72AE6F142  lea     rdx, aGender; "gender"
+00007FF72AE6F149  lea     r8, [rsp+88h+var_60]
+00007FF72AE6F14E  mov     rcx, rdi
+00007FF72AE6F151  mov     r9d, 7
+00007FF72AE6F157  call    sub_7FF72AF0C3A0
+00007FF72AE6F15C  xor     ebp, ebp
+00007FF72AE6F15E  test    al, al
+00007FF72AE6F160  jz      short loc_7FF72AE6F1D6
+00007FF72AE6F162  mov     rcx, cs:off_7FF72CB360E0; C
+00007FF72AE6F169  lea     rdx, [rsp+88h+var_60]
+00007FF72AE6F16E  call    iswspace
+00007FF72AE6F173  test    eax, eax
+00007FF72AE6F175  jz      short loc_7FF72AE6F1CD
+00007FF72AE6F177  mov     rcx, cs:off_7FF72CB360E8; C
+00007FF72AE6F17E  lea     rdx, [rsp+88h+var_60]
+00007FF72AE6F183  call    iswspace
+00007FF72AE6F188  test    eax, eax
+00007FF72AE6F18A  jz      short loc_7FF72AE6F1BA
+00007FF72AE6F18C  mov     rcx, cs:off_7FF72CB360F0; C
+00007FF72AE6F193  lea     rdx, [rsp+88h+var_60]
+00007FF72AE6F198  call    iswspace
+00007FF72AE6F19D  test    eax, eax
+00007FF72AE6F19F  jz      short loc_7FF72AE6F1C1
+00007FF72AE6F1A1  mov     rcx, cs:off_7FF72CB360F8; C
+00007FF72AE6F1A8  lea     rdx, [rsp+88h+var_60]
+00007FF72AE6F1AD  call    iswspace
+00007FF72AE6F1B2  test    eax, eax
+00007FF72AE6F1B4  jz      short loc_7FF72AE6F1C8
+00007FF72AE6F1B6  xor     ebp, ebp
+00007FF72AE6F1B8  jmp     short loc_7FF72AE6F1D6
+00007FF72AE6F1BA  mov     ebp, 1
+00007FF72AE6F1BF  jmp     short loc_7FF72AE6F1CD
+00007FF72AE6F1C1  mov     ebp, 2
+00007FF72AE6F1C6  jmp     short loc_7FF72AE6F1CD
+00007FF72AE6F1C8  mov     ebp, 3
+00007FF72AE6F1CD  mov     [rsi+5E4h], ebp
+00007FF72AE6F1D3  mov     bpl, bl
+00007FF72AE6F1D6  mov     bl, bpl
+00007FF72AE6F1D9  lea     rdx, aTokens; "tokens"
+00007FF72AE6F1E0  mov     rcx, rdi
+00007FF72AE6F1E3  call    sub_7FF72AF0E400
+00007FF72AE6F1E8  test    al, al
+00007FF72AE6F1EA  jz      short loc_7FF72AE6F233
+00007FF72AE6F1EC  lea     rcx, [rsp+88h+var_60]
+00007FF72AE6F1F1  call    sub_7FF72AF0B590
+00007FF72AE6F1F6  test    bl, bl
+00007FF72AE6F1F8  jz      short loc_7FF72AE6F227
+00007FF72AE6F1FA  lea     rdx, aTokens; "tokens"
+00007FF72AE6F201  lea     r8, [rsp+88h+var_60]
+00007FF72AE6F206  mov     rcx, rdi
+00007FF72AE6F209  call    sub_7FF72AF0CA40
+00007FF72AE6F20E  test    al, al
+00007FF72AE6F210  jz      short loc_7FF72AE6F227
+00007FF72AE6F212  lea     rcx, [rsi+0D48h]
+00007FF72AE6F219  lea     rdx, [rsp+88h+var_60]
+00007FF72AE6F21E  call    sub_7FF72B44B6E0
+00007FF72AE6F223  mov     bl, al
+00007FF72AE6F225  jmp     short loc_7FF72AE6F229
+00007FF72AE6F227  xor     ebx, ebx
+00007FF72AE6F229  lea     rcx, [rsp+88h+var_60]
+00007FF72AE6F22E  call    sub_7FF72AF0B920
+00007FF72AE6F233  lea     rdx, aOver18; "over18"
+00007FF72AE6F23A  mov     rcx, rdi
+00007FF72AE6F23D  call    sub_7FF72AF0E400
+00007FF72AE6F242  test    al, al
+00007FF72AE6F244  jz      short loc_7FF72AE6F266
+00007FF72AE6F246  lea     r8, [rsi+4E1h]
+00007FF72AE6F24D  lea     rdx, aOver18; "over18"
+00007FF72AE6F254  mov     rcx, rdi
+00007FF72AE6F257  call    sub_7FF72AF0B9F0
+00007FF72AE6F25C  movzx   ecx, bl
+00007FF72AE6F25F  xor     ebx, ebx
+00007FF72AE6F261  test    al, al
+00007FF72AE6F263  cmovnz  ebx, ecx
+00007FF72AE6F266  lea     rdx, aTfaenabled; "TFAEnabled"
+00007FF72AE6F26D  mov     rcx, rdi
+00007FF72AE6F270  call    sub_7FF72AF0E400
+00007FF72AE6F275  test    al, al
+00007FF72AE6F277  jz      short loc_7FF72AE6F29C
+00007FF72AE6F279  add     rsi, 1960h
+00007FF72AE6F280  lea     rdx, aTfaenabled; "TFAEnabled"
+00007FF72AE6F287  mov     rcx, rdi
+00007FF72AE6F28A  mov     r8, rsi
+00007FF72AE6F28D  call    sub_7FF72AF0B9F0
+00007FF72AE6F292  movzx   ecx, bl
+00007FF72AE6F295  xor     ebx, ebx
+00007FF72AE6F297  test    al, al
+00007FF72AE6F299  cmovnz  ebx, ecx
+00007FF72AE6F29C  mov     rax, [rsp+88h+var_28]
+00007FF72AE6F2A1  xor     rax, rsp
+00007FF72AE6F2A4  mov     rcx, cs:__security_cookie
+00007FF72AE6F2AB  cmp     rcx, rax
+00007FF72AE6F2AE  jnz     short loc_7FF72AE6F2BB
+00007FF72AE6F2B0  mov     al, bl
+00007FF72AE6F2B2  add     rsp, 68h
+00007FF72AE6F2B6  pop     rbx
+00007FF72AE6F2B7  pop     rbp
+00007FF72AE6F2B8  pop     rdi
+00007FF72AE6F2B9  pop     rsi
+00007FF72AE6F2BA  retn
+00007FF72AE6F2BB  mov     rcx, [rsp+88h+var_28]
+00007FF72AE6F2C0  xor     rcx, rsp; StackCookie
+00007FF72AE6F2C3  call    __security_check_cookie
+00007FF72AE6F2C8  int     3; Trap to Debugger
+

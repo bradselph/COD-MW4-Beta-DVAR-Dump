@@ -1,0 +1,21 @@
+00007FF7278E3780  push    rsi
+00007FF7278E3781  push    rdi
+00007FF7278E3782  push    rbx
+00007FF7278E3783  sub     rsp, 20h
+00007FF7278E3787  mov     rsi, rdx
+00007FF7278E378A  mov     rdi, rcx
+00007FF7278E378D  lea     rcx, word_7FF72F8653C0
+00007FF7278E3794  call    sub_7FF7278E6750
+00007FF7278E3799  mov     ebx, eax
+00007FF7278E379B  mov     eax, eax
+00007FF7278E379D  lea     rcx, [rax+rax*2]
+00007FF7278E37A1  shl     rcx, 4
+00007FF7278E37A5  add     rcx, qword ptr cs:xmmword_7FF72F8653C8
+00007FF7278E37AC  mov     rdx, rsi
+00007FF7278E37AF  call    sub_7FF7278E3E30
+00007FF7278E37B4  mov     [rdi], ebx
+00007FF7278E37B6  add     rsp, 20h
+00007FF7278E37BA  pop     rbx
+00007FF7278E37BB  pop     rdi
+00007FF7278E37BC  pop     rsi
+00007FF7278E37BD  retn

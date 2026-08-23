@@ -1,0 +1,44 @@
+00007FF72ADF0AF0  mov     eax, [r9+8]
+00007FF72ADF0AF4  test    rax, rax
+00007FF72ADF0AF7  jz      loc_7FF72ADF0B80
+00007FF72ADF0AFD  mov     r9, [r9]
+00007FF72ADF0B00  shl     rax, 3
+00007FF72ADF0B04  lea     r11, [rax+rax*2]
+00007FF72ADF0B08  xor     eax, eax
+00007FF72ADF0B0A  xor     r10d, r10d
+00007FF72ADF0B0D  nop     dword ptr [rax]
+00007FF72ADF0B10  cmp     r8, [r9+r10]
+00007FF72ADF0B14  jz      short loc_7FF72ADF0B20
+00007FF72ADF0B16  add     r10, 18h
+00007FF72ADF0B1A  cmp     r11, r10
+00007FF72ADF0B1D  jnz     short loc_7FF72ADF0B10
+00007FF72ADF0B1F  retn
+00007FF72ADF0B20  movzx   r8d, word ptr [rcx+0Ah]
+00007FF72ADF0B25  mov     eax, edx
+00007FF72ADF0B27  lea     rax, [rax+rax*2]
+00007FF72ADF0B2B  movzx   eax, word ptr [rcx+rax*8+6Ah]
+00007FF72ADF0B30  cmp     ax, r8w
+00007FF72ADF0B34  jnb     short loc_7FF72ADF0B80
+00007FF72ADF0B36  sub     r8, rax
+00007FF72ADF0B39  lea     rax, [rax+rax*2]
+00007FF72ADF0B3D  shl     eax, 3
+00007FF72ADF0B40  add     rax, [rcx+18h]
+00007FF72ADF0B44  jmp     short loc_7FF72ADF0B59
+00007FF72ADF0B46  align 10h
+00007FF72ADF0B50  add     rax, 18h
+00007FF72ADF0B54  dec     r8
+00007FF72ADF0B57  jz      short loc_7FF72ADF0B80
+00007FF72ADF0B59  movzx   ecx, word ptr [rax+2]
+00007FF72ADF0B5D  cmp     edx, ecx
+00007FF72ADF0B5F  jnz     short loc_7FF72ADF0B80
+00007FF72ADF0B61  cmp     byte ptr [rax], 1
+00007FF72ADF0B64  jnz     short loc_7FF72ADF0B50
+00007FF72ADF0B66  mov     cx, [rax+4]
+00007FF72ADF0B6A  cmp     cx, [r9+r10+8]
+00007FF72ADF0B70  jnz     short loc_7FF72ADF0B50
+00007FF72ADF0B72  mov     cx, [rax+6]
+00007FF72ADF0B76  cmp     cx, [r9+r10+10h]
+00007FF72ADF0B7C  jnz     short loc_7FF72ADF0B50
+00007FF72ADF0B7E  jmp     short locret_7FF72ADF0B1F
+00007FF72ADF0B80  xor     eax, eax
+00007FF72ADF0B82  retn

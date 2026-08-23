@@ -1,0 +1,111 @@
+00007FF728EB4440  push    r14
+00007FF728EB4442  push    rsi
+00007FF728EB4443  push    rdi
+00007FF728EB4444  push    rbp
+00007FF728EB4445  push    rbx
+00007FF728EB4446  sub     rsp, 50h
+00007FF728EB444A  mov     r14, r9
+00007FF728EB444D  mov     rsi, rdx
+00007FF728EB4450  mov     rdi, rcx
+00007FF728EB4453  mov     rax, cs:__security_cookie
+00007FF728EB445A  xor     rax, rsp
+00007FF728EB445D  mov     [rsp+78h+var_30], rax
+00007FF728EB4462  vmovdqu xmm0, xmmword ptr [r8]
+00007FF728EB4467  vmovdqa [rsp+78h+var_48], xmm0
+00007FF728EB446D  lea     r8, [rsp+78h+var_48]
+00007FF728EB4472  mov     edx, 2
+00007FF728EB4477  call    sub_7FF7284A6C60
+00007FF728EB447C  mov     rcx, rdi
+00007FF728EB447F  mov     edx, 0FFFFFFFFh
+00007FF728EB4484  call    sub_7FF72AEBA0E0
+00007FF728EB4489  test    eax, eax
+00007FF728EB448B  jz      short loc_7FF728EB449F
+00007FF728EB448D  mov     rcx, rdi
+00007FF728EB4490  mov     edx, 0FFFFFFFFh
+00007FF728EB4495  call    sub_7FF72AEBB7E0
+00007FF728EB449A  mov     rbx, rax
+00007FF728EB449D  jmp     short loc_7FF728EB44A1
+00007FF728EB449F  xor     ebx, ebx
+00007FF728EB44A1  vmovdqu xmm0, xmmword ptr [r14]
+00007FF728EB44A6  vmovdqa [rsp+78h+var_58], xmm0
+00007FF728EB44AC  lea     r8, [rsp+78h+var_58]
+00007FF728EB44B1  mov     rcx, rdi
+00007FF728EB44B4  mov     edx, 2
+00007FF728EB44B9  call    sub_7FF7284A6C60
+00007FF728EB44BE  mov     rcx, rdi
+00007FF728EB44C1  mov     edx, 0FFFFFFFFh
+00007FF728EB44C6  call    sub_7FF72AEB9E80
+00007FF728EB44CB  test    eax, eax
+00007FF728EB44CD  jz      short loc_7FF728EB4512
+00007FF728EB44CF  mov     rcx, rdi
+00007FF728EB44D2  mov     edx, 0FFFFFFFFh
+00007FF728EB44D7  call    sub_7FF72AEBA820
+00007FF728EB44DC  mov     rdx, rax
+00007FF728EB44DF  test    rbx, rbx
+00007FF728EB44E2  jz      short loc_7FF728EB451E
+00007FF728EB44E4  mov     rcx, [rbx]
+00007FF728EB44E7  call    sub_7FF727AAAF20
+00007FF728EB44EC  mov     [rsi], rax
+00007FF728EB44EF  mov     rax, [rsp+78h+var_30]
+00007FF728EB44F4  xor     rax, rsp
+00007FF728EB44F7  mov     rcx, cs:__security_cookie
+00007FF728EB44FE  cmp     rcx, rax
+00007FF728EB4501  jnz     loc_7FF728EB45DA
+00007FF728EB4507  add     rsp, 50h
+00007FF728EB450B  pop     rbx
+00007FF728EB450C  pop     rbp
+00007FF728EB450D  pop     rdi
+00007FF728EB450E  pop     rsi
+00007FF728EB450F  pop     r14
+00007FF728EB4511  retn
+00007FF728EB4512  mov     edx, [rsp+78h+arg_20]
+00007FF728EB4519  test    rbx, rbx
+00007FF728EB451C  jnz     short loc_7FF728EB44E4
+00007FF728EB451E  mov     rcx, 47F5817A5EF961BAh
+00007FF728EB4528  lea     rax, aFontsSecondary; "fonts/secondary_regular.ttf"
+00007FF728EB452F  mov     r11b, 66h ; 'f'
+00007FF728EB4532  mov     r8, 7FFFFFFFFFFFFFFFh
+00007FF728EB453C  mov     r9d, 2Fh ; '/'
+00007FF728EB4542  mov     r10, 100000001B3h
+00007FF728EB454C  jmp     short loc_7FF728EB455A
+00007FF728EB454E  align 10h
+00007FF728EB4550  xor     rdi, rcx
+00007FF728EB4553  imul    rdi, r10
+00007FF728EB4557  mov     rcx, rdi
+00007FF728EB455A  and     rcx, r8
+00007FF728EB455D  movzx   edi, r11b
+00007FF728EB4561  cmp     dil, 2Fh ; '/'
+00007FF728EB4565  jz      short loc_7FF728EB45A7
+00007FF728EB4567  cmp     edi, 5Ch ; '\'
+00007FF728EB456A  jz      short loc_7FF728EB45A7
+00007FF728EB456C  test    edi, edi
+00007FF728EB456E  jz      loc_7FF728EB44E7
+00007FF728EB4574  movsx   rbx, r11b
+00007FF728EB4578  add     r11b, 0BFh
+00007FF728EB457C  lea     rdi, [rbx+20h]
+00007FF728EB4580  cmp     r11b, 1Ah
+00007FF728EB4584  cmovnb  rdi, rbx
+00007FF728EB4588  mov     r11b, [rax+1]
+00007FF728EB458C  inc     rax
+00007FF728EB458F  jmp     short loc_7FF728EB4550
+00007FF728EB4591  align 20h
+00007FF728EB45A0  mov     r11b, [rax+1]
+00007FF728EB45A4  inc     rax
+00007FF728EB45A7  cmp     r11b, 5Ch ; '\'
+00007FF728EB45AB  jz      short loc_7FF728EB45A0
+00007FF728EB45AD  movzx   ebx, r11b
+00007FF728EB45B1  cmp     ebx, 2Fh ; '/'
+00007FF728EB45B4  jz      short loc_7FF728EB45A0
+00007FF728EB45B6  cmp     dil, 5Ch ; '\'
+00007FF728EB45BA  cmovz   edi, r9d
+00007FF728EB45BE  movzx   ebx, dil
+00007FF728EB45C2  mov     bpl, bl
+00007FF728EB45C5  add     bpl, 0BFh
+00007FF728EB45C9  lea     rdi, [rbx+20h]
+00007FF728EB45CD  cmp     bpl, 1Ah
+00007FF728EB45D1  cmovnb  rdi, rbx
+00007FF728EB45D5  jmp     loc_7FF728EB4550
+00007FF728EB45DA  mov     rcx, [rsp+78h+var_30]
+00007FF728EB45DF  xor     rcx, rsp; StackCookie
+00007FF728EB45E2  call    __security_check_cookie
+00007FF728EB45E7  int     3; Trap to Debugger

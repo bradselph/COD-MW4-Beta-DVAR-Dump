@@ -1,0 +1,86 @@
+00007FF72AEBC290  push    r15
+00007FF72AEBC292  push    r14
+00007FF72AEBC294  push    rsi
+00007FF72AEBC295  push    rdi
+00007FF72AEBC296  push    rbx
+00007FF72AEBC297  sub     rsp, 20h
+00007FF72AEBC29B  mov     rdi, rcx
+00007FF72AEBC29E  mov     rax, [rsp+48h]
+00007FF72AEBC2A3  lea     rcx, __ImageBase
+00007FF72AEBC2AA  cmp     rax, rcx
+00007FF72AEBC2AD  setb    r8b
+00007FF72AEBC2B1  add     rcx, 20000000h
+00007FF72AEBC2B8  cmp     rax, rcx
+00007FF72AEBC2BB  setnbe  cl
+00007FF72AEBC2BE  xor     esi, esi
+00007FF72AEBC2C0  or      cl, r8b
+00007FF72AEBC2C3  jnz     loc_7FF72AEBC397
+00007FF72AEBC2C9  cmp     byte ptr [rax-5], 0E8h
+00007FF72AEBC2CD  jz      short loc_7FF72AEBC2F1
+00007FF72AEBC2CF  cmp     byte ptr [rax-2], 0FFh
+00007FF72AEBC2D3  jz      short loc_7FF72AEBC2F1
+00007FF72AEBC2D5  cmp     byte ptr [rax-3], 0FFh
+00007FF72AEBC2D9  jz      short loc_7FF72AEBC2F1
+00007FF72AEBC2DB  cmp     byte ptr [rax-4], 0FFh
+00007FF72AEBC2DF  jz      short loc_7FF72AEBC2F1
+00007FF72AEBC2E1  cmp     byte ptr [rax-6], 0FFh
+00007FF72AEBC2E5  jz      short loc_7FF72AEBC2F1
+00007FF72AEBC2E7  cmp     byte ptr [rax-7], 0FFh
+00007FF72AEBC2EB  jnz     loc_7FF72AEBC397
+00007FF72AEBC2F1  mov     rax, [rdi+18h]
+00007FF72AEBC2F5  mov     rbx, 7FFFFFFFFFFFh
+00007FF72AEBC2FF  and     rbx, [rax+1F0h]
+00007FF72AEBC306  mov     rcx, rdx; Destination
+00007FF72AEBC309  mov     r14, rdx
+00007FF72AEBC30C  call    strcpy
+00007FF72AEBC311  mov     rcx, rdi
+00007FF72AEBC314  mov     rdx, r14
+00007FF72AEBC317  mov     r8, rax
+00007FF72AEBC31A  call    sub_7FF72AE467B0
+00007FF72AEBC31F  mov     r14, rax
+00007FF72AEBC322  or      byte ptr [rax+9], 80h
+00007FF72AEBC326  mov     rcx, rdi
+00007FF72AEBC329  mov     rdx, rbx
+00007FF72AEBC32C  mov     r8, rax
+00007FF72AEBC32F  call    sub_7FF72AE3C7C0
+00007FF72AEBC334  mov     r15, rax
+00007FF72AEBC337  cmp     qword ptr [rax], 0FFFFFFFFFFFFFFFFh
+00007FF72AEBC33B  jz      short loc_7FF72AEBC356
+00007FF72AEBC33D  and     byte ptr [r14+9], 7Fh
+00007FF72AEBC342  mov     rax, [rdi+38h]
+00007FF72AEBC346  lea     rcx, [rax+8]
+00007FF72AEBC34A  mov     [rdi+38h], rcx
+00007FF72AEBC34E  mov     rcx, [r15]
+00007FF72AEBC351  mov     [rax], rcx
+00007FF72AEBC354  jmp     short loc_7FF72AEBC397
+00007FF72AEBC356  mov     esi, 1
+00007FF72AEBC35B  mov     rcx, rdi
+00007FF72AEBC35E  xor     edx, edx
+00007FF72AEBC360  mov     r8d, 1
+00007FF72AEBC366  call    sub_7FF72AE3A800
+00007FF72AEBC36B  and     byte ptr [r14+9], 7Fh
+00007FF72AEBC370  mov     rcx, 0FFF9800000000000h
+00007FF72AEBC37A  or      rcx, rax
+00007FF72AEBC37D  mov     [r15], rcx
+00007FF72AEBC380  mov     rax, [rdi+38h]
+00007FF72AEBC384  lea     rdx, [rax+8]
+00007FF72AEBC388  mov     [rdi+38h], rdx
+00007FF72AEBC38C  mov     [rax], rcx
+00007FF72AEBC38F  movzx   eax, byte ptr [rbx+9]
+00007FF72AEBC393  test    al, 4
+00007FF72AEBC395  jnz     short loc_7FF72AEBC3A5
+00007FF72AEBC397  mov     eax, esi
+00007FF72AEBC399  add     rsp, 20h
+00007FF72AEBC39D  pop     rbx
+00007FF72AEBC39E  pop     rdi
+00007FF72AEBC39F  pop     rsi
+00007FF72AEBC3A0  pop     r14
+00007FF72AEBC3A2  pop     r15
+00007FF72AEBC3A4  retn
+00007FF72AEBC3A5  mov     rcx, [rdi+18h]
+00007FF72AEBC3A9  and     al, 0FBh
+00007FF72AEBC3AB  mov     [rbx+9], al
+00007FF72AEBC3AE  mov     rax, [rcx+170h]
+00007FF72AEBC3B5  mov     [rbx+10h], rax
+00007FF72AEBC3B9  mov     [rcx+170h], rbx
+00007FF72AEBC3C0  jmp     short loc_7FF72AEBC397

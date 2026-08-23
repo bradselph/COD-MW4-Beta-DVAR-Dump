@@ -1,0 +1,1490 @@
+// sub_7FF726381A90 @ rva 0x67A1A90 - registers 79 dvars
+
+00007FF726381A90  push    r15
+00007FF726381A92  push    r14
+00007FF726381A94  push    r13
+00007FF726381A96  push    r12
+00007FF726381A98  push    rsi
+00007FF726381A99  push    rdi
+00007FF726381A9A  push    rbp
+00007FF726381A9B  push    rbx
+00007FF726381A9C  sub     rsp, 0C8h
+00007FF726381AA3  vmovaps [rsp+108h+var_58], xmm6
+00007FF726381AAC  mov     rax, cs:__security_cookie
+00007FF726381AB3  xor     rax, rsp
+00007FF726381AB6  mov     [rsp+108h+var_60], rax
+00007FF726381ABE  mov     dword ptr [rcx+142F20h], 3F800000h
+00007FF726381AC8  mov     word ptr [rcx+142F24h], 0
+00007FF726381AD1  mov     byte ptr [rcx+142F26h], 1
+00007FF726381AD8  mov     qword ptr [rcx+142F28h], 0
+00007FF726381AE3  mov     byte ptr [rcx+143004h], 0
+00007FF726381AEA  vmovaps ymm0, cs:ymmword_7FF72C159BE0
+00007FF726381AF2  vmovups ymmword ptr [rcx+142F30h], ymm0
+00007FF726381AFA  vmovaps ymm0, cs:ymmword_7FF72C159C00
+00007FF726381B02  vmovups ymmword ptr [rcx+142F50h], ymm0
+00007FF726381B0A  vmovaps ymm0, cs:ymmword_7FF72C159C20
+00007FF726381B12  vmovups ymmword ptr [rcx+142F70h], ymm0
+00007FF726381B1A  vmovaps ymm0, cs:ymmword_7FF72C159C40
+00007FF726381B22  vmovups ymmword ptr [rcx+142F90h], ymm0
+00007FF726381B2A  mov     dword ptr [rcx+142FB0h], 0BB8h
+00007FF726381B34  mov     byte ptr [rcx+142FB4h], 0
+00007FF726381B3B  vmovsd  xmm0, cs:qword_7FF72C159C60
+00007FF726381B43  vmovsd  qword ptr [rcx+142FB8h], xmm0
+00007FF726381B4B  vmovdqa xmm0, cs:xmmword_7FF72C159C70
+00007FF726381B53  vmovdqu xmmword ptr [rcx+142FC0h], xmm0
+00007FF726381B5B  mov     dword ptr [rcx+142FD0h], 43FA0000h
+00007FF726381B65  mov     byte ptr [rcx+142FD4h], 0
+00007FF726381B6C  vmovsd  xmm0, cs:qword_7FF72C159C80
+00007FF726381B74  vmovsd  qword ptr [rcx+142FD8h], xmm0
+00007FF726381B7C  mov     rax, 6400000001h
+00007FF726381B86  mov     [rcx+142FE0h], rax
+00007FF726381B8D  vmovaps xmm0, cs:xmmword_7FF72C159C90
+00007FF726381B95  vmovups xmmword ptr [rcx+142FE8h], xmm0
+00007FF726381B9D  vmovsd  xmm0, cs:qword_7FF72C159CA0
+00007FF726381BA5  vmovsd  qword ptr [rcx+142FF8h], xmm0
+00007FF726381BAD  mov     byte ptr [rcx+143000h], 2
+00007FF726381BB4  test    rdx, rdx
+00007FF726381BB7  jz      loc_7FF72638374F
+00007FF726381BBD  mov     rdi, rdx
+00007FF726381BC0  mov     rsi, rcx
+00007FF726381BC3  mov     [rsp+108h+var_70], 0
+00007FF726381BCF  mov     rdx, 5D7D80DF33D1015Fh
+00007FF726381BD9  lea     r8, [rsp+108h+var_70]
+00007FF726381BE1  mov     rcx, rdi
+00007FF726381BE4  call    sub_7FF726CE8A20
+00007FF726381BE9  test    al, al
+00007FF726381BEB  jz      loc_7FF726381D23
+00007FF726381BF1  mov     rax, [rsp+108h+var_70]
+00007FF726381BF9  cmp     dword ptr [rax+18h], 0
+00007FF726381BFD  jz      loc_7FF726381D23
+00007FF726381C03  mov     rax, [rax+8]
+00007FF726381C07  mov     rcx, [rax]
+00007FF726381C0A  mov     [rsp+108h+var_78], 0
+00007FF726381C16  mov     rdx, 39C418C11A18AD90h
+00007FF726381C20  lea     r8, [rsp+108h+var_78]
+00007FF726381C28  call    sub_7FF726CE61E0
+00007FF726381C2D  test    al, al
+00007FF726381C2F  jz      loc_7FF726381D23
+00007FF726381C35  vmovss  xmm0, dword ptr [rsi+142F20h]
+00007FF726381C3D  vmulss  xmm6, xmm0, cs:dword_7FF72C04F3B4
+00007FF726381C45  mov     rax, [rsp+108h+var_78]
+00007FF726381C4D  mov     rcx, [rax+8]
+00007FF726381C51  test    rcx, rcx
+00007FF726381C54  jz      short loc_7FF726381C7E
+00007FF726381C56  mov     rdx, 0E4EB9CBC4F4832C0h
+00007FF726381C60  lea     r8, [rsp+108h+var_68]
+00007FF726381C68  call    sub_7FF726CE61E0
+00007FF726381C6D  test    al, al
+00007FF726381C6F  jz      short loc_7FF726381C7E
+00007FF726381C71  mov     rax, [rsp+108h+var_68]
+00007FF726381C79  vmovss  xmm6, dword ptr [rax+8]
+00007FF726381C7E  vmulss  xmm0, xmm6, cs:dword_7FF72C048F28
+00007FF726381C86  vmovss  dword ptr [rsi+142F20h], xmm0
+00007FF726381C8E  mov     bl, [rsi+142F24h]
+00007FF726381C94  mov     rax, [rsp+108h+var_78]
+00007FF726381C9C  mov     rcx, [rax+8]
+00007FF726381CA0  test    rcx, rcx
+00007FF726381CA3  jz      short loc_7FF726381CCF
+00007FF726381CA5  mov     rdx, 8A8FE1811875AF4Ah
+00007FF726381CAF  lea     r8, [rsp+108h+var_68]
+00007FF726381CB7  call    sub_7FF726CE61E0
+00007FF726381CBC  test    al, al
+00007FF726381CBE  jz      short loc_7FF726381CCF
+00007FF726381CC0  mov     rax, [rsp+108h+var_68]
+00007FF726381CC8  cmp     dword ptr [rax+8], 0
+00007FF726381CCC  setnz   bl
+00007FF726381CCF  mov     [rsi+142F24h], bl
+00007FF726381CD5  mov     bl, [rsi+142F25h]
+00007FF726381CDB  mov     rax, [rsp+108h+var_78]
+00007FF726381CE3  mov     rcx, [rax+8]
+00007FF726381CE7  test    rcx, rcx
+00007FF726381CEA  jz      short loc_7FF726381D16
+00007FF726381CEC  mov     rdx, 7A2B88C3AA1105C3h
+00007FF726381CF6  lea     r8, [rsp+108h+var_68]
+00007FF726381CFE  call    sub_7FF726CE61E0
+00007FF726381D03  test    al, al
+00007FF726381D05  jz      short loc_7FF726381D16
+00007FF726381D07  mov     rax, [rsp+108h+var_68]
+00007FF726381D0F  cmp     dword ptr [rax+8], 0
+00007FF726381D13  setnz   bl
+00007FF726381D16  mov     [rsi+142F25h], bl
+00007FF726381D1C  mov     byte ptr [rsi+142F26h], 1
+00007FF726381D23  mov     [rsp+108h+var_78], 0
+00007FF726381D2F  mov     rdx, 35113B4907F9DACEh
+00007FF726381D39  lea     r8, [rsp+108h+var_78]
+00007FF726381D41  mov     rcx, rdi
+00007FF726381D44  call    sub_7FF726CE8960
+00007FF726381D49  test    al, al
+00007FF726381D4B  jz      short loc_7FF726381D96
+00007FF726381D4D  vmovss  xmm6, dword ptr [rsi+142F28h]
+00007FF726381D55  mov     rax, [rsp+108h+var_78]
+00007FF726381D5D  mov     rcx, [rax+8]
+00007FF726381D61  test    rcx, rcx
+00007FF726381D64  jz      short loc_7FF726381D8E
+00007FF726381D66  mov     rdx, 26B589DFF3B68F71h
+00007FF726381D70  lea     r8, [rsp+108h+var_68]
+00007FF726381D78  call    sub_7FF726CE61E0
+00007FF726381D7D  test    al, al
+00007FF726381D7F  jz      short loc_7FF726381D8E
+00007FF726381D81  mov     rax, [rsp+108h+var_68]
+00007FF726381D89  vmovss  xmm6, dword ptr [rax+8]
+00007FF726381D8E  vmovss  dword ptr [rsi+142F28h], xmm6
+00007FF726381D96  mov     [rsp+108h+var_80], 0
+00007FF726381DA2  mov     rdx, 0ADE300B2CEF4DBF9h
+00007FF726381DAC  lea     r8, [rsp+108h+var_80]
+00007FF726381DB4  mov     rcx, rdi
+00007FF726381DB7  call    sub_7FF726CE8960
+00007FF726381DBC  test    al, al
+00007FF726381DBE  jz      loc_7FF726381F40
+00007FF726381DC4  vcvtsi2ss xmm6, xmm0, dword ptr [rsi+142F2Ch]
+00007FF726381DCC  mov     rax, [rsp+108h+var_80]
+00007FF726381DD4  mov     rcx, [rax+8]
+00007FF726381DD8  test    rcx, rcx
+00007FF726381DDB  jz      short loc_7FF726381E05
+00007FF726381DDD  mov     rdx, 3051B503A7CF3BC1h
+00007FF726381DE7  lea     r8, [rsp+108h+var_68]
+00007FF726381DEF  call    sub_7FF726CE61E0
+00007FF726381DF4  test    al, al
+00007FF726381DF6  jz      short loc_7FF726381E05
+00007FF726381DF8  mov     rax, [rsp+108h+var_68]
+00007FF726381E00  vmovss  xmm6, dword ptr [rax+8]
+00007FF726381E05  mov     eax, 3E8h
+00007FF726381E0A  vcvtsi2ss xmm0, xmm0, eax
+00007FF726381E0E  vmulss  xmm0, xmm6, xmm0
+00007FF726381E12  vcvttss2si eax, xmm0
+00007FF726381E16  mov     [rsi+142F2Ch], eax
+00007FF726381E1C  vmovss  xmm6, dword ptr [rsi+142F30h]
+00007FF726381E24  mov     rax, [rsp+108h+var_80]
+00007FF726381E2C  mov     rcx, [rax+8]
+00007FF726381E30  test    rcx, rcx
+00007FF726381E33  jz      short loc_7FF726381E5D
+00007FF726381E35  mov     rdx, 541E42E882AEF3C8h
+00007FF726381E3F  lea     r8, [rsp+108h+var_68]
+00007FF726381E47  call    sub_7FF726CE61E0
+00007FF726381E4C  test    al, al
+00007FF726381E4E  jz      short loc_7FF726381E5D
+00007FF726381E50  mov     rax, [rsp+108h+var_68]
+00007FF726381E58  vmovss  xmm6, dword ptr [rax+8]
+00007FF726381E5D  vmovss  dword ptr [rsi+142F30h], xmm6
+00007FF726381E65  vmovss  xmm6, dword ptr [rsi+142F34h]
+00007FF726381E6D  mov     rax, [rsp+108h+var_80]
+00007FF726381E75  mov     rcx, [rax+8]
+00007FF726381E79  test    rcx, rcx
+00007FF726381E7C  jz      short loc_7FF726381EA6
+00007FF726381E7E  mov     rdx, 17CFD34D5BB7642Ah
+00007FF726381E88  lea     r8, [rsp+108h+var_68]
+00007FF726381E90  call    sub_7FF726CE61E0
+00007FF726381E95  test    al, al
+00007FF726381E97  jz      short loc_7FF726381EA6
+00007FF726381E99  mov     rax, [rsp+108h+var_68]
+00007FF726381EA1  vmovss  xmm6, dword ptr [rax+8]
+00007FF726381EA6  vmovss  dword ptr [rsi+142F34h], xmm6
+00007FF726381EAE  vmovss  xmm6, dword ptr [rsi+142F38h]
+00007FF726381EB6  mov     rax, [rsp+108h+var_80]
+00007FF726381EBE  mov     rcx, [rax+8]
+00007FF726381EC2  test    rcx, rcx
+00007FF726381EC5  jz      short loc_7FF726381EEF
+00007FF726381EC7  mov     rdx, 70BE27AEE35970Ch
+00007FF726381ED1  lea     r8, [rsp+108h+var_68]
+00007FF726381ED9  call    sub_7FF726CE61E0
+00007FF726381EDE  test    al, al
+00007FF726381EE0  jz      short loc_7FF726381EEF
+00007FF726381EE2  mov     rax, [rsp+108h+var_68]
+00007FF726381EEA  vmovss  xmm6, dword ptr [rax+8]
+00007FF726381EEF  vmovss  dword ptr [rsi+142F38h], xmm6
+00007FF726381EF7  vmovss  xmm6, dword ptr [rsi+142F3Ch]
+00007FF726381EFF  mov     rax, [rsp+108h+var_80]
+00007FF726381F07  mov     rcx, [rax+8]
+00007FF726381F0B  test    rcx, rcx
+00007FF726381F0E  jz      short loc_7FF726381F38
+00007FF726381F10  mov     rdx, 0C305F681FE11CB5Ch
+00007FF726381F1A  lea     r8, [rsp+108h+var_68]
+00007FF726381F22  call    sub_7FF726CE61E0
+00007FF726381F27  test    al, al
+00007FF726381F29  jz      short loc_7FF726381F38
+00007FF726381F2B  mov     rax, [rsp+108h+var_68]
+00007FF726381F33  vmovss  xmm6, dword ptr [rax+8]
+00007FF726381F38  vmovss  dword ptr [rsi+142F3Ch], xmm6
+00007FF726381F40  mov     [rsp+108h+var_88], 0
+00007FF726381F4C  mov     rdx, 3754040CDCD2AE5Dh
+00007FF726381F56  lea     r8, [rsp+108h+var_88]
+00007FF726381F5E  mov     rcx, rdi
+00007FF726381F61  call    sub_7FF726CE8960
+00007FF726381F66  test    al, al
+00007FF726381F68  jz      short loc_7FF726381FB1
+00007FF726381F6A  mov     bl, [rsi+143004h]
+00007FF726381F70  mov     rax, [rsp+108h+var_88]
+00007FF726381F78  mov     rcx, [rax+8]
+00007FF726381F7C  test    rcx, rcx
+00007FF726381F7F  jz      short loc_7FF726381FAB
+00007FF726381F81  mov     rdx, 1C41BC65597A6B0Ch
+00007FF726381F8B  lea     r8, [rsp+108h+var_68]
+00007FF726381F93  call    sub_7FF726CE61E0
+00007FF726381F98  test    al, al
+00007FF726381F9A  jz      short loc_7FF726381FAB
+00007FF726381F9C  mov     rax, [rsp+108h+var_68]
+00007FF726381FA4  cmp     dword ptr [rax+8], 0
+00007FF726381FA8  setnz   bl
+00007FF726381FAB  mov     [rsi+143004h], bl
+00007FF726381FB1  mov     [rsp+108h+var_90], 0
+00007FF726381FBA  mov     rdx, 804B1F60C23A115Ah
+00007FF726381FC4  lea     r8, [rsp+108h+var_90]
+00007FF726381FC9  mov     rcx, rdi
+00007FF726381FCC  call    sub_7FF726CE8960
+00007FF726381FD1  test    al, al
+00007FF726381FD3  jz      loc_7FF7263821C3
+00007FF726381FD9  vmovss  xmm6, dword ptr [rsi+142F40h]
+00007FF726381FE1  mov     rax, [rsp+108h+var_90]
+00007FF726381FE6  mov     rcx, [rax+8]
+00007FF726381FEA  test    rcx, rcx
+00007FF726381FED  jz      short loc_7FF726382017
+00007FF726381FEF  mov     rdx, 4A16555BF7A5B340h
+00007FF726381FF9  lea     r8, [rsp+108h+var_68]
+00007FF726382001  call    sub_7FF726CE61E0
+00007FF726382006  test    al, al
+00007FF726382008  jz      short loc_7FF726382017
+00007FF72638200A  mov     rax, [rsp+108h+var_68]
+00007FF726382012  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382017  vmovss  dword ptr [rsi+142F40h], xmm6
+00007FF72638201F  vmovss  xmm6, dword ptr [rsi+142F44h]
+00007FF726382027  mov     rax, [rsp+108h+var_90]
+00007FF72638202C  mov     rcx, [rax+8]
+00007FF726382030  test    rcx, rcx
+00007FF726382033  jz      short loc_7FF72638205D
+00007FF726382035  mov     rdx, 0B504871EDFACA540h
+00007FF72638203F  lea     r8, [rsp+108h+var_68]
+00007FF726382047  call    sub_7FF726CE61E0
+00007FF72638204C  test    al, al
+00007FF72638204E  jz      short loc_7FF72638205D
+00007FF726382050  mov     rax, [rsp+108h+var_68]
+00007FF726382058  vmovss  xmm6, dword ptr [rax+8]
+00007FF72638205D  vmovss  dword ptr [rsi+142F44h], xmm6
+00007FF726382065  vmovss  xmm6, dword ptr [rsi+142F48h]
+00007FF72638206D  mov     rax, [rsp+108h+var_90]
+00007FF726382072  mov     rcx, [rax+8]
+00007FF726382076  test    rcx, rcx
+00007FF726382079  jz      short loc_7FF7263820A3
+00007FF72638207B  mov     rdx, 217CF880697EA3CCh
+00007FF726382085  lea     r8, [rsp+108h+var_68]
+00007FF72638208D  call    sub_7FF726CE61E0
+00007FF726382092  test    al, al
+00007FF726382094  jz      short loc_7FF7263820A3
+00007FF726382096  mov     rax, [rsp+108h+var_68]
+00007FF72638209E  vmovss  xmm6, dword ptr [rax+8]
+00007FF7263820A3  vmovss  dword ptr [rsi+142F48h], xmm6
+00007FF7263820AB  vmovss  xmm6, dword ptr [rsi+142F4Ch]
+00007FF7263820B3  mov     rax, [rsp+108h+var_90]
+00007FF7263820B8  mov     rcx, [rax+8]
+00007FF7263820BC  test    rcx, rcx
+00007FF7263820BF  jz      short loc_7FF7263820E9
+00007FF7263820C1  mov     rdx, 0FD4D102E0C741F6Ah
+00007FF7263820CB  lea     r8, [rsp+108h+var_68]
+00007FF7263820D3  call    sub_7FF726CE61E0
+00007FF7263820D8  test    al, al
+00007FF7263820DA  jz      short loc_7FF7263820E9
+00007FF7263820DC  mov     rax, [rsp+108h+var_68]
+00007FF7263820E4  vmovss  xmm6, dword ptr [rax+8]
+00007FF7263820E9  vmovss  dword ptr [rsi+142F4Ch], xmm6
+00007FF7263820F1  vmovss  xmm6, dword ptr [rsi+142F50h]
+00007FF7263820F9  mov     rax, [rsp+108h+var_90]
+00007FF7263820FE  mov     rcx, [rax+8]
+00007FF726382102  test    rcx, rcx
+00007FF726382105  jz      short loc_7FF72638212F
+00007FF726382107  mov     rdx, 0F93F542F85D4B96Bh
+00007FF726382111  lea     r8, [rsp+108h+var_68]
+00007FF726382119  call    sub_7FF726CE61E0
+00007FF72638211E  test    al, al
+00007FF726382120  jz      short loc_7FF72638212F
+00007FF726382122  mov     rax, [rsp+108h+var_68]
+00007FF72638212A  vmovss  xmm6, dword ptr [rax+8]
+00007FF72638212F  vmovss  dword ptr [rsi+142F50h], xmm6
+00007FF726382137  vmovss  xmm6, dword ptr [rsi+142F54h]
+00007FF72638213F  mov     rax, [rsp+108h+var_90]
+00007FF726382144  mov     rcx, [rax+8]
+00007FF726382148  test    rcx, rcx
+00007FF72638214B  jz      short loc_7FF726382175
+00007FF72638214D  mov     rdx, 45637DBD96061DB0h
+00007FF726382157  lea     r8, [rsp+108h+var_68]
+00007FF72638215F  call    sub_7FF726CE61E0
+00007FF726382164  test    al, al
+00007FF726382166  jz      short loc_7FF726382175
+00007FF726382168  mov     rax, [rsp+108h+var_68]
+00007FF726382170  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382175  vmovss  dword ptr [rsi+142F54h], xmm6
+00007FF72638217D  vmovss  xmm6, dword ptr [rsi+142F58h]
+00007FF726382185  mov     rax, [rsp+108h+var_90]
+00007FF72638218A  mov     rcx, [rax+8]
+00007FF72638218E  test    rcx, rcx
+00007FF726382191  jz      short loc_7FF7263821BB
+00007FF726382193  mov     rdx, 60934B7F9F3C297Dh
+00007FF72638219D  lea     r8, [rsp+108h+var_68]
+00007FF7263821A5  call    sub_7FF726CE61E0
+00007FF7263821AA  test    al, al
+00007FF7263821AC  jz      short loc_7FF7263821BB
+00007FF7263821AE  mov     rax, [rsp+108h+var_68]
+00007FF7263821B6  vmovss  xmm6, dword ptr [rax+8]
+00007FF7263821BB  vmovss  dword ptr [rsi+142F58h], xmm6
+00007FF7263821C3  mov     [rsp+108h+var_98], 0
+00007FF7263821CC  mov     rdx, 0C7FED21BD86649Dh
+00007FF7263821D6  lea     r8, [rsp+108h+var_98]
+00007FF7263821DB  mov     rcx, rdi
+00007FF7263821DE  call    sub_7FF726CE8960
+00007FF7263821E3  test    al, al
+00007FF7263821E5  jz      loc_7FF72638241B
+00007FF7263821EB  vmovss  xmm6, dword ptr [rsi+142F5Ch]
+00007FF7263821F3  mov     rax, [rsp+108h+var_98]
+00007FF7263821F8  mov     rcx, [rax+8]
+00007FF7263821FC  test    rcx, rcx
+00007FF7263821FF  jz      short loc_7FF726382229
+00007FF726382201  mov     rdx, 0AFC9B4FAB4E19D18h
+00007FF72638220B  lea     r8, [rsp+108h+var_68]
+00007FF726382213  call    sub_7FF726CE61E0
+00007FF726382218  test    al, al
+00007FF72638221A  jz      short loc_7FF726382229
+00007FF72638221C  mov     rax, [rsp+108h+var_68]
+00007FF726382224  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382229  vmovss  dword ptr [rsi+142F5Ch], xmm6
+00007FF726382231  vmovss  xmm6, dword ptr [rsi+142F60h]
+00007FF726382239  mov     rax, [rsp+108h+var_98]
+00007FF72638223E  mov     rcx, [rax+8]
+00007FF726382242  test    rcx, rcx
+00007FF726382245  jz      short loc_7FF72638226F
+00007FF726382247  mov     rdx, 52CAF9CD8309E100h
+00007FF726382251  lea     r8, [rsp+108h+var_68]
+00007FF726382259  call    sub_7FF726CE61E0
+00007FF72638225E  test    al, al
+00007FF726382260  jz      short loc_7FF72638226F
+00007FF726382262  mov     rax, [rsp+108h+var_68]
+00007FF72638226A  vmovss  xmm6, dword ptr [rax+8]
+00007FF72638226F  vmovss  dword ptr [rsi+142F60h], xmm6
+00007FF726382277  vmovss  xmm6, dword ptr [rsi+142F64h]
+00007FF72638227F  mov     rax, [rsp+108h+var_98]
+00007FF726382284  mov     rcx, [rax+8]
+00007FF726382288  test    rcx, rcx
+00007FF72638228B  jz      short loc_7FF7263822B5
+00007FF72638228D  mov     rdx, 0FD4D102E0C741F6Ah
+00007FF726382297  lea     r8, [rsp+108h+var_68]
+00007FF72638229F  call    sub_7FF726CE61E0
+00007FF7263822A4  test    al, al
+00007FF7263822A6  jz      short loc_7FF7263822B5
+00007FF7263822A8  mov     rax, [rsp+108h+var_68]
+00007FF7263822B0  vmovss  xmm6, dword ptr [rax+8]
+00007FF7263822B5  vmovss  dword ptr [rsi+142F64h], xmm6
+00007FF7263822BD  vmovss  xmm6, dword ptr [rsi+142F68h]
+00007FF7263822C5  mov     rax, [rsp+108h+var_98]
+00007FF7263822CA  mov     rcx, [rax+8]
+00007FF7263822CE  test    rcx, rcx
+00007FF7263822D1  jz      short loc_7FF7263822FB
+00007FF7263822D3  mov     rdx, 1711D495E2AF0317h
+00007FF7263822DD  lea     r8, [rsp+108h+var_68]
+00007FF7263822E5  call    sub_7FF726CE61E0
+00007FF7263822EA  test    al, al
+00007FF7263822EC  jz      short loc_7FF7263822FB
+00007FF7263822EE  mov     rax, [rsp+108h+var_68]
+00007FF7263822F6  vmovss  xmm6, dword ptr [rax+8]
+00007FF7263822FB  vmovss  dword ptr [rsi+142F68h], xmm6
+00007FF726382303  vmovss  xmm6, dword ptr [rsi+142F6Ch]
+00007FF72638230B  mov     rax, [rsp+108h+var_98]
+00007FF726382310  mov     rcx, [rax+8]
+00007FF726382314  test    rcx, rcx
+00007FF726382317  jz      short loc_7FF726382341
+00007FF726382319  mov     rdx, 0A458FBCFCB7F9C30h
+00007FF726382323  lea     r8, [rsp+108h+var_68]
+00007FF72638232B  call    sub_7FF726CE61E0
+00007FF726382330  test    al, al
+00007FF726382332  jz      short loc_7FF726382341
+00007FF726382334  mov     rax, [rsp+108h+var_68]
+00007FF72638233C  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382341  vmovss  dword ptr [rsi+142F6Ch], xmm6
+00007FF726382349  vmovss  xmm6, dword ptr [rsi+142F70h]
+00007FF726382351  mov     rax, [rsp+108h+var_98]
+00007FF726382356  mov     rcx, [rax+8]
+00007FF72638235A  test    rcx, rcx
+00007FF72638235D  jz      short loc_7FF726382387
+00007FF72638235F  mov     rdx, 8C5B0DF4506B60C2h
+00007FF726382369  lea     r8, [rsp+108h+var_68]
+00007FF726382371  call    sub_7FF726CE61E0
+00007FF726382376  test    al, al
+00007FF726382378  jz      short loc_7FF726382387
+00007FF72638237A  mov     rax, [rsp+108h+var_68]
+00007FF726382382  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382387  vmovss  dword ptr [rsi+142F70h], xmm6
+00007FF72638238F  vmovss  xmm6, dword ptr [rsi+142F74h]
+00007FF726382397  mov     rax, [rsp+108h+var_98]
+00007FF72638239C  mov     rcx, [rax+8]
+00007FF7263823A0  test    rcx, rcx
+00007FF7263823A3  jz      short loc_7FF7263823CD
+00007FF7263823A5  mov     rdx, 0EC27E2A06EE3E692h
+00007FF7263823AF  lea     r8, [rsp+108h+var_68]
+00007FF7263823B7  call    sub_7FF726CE61E0
+00007FF7263823BC  test    al, al
+00007FF7263823BE  jz      short loc_7FF7263823CD
+00007FF7263823C0  mov     rax, [rsp+108h+var_68]
+00007FF7263823C8  vmovss  xmm6, dword ptr [rax+8]
+00007FF7263823CD  vmovss  dword ptr [rsi+142F74h], xmm6
+00007FF7263823D5  vmovss  xmm6, dword ptr [rsi+142F78h]
+00007FF7263823DD  mov     rax, [rsp+108h+var_98]
+00007FF7263823E2  mov     rcx, [rax+8]
+00007FF7263823E6  test    rcx, rcx
+00007FF7263823E9  jz      short loc_7FF726382413
+00007FF7263823EB  mov     rdx, 1A29E8F4EC5372BFh
+00007FF7263823F5  lea     r8, [rsp+108h+var_68]
+00007FF7263823FD  call    sub_7FF726CE61E0
+00007FF726382402  test    al, al
+00007FF726382404  jz      short loc_7FF726382413
+00007FF726382406  mov     rax, [rsp+108h+var_68]
+00007FF72638240E  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382413  vmovss  dword ptr [rsi+142F78h], xmm6
+00007FF72638241B  mov     [rsp+108h+var_A0], 0
+00007FF726382424  mov     rdx, 5C1331097BA1C2Ch
+00007FF72638242E  lea     r8, [rsp+108h+var_A0]
+00007FF726382433  mov     rcx, rdi
+00007FF726382436  call    sub_7FF726CE8960
+00007FF72638243B  test    al, al
+00007FF72638243D  jz      loc_7FF726382745
+00007FF726382443  vmovss  xmm6, dword ptr [rsi+142F7Ch]
+00007FF72638244B  mov     rax, [rsp+108h+var_A0]
+00007FF726382450  mov     rcx, [rax+8]
+00007FF726382454  test    rcx, rcx
+00007FF726382457  jz      short loc_7FF726382481
+00007FF726382459  mov     rdx, 2C5AEAD34F6C4A15h
+00007FF726382463  lea     r8, [rsp+108h+var_68]
+00007FF72638246B  call    sub_7FF726CE61E0
+00007FF726382470  test    al, al
+00007FF726382472  jz      short loc_7FF726382481
+00007FF726382474  mov     rax, [rsp+108h+var_68]
+00007FF72638247C  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382481  vmovss  dword ptr [rsi+142F7Ch], xmm6
+00007FF726382489  vmovss  xmm6, dword ptr [rsi+142F80h]
+00007FF726382491  mov     rax, [rsp+108h+var_A0]
+00007FF726382496  mov     rcx, [rax+8]
+00007FF72638249A  test    rcx, rcx
+00007FF72638249D  jz      short loc_7FF7263824C7
+00007FF72638249F  mov     rdx, 10B4AB93DE92D97Ch
+00007FF7263824A9  lea     r8, [rsp+108h+var_68]
+00007FF7263824B1  call    sub_7FF726CE61E0
+00007FF7263824B6  test    al, al
+00007FF7263824B8  jz      short loc_7FF7263824C7
+00007FF7263824BA  mov     rax, [rsp+108h+var_68]
+00007FF7263824C2  vmovss  xmm6, dword ptr [rax+8]
+00007FF7263824C7  vmovss  dword ptr [rsi+142F80h], xmm6
+00007FF7263824CF  vmovss  xmm6, dword ptr [rsi+142F84h]
+00007FF7263824D7  mov     rax, [rsp+108h+var_A0]
+00007FF7263824DC  mov     rcx, [rax+8]
+00007FF7263824E0  test    rcx, rcx
+00007FF7263824E3  jz      short loc_7FF72638250D
+00007FF7263824E5  mov     rdx, 0F1BA6AC060F9AEB5h
+00007FF7263824EF  lea     r8, [rsp+108h+var_68]
+00007FF7263824F7  call    sub_7FF726CE61E0
+00007FF7263824FC  test    al, al
+00007FF7263824FE  jz      short loc_7FF72638250D
+00007FF726382500  mov     rax, [rsp+108h+var_68]
+00007FF726382508  vmovss  xmm6, dword ptr [rax+8]
+00007FF72638250D  vmovss  dword ptr [rsi+142F84h], xmm6
+00007FF726382515  vmovss  xmm6, dword ptr [rsi+142F88h]
+00007FF72638251D  mov     rax, [rsp+108h+var_A0]
+00007FF726382522  mov     rcx, [rax+8]
+00007FF726382526  test    rcx, rcx
+00007FF726382529  jz      short loc_7FF726382553
+00007FF72638252B  mov     rdx, 56092406AD4DD720h
+00007FF726382535  lea     r8, [rsp+108h+var_68]
+00007FF72638253D  call    sub_7FF726CE61E0
+00007FF726382542  test    al, al
+00007FF726382544  jz      short loc_7FF726382553
+00007FF726382546  mov     rax, [rsp+108h+var_68]
+00007FF72638254E  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382553  vmovss  dword ptr [rsi+142F88h], xmm6
+00007FF72638255B  vmovss  xmm6, dword ptr [rsi+142F8Ch]
+00007FF726382563  mov     rax, [rsp+108h+var_A0]
+00007FF726382568  mov     rcx, [rax+8]
+00007FF72638256C  test    rcx, rcx
+00007FF72638256F  jz      short loc_7FF726382599
+00007FF726382571  mov     rdx, 91639C84A207305Fh
+00007FF72638257B  lea     r8, [rsp+108h+var_68]
+00007FF726382583  call    sub_7FF726CE61E0
+00007FF726382588  test    al, al
+00007FF72638258A  jz      short loc_7FF726382599
+00007FF72638258C  mov     rax, [rsp+108h+var_68]
+00007FF726382594  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382599  vmovss  dword ptr [rsi+142F8Ch], xmm6
+00007FF7263825A1  vmovss  xmm6, dword ptr [rsi+142F90h]
+00007FF7263825A9  mov     rax, [rsp+108h+var_A0]
+00007FF7263825AE  mov     rcx, [rax+8]
+00007FF7263825B2  test    rcx, rcx
+00007FF7263825B5  jz      short loc_7FF7263825DF
+00007FF7263825B7  mov     rdx, 99CB6B04AA48F6AEh
+00007FF7263825C1  lea     r8, [rsp+108h+var_68]
+00007FF7263825C9  call    sub_7FF726CE61E0
+00007FF7263825CE  test    al, al
+00007FF7263825D0  jz      short loc_7FF7263825DF
+00007FF7263825D2  mov     rax, [rsp+108h+var_68]
+00007FF7263825DA  vmovss  xmm6, dword ptr [rax+8]
+00007FF7263825DF  vmovss  dword ptr [rsi+142F90h], xmm6
+00007FF7263825E7  vmovss  xmm6, dword ptr [rsi+142F94h]
+00007FF7263825EF  mov     rax, [rsp+108h+var_A0]
+00007FF7263825F4  mov     rcx, [rax+8]
+00007FF7263825F8  test    rcx, rcx
+00007FF7263825FB  jz      short loc_7FF726382625
+00007FF7263825FD  mov     rdx, 0F882471F707C6F9Eh
+00007FF726382607  lea     r8, [rsp+108h+var_68]
+00007FF72638260F  call    sub_7FF726CE61E0
+00007FF726382614  test    al, al
+00007FF726382616  jz      short loc_7FF726382625
+00007FF726382618  mov     rax, [rsp+108h+var_68]
+00007FF726382620  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382625  vmovss  dword ptr [rsi+142F94h], xmm6
+00007FF72638262D  vmovss  xmm6, dword ptr [rsi+142F98h]
+00007FF726382635  mov     rax, [rsp+108h+var_A0]
+00007FF72638263A  mov     rcx, [rax+8]
+00007FF72638263E  test    rcx, rcx
+00007FF726382641  jz      short loc_7FF72638266B
+00007FF726382643  mov     rdx, 7415FFB82F0B8A04h
+00007FF72638264D  lea     r8, [rsp+108h+var_68]
+00007FF726382655  call    sub_7FF726CE61E0
+00007FF72638265A  test    al, al
+00007FF72638265C  jz      short loc_7FF72638266B
+00007FF72638265E  mov     rax, [rsp+108h+var_68]
+00007FF726382666  vmovss  xmm6, dword ptr [rax+8]
+00007FF72638266B  vmovss  dword ptr [rsi+142F98h], xmm6
+00007FF726382673  vmovss  xmm6, dword ptr [rsi+142F9Ch]
+00007FF72638267B  mov     rax, [rsp+108h+var_A0]
+00007FF726382680  mov     rcx, [rax+8]
+00007FF726382684  test    rcx, rcx
+00007FF726382687  jz      short loc_7FF7263826B1
+00007FF726382689  mov     rdx, 0CC6C69ECDB3AEC81h
+00007FF726382693  lea     r8, [rsp+108h+var_68]
+00007FF72638269B  call    sub_7FF726CE61E0
+00007FF7263826A0  test    al, al
+00007FF7263826A2  jz      short loc_7FF7263826B1
+00007FF7263826A4  mov     rax, [rsp+108h+var_68]
+00007FF7263826AC  vmovss  xmm6, dword ptr [rax+8]
+00007FF7263826B1  vmovss  dword ptr [rsi+142F9Ch], xmm6
+00007FF7263826B9  vmovss  xmm6, dword ptr [rsi+142FA0h]
+00007FF7263826C1  mov     rax, [rsp+108h+var_A0]
+00007FF7263826C6  mov     rcx, [rax+8]
+00007FF7263826CA  test    rcx, rcx
+00007FF7263826CD  jz      short loc_7FF7263826F7
+00007FF7263826CF  mov     rdx, 1FFED6921FE12445h
+00007FF7263826D9  lea     r8, [rsp+108h+var_68]
+00007FF7263826E1  call    sub_7FF726CE61E0
+00007FF7263826E6  test    al, al
+00007FF7263826E8  jz      short loc_7FF7263826F7
+00007FF7263826EA  mov     rax, [rsp+108h+var_68]
+00007FF7263826F2  vmovss  xmm6, dword ptr [rax+8]
+00007FF7263826F7  vmovss  dword ptr [rsi+142FA0h], xmm6
+00007FF7263826FF  vmovss  xmm6, dword ptr [rsi+142FA4h]
+00007FF726382707  mov     rax, [rsp+108h+var_A0]
+00007FF72638270C  mov     rcx, [rax+8]
+00007FF726382710  test    rcx, rcx
+00007FF726382713  jz      short loc_7FF72638273D
+00007FF726382715  mov     rdx, 2019E0921FF7FCFBh
+00007FF72638271F  lea     r8, [rsp+108h+var_68]
+00007FF726382727  call    sub_7FF726CE61E0
+00007FF72638272C  test    al, al
+00007FF72638272E  jz      short loc_7FF72638273D
+00007FF726382730  mov     rax, [rsp+108h+var_68]
+00007FF726382738  vmovss  xmm6, dword ptr [rax+8]
+00007FF72638273D  vmovss  dword ptr [rsi+142FA4h], xmm6
+00007FF726382745  mov     [rsp+108h+var_A8], 0
+00007FF72638274E  mov     rdx, 2E5DFC878E4CD3D3h
+00007FF726382758  lea     r8, [rsp+108h+var_A8]
+00007FF72638275D  mov     rcx, rdi
+00007FF726382760  call    sub_7FF726CE8960
+00007FF726382765  test    al, al
+00007FF726382767  jz      loc_7FF72638287D
+00007FF72638276D  vmovss  xmm6, dword ptr [rsi+142FA8h]
+00007FF726382775  mov     rax, [rsp+108h+var_A8]
+00007FF72638277A  mov     rcx, [rax+8]
+00007FF72638277E  test    rcx, rcx
+00007FF726382781  jz      short loc_7FF7263827AB
+00007FF726382783  mov     rdx, 0DDCB94526AD10DA7h
+00007FF72638278D  lea     r8, [rsp+108h+var_68]
+00007FF726382795  call    sub_7FF726CE61E0
+00007FF72638279A  test    al, al
+00007FF72638279C  jz      short loc_7FF7263827AB
+00007FF72638279E  mov     rax, [rsp+108h+var_68]
+00007FF7263827A6  vmovss  xmm6, dword ptr [rax+8]
+00007FF7263827AB  vmovss  dword ptr [rsi+142FA8h], xmm6
+00007FF7263827B3  vmovss  xmm6, dword ptr [rsi+142FACh]
+00007FF7263827BB  mov     rax, [rsp+108h+var_A8]
+00007FF7263827C0  mov     rcx, [rax+8]
+00007FF7263827C4  test    rcx, rcx
+00007FF7263827C7  jz      short loc_7FF7263827F1
+00007FF7263827C9  mov     rdx, 0AA013CBC0FE0D095h
+00007FF7263827D3  lea     r8, [rsp+108h+var_68]
+00007FF7263827DB  call    sub_7FF726CE61E0
+00007FF7263827E0  test    al, al
+00007FF7263827E2  jz      short loc_7FF7263827F1
+00007FF7263827E4  mov     rax, [rsp+108h+var_68]
+00007FF7263827EC  vmovss  xmm6, dword ptr [rax+8]
+00007FF7263827F1  vmovss  dword ptr [rsi+142FACh], xmm6
+00007FF7263827F9  mov     ebx, [rsi+142FB0h]
+00007FF7263827FF  mov     rax, [rsp+108h+var_A8]
+00007FF726382804  mov     rcx, [rax+8]
+00007FF726382808  test    rcx, rcx
+00007FF72638280B  jz      short loc_7FF726382833
+00007FF72638280D  mov     rdx, 53DB3D5920D93F31h
+00007FF726382817  lea     r8, [rsp+108h+var_68]
+00007FF72638281F  call    sub_7FF726CE61E0
+00007FF726382824  test    al, al
+00007FF726382826  jz      short loc_7FF726382833
+00007FF726382828  mov     rax, [rsp+108h+var_68]
+00007FF726382830  mov     ebx, [rax+8]
+00007FF726382833  mov     [rsi+142FB0h], ebx
+00007FF726382839  mov     bl, [rsi+142FB4h]
+00007FF72638283F  mov     rax, [rsp+108h+var_A8]
+00007FF726382844  mov     rcx, [rax+8]
+00007FF726382848  test    rcx, rcx
+00007FF72638284B  jz      short loc_7FF726382877
+00007FF72638284D  mov     rdx, 1E871E1721368633h
+00007FF726382857  lea     r8, [rsp+108h+var_68]
+00007FF72638285F  call    sub_7FF726CE61E0
+00007FF726382864  test    al, al
+00007FF726382866  jz      short loc_7FF726382877
+00007FF726382868  mov     rax, [rsp+108h+var_68]
+00007FF726382870  cmp     dword ptr [rax+8], 0
+00007FF726382874  setnz   bl
+00007FF726382877  mov     [rsi+142FB4h], bl
+00007FF72638287D  mov     [rsp+108h+var_B0], 0
+00007FF726382886  mov     rdx, 0A512A21ADBA5B2ACh
+00007FF726382890  lea     r8, [rsp+108h+var_B0]
+00007FF726382895  mov     rcx, rdi
+00007FF726382898  call    sub_7FF726CE8960
+00007FF72638289D  test    al, al
+00007FF72638289F  jz      loc_7FF726382A31
+00007FF7263828A5  vmovss  xmm6, dword ptr [rsi+142FB8h]
+00007FF7263828AD  mov     rax, [rsp+108h+var_B0]
+00007FF7263828B2  mov     rcx, [rax+8]
+00007FF7263828B6  test    rcx, rcx
+00007FF7263828B9  jz      short loc_7FF7263828E3
+00007FF7263828BB  mov     rdx, 0BF056CDAF38348E8h
+00007FF7263828C5  lea     r8, [rsp+108h+var_68]
+00007FF7263828CD  call    sub_7FF726CE61E0
+00007FF7263828D2  test    al, al
+00007FF7263828D4  jz      short loc_7FF7263828E3
+00007FF7263828D6  mov     rax, [rsp+108h+var_68]
+00007FF7263828DE  vmovss  xmm6, dword ptr [rax+8]
+00007FF7263828E3  vmovss  dword ptr [rsi+142FB8h], xmm6
+00007FF7263828EB  vmovss  xmm6, dword ptr [rsi+142FBCh]
+00007FF7263828F3  mov     rax, [rsp+108h+var_B0]
+00007FF7263828F8  mov     rcx, [rax+8]
+00007FF7263828FC  test    rcx, rcx
+00007FF7263828FF  jz      short loc_7FF726382929
+00007FF726382901  mov     rdx, 68196CCB15D6BA52h
+00007FF72638290B  lea     r8, [rsp+108h+var_68]
+00007FF726382913  call    sub_7FF726CE61E0
+00007FF726382918  test    al, al
+00007FF72638291A  jz      short loc_7FF726382929
+00007FF72638291C  mov     rax, [rsp+108h+var_68]
+00007FF726382924  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382929  vmovss  dword ptr [rsi+142FBCh], xmm6
+00007FF726382931  mov     ebx, [rsi+142FC0h]
+00007FF726382937  mov     rax, [rsp+108h+var_B0]
+00007FF72638293C  mov     rcx, [rax+8]
+00007FF726382940  test    rcx, rcx
+00007FF726382943  jz      short loc_7FF72638296B
+00007FF726382945  mov     rdx, 7869290BF1CFA51Fh
+00007FF72638294F  lea     r8, [rsp+108h+var_68]
+00007FF726382957  call    sub_7FF726CE61E0
+00007FF72638295C  test    al, al
+00007FF72638295E  jz      short loc_7FF72638296B
+00007FF726382960  mov     rax, [rsp+108h+var_68]
+00007FF726382968  mov     ebx, [rax+8]
+00007FF72638296B  mov     [rsi+142FC0h], ebx
+00007FF726382971  mov     ebx, [rsi+142FC4h]
+00007FF726382977  mov     rax, [rsp+108h+var_B0]
+00007FF72638297C  mov     rcx, [rax+8]
+00007FF726382980  test    rcx, rcx
+00007FF726382983  jz      short loc_7FF7263829AB
+00007FF726382985  mov     rdx, 0BC185B0ECC0A5734h
+00007FF72638298F  lea     r8, [rsp+108h+var_68]
+00007FF726382997  call    sub_7FF726CE61E0
+00007FF72638299C  test    al, al
+00007FF72638299E  jz      short loc_7FF7263829AB
+00007FF7263829A0  mov     rax, [rsp+108h+var_68]
+00007FF7263829A8  mov     ebx, [rax+8]
+00007FF7263829AB  mov     [rsi+142FC4h], ebx
+00007FF7263829B1  mov     ebx, [rsi+142FC8h]
+00007FF7263829B7  mov     rax, [rsp+108h+var_B0]
+00007FF7263829BC  mov     rcx, [rax+8]
+00007FF7263829C0  test    rcx, rcx
+00007FF7263829C3  jz      short loc_7FF7263829EB
+00007FF7263829C5  mov     rdx, 346D5C5AB6135541h
+00007FF7263829CF  lea     r8, [rsp+108h+var_68]
+00007FF7263829D7  call    sub_7FF726CE61E0
+00007FF7263829DC  test    al, al
+00007FF7263829DE  jz      short loc_7FF7263829EB
+00007FF7263829E0  mov     rax, [rsp+108h+var_68]
+00007FF7263829E8  mov     ebx, [rax+8]
+00007FF7263829EB  mov     [rsi+142FC8h], ebx
+00007FF7263829F1  mov     ebx, [rsi+142FCCh]
+00007FF7263829F7  mov     rax, [rsp+108h+var_B0]
+00007FF7263829FC  mov     rcx, [rax+8]
+00007FF726382A00  test    rcx, rcx
+00007FF726382A03  jz      short loc_7FF726382A2B
+00007FF726382A05  mov     rdx, 4E469B5303FDF4A6h
+00007FF726382A0F  lea     r8, [rsp+108h+var_68]
+00007FF726382A17  call    sub_7FF726CE61E0
+00007FF726382A1C  test    al, al
+00007FF726382A1E  jz      short loc_7FF726382A2B
+00007FF726382A20  mov     rax, [rsp+108h+var_68]
+00007FF726382A28  mov     ebx, [rax+8]
+00007FF726382A2B  mov     [rsi+142FCCh], ebx
+00007FF726382A31  mov     [rsp+108h+var_B8], 0
+00007FF726382A3A  mov     rdx, 7ADEB836E50A6CCh
+00007FF726382A44  lea     r8, [rsp+108h+var_B8]
+00007FF726382A49  mov     rcx, rdi
+00007FF726382A4C  call    sub_7FF726CE8960
+00007FF726382A51  test    al, al
+00007FF726382A53  jz      loc_7FF726382E07
+00007FF726382A59  vmovss  xmm6, dword ptr [rsi+142FD0h]
+00007FF726382A61  mov     rax, [rsp+108h+var_B8]
+00007FF726382A66  mov     rcx, [rax+8]
+00007FF726382A6A  test    rcx, rcx
+00007FF726382A6D  jz      short loc_7FF726382A97
+00007FF726382A6F  mov     rdx, 33F2EF519C198122h
+00007FF726382A79  lea     r8, [rsp+108h+var_68]
+00007FF726382A81  call    sub_7FF726CE61E0
+00007FF726382A86  test    al, al
+00007FF726382A88  jz      short loc_7FF726382A97
+00007FF726382A8A  mov     rax, [rsp+108h+var_68]
+00007FF726382A92  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382A97  vmovss  dword ptr [rsi+142FD0h], xmm6
+00007FF726382A9F  mov     bl, [rsi+142FD4h]
+00007FF726382AA5  mov     rax, [rsp+108h+var_B8]
+00007FF726382AAA  mov     rcx, [rax+8]
+00007FF726382AAE  test    rcx, rcx
+00007FF726382AB1  jz      short loc_7FF726382ADD
+00007FF726382AB3  mov     rdx, 0BABE2DD1B5F11186h
+00007FF726382ABD  lea     r8, [rsp+108h+var_68]
+00007FF726382AC5  call    sub_7FF726CE61E0
+00007FF726382ACA  test    al, al
+00007FF726382ACC  jz      short loc_7FF726382ADD
+00007FF726382ACE  mov     rax, [rsp+108h+var_68]
+00007FF726382AD6  cmp     dword ptr [rax+8], 0
+00007FF726382ADA  setnz   bl
+00007FF726382ADD  mov     [rsi+142FD4h], bl
+00007FF726382AE3  vmovss  xmm6, dword ptr [rsi+142FD8h]
+00007FF726382AEB  mov     rax, [rsp+108h+var_B8]
+00007FF726382AF0  mov     rcx, [rax+8]
+00007FF726382AF4  test    rcx, rcx
+00007FF726382AF7  jz      short loc_7FF726382B21
+00007FF726382AF9  mov     rdx, 0DEDC734E8992E425h
+00007FF726382B03  lea     r8, [rsp+108h+var_68]
+00007FF726382B0B  call    sub_7FF726CE61E0
+00007FF726382B10  test    al, al
+00007FF726382B12  jz      short loc_7FF726382B21
+00007FF726382B14  mov     rax, [rsp+108h+var_68]
+00007FF726382B1C  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382B21  vmovss  dword ptr [rsi+142FD8h], xmm6
+00007FF726382B29  vmovss  xmm6, dword ptr [rsi+142FDCh]
+00007FF726382B31  mov     rax, [rsp+108h+var_B8]
+00007FF726382B36  mov     rcx, [rax+8]
+00007FF726382B3A  test    rcx, rcx
+00007FF726382B3D  jz      short loc_7FF726382B67
+00007FF726382B3F  mov     rdx, 8480F9B854B9666Ah
+00007FF726382B49  lea     r8, [rsp+108h+var_68]
+00007FF726382B51  call    sub_7FF726CE61E0
+00007FF726382B56  test    al, al
+00007FF726382B58  jz      short loc_7FF726382B67
+00007FF726382B5A  mov     rax, [rsp+108h+var_68]
+00007FF726382B62  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382B67  vmovss  dword ptr [rsi+142FDCh], xmm6
+00007FF726382B6F  mov     ebx, [rsi+142FE0h]
+00007FF726382B75  mov     rax, [rsp+108h+var_B8]
+00007FF726382B7A  mov     rcx, [rax+8]
+00007FF726382B7E  test    rcx, rcx
+00007FF726382B81  jz      short loc_7FF726382BA9
+00007FF726382B83  mov     rdx, 83C29ED07D5A78BFh
+00007FF726382B8D  lea     r8, [rsp+108h+var_68]
+00007FF726382B95  call    sub_7FF726CE61E0
+00007FF726382B9A  test    al, al
+00007FF726382B9C  jz      short loc_7FF726382BA9
+00007FF726382B9E  mov     rax, [rsp+108h+var_68]
+00007FF726382BA6  mov     ebx, [rax+8]
+00007FF726382BA9  mov     [rsi+142FE0h], ebx
+00007FF726382BAF  mov     ebx, [rsi+142FE4h]
+00007FF726382BB5  mov     rax, [rsp+108h+var_B8]
+00007FF726382BBA  mov     rcx, [rax+8]
+00007FF726382BBE  test    rcx, rcx
+00007FF726382BC1  jz      short loc_7FF726382BE9
+00007FF726382BC3  mov     rdx, 0F77D82AD3F8C0BA8h
+00007FF726382BCD  lea     r8, [rsp+108h+var_68]
+00007FF726382BD5  call    sub_7FF726CE61E0
+00007FF726382BDA  test    al, al
+00007FF726382BDC  jz      short loc_7FF726382BE9
+00007FF726382BDE  mov     rax, [rsp+108h+var_68]
+00007FF726382BE6  mov     ebx, [rax+8]
+00007FF726382BE9  mov     [rsi+142FE4h], ebx
+00007FF726382BEF  vmovss  xmm6, dword ptr [rsi+142FE8h]
+00007FF726382BF7  mov     rax, [rsp+108h+var_B8]
+00007FF726382BFC  mov     rcx, [rax+8]
+00007FF726382C00  test    rcx, rcx
+00007FF726382C03  jz      short loc_7FF726382C2D
+00007FF726382C05  mov     rdx, 9F364F6756222144h
+00007FF726382C0F  lea     r8, [rsp+108h+var_68]
+00007FF726382C17  call    sub_7FF726CE61E0
+00007FF726382C1C  test    al, al
+00007FF726382C1E  jz      short loc_7FF726382C2D
+00007FF726382C20  mov     rax, [rsp+108h+var_68]
+00007FF726382C28  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382C2D  vmovss  dword ptr [rsi+142FE8h], xmm6
+00007FF726382C35  vmovss  xmm6, dword ptr [rsi+142FECh]
+00007FF726382C3D  mov     rax, [rsp+108h+var_B8]
+00007FF726382C42  mov     rcx, [rax+8]
+00007FF726382C46  test    rcx, rcx
+00007FF726382C49  jz      short loc_7FF726382C73
+00007FF726382C4B  mov     rdx, 697EBE0999219D67h
+00007FF726382C55  lea     r8, [rsp+108h+var_68]
+00007FF726382C5D  call    sub_7FF726CE61E0
+00007FF726382C62  test    al, al
+00007FF726382C64  jz      short loc_7FF726382C73
+00007FF726382C66  mov     rax, [rsp+108h+var_68]
+00007FF726382C6E  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382C73  vmovss  dword ptr [rsi+142FECh], xmm6
+00007FF726382C7B  vmovss  xmm6, dword ptr [rsi+142FF0h]
+00007FF726382C83  mov     rax, [rsp+108h+var_B8]
+00007FF726382C88  mov     rcx, [rax+8]
+00007FF726382C8C  test    rcx, rcx
+00007FF726382C8F  jz      short loc_7FF726382CB9
+00007FF726382C91  mov     rdx, 0A303729C5F1B2301h
+00007FF726382C9B  lea     r8, [rsp+108h+var_68]
+00007FF726382CA3  call    sub_7FF726CE61E0
+00007FF726382CA8  test    al, al
+00007FF726382CAA  jz      short loc_7FF726382CB9
+00007FF726382CAC  mov     rax, [rsp+108h+var_68]
+00007FF726382CB4  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382CB9  vmovss  dword ptr [rsi+142FF0h], xmm6
+00007FF726382CC1  vmovss  xmm6, dword ptr [rsi+142FF4h]
+00007FF726382CC9  mov     rax, [rsp+108h+var_B8]
+00007FF726382CCE  mov     rcx, [rax+8]
+00007FF726382CD2  test    rcx, rcx
+00007FF726382CD5  jz      short loc_7FF726382CFF
+00007FF726382CD7  mov     rdx, 0AA1305CB36902F56h
+00007FF726382CE1  lea     r8, [rsp+108h+var_68]
+00007FF726382CE9  call    sub_7FF726CE61E0
+00007FF726382CEE  test    al, al
+00007FF726382CF0  jz      short loc_7FF726382CFF
+00007FF726382CF2  mov     rax, [rsp+108h+var_68]
+00007FF726382CFA  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382CFF  vmovss  dword ptr [rsi+142FF4h], xmm6
+00007FF726382D07  vmovss  xmm6, dword ptr [rsi+142FF8h]
+00007FF726382D0F  mov     rax, [rsp+108h+var_B8]
+00007FF726382D14  mov     rcx, [rax+8]
+00007FF726382D18  test    rcx, rcx
+00007FF726382D1B  jz      short loc_7FF726382D45
+00007FF726382D1D  mov     rdx, 0FC89B26BC9283C0Bh
+00007FF726382D27  lea     r8, [rsp+108h+var_68]
+00007FF726382D2F  call    sub_7FF726CE61E0
+00007FF726382D34  test    al, al
+00007FF726382D36  jz      short loc_7FF726382D45
+00007FF726382D38  mov     rax, [rsp+108h+var_68]
+00007FF726382D40  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382D45  vmovss  dword ptr [rsi+142FF8h], xmm6
+00007FF726382D4D  vmovss  xmm6, dword ptr [rsi+142FFCh]
+00007FF726382D55  mov     rax, [rsp+108h+var_B8]
+00007FF726382D5A  mov     rcx, [rax+8]
+00007FF726382D5E  test    rcx, rcx
+00007FF726382D61  jz      short loc_7FF726382D8B
+00007FF726382D63  mov     rdx, 0EBE61AEE04FBBA38h
+00007FF726382D6D  lea     r8, [rsp+108h+var_68]
+00007FF726382D75  call    sub_7FF726CE61E0
+00007FF726382D7A  test    al, al
+00007FF726382D7C  jz      short loc_7FF726382D8B
+00007FF726382D7E  mov     rax, [rsp+108h+var_68]
+00007FF726382D86  vmovss  xmm6, dword ptr [rax+8]
+00007FF726382D8B  vmovss  dword ptr [rsi+142FFCh], xmm6
+00007FF726382D93  movzx   eax, byte ptr [rsi+143000h]
+00007FF726382D9A  lea     rcx, qword_7FF72C159AD0
+00007FF726382DA1  mov     rbx, [rcx+rax*8]
+00007FF726382DA5  mov     rax, [rsp+108h+var_B8]
+00007FF726382DAA  mov     rcx, [rax+8]
+00007FF726382DAE  test    rcx, rcx
+00007FF726382DB1  jz      short loc_7FF726382DDA
+00007FF726382DB3  mov     rdx, 0E251C2C395CCF49h
+00007FF726382DBD  lea     r8, [rsp+108h+var_68]
+00007FF726382DC5  call    sub_7FF726CE61E0
+00007FF726382DCA  test    al, al
+00007FF726382DCC  jz      short loc_7FF726382DDA
+00007FF726382DCE  mov     rax, [rsp+108h+var_68]
+00007FF726382DD6  mov     rbx, [rax+8]
+00007FF726382DDA  mov     rax, 0D323FF22A966930Fh
+00007FF726382DE4  xor     ecx, ecx
+00007FF726382DE6  cmp     rbx, rax
+00007FF726382DE9  setz    cl
+00007FF726382DEC  mov     rax, 5F87CB007A338A69h
+00007FF726382DF6  cmp     rbx, rax
+00007FF726382DF9  mov     eax, 2
+00007FF726382DFE  cmovnz  eax, ecx
+00007FF726382E01  mov     [rsi+143000h], al
+00007FF726382E07  mov     [rsp+108h+var_C0], 0
+00007FF726382E10  mov     rdx, 5F2F5BF167F3F099h
+00007FF726382E1A  lea     r8, [rsp+108h+var_C0]
+00007FF726382E1F  mov     rcx, rdi
+00007FF726382E22  call    sub_7FF726CE8960
+00007FF726382E27  test    al, al
+00007FF726382E29  jz      loc_7FF72638374F
+00007FF726382E2F  mov     [rsp+108h+var_C8], 0
+00007FF726382E38  mov     rax, [rsp+108h+var_C0]
+00007FF726382E3D  mov     rcx, [rax+8]
+00007FF726382E41  mov     rdx, 0A9B45F49B577ADEDh
+00007FF726382E4B  lea     r8, [rsp+108h+var_C8]
+00007FF726382E50  call    sub_7FF726CE8AE0
+00007FF726382E55  test    al, al
+00007FF726382E57  jz      loc_7FF7263830C6
+00007FF726382E5D  mov     rax, [rsp+108h+var_C8]
+00007FF726382E62  cmp     dword ptr [rax+18h], 0
+00007FF726382E66  jz      loc_7FF7263830C6
+00007FF726382E6C  mov     r14, 0D91C3BEF076F8580h
+00007FF726382E76  mov     rbx, 56D7AB194448A4F3h
+00007FF726382E80  lea     r13, [rsi+6758h]
+00007FF726382E87  xor     ebp, ebp
+00007FF726382E89  mov     r12, 0C4BCADBA8E631B86h
+00007FF726382E93  lea     r15, [rsp+108h+var_68]
+00007FF726382E9B  jmp     short loc_7FF726382ED4
+00007FF726382E9D  xor     ecx, ecx
+00007FF726382E9F  inc     eax
+00007FF726382EA1  mov     [rsi+6554h], eax
+00007FF726382EA7  shl     rcx, 4
+00007FF726382EAB  mov     [r13+rcx+0], r12
+00007FF726382EB0  mov     [r13+rcx+8], rdi
+00007FF726382EB5  mov     r12, 0C4BCADBA8E631B86h
+00007FF726382EBF  nop
+00007FF726382EC0  inc     rbp
+00007FF726382EC3  mov     rax, [rsp+108h+var_C8]
+00007FF726382EC8  mov     ecx, [rax+18h]
+00007FF726382ECB  cmp     rbp, rcx
+00007FF726382ECE  jnb     loc_7FF7263830C6
+00007FF726382ED4  mov     rax, [rax+8]
+00007FF726382ED8  mov     rcx, [rax+rbp*8]
+00007FF726382EDC  test    rcx, rcx
+00007FF726382EDF  jz      short loc_7FF726382EC0
+00007FF726382EE1  mov     rdx, r12
+00007FF726382EE4  mov     r8, r15
+00007FF726382EE7  call    sub_7FF726CE61E0
+00007FF726382EEC  test    al, al
+00007FF726382EEE  jz      short loc_7FF726382EC0
+00007FF726382EF0  mov     rax, [rsp+108h+var_68]
+00007FF726382EF8  mov     rdi, [rax+8]
+00007FF726382EFC  test    rdi, rdi
+00007FF726382EFF  jz      short loc_7FF726382EC0
+00007FF726382F01  mov     [rsp+108h+var_D0], 0
+00007FF726382F0A  mov     rax, [rsp+108h+var_C8]
+00007FF726382F0F  mov     rax, [rax+8]
+00007FF726382F13  mov     rcx, [rax+rbp*8]
+00007FF726382F17  mov     rdx, r14
+00007FF726382F1A  lea     r8, [rsp+108h+var_D0]
+00007FF726382F1F  call    sub_7FF726CE8AE0
+00007FF726382F24  test    al, al
+00007FF726382F26  jz      short loc_7FF726382EB5
+00007FF726382F28  mov     rax, [rsp+108h+var_D0]
+00007FF726382F2D  cmp     dword ptr [rax+18h], 0
+00007FF726382F31  jz      loc_7FF726382EB5
+00007FF726382F37  xor     r14d, r14d
+00007FF726382F3A  xor     r12d, r12d
+00007FF726382F3D  jmp     short loc_7FF726382F64
+00007FF726382F3F  not     r8
+00007FF726382F42  and     r12, r8
+00007FF726382F45  or      r12, rax
+00007FF726382F48  nop     dword ptr [rax+rax+00000000h]
+00007FF726382F50  inc     r14
+00007FF726382F53  mov     rax, [rsp+108h+var_D0]
+00007FF726382F58  mov     ecx, [rax+18h]
+00007FF726382F5B  cmp     r14, rcx
+00007FF726382F5E  jnb     loc_7FF72638305C
+00007FF726382F64  mov     rax, [rax+8]
+00007FF726382F68  mov     rcx, [rax+r14*8]
+00007FF726382F6C  test    rcx, rcx
+00007FF726382F6F  jz      short loc_7FF726382F50
+00007FF726382F71  mov     rdx, rbx
+00007FF726382F74  mov     r8, r15
+00007FF726382F77  call    sub_7FF726CE61E0
+00007FF726382F7C  test    al, al
+00007FF726382F7E  jz      short loc_7FF726382F50
+00007FF726382F80  mov     rax, [rsp+108h+var_68]
+00007FF726382F88  mov     rax, [rax+8]
+00007FF726382F8C  test    rax, rax
+00007FF726382F8F  jz      short loc_7FF726382F50
+00007FF726382F91  mov     edx, [rsi+6550h]
+00007FF726382F97  xor     ecx, ecx
+00007FF726382F99  test    rdx, rdx
+00007FF726382F9C  jz      short loc_7FF72638300E
+00007FF726382F9E  xchg    ax, ax
+00007FF726382FA0  cmp     rax, [rsi+rcx*8+6558h]
+00007FF726382FA8  jz      short loc_7FF726382FB4
+00007FF726382FAA  inc     rcx
+00007FF726382FAD  cmp     rdx, rcx
+00007FF726382FB0  jnz     short loc_7FF726382FA0
+00007FF726382FB2  jmp     short loc_7FF726382FE4
+00007FF726382FB4  mov     r8d, 1
+00007FF726382FBA  shl     r8, cl
+00007FF726382FBD  mov     ecx, [rsi+6554h]
+00007FF726382FC3  test    rcx, rcx
+00007FF726382FC6  jz      short loc_7FF726382FE4
+00007FF726382FC8  shl     rcx, 4
+00007FF726382FCC  xor     r9d, r9d
+00007FF726382FCF  nop
+00007FF726382FD0  test    [r13+r9+0], r8
+00007FF726382FD5  jnz     loc_7FF726382F50
+00007FF726382FDB  add     r9, 10h
+00007FF726382FDF  cmp     rcx, r9
+00007FF726382FE2  jnz     short loc_7FF726382FD0
+00007FF726382FE4  xor     ecx, ecx
+00007FF726382FE6  nop     word ptr [rax+rax+00000000h]
+00007FF726382FF0  cmp     rax, [rsi+rcx*8+6558h]
+00007FF726382FF8  jz      short loc_7FF72638301E
+00007FF726382FFA  inc     rcx
+00007FF726382FFD  cmp     rdx, rcx
+00007FF726383000  jnz     short loc_7FF726382FF0
+00007FF726383002  mov     rcx, rdx
+00007FF726383005  cmp     edx, 3Fh ; '?'
+00007FF726383008  ja      loc_7FF726382F50
+00007FF72638300E  inc     edx
+00007FF726383010  mov     [rsi+6550h], edx
+00007FF726383016  mov     [rsi+rcx*8+6558h], rax
+00007FF72638301E  mov     eax, 1
+00007FF726383023  shl     rax, cl
+00007FF726383026  mov     ecx, [rsi+6554h]
+00007FF72638302C  test    rcx, rcx
+00007FF72638302F  jz      loc_7FF726382F45
+00007FF726383035  shl     rcx, 4
+00007FF726383039  xor     edx, edx
+00007FF72638303B  nop     dword ptr [rax+rax+00h]
+00007FF726383040  mov     r8, [r13+rdx+0]
+00007FF726383045  test    r8, rax
+00007FF726383048  jnz     loc_7FF726382F3F
+00007FF72638304E  add     rdx, 10h
+00007FF726383052  cmp     rcx, rdx
+00007FF726383055  jnz     short loc_7FF726383040
+00007FF726383057  jmp     loc_7FF726382F45
+00007FF72638305C  test    r12, r12
+00007FF72638305F  mov     r14, 0D91C3BEF076F8580h
+00007FF726383069  jz      loc_7FF726382EB5
+00007FF72638306F  mov     eax, [rsi+6554h]
+00007FF726383075  test    rax, rax
+00007FF726383078  jz      loc_7FF726382E9D
+00007FF72638307E  mov     rcx, rax
+00007FF726383081  shl     rcx, 4
+00007FF726383085  xor     edx, edx
+00007FF726383087  nop     word ptr [rax+rax+00000000h]
+00007FF726383090  cmp     rdi, [rsi+rdx+6760h]
+00007FF726383098  jz      loc_7FF726382EB5
+00007FF72638309E  test    [rsi+rdx+6758h], r12
+00007FF7263830A6  jnz     loc_7FF726382EB5
+00007FF7263830AC  add     rdx, 10h
+00007FF7263830B0  cmp     rcx, rdx
+00007FF7263830B3  jnz     short loc_7FF726383090
+00007FF7263830B5  mov     rcx, rax
+00007FF7263830B8  cmp     eax, 3
+00007FF7263830BB  jbe     loc_7FF726382E9F
+00007FF7263830C1  jmp     loc_7FF726382EB5
+00007FF7263830C6  mov     [rsp+108h+var_D0], 0
+00007FF7263830CF  mov     rax, [rsp+108h+var_C0]
+00007FF7263830D4  mov     rcx, [rax+8]
+00007FF7263830D8  mov     rdx, 0AE52624754E00DFDh
+00007FF7263830E2  lea     r8, [rsp+108h+var_D0]
+00007FF7263830E7  call    sub_7FF726CE8AE0
+00007FF7263830EC  test    al, al
+00007FF7263830EE  jz      loc_7FF726383468
+00007FF7263830F4  mov     rax, [rsp+108h+var_D0]
+00007FF7263830F9  mov     eax, [rax+18h]
+00007FF7263830FC  test    eax, eax
+00007FF7263830FE  jz      loc_7FF726383468
+00007FF726383104  cmp     eax, 19h
+00007FF726383107  mov     ebx, 19h
+00007FF72638310C  cmovb   ebx, eax
+00007FF72638310F  xor     edi, edi
+00007FF726383111  mov     r14, 0FA23D9EF19AFC32Ch
+00007FF72638311B  lea     r15, [rsp+108h+var_68]
+00007FF726383123  lea     rbp, off_7FF72CB00500
+00007FF72638312A  jmp     short loc_7FF72638314C
+00007FF72638312C  inc     dword ptr [rsi+13FB58h]
+00007FF726383132  nop     word ptr [rax+rax+00000000h]
+00007FF726383140  inc     rdi
+00007FF726383143  cmp     rdi, rbx
+00007FF726383146  jz      loc_7FF726383468
+00007FF72638314C  mov     rax, [rsp+108h+var_D0]
+00007FF726383151  mov     rax, [rax+8]
+00007FF726383155  mov     rcx, [rax+rdi*8]
+00007FF726383159  test    rcx, rcx
+00007FF72638315C  jz      short loc_7FF726383140
+00007FF72638315E  mov     rdx, r14
+00007FF726383161  mov     r8, r15
+00007FF726383164  call    sub_7FF726CE61E0
+00007FF726383169  test    al, al
+00007FF72638316B  jz      short loc_7FF726383140
+00007FF72638316D  mov     rcx, [rsp+108h+var_68]
+00007FF726383175  lea     rax, [rcx+8]
+00007FF726383179  cmp     byte ptr [rcx], 9
+00007FF72638317C  jnz     short loc_7FF726383181
+00007FF72638317E  mov     rax, [rax]
+00007FF726383181  mov     rax, [rax]
+00007FF726383184  mov     rdx, [rax]
+00007FF726383187  test    rdx, rdx
+00007FF72638318A  jz      short loc_7FF726383140
+00007FF72638318C  cmp     byte ptr [rdx], 0
+00007FF72638318F  jz      short loc_7FF726383140
+00007FF726383191  lea     rcx, [rsp+108h+var_E0]
+00007FF726383196  xor     r8d, r8d
+00007FF726383199  mov     r9b, 1
+00007FF72638319C  call    sub_7FF72A2FA400
+00007FF7263831A1  mov     ecx, dword ptr [rsp+108h+var_E0]
+00007FF7263831A5  movzx   eax, cs:byte_7FF732EA96A0
+00007FF7263831AC  shl     eax, 5
+00007FF7263831AF  lea     rdx, unk_7FF72CB002B0
+00007FF7263831B6  mov     rax, [rax+rdx+10h]
+00007FF7263831BB  cmp     ecx, cs:dword_7FF72ED30654
+00007FF7263831C1  jz      short loc_7FF7263831F4
+00007FF7263831C3  cmp     ecx, cs:dword_7FF72ED30EC8
+00007FF7263831C9  jz      short loc_7FF7263831F4
+00007FF7263831CB  test    rax, rax
+00007FF7263831CE  jz      short loc_7FF7263831DA
+00007FF7263831D0  mov     rax, [rax+18h]
+00007FF7263831D4  test    byte ptr [rax+25h], 2
+00007FF7263831D8  jnz     short loc_7FF726383217
+00007FF7263831DA  mov     al, 0CEh
+00007FF7263831DC  cmp     ecx, cs:dword_7FF72ED32334
+00007FF7263831E2  jz      loc_7FF72638326A
+00007FF7263831E8  cmp     ecx, dword ptr cs:xmmword_7FF72ED3029C
+00007FF7263831EE  jnz     short loc_7FF72638325C
+00007FF7263831F0  xor     eax, eax
+00007FF7263831F2  jmp     short loc_7FF72638326A
+00007FF7263831F4  test    rax, rax
+00007FF7263831F7  jz      short loc_7FF726383213
+00007FF7263831F9  mov     rax, [rax+18h]
+00007FF7263831FD  test    dword ptr [rax+24h], 200h
+00007FF726383204  mov     eax, 4
+00007FF726383209  mov     ecx, 0CBh
+00007FF72638320E  cmovz   eax, ecx
+00007FF726383211  jmp     short loc_7FF72638326A
+00007FF726383213  mov     al, 0CBh
+00007FF726383215  jmp     short loc_7FF72638326A
+00007FF726383217  mov     rdx, cs:off_7FF72CB00B78
+00007FF72638321E  mov     al, 1
+00007FF726383220  cmp     ecx, [rdx]
+00007FF726383222  jz      short loc_7FF72638326A
+00007FF726383224  mov     rdx, cs:off_7FF72CB00B80
+00007FF72638322B  mov     al, 2
+00007FF72638322D  cmp     ecx, [rdx]
+00007FF72638322F  jz      short loc_7FF72638326A
+00007FF726383231  mov     rdx, cs:off_7FF72CB00B88
+00007FF726383238  mov     al, 3
+00007FF72638323A  cmp     ecx, [rdx]
+00007FF72638323C  jz      short loc_7FF72638326A
+00007FF72638323E  mov     rdx, cs:off_7FF72CB00B90
+00007FF726383245  mov     al, 4
+00007FF726383247  cmp     ecx, [rdx]
+00007FF726383249  jz      short loc_7FF72638326A
+00007FF72638324B  lea     rcx, [rsp+108h+var_E0]
+00007FF726383250  xor     edx, edx
+00007FF726383252  call    sub_7FF72A2FCD80
+00007FF726383257  jmp     loc_7FF726383140
+00007FF72638325C  mov     al, 0BEh
+00007FF72638325E  cmp     ecx, cs:dword_7FF72ED31F8C
+00007FF726383264  jnz     loc_7FF72638340F
+00007FF72638326A  lea     rcx, [rdi+rdi*2]
+00007FF72638326E  lea     rdx, [rsi+13F900h]
+00007FF726383275  lea     r13, [rdx+rcx*8]
+00007FF726383279  mov     [r13+0], al
+00007FF72638327D  xor     r12d, r12d
+00007FF726383280  lea     rcx, [rsp+108h+var_E0]
+00007FF726383285  xor     edx, edx
+00007FF726383287  call    sub_7FF72A2FCD80
+00007FF72638328C  mov     rax, [rsp+108h+var_D0]
+00007FF726383291  mov     rax, [rax+8]
+00007FF726383295  mov     rcx, [rax+rdi*8]
+00007FF726383299  test    rcx, rcx
+00007FF72638329C  jz      short loc_7FF7263832C9
+00007FF72638329E  mov     rdx, 69E6FCEEE3F6EE66h
+00007FF7263832A8  mov     r8, r15
+00007FF7263832AB  call    sub_7FF726CE61E0
+00007FF7263832B0  test    al, al
+00007FF7263832B2  jz      short loc_7FF7263832C6
+00007FF7263832B4  mov     rax, [rsp+108h+var_68]
+00007FF7263832BC  cmp     dword ptr [rax+8], 0
+00007FF7263832C0  setnz   r12b
+00007FF7263832C4  jmp     short loc_7FF7263832C9
+00007FF7263832C6  xor     r12d, r12d
+00007FF7263832C9  mov     [r13+10h], r12b
+00007FF7263832CD  mov     [rsp+108h+var_D8], 0
+00007FF7263832D6  mov     rax, [rsp+108h+var_D0]
+00007FF7263832DB  mov     rax, [rax+8]
+00007FF7263832DF  mov     rcx, [rax+rdi*8]
+00007FF7263832E3  mov     rdx, 0D91C3BEF076F8580h
+00007FF7263832ED  lea     r8, [rsp+108h+var_D8]
+00007FF7263832F2  call    sub_7FF726CE8AE0
+00007FF7263832F7  test    al, al
+00007FF7263832F9  jz      loc_7FF726383140
+00007FF7263832FF  mov     rax, [rsp+108h+var_D8]
+00007FF726383304  cmp     dword ptr [rax+18h], 0
+00007FF726383308  jz      loc_7FF726383140
+00007FF72638330E  mov     qword ptr [r13+8], 0
+00007FF726383316  cmp     dword ptr [rax+18h], 0
+00007FF72638331A  jz      loc_7FF72638312C
+00007FF726383320  xor     r12d, r12d
+00007FF726383323  jmp     short loc_7FF726383344
+00007FF726383325  not     r8
+00007FF726383328  and     [r13+8], r8
+00007FF72638332C  or      [r13+8], rax
+00007FF726383330  inc     r12
+00007FF726383333  mov     rax, [rsp+108h+var_D8]
+00007FF726383338  mov     ecx, [rax+18h]
+00007FF72638333B  cmp     r12, rcx
+00007FF72638333E  jnb     loc_7FF72638312C
+00007FF726383344  mov     rax, [rax+8]
+00007FF726383348  mov     rcx, [rax+r12*8]
+00007FF72638334C  test    rcx, rcx
+00007FF72638334F  jz      short loc_7FF726383330
+00007FF726383351  mov     rdx, 56D7AB194448A4F3h
+00007FF72638335B  mov     r8, r15
+00007FF72638335E  call    sub_7FF726CE61E0
+00007FF726383363  test    al, al
+00007FF726383365  jz      short loc_7FF726383330
+00007FF726383367  mov     rax, [rsp+108h+var_68]
+00007FF72638336F  mov     rax, [rax+8]
+00007FF726383373  test    rax, rax
+00007FF726383376  jz      short loc_7FF726383330
+00007FF726383378  mov     edx, [rsi+6550h]
+00007FF72638337E  xor     ecx, ecx
+00007FF726383380  test    rdx, rdx
+00007FF726383383  jz      short loc_7FF7263833AA
+00007FF726383385  nop     word ptr [rax+rax+00000000h]
+00007FF726383390  cmp     rax, [rsi+rcx*8+6558h]
+00007FF726383398  jz      short loc_7FF7263833BA
+00007FF72638339A  inc     rcx
+00007FF72638339D  cmp     rdx, rcx
+00007FF7263833A0  jnz     short loc_7FF726383390
+00007FF7263833A2  mov     rcx, rdx
+00007FF7263833A5  cmp     edx, 3Fh ; '?'
+00007FF7263833A8  ja      short loc_7FF726383330
+00007FF7263833AA  inc     edx
+00007FF7263833AC  mov     [rsi+6550h], edx
+00007FF7263833B2  mov     [rsi+rcx*8+6558h], rax
+00007FF7263833BA  mov     eax, 1
+00007FF7263833BF  shl     rax, cl
+00007FF7263833C2  cmp     byte ptr [r13+10h], 1
+00007FF7263833C7  jnz     loc_7FF72638332C
+00007FF7263833CD  mov     ecx, [rsi+6554h]
+00007FF7263833D3  test    rcx, rcx
+00007FF7263833D6  jz      loc_7FF72638332C
+00007FF7263833DC  shl     rcx, 4
+00007FF7263833E0  xor     edx, edx
+00007FF7263833E2  nop     word ptr [rax+rax+00000000h]
+00007FF7263833F0  mov     r8, [rsi+rdx+6758h]
+00007FF7263833F8  test    r8, rax
+00007FF7263833FB  jnz     loc_7FF726383325
+00007FF726383401  add     rdx, 10h
+00007FF726383405  cmp     rcx, rdx
+00007FF726383408  jnz     short loc_7FF7263833F0
+00007FF72638340A  jmp     loc_7FF72638332C
+00007FF72638340F  mov     eax, 3
+00007FF726383414  mov     rdx, [rbp+rax*8-18h]
+00007FF726383419  cmp     ecx, [rdx]
+00007FF72638341B  jz      short loc_7FF72638344E
+00007FF72638341D  cmp     rax, 0CFh
+00007FF726383423  jz      loc_7FF72638324B
+00007FF726383429  mov     rdx, [rbp+rax*8-10h]
+00007FF72638342E  cmp     ecx, [rdx]
+00007FF726383430  jz      short loc_7FF726383457
+00007FF726383432  mov     rdx, [rbp+rax*8-8]
+00007FF726383437  cmp     ecx, [rdx]
+00007FF726383439  jz      short loc_7FF726383460
+00007FF72638343B  mov     rdx, [rbp+rax*8+0]
+00007FF726383440  cmp     ecx, [rdx]
+00007FF726383442  jz      loc_7FF72638326A
+00007FF726383448  add     rax, 4
+00007FF72638344C  jmp     short loc_7FF726383414
+00007FF72638344E  add     rax, 0FFFFFFFFFFFFFFFDh
+00007FF726383452  jmp     loc_7FF72638326A
+00007FF726383457  add     rax, 0FFFFFFFFFFFFFFFEh
+00007FF72638345B  jmp     loc_7FF72638326A
+00007FF726383460  dec     rax
+00007FF726383463  jmp     loc_7FF72638326A
+00007FF726383468  mov     [rsp+108h+var_D8], 0
+00007FF726383471  mov     rax, [rsp+108h+var_C0]
+00007FF726383476  mov     rcx, [rax+8]
+00007FF72638347A  mov     rdx, 2C3E6970E843169Bh
+00007FF726383484  lea     r8, [rsp+108h+var_D8]
+00007FF726383489  call    sub_7FF726CE8AE0
+00007FF72638348E  test    al, al
+00007FF726383490  jz      loc_7FF72638374F
+00007FF726383496  mov     rax, [rsp+108h+var_D8]
+00007FF72638349B  mov     eax, [rax+18h]
+00007FF72638349E  test    eax, eax
+00007FF7263834A0  jz      loc_7FF72638374F
+00007FF7263834A6  cmp     eax, 19h
+00007FF7263834A9  mov     r12d, 19h
+00007FF7263834AF  cmovb   r12d, eax
+00007FF7263834B3  lea     rbp, [rsi+13FB60h]
+00007FF7263834BA  xor     r13d, r13d
+00007FF7263834BD  mov     rdi, 27FCF589AE53DA66h
+00007FF7263834C7  lea     rbx, [rsp+108h+var_68]
+00007FF7263834CF  mov     r14, 0FAD9715041E583AFh
+00007FF7263834D9  jmp     short loc_7FF7263834FC
+00007FF7263834DB  inc     dword ptr [rsi+142EF0h]
+00007FF7263834E1  lea     rbp, [rsi+13FB60h]
+00007FF7263834E8  nop     dword ptr [rax+rax+00000000h]
+00007FF7263834F0  inc     r13
+00007FF7263834F3  cmp     r13, r12
+00007FF7263834F6  jz      loc_7FF72638374F
+00007FF7263834FC  mov     rax, [rsp+108h+var_D8]
+00007FF726383501  mov     rax, [rax+8]
+00007FF726383505  mov     rcx, [rax+r13*8]
+00007FF726383509  test    rcx, rcx
+00007FF72638350C  jz      short loc_7FF7263834F0
+00007FF72638350E  mov     rdx, rdi
+00007FF726383511  mov     r8, rbx
+00007FF726383514  call    sub_7FF726CE61E0
+00007FF726383519  test    al, al
+00007FF72638351B  jz      short loc_7FF7263834F0
+00007FF72638351D  mov     rcx, [rsp+108h+var_68]
+00007FF726383525  lea     rax, [rcx+8]
+00007FF726383529  cmp     byte ptr [rcx], 9
+00007FF72638352C  jnz     short loc_7FF726383531
+00007FF72638352E  mov     rax, [rax]
+00007FF726383531  mov     rax, [rax]
+00007FF726383534  mov     r15, [rax]
+00007FF726383537  test    r15, r15
+00007FF72638353A  jz      short loc_7FF7263834F0
+00007FF72638353C  cmp     byte ptr [r15], 0
+00007FF726383540  jz      short loc_7FF7263834F0
+00007FF726383542  mov     rax, [rsp+108h+var_D8]
+00007FF726383547  mov     rax, [rax+8]
+00007FF72638354B  mov     rcx, [rax+r13*8]
+00007FF72638354F  test    rcx, rcx
+00007FF726383552  jz      short loc_7FF7263834F0
+00007FF726383554  mov     rdx, r14
+00007FF726383557  mov     r8, rbx
+00007FF72638355A  call    sub_7FF726CE61E0
+00007FF72638355F  test    al, al
+00007FF726383561  jz      short loc_7FF7263834F0
+00007FF726383563  mov     rcx, [rsp+108h+var_68]
+00007FF72638356B  lea     rax, [rcx+8]
+00007FF72638356F  cmp     byte ptr [rcx], 9
+00007FF726383572  jnz     short loc_7FF726383577
+00007FF726383574  mov     rax, [rax]
+00007FF726383577  mov     rax, [rax]
+00007FF72638357A  mov     r8, [rax]
+00007FF72638357D  test    r8, r8
+00007FF726383580  jz      loc_7FF7263834F0
+00007FF726383586  cmp     byte ptr [r8], 0
+00007FF72638358A  jz      loc_7FF7263834F0
+00007FF726383590  imul    rax, r13, 210h
+00007FF726383597  mov     rcx, rbp
+00007FF72638359A  lea     rbp, [rbp+rax+0]
+00007FF72638359F  lea     rcx, [rcx+rax+100h]
+00007FF7263835A7  mov     edx, 100h
+00007FF7263835AC  call    sub_7FF72AE78440
+00007FF7263835B1  mov     edx, 100h
+00007FF7263835B6  mov     rcx, rbp
+00007FF7263835B9  mov     r8, r15
+00007FF7263835BC  call    sub_7FF72AE78440
+00007FF7263835C1  mov     rax, [rsp+108h+var_D8]
+00007FF7263835C6  mov     rax, [rax+8]
+00007FF7263835CA  mov     rcx, [rax+r13*8]
+00007FF7263835CE  test    rcx, rcx
+00007FF7263835D1  jz      short loc_7FF7263835FA
+00007FF7263835D3  mov     rdx, 69E6FCEEE3F6EE66h
+00007FF7263835DD  mov     r8, rbx
+00007FF7263835E0  call    sub_7FF726CE61E0
+00007FF7263835E5  test    al, al
+00007FF7263835E7  jz      short loc_7FF7263835FA
+00007FF7263835E9  mov     rax, [rsp+108h+var_68]
+00007FF7263835F1  cmp     dword ptr [rax+8], 0
+00007FF7263835F5  setnz   al
+00007FF7263835F8  jmp     short loc_7FF7263835FC
+00007FF7263835FA  xor     eax, eax
+00007FF7263835FC  mov     [rbp+208h], al
+00007FF726383602  mov     [rsp+108h+var_E0], 0
+00007FF72638360B  mov     rax, [rsp+108h+var_D8]
+00007FF726383610  mov     rax, [rax+8]
+00007FF726383614  mov     rcx, [rax+r13*8]
+00007FF726383618  mov     rdx, 0D91C3BEF076F8580h
+00007FF726383622  lea     r8, [rsp+108h+var_E0]
+00007FF726383627  call    sub_7FF726CE8AE0
+00007FF72638362C  test    al, al
+00007FF72638362E  jz      loc_7FF7263834E1
+00007FF726383634  mov     rax, [rsp+108h+var_E0]
+00007FF726383639  cmp     dword ptr [rax+18h], 0
+00007FF72638363D  jz      loc_7FF7263834E1
+00007FF726383643  mov     qword ptr [rbp+200h], 0
+00007FF72638364E  cmp     dword ptr [rax+18h], 0
+00007FF726383652  jz      loc_7FF7263834DB
+00007FF726383658  xor     r15d, r15d
+00007FF72638365B  jmp     short loc_7FF726383684
+00007FF72638365D  not     r8
+00007FF726383660  and     [rbp+200h], r8
+00007FF726383667  or      [rbp+200h], rax
+00007FF72638366E  xchg    ax, ax
+00007FF726383670  inc     r15
+00007FF726383673  mov     rax, [rsp+108h+var_E0]
+00007FF726383678  mov     ecx, [rax+18h]
+00007FF72638367B  cmp     r15, rcx
+00007FF72638367E  jnb     loc_7FF7263834DB
+00007FF726383684  mov     rax, [rax+8]
+00007FF726383688  mov     rcx, [rax+r15*8]
+00007FF72638368C  test    rcx, rcx
+00007FF72638368F  jz      short loc_7FF726383670
+00007FF726383691  mov     rdx, 56D7AB194448A4F3h
+00007FF72638369B  mov     r8, rbx
+00007FF72638369E  call    sub_7FF726CE61E0
+00007FF7263836A3  test    al, al
+00007FF7263836A5  jz      short loc_7FF726383670
+00007FF7263836A7  mov     rax, [rsp+108h+var_68]
+00007FF7263836AF  mov     rax, [rax+8]
+00007FF7263836B3  test    rax, rax
+00007FF7263836B6  jz      short loc_7FF726383670
+00007FF7263836B8  mov     edx, [rsi+6550h]
+00007FF7263836BE  xor     ecx, ecx
+00007FF7263836C0  test    rdx, rdx
+00007FF7263836C3  jz      short loc_7FF7263836EA
+00007FF7263836C5  nop     word ptr [rax+rax+00000000h]
+00007FF7263836D0  cmp     rax, [rsi+rcx*8+6558h]
+00007FF7263836D8  jz      short loc_7FF7263836FA
+00007FF7263836DA  inc     rcx
+00007FF7263836DD  cmp     rdx, rcx
+00007FF7263836E0  jnz     short loc_7FF7263836D0
+00007FF7263836E2  mov     rcx, rdx
+00007FF7263836E5  cmp     edx, 3Fh ; '?'
+00007FF7263836E8  ja      short loc_7FF726383670
+00007FF7263836EA  inc     edx
+00007FF7263836EC  mov     [rsi+6550h], edx
+00007FF7263836F2  mov     [rsi+rcx*8+6558h], rax
+00007FF7263836FA  mov     eax, 1
+00007FF7263836FF  shl     rax, cl
+00007FF726383702  cmp     byte ptr [rbp+208h], 1
+00007FF726383709  jnz     loc_7FF726383667
+00007FF72638370F  mov     ecx, [rsi+6554h]
+00007FF726383715  test    rcx, rcx
+00007FF726383718  jz      loc_7FF726383667
+00007FF72638371E  shl     rcx, 4
+00007FF726383722  xor     edx, edx
+00007FF726383724  nop     word ptr [rax+rax+00000000h]
+00007FF726383730  mov     r8, [rsi+rdx+6758h]
+00007FF726383738  test    r8, rax
+00007FF72638373B  jnz     loc_7FF72638365D
+00007FF726383741  add     rdx, 10h
+00007FF726383745  cmp     rcx, rdx
+00007FF726383748  jnz     short loc_7FF726383730
+00007FF72638374A  jmp     loc_7FF726383667
+00007FF72638374F  mov     rax, [rsp+108h+var_60]
+00007FF726383757  xor     rax, rsp
+00007FF72638375A  mov     rcx, cs:__security_cookie
+00007FF726383761  cmp     rcx, rax
+00007FF726383764  jnz     short loc_7FF726383783
+00007FF726383766  vmovaps xmm6, [rsp+108h+var_58]
+00007FF72638376F  add     rsp, 0C8h
+00007FF726383776  pop     rbx
+00007FF726383777  pop     rbp
+00007FF726383778  pop     rdi
+00007FF726383779  pop     rsi
+00007FF72638377A  pop     r12
+00007FF72638377C  pop     r13
+00007FF72638377E  pop     r14
+00007FF726383780  pop     r15
+00007FF726383782  retn
+00007FF726383783  mov     rcx, [rsp+108h+var_60]
+00007FF72638378B  xor     rcx, rsp; StackCookie
+00007FF72638378E  call    __security_check_cookie
+00007FF726383793  int     3; Trap to Debugger
+

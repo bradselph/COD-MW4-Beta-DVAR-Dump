@@ -1,0 +1,1007 @@
+// sub_7FF72BF3EC20 @ rva 0xC35EC20 - registers 102 dvars
+
+00007FF72BF3EC20  mov     [rsp+arg_10], rbp
+00007FF72BF3EC25  push    rsi
+00007FF72BF3EC26  sub     rsp, 20h
+00007FF72BF3EC2A  mov     rbp, rcx
+00007FF72BF3EC2D  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3EC34  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EC3B  call    sub_7FF7278E75E0
+00007FF72BF3EC40  movzx   edx, byte ptr [rbp+0]
+00007FF72BF3EC44  lea     rcx, aDmMetadataIdD; "dm_metadata_id=%d"
+00007FF72BF3EC4B  call    sub_7FF7278E75E0
+00007FF72BF3EC50  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3EC57  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EC5E  call    sub_7FF7278E75E0
+00007FF72BF3EC63  movzx   edx, byte ptr [rbp+1]
+00007FF72BF3EC67  lea     rcx, aSceneRefreshFl; "scene_refresh_flag=%d"
+00007FF72BF3EC6E  call    sub_7FF7278E75E0
+00007FF72BF3EC73  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3EC7A  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EC81  call    sub_7FF7278E75E0
+00007FF72BF3EC86  movzx   eax, byte ptr [rbp+2]
+00007FF72BF3EC8A  lea     rcx, aYcctorgbCoef0D; "YCCtoRGB_coef0=%d"
+00007FF72BF3EC91  shl     ax, 8
+00007FF72BF3EC95  movsx   edx, ax
+00007FF72BF3EC98  movzx   eax, byte ptr [rbp+3]
+00007FF72BF3EC9C  or      edx, eax
+00007FF72BF3EC9E  call    sub_7FF7278E75E0
+00007FF72BF3ECA3  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3ECAA  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3ECB1  call    sub_7FF7278E75E0
+00007FF72BF3ECB6  movzx   eax, byte ptr [rbp+4]
+00007FF72BF3ECBA  lea     rcx, aYcctorgbCoef1D; "YCCtoRGB_coef1=%d"
+00007FF72BF3ECC1  shl     ax, 8
+00007FF72BF3ECC5  movsx   edx, ax
+00007FF72BF3ECC8  movzx   eax, byte ptr [rbp+5]
+00007FF72BF3ECCC  or      edx, eax
+00007FF72BF3ECCE  call    sub_7FF7278E75E0
+00007FF72BF3ECD3  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3ECDA  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3ECE1  call    sub_7FF7278E75E0
+00007FF72BF3ECE6  movzx   eax, byte ptr [rbp+6]
+00007FF72BF3ECEA  lea     rcx, aYcctorgbCoef2D; "YCCtoRGB_coef2=%d"
+00007FF72BF3ECF1  shl     ax, 8
+00007FF72BF3ECF5  movsx   edx, ax
+00007FF72BF3ECF8  movzx   eax, byte ptr [rbp+7]
+00007FF72BF3ECFC  or      edx, eax
+00007FF72BF3ECFE  call    sub_7FF7278E75E0
+00007FF72BF3ED03  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3ED0A  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3ED11  call    sub_7FF7278E75E0
+00007FF72BF3ED16  movzx   eax, byte ptr [rbp+8]
+00007FF72BF3ED1A  lea     rcx, aYcctorgbCoef3D; "YCCtoRGB_coef3=%d"
+00007FF72BF3ED21  shl     ax, 8
+00007FF72BF3ED25  movsx   edx, ax
+00007FF72BF3ED28  movzx   eax, byte ptr [rbp+9]
+00007FF72BF3ED2C  or      edx, eax
+00007FF72BF3ED2E  call    sub_7FF7278E75E0
+00007FF72BF3ED33  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3ED3A  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3ED41  call    sub_7FF7278E75E0
+00007FF72BF3ED46  movzx   eax, byte ptr [rbp+0Ah]
+00007FF72BF3ED4A  lea     rcx, aYcctorgbCoef4D; "YCCtoRGB_coef4=%d"
+00007FF72BF3ED51  shl     ax, 8
+00007FF72BF3ED55  movsx   edx, ax
+00007FF72BF3ED58  movzx   eax, byte ptr [rbp+0Bh]
+00007FF72BF3ED5C  or      edx, eax
+00007FF72BF3ED5E  call    sub_7FF7278E75E0
+00007FF72BF3ED63  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3ED6A  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3ED71  call    sub_7FF7278E75E0
+00007FF72BF3ED76  movzx   eax, byte ptr [rbp+0Ch]
+00007FF72BF3ED7A  lea     rcx, aYcctorgbCoef5D; "YCCtoRGB_coef5=%d"
+00007FF72BF3ED81  shl     ax, 8
+00007FF72BF3ED85  movsx   edx, ax
+00007FF72BF3ED88  movzx   eax, byte ptr [rbp+0Dh]
+00007FF72BF3ED8C  or      edx, eax
+00007FF72BF3ED8E  call    sub_7FF7278E75E0
+00007FF72BF3ED93  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3ED9A  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EDA1  call    sub_7FF7278E75E0
+00007FF72BF3EDA6  movzx   eax, byte ptr [rbp+0Eh]
+00007FF72BF3EDAA  shl     ax, 8
+00007FF72BF3EDAE  movsx   edx, ax
+00007FF72BF3EDB1  movzx   eax, byte ptr [rbp+0Fh]
+00007FF72BF3EDB5  or      edx, eax
+00007FF72BF3EDB7  lea     rcx, aYcctorgbCoef6D; "YCCtoRGB_coef6=%d"
+00007FF72BF3EDBE  call    sub_7FF7278E75E0
+00007FF72BF3EDC3  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3EDCA  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EDD1  call    sub_7FF7278E75E0
+00007FF72BF3EDD6  movzx   eax, byte ptr [rbp+10h]
+00007FF72BF3EDDA  lea     rcx, aYcctorgbCoef7D; "YCCtoRGB_coef7=%d"
+00007FF72BF3EDE1  shl     ax, 8
+00007FF72BF3EDE5  movsx   edx, ax
+00007FF72BF3EDE8  movzx   eax, byte ptr [rbp+11h]
+00007FF72BF3EDEC  or      edx, eax
+00007FF72BF3EDEE  call    sub_7FF7278E75E0
+00007FF72BF3EDF3  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3EDFA  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EE01  call    sub_7FF7278E75E0
+00007FF72BF3EE06  movzx   eax, byte ptr [rbp+12h]
+00007FF72BF3EE0A  lea     rcx, aYcctorgbCoef8D; "YCCtoRGB_coef8=%d"
+00007FF72BF3EE11  shl     ax, 8
+00007FF72BF3EE15  movsx   edx, ax
+00007FF72BF3EE18  movzx   eax, byte ptr [rbp+13h]
+00007FF72BF3EE1C  or      edx, eax
+00007FF72BF3EE1E  call    sub_7FF7278E75E0
+00007FF72BF3EE23  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3EE2A  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EE31  call    sub_7FF7278E75E0
+00007FF72BF3EE36  movzx   eax, byte ptr [rbp+15h]
+00007FF72BF3EE3A  lea     rcx, aYcctorgbOffset; "YCCtoRGB_offset0=%d"
+00007FF72BF3EE41  movzx   edx, byte ptr [rbp+14h]
+00007FF72BF3EE45  shl     edx, 8
+00007FF72BF3EE48  or      edx, eax
+00007FF72BF3EE4A  movzx   eax, byte ptr [rbp+16h]
+00007FF72BF3EE4E  shl     edx, 8
+00007FF72BF3EE51  or      edx, eax
+00007FF72BF3EE53  movzx   eax, byte ptr [rbp+17h]
+00007FF72BF3EE57  shl     edx, 8
+00007FF72BF3EE5A  or      edx, eax
+00007FF72BF3EE5C  call    sub_7FF7278E75E0
+00007FF72BF3EE61  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3EE68  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EE6F  call    sub_7FF7278E75E0
+00007FF72BF3EE74  movzx   eax, byte ptr [rbp+19h]
+00007FF72BF3EE78  lea     rcx, aYcctorgbOffset_0; "YCCtoRGB_offset1=%d"
+00007FF72BF3EE7F  movzx   edx, byte ptr [rbp+18h]
+00007FF72BF3EE83  shl     edx, 8
+00007FF72BF3EE86  or      edx, eax
+00007FF72BF3EE88  movzx   eax, byte ptr [rbp+1Ah]
+00007FF72BF3EE8C  shl     edx, 8
+00007FF72BF3EE8F  or      edx, eax
+00007FF72BF3EE91  movzx   eax, byte ptr [rbp+1Bh]
+00007FF72BF3EE95  shl     edx, 8
+00007FF72BF3EE98  or      edx, eax
+00007FF72BF3EE9A  call    sub_7FF7278E75E0
+00007FF72BF3EE9F  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3EEA6  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EEAD  call    sub_7FF7278E75E0
+00007FF72BF3EEB2  movzx   eax, byte ptr [rbp+1Dh]
+00007FF72BF3EEB6  lea     rcx, aYcctorgbOffset_0; "YCCtoRGB_offset1=%d"
+00007FF72BF3EEBD  movzx   edx, byte ptr [rbp+1Ch]
+00007FF72BF3EEC1  shl     edx, 8
+00007FF72BF3EEC4  or      edx, eax
+00007FF72BF3EEC6  movzx   eax, byte ptr [rbp+1Eh]
+00007FF72BF3EECA  shl     edx, 8
+00007FF72BF3EECD  or      edx, eax
+00007FF72BF3EECF  movzx   eax, byte ptr [rbp+1Fh]
+00007FF72BF3EED3  shl     edx, 8
+00007FF72BF3EED6  or      edx, eax
+00007FF72BF3EED8  call    sub_7FF7278E75E0
+00007FF72BF3EEDD  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3EEE4  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EEEB  call    sub_7FF7278E75E0
+00007FF72BF3EEF0  movzx   eax, byte ptr [rbp+20h]
+00007FF72BF3EEF4  lea     rcx, aRgbtolmsCoef0D; "RGBtoLMS_coef0=%d"
+00007FF72BF3EEFB  shl     ax, 8
+00007FF72BF3EEFF  movsx   edx, ax
+00007FF72BF3EF02  movzx   eax, byte ptr [rbp+21h]
+00007FF72BF3EF06  or      edx, eax
+00007FF72BF3EF08  call    sub_7FF7278E75E0
+00007FF72BF3EF0D  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3EF14  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EF1B  call    sub_7FF7278E75E0
+00007FF72BF3EF20  movzx   eax, byte ptr [rbp+22h]
+00007FF72BF3EF24  shl     ax, 8
+00007FF72BF3EF28  lea     rcx, aRgbtolmsCoef1D; "RGBtoLMS_coef1=%d"
+00007FF72BF3EF2F  movsx   edx, ax
+00007FF72BF3EF32  movzx   eax, byte ptr [rbp+23h]
+00007FF72BF3EF36  or      edx, eax
+00007FF72BF3EF38  call    sub_7FF7278E75E0
+00007FF72BF3EF3D  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3EF44  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EF4B  call    sub_7FF7278E75E0
+00007FF72BF3EF50  movzx   eax, byte ptr [rbp+24h]
+00007FF72BF3EF54  lea     rcx, aRgbtolmsCoef2D; "RGBtoLMS_coef2=%d"
+00007FF72BF3EF5B  shl     ax, 8
+00007FF72BF3EF5F  movsx   edx, ax
+00007FF72BF3EF62  movzx   eax, byte ptr [rbp+25h]
+00007FF72BF3EF66  or      edx, eax
+00007FF72BF3EF68  call    sub_7FF7278E75E0
+00007FF72BF3EF6D  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3EF74  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EF7B  call    sub_7FF7278E75E0
+00007FF72BF3EF80  movzx   eax, byte ptr [rbp+26h]
+00007FF72BF3EF84  lea     rcx, aRgbtolmsCoef3D; "RGBtoLMS_coef3=%d"
+00007FF72BF3EF8B  shl     ax, 8
+00007FF72BF3EF8F  movsx   edx, ax
+00007FF72BF3EF92  movzx   eax, byte ptr [rbp+27h]
+00007FF72BF3EF96  or      edx, eax
+00007FF72BF3EF98  call    sub_7FF7278E75E0
+00007FF72BF3EF9D  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3EFA4  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EFAB  call    sub_7FF7278E75E0
+00007FF72BF3EFB0  movzx   eax, byte ptr [rbp+28h]
+00007FF72BF3EFB4  lea     rcx, aRgbtolmsCoef4D; "RGBtoLMS_coef4=%d"
+00007FF72BF3EFBB  shl     ax, 8
+00007FF72BF3EFBF  movsx   edx, ax
+00007FF72BF3EFC2  movzx   eax, byte ptr [rbp+29h]
+00007FF72BF3EFC6  or      edx, eax
+00007FF72BF3EFC8  call    sub_7FF7278E75E0
+00007FF72BF3EFCD  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3EFD4  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3EFDB  call    sub_7FF7278E75E0
+00007FF72BF3EFE0  movzx   eax, byte ptr [rbp+2Ah]
+00007FF72BF3EFE4  lea     rcx, aRgbtolmsCoef5D; "RGBtoLMS_coef5=%d"
+00007FF72BF3EFEB  shl     ax, 8
+00007FF72BF3EFEF  movsx   edx, ax
+00007FF72BF3EFF2  movzx   eax, byte ptr [rbp+2Bh]
+00007FF72BF3EFF6  or      edx, eax
+00007FF72BF3EFF8  call    sub_7FF7278E75E0
+00007FF72BF3EFFD  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F004  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F00B  call    sub_7FF7278E75E0
+00007FF72BF3F010  movzx   eax, byte ptr [rbp+2Ch]
+00007FF72BF3F014  lea     rcx, aRgbtolmsCoef6D; "RGBtoLMS_coef6=%d"
+00007FF72BF3F01B  shl     ax, 8
+00007FF72BF3F01F  movsx   edx, ax
+00007FF72BF3F022  movzx   eax, byte ptr [rbp+2Dh]
+00007FF72BF3F026  or      edx, eax
+00007FF72BF3F028  call    sub_7FF7278E75E0
+00007FF72BF3F02D  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F034  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F03B  call    sub_7FF7278E75E0
+00007FF72BF3F040  movzx   eax, byte ptr [rbp+2Eh]
+00007FF72BF3F044  lea     rcx, aRgbtolmsCoef7D; "RGBtoLMS_coef7=%d"
+00007FF72BF3F04B  shl     ax, 8
+00007FF72BF3F04F  movsx   edx, ax
+00007FF72BF3F052  movzx   eax, byte ptr [rbp+2Fh]
+00007FF72BF3F056  or      edx, eax
+00007FF72BF3F058  call    sub_7FF7278E75E0
+00007FF72BF3F05D  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F064  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F06B  call    sub_7FF7278E75E0
+00007FF72BF3F070  movzx   eax, byte ptr [rbp+30h]
+00007FF72BF3F074  lea     rcx, aRgbtolmsCoef8D; "RGBtoLMS_coef8=%d"
+00007FF72BF3F07B  shl     ax, 8
+00007FF72BF3F07F  movsx   edx, ax
+00007FF72BF3F082  movzx   eax, byte ptr [rbp+31h]
+00007FF72BF3F086  or      edx, eax
+00007FF72BF3F088  call    sub_7FF7278E75E0
+00007FF72BF3F08D  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F094  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F09B  call    sub_7FF7278E75E0
+00007FF72BF3F0A0  movzx   edx, byte ptr [rbp+32h]
+00007FF72BF3F0A4  shl     edx, 8
+00007FF72BF3F0A7  movzx   eax, byte ptr [rbp+33h]
+00007FF72BF3F0AB  lea     rcx, aSignalEotfD; "signal_eotf=%d"
+00007FF72BF3F0B2  or      edx, eax
+00007FF72BF3F0B4  call    sub_7FF7278E75E0
+00007FF72BF3F0B9  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F0C0  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F0C7  call    sub_7FF7278E75E0
+00007FF72BF3F0CC  movzx   edx, byte ptr [rbp+34h]
+00007FF72BF3F0D0  lea     rcx, aSignalEotfPara; "signal_eotf_param0=%d"
+00007FF72BF3F0D7  movzx   eax, byte ptr [rbp+35h]
+00007FF72BF3F0DB  shl     edx, 8
+00007FF72BF3F0DE  or      edx, eax
+00007FF72BF3F0E0  call    sub_7FF7278E75E0
+00007FF72BF3F0E5  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F0EC  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F0F3  call    sub_7FF7278E75E0
+00007FF72BF3F0F8  movzx   edx, byte ptr [rbp+36h]
+00007FF72BF3F0FC  lea     rcx, aSignalEotfPara_0; "signal_eotf_param1=%d"
+00007FF72BF3F103  movzx   eax, byte ptr [rbp+37h]
+00007FF72BF3F107  shl     edx, 8
+00007FF72BF3F10A  or      edx, eax
+00007FF72BF3F10C  call    sub_7FF7278E75E0
+00007FF72BF3F111  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F118  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F11F  call    sub_7FF7278E75E0
+00007FF72BF3F124  movzx   eax, byte ptr [rbp+39h]
+00007FF72BF3F128  lea     rcx, aSignalEotfPara_1; "signal_eotf_param2=%d"
+00007FF72BF3F12F  movzx   edx, byte ptr [rbp+38h]
+00007FF72BF3F133  shl     edx, 8
+00007FF72BF3F136  or      edx, eax
+00007FF72BF3F138  movzx   eax, byte ptr [rbp+3Ah]
+00007FF72BF3F13C  shl     edx, 8
+00007FF72BF3F13F  or      edx, eax
+00007FF72BF3F141  movzx   eax, byte ptr [rbp+3Bh]
+00007FF72BF3F145  shl     edx, 8
+00007FF72BF3F148  or      edx, eax
+00007FF72BF3F14A  call    sub_7FF7278E75E0
+00007FF72BF3F14F  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F156  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F15D  call    sub_7FF7278E75E0
+00007FF72BF3F162  movzx   edx, byte ptr [rbp+3Ch]
+00007FF72BF3F166  lea     rcx, aSignalBitDepth; "signal_bit_depth=%d"
+00007FF72BF3F16D  call    sub_7FF7278E75E0
+00007FF72BF3F172  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F179  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F180  call    sub_7FF7278E75E0
+00007FF72BF3F185  movzx   edx, byte ptr [rbp+3Dh]
+00007FF72BF3F189  lea     rcx, aSignalColorSpa; "signal_color_space=%d"
+00007FF72BF3F190  call    sub_7FF7278E75E0
+00007FF72BF3F195  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F19C  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F1A3  call    sub_7FF7278E75E0
+00007FF72BF3F1A8  movzx   edx, byte ptr [rbp+3Eh]
+00007FF72BF3F1AC  lea     rcx, aSignalChromaFo; "signal_chroma_format=%d"
+00007FF72BF3F1B3  call    sub_7FF7278E75E0
+00007FF72BF3F1B8  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F1BF  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F1C6  call    sub_7FF7278E75E0
+00007FF72BF3F1CB  movzx   edx, byte ptr [rbp+3Fh]
+00007FF72BF3F1CF  lea     rcx, aSignalFullRang; "signal_full_range_flag=%d"
+00007FF72BF3F1D6  call    sub_7FF7278E75E0
+00007FF72BF3F1DB  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F1E2  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F1E9  call    sub_7FF7278E75E0
+00007FF72BF3F1EE  movzx   edx, byte ptr [rbp+40h]
+00007FF72BF3F1F2  lea     rcx, aSourceMinPqD; "source_min_PQ=%d"
+00007FF72BF3F1F9  movzx   eax, byte ptr [rbp+41h]
+00007FF72BF3F1FD  shl     edx, 8
+00007FF72BF3F200  or      edx, eax
+00007FF72BF3F202  call    sub_7FF7278E75E0
+00007FF72BF3F207  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F20E  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F215  call    sub_7FF7278E75E0
+00007FF72BF3F21A  movzx   edx, byte ptr [rbp+42h]
+00007FF72BF3F21E  lea     rcx, aSourceMaxPqD; "source_max_PQ=%d"
+00007FF72BF3F225  movzx   eax, byte ptr [rbp+43h]
+00007FF72BF3F229  shl     edx, 8
+00007FF72BF3F22C  or      edx, eax
+00007FF72BF3F22E  call    sub_7FF7278E75E0
+00007FF72BF3F233  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F23A  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F241  call    sub_7FF7278E75E0
+00007FF72BF3F246  movzx   edx, byte ptr [rbp+44h]
+00007FF72BF3F24A  lea     rcx, aSourceDiagonal; "source_diagonal=%d"
+00007FF72BF3F251  movzx   eax, byte ptr [rbp+45h]
+00007FF72BF3F255  shl     edx, 8
+00007FF72BF3F258  or      edx, eax
+00007FF72BF3F25A  call    sub_7FF7278E75E0
+00007FF72BF3F25F  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F266  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F26D  call    sub_7FF7278E75E0
+00007FF72BF3F272  movzx   edx, byte ptr [rbp+46h]
+00007FF72BF3F276  lea     rcx, aNumExtBlocksD; "num_ext_blocks=%d"
+00007FF72BF3F27D  call    sub_7FF7278E75E0
+00007FF72BF3F282  xor     esi, esi
+00007FF72BF3F284  cmp     [rbp+46h], sil
+00007FF72BF3F288  jbe     loc_7FF72BF3FF49
+00007FF72BF3F28E  mov     [rsp+28h+arg_0], rbx
+00007FF72BF3F293  lea     rbx, [rbp+63h]
+00007FF72BF3F297  mov     [rsp+28h+arg_8], rdi
+00007FF72BF3F29C  nop     dword ptr [rax+00h]
+00007FF72BF3F2A0  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F2A7  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F2AE  call    sub_7FF7278E75E0
+00007FF72BF3F2B3  inc     esi
+00007FF72BF3F2B5  lea     rcx, aBlockD; "Block # %d"
+00007FF72BF3F2BC  mov     edx, esi
+00007FF72BF3F2BE  call    sub_7FF7278E75E0
+00007FF72BF3F2C3  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F2CA  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F2D1  call    sub_7FF7278E75E0
+00007FF72BF3F2D6  movzx   edx, byte ptr [rbx-18h]
+00007FF72BF3F2DA  lea     rcx, aBlockLevelD; "\tBlock Level=%d"
+00007FF72BF3F2E1  call    sub_7FF7278E75E0
+00007FF72BF3F2E6  movzx   eax, byte ptr [rbx-18h]
+00007FF72BF3F2EA  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F2F1  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F2F8  cmp     al, 1
+00007FF72BF3F2FA  jnz     short loc_7FF72BF3F377
+00007FF72BF3F2FC  call    sub_7FF7278E75E0
+00007FF72BF3F301  movzx   edx, byte ptr [rbx-17h]
+00007FF72BF3F305  lea     rcx, aMinPqD; "\tmin_PQ        =%d"
+00007FF72BF3F30C  movzx   eax, byte ptr [rbx-16h]
+00007FF72BF3F310  shl     edx, 8
+00007FF72BF3F313  or      edx, eax
+00007FF72BF3F315  call    sub_7FF7278E75E0
+00007FF72BF3F31A  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F321  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F328  call    sub_7FF7278E75E0
+00007FF72BF3F32D  movzx   edx, byte ptr [rbx-15h]
+00007FF72BF3F331  lea     rcx, aMaxPqD; "\tmax_PQ        =%d"
+00007FF72BF3F338  movzx   eax, byte ptr [rbx-14h]
+00007FF72BF3F33C  shl     edx, 8
+00007FF72BF3F33F  or      edx, eax
+00007FF72BF3F341  call    sub_7FF7278E75E0
+00007FF72BF3F346  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F34D  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F354  call    sub_7FF7278E75E0
+00007FF72BF3F359  movzx   edx, byte ptr [rbx-13h]
+00007FF72BF3F35D  lea     rcx, aAvgPqD; "\tavg_PQ        =%d"
+00007FF72BF3F364  movzx   eax, byte ptr [rbx-12h]
+00007FF72BF3F368  shl     edx, 8
+00007FF72BF3F36B  or      edx, eax
+00007FF72BF3F36D  call    sub_7FF7278E75E0
+00007FF72BF3F372  jmp     loc_7FF72BF3FF2C
+00007FF72BF3F377  cmp     al, 2
+00007FF72BF3F379  jnz     loc_7FF72BF3F4AA
+00007FF72BF3F37F  call    sub_7FF7278E75E0
+00007FF72BF3F384  movzx   edx, byte ptr [rbx-17h]
+00007FF72BF3F388  lea     rcx, aTargetMaxPqD; "\ttarget_max_PQ =%d"
+00007FF72BF3F38F  movzx   eax, byte ptr [rbx-16h]
+00007FF72BF3F393  shl     edx, 8
+00007FF72BF3F396  or      edx, eax
+00007FF72BF3F398  call    sub_7FF7278E75E0
+00007FF72BF3F39D  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F3A4  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F3AB  call    sub_7FF7278E75E0
+00007FF72BF3F3B0  movzx   edx, byte ptr [rbx-15h]
+00007FF72BF3F3B4  lea     rcx, aSlopeD; "\tSlope         =%d"
+00007FF72BF3F3BB  movzx   eax, byte ptr [rbx-14h]
+00007FF72BF3F3BF  shl     edx, 8
+00007FF72BF3F3C2  or      edx, eax
+00007FF72BF3F3C4  call    sub_7FF7278E75E0
+00007FF72BF3F3C9  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F3D0  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F3D7  call    sub_7FF7278E75E0
+00007FF72BF3F3DC  movzx   edx, byte ptr [rbx-13h]
+00007FF72BF3F3E0  lea     rcx, aOffsetD; "\tOffset        =%d"
+00007FF72BF3F3E7  movzx   eax, byte ptr [rbx-12h]
+00007FF72BF3F3EB  shl     edx, 8
+00007FF72BF3F3EE  or      edx, eax
+00007FF72BF3F3F0  call    sub_7FF7278E75E0
+00007FF72BF3F3F5  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F3FC  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F403  call    sub_7FF7278E75E0
+00007FF72BF3F408  movzx   edx, byte ptr [rbx-11h]
+00007FF72BF3F40C  lea     rcx, aPowerD; "\tPower         =%d"
+00007FF72BF3F413  movzx   eax, byte ptr [rbx-10h]
+00007FF72BF3F417  shl     edx, 8
+00007FF72BF3F41A  or      edx, eax
+00007FF72BF3F41C  call    sub_7FF7278E75E0
+00007FF72BF3F421  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F428  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F42F  call    sub_7FF7278E75E0
+00007FF72BF3F434  movzx   edx, byte ptr [rbx-0Fh]
+00007FF72BF3F438  lea     rcx, aChromaweightD; "\tChromaWeight  =%d"
+00007FF72BF3F43F  movzx   eax, byte ptr [rbx-0Eh]
+00007FF72BF3F443  shl     edx, 8
+00007FF72BF3F446  or      edx, eax
+00007FF72BF3F448  call    sub_7FF7278E75E0
+00007FF72BF3F44D  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F454  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F45B  call    sub_7FF7278E75E0
+00007FF72BF3F460  movzx   edx, byte ptr [rbx-0Dh]
+00007FF72BF3F464  lea     rcx, aSatgainD; "\tSatGain       =%d"
+00007FF72BF3F46B  movzx   eax, byte ptr [rbx-0Ch]
+00007FF72BF3F46F  shl     edx, 8
+00007FF72BF3F472  or      edx, eax
+00007FF72BF3F474  call    sub_7FF7278E75E0
+00007FF72BF3F479  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F480  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F487  call    sub_7FF7278E75E0
+00007FF72BF3F48C  movzx   edx, byte ptr [rbx-0Bh]
+00007FF72BF3F490  lea     rcx, aMsweightD; "\tMsWeight      =%d"
+00007FF72BF3F497  movzx   eax, byte ptr [rbx-0Ah]
+00007FF72BF3F49B  shl     edx, 8
+00007FF72BF3F49E  or      edx, eax
+00007FF72BF3F4A0  call    sub_7FF7278E75E0
+00007FF72BF3F4A5  jmp     loc_7FF72BF3FF2C
+00007FF72BF3F4AA  cmp     al, 3
+00007FF72BF3F4AC  jnz     short loc_7FF72BF3F529
+00007FF72BF3F4AE  call    sub_7FF7278E75E0
+00007FF72BF3F4B3  movzx   edx, byte ptr [rbx-17h]
+00007FF72BF3F4B7  lea     rcx, aMinPqOffsetD; "\tmin_PQ_offset =%d"
+00007FF72BF3F4BE  movzx   eax, byte ptr [rbx-16h]
+00007FF72BF3F4C2  shl     edx, 8
+00007FF72BF3F4C5  or      edx, eax
+00007FF72BF3F4C7  call    sub_7FF7278E75E0
+00007FF72BF3F4CC  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F4D3  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F4DA  call    sub_7FF7278E75E0
+00007FF72BF3F4DF  movzx   edx, byte ptr [rbx-15h]
+00007FF72BF3F4E3  lea     rcx, aMaxPqOffsetD; "\tmax_PQ_offset =%d"
+00007FF72BF3F4EA  movzx   eax, byte ptr [rbx-14h]
+00007FF72BF3F4EE  shl     edx, 8
+00007FF72BF3F4F1  or      edx, eax
+00007FF72BF3F4F3  call    sub_7FF7278E75E0
+00007FF72BF3F4F8  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F4FF  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F506  call    sub_7FF7278E75E0
+00007FF72BF3F50B  movzx   edx, byte ptr [rbx-13h]
+00007FF72BF3F50F  lea     rcx, aAvgPqOffsetD; "\tavg_PQ_offset =%d"
+00007FF72BF3F516  movzx   eax, byte ptr [rbx-12h]
+00007FF72BF3F51A  shl     edx, 8
+00007FF72BF3F51D  or      edx, eax
+00007FF72BF3F51F  call    sub_7FF7278E75E0
+00007FF72BF3F524  jmp     loc_7FF72BF3FF2C
+00007FF72BF3F529  cmp     al, 4
+00007FF72BF3F52B  jnz     short loc_7FF72BF3F57C
+00007FF72BF3F52D  call    sub_7FF7278E75E0
+00007FF72BF3F532  movzx   edx, byte ptr [rbx-17h]
+00007FF72BF3F536  lea     rcx, aAnchorpqD; "\tAnchorPQ      =%d"
+00007FF72BF3F53D  movzx   eax, byte ptr [rbx-16h]
+00007FF72BF3F541  shl     edx, 8
+00007FF72BF3F544  or      edx, eax
+00007FF72BF3F546  call    sub_7FF7278E75E0
+00007FF72BF3F54B  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F552  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F559  call    sub_7FF7278E75E0
+00007FF72BF3F55E  movzx   edx, byte ptr [rbx-15h]
+00007FF72BF3F562  lea     rcx, aAnchorpowerD; "\tAnchorPower   =%d"
+00007FF72BF3F569  movzx   eax, byte ptr [rbx-14h]
+00007FF72BF3F56D  shl     edx, 8
+00007FF72BF3F570  or      edx, eax
+00007FF72BF3F572  call    sub_7FF7278E75E0
+00007FF72BF3F577  jmp     loc_7FF72BF3FF2C
+00007FF72BF3F57C  cmp     al, 5
+00007FF72BF3F57E  jnz     loc_7FF72BF3F62B
+00007FF72BF3F584  call    sub_7FF7278E75E0
+00007FF72BF3F589  movzx   edx, byte ptr [rbx-13h]
+00007FF72BF3F58D  lea     rcx, aTopoffsetD; "\tTopOffset     =%d"
+00007FF72BF3F594  movzx   eax, byte ptr [rbx-12h]
+00007FF72BF3F598  shl     edx, 8
+00007FF72BF3F59B  or      edx, eax
+00007FF72BF3F59D  call    sub_7FF7278E75E0
+00007FF72BF3F5A2  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F5A9  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F5B0  call    sub_7FF7278E75E0
+00007FF72BF3F5B5  movzx   edx, byte ptr [rbx-11h]
+00007FF72BF3F5B9  lea     rcx, aBottomoffsetD; "\tBottomOffset  =%d"
+00007FF72BF3F5C0  movzx   eax, byte ptr [rbx-10h]
+00007FF72BF3F5C4  shl     edx, 8
+00007FF72BF3F5C7  or      edx, eax
+00007FF72BF3F5C9  call    sub_7FF7278E75E0
+00007FF72BF3F5CE  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F5D5  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F5DC  call    sub_7FF7278E75E0
+00007FF72BF3F5E1  movzx   edx, byte ptr [rbx-17h]
+00007FF72BF3F5E5  lea     rcx, aLeftoffsetD; "\tLeftOffset    =%d"
+00007FF72BF3F5EC  movzx   eax, byte ptr [rbx-16h]
+00007FF72BF3F5F0  shl     edx, 8
+00007FF72BF3F5F3  or      edx, eax
+00007FF72BF3F5F5  call    sub_7FF7278E75E0
+00007FF72BF3F5FA  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F601  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F608  call    sub_7FF7278E75E0
+00007FF72BF3F60D  movzx   edx, byte ptr [rbx-15h]
+00007FF72BF3F611  lea     rcx, aRightoffsetD; "\tRightOffset   =%d"
+00007FF72BF3F618  movzx   eax, byte ptr [rbx-14h]
+00007FF72BF3F61C  shl     edx, 8
+00007FF72BF3F61F  or      edx, eax
+00007FF72BF3F621  call    sub_7FF7278E75E0
+00007FF72BF3F626  jmp     loc_7FF72BF3FF2C
+00007FF72BF3F62B  cmp     al, 6
+00007FF72BF3F62D  jnz     loc_7FF72BF3F6DA
+00007FF72BF3F633  call    sub_7FF7278E75E0
+00007FF72BF3F638  movzx   edx, byte ptr [rbx-13h]
+00007FF72BF3F63C  lea     rcx, aMaxContentLigh; "\tmax_content_light_level=%d"
+00007FF72BF3F643  movzx   eax, byte ptr [rbx-12h]
+00007FF72BF3F647  shl     edx, 8
+00007FF72BF3F64A  or      edx, eax
+00007FF72BF3F64C  call    sub_7FF7278E75E0
+00007FF72BF3F651  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F658  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F65F  call    sub_7FF7278E75E0
+00007FF72BF3F664  movzx   edx, byte ptr [rbx-17h]
+00007FF72BF3F668  lea     rcx, aMaxDisplayMast; "\tmax_display_mastering_luminance=%d"
+00007FF72BF3F66F  movzx   eax, byte ptr [rbx-16h]
+00007FF72BF3F673  shl     edx, 8
+00007FF72BF3F676  or      edx, eax
+00007FF72BF3F678  call    sub_7FF7278E75E0
+00007FF72BF3F67D  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F684  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F68B  call    sub_7FF7278E75E0
+00007FF72BF3F690  movzx   edx, byte ptr [rbx-11h]
+00007FF72BF3F694  lea     rcx, aMaxFrameAverag; "\tmax_frame_average_light_level=%d"
+00007FF72BF3F69B  movzx   eax, byte ptr [rbx-10h]
+00007FF72BF3F69F  shl     edx, 8
+00007FF72BF3F6A2  or      edx, eax
+00007FF72BF3F6A4  call    sub_7FF7278E75E0
+00007FF72BF3F6A9  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F6B0  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F6B7  call    sub_7FF7278E75E0
+00007FF72BF3F6BC  movzx   edx, byte ptr [rbx-15h]
+00007FF72BF3F6C0  lea     rcx, aMinDisplayMast; "\tmin_display_mastering_luminance=%d"
+00007FF72BF3F6C7  movzx   eax, byte ptr [rbx-14h]
+00007FF72BF3F6CB  shl     edx, 8
+00007FF72BF3F6CE  or      edx, eax
+00007FF72BF3F6D0  call    sub_7FF7278E75E0
+00007FF72BF3F6D5  jmp     loc_7FF72BF3FF2C
+00007FF72BF3F6DA  cmp     al, 8
+00007FF72BF3F6DC  jnz     loc_7FF72BF3F9FF
+00007FF72BF3F6E2  call    sub_7FF7278E75E0
+00007FF72BF3F6E7  movzx   edx, byte ptr [rbx-17h]
+00007FF72BF3F6EB  lea     rcx, aTargetidD; "\tTargetId      =%d"
+00007FF72BF3F6F2  call    sub_7FF7278E75E0
+00007FF72BF3F6F7  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F6FE  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F705  call    sub_7FF7278E75E0
+00007FF72BF3F70A  movzx   edx, byte ptr [rbx-16h]
+00007FF72BF3F70E  lea     rcx, aSlopeD; "\tSlope         =%d"
+00007FF72BF3F715  movzx   eax, byte ptr [rbx-15h]
+00007FF72BF3F719  shl     edx, 8
+00007FF72BF3F71C  or      edx, eax
+00007FF72BF3F71E  call    sub_7FF7278E75E0
+00007FF72BF3F723  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F72A  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F731  call    sub_7FF7278E75E0
+00007FF72BF3F736  movzx   edx, byte ptr [rbx-14h]
+00007FF72BF3F73A  lea     rcx, aOffsetD; "\tOffset        =%d"
+00007FF72BF3F741  movzx   eax, byte ptr [rbx-13h]
+00007FF72BF3F745  shl     edx, 8
+00007FF72BF3F748  or      edx, eax
+00007FF72BF3F74A  call    sub_7FF7278E75E0
+00007FF72BF3F74F  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F756  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F75D  call    sub_7FF7278E75E0
+00007FF72BF3F762  movzx   edx, byte ptr [rbx-12h]
+00007FF72BF3F766  lea     rcx, aPowerD; "\tPower         =%d"
+00007FF72BF3F76D  movzx   eax, byte ptr [rbx-11h]
+00007FF72BF3F771  shl     edx, 8
+00007FF72BF3F774  or      edx, eax
+00007FF72BF3F776  call    sub_7FF7278E75E0
+00007FF72BF3F77B  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F782  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F789  call    sub_7FF7278E75E0
+00007FF72BF3F78E  movzx   edx, byte ptr [rbx-10h]
+00007FF72BF3F792  lea     rcx, aChromaweightD; "\tChromaWeight  =%d"
+00007FF72BF3F799  movzx   eax, byte ptr [rbx-0Fh]
+00007FF72BF3F79D  shl     edx, 8
+00007FF72BF3F7A0  or      edx, eax
+00007FF72BF3F7A2  call    sub_7FF7278E75E0
+00007FF72BF3F7A7  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F7AE  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F7B5  call    sub_7FF7278E75E0
+00007FF72BF3F7BA  movzx   edx, byte ptr [rbx-0Eh]
+00007FF72BF3F7BE  lea     rcx, aSatgainD; "\tSatGain       =%d"
+00007FF72BF3F7C5  movzx   eax, byte ptr [rbx-0Dh]
+00007FF72BF3F7C9  shl     edx, 8
+00007FF72BF3F7CC  or      edx, eax
+00007FF72BF3F7CE  call    sub_7FF7278E75E0
+00007FF72BF3F7D3  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F7DA  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F7E1  call    sub_7FF7278E75E0
+00007FF72BF3F7E6  movzx   edx, byte ptr [rbx-0Ch]
+00007FF72BF3F7EA  lea     rcx, aMsweightD; "\tMsWeight      =%d"
+00007FF72BF3F7F1  movzx   eax, byte ptr [rbx-0Bh]
+00007FF72BF3F7F5  shl     edx, 8
+00007FF72BF3F7F8  or      edx, eax
+00007FF72BF3F7FA  call    sub_7FF7278E75E0
+00007FF72BF3F7FF  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F806  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F80D  call    sub_7FF7278E75E0
+00007FF72BF3F812  movzx   edx, byte ptr [rbx-0Ah]
+00007FF72BF3F816  lea     rcx, aTargetmidcontD; "\tTargetMidCont =%d"
+00007FF72BF3F81D  movzx   eax, byte ptr [rbx-9]
+00007FF72BF3F821  shl     edx, 8
+00007FF72BF3F824  or      edx, eax
+00007FF72BF3F826  call    sub_7FF7278E75E0
+00007FF72BF3F82B  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F832  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F839  call    sub_7FF7278E75E0
+00007FF72BF3F83E  movzx   edx, byte ptr [rbx-8]
+00007FF72BF3F842  lea     rcx, aCliptrimD; "\tClipTrim      =%d"
+00007FF72BF3F849  movzx   eax, byte ptr [rbx-7]
+00007FF72BF3F84D  shl     edx, 8
+00007FF72BF3F850  or      edx, eax
+00007FF72BF3F852  call    sub_7FF7278E75E0
+00007FF72BF3F857  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F85E  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F865  call    sub_7FF7278E75E0
+00007FF72BF3F86A  movzx   edx, byte ptr [rbx-6]
+00007FF72BF3F86E  lea     rcx, aSatvectfield0D; "\tSatVectField0 =%d"
+00007FF72BF3F875  call    sub_7FF7278E75E0
+00007FF72BF3F87A  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F881  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F888  call    sub_7FF7278E75E0
+00007FF72BF3F88D  movzx   edx, byte ptr [rbx-5]
+00007FF72BF3F891  lea     rcx, aSatvectfield1D; "\tSatVectField1 =%d"
+00007FF72BF3F898  call    sub_7FF7278E75E0
+00007FF72BF3F89D  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F8A4  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F8AB  call    sub_7FF7278E75E0
+00007FF72BF3F8B0  movzx   edx, byte ptr [rbx-4]
+00007FF72BF3F8B4  lea     rcx, aSatvectfield2D; "\tSatVectField2 =%d"
+00007FF72BF3F8BB  call    sub_7FF7278E75E0
+00007FF72BF3F8C0  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F8C7  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F8CE  call    sub_7FF7278E75E0
+00007FF72BF3F8D3  movzx   edx, byte ptr [rbx-3]
+00007FF72BF3F8D7  lea     rcx, aSatvectfield3D; "\tSatVectField3 =%d"
+00007FF72BF3F8DE  call    sub_7FF7278E75E0
+00007FF72BF3F8E3  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F8EA  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F8F1  call    sub_7FF7278E75E0
+00007FF72BF3F8F6  movzx   edx, byte ptr [rbx-2]
+00007FF72BF3F8FA  lea     rcx, aSatvectfield4D; "\tSatVectField4 =%d"
+00007FF72BF3F901  call    sub_7FF7278E75E0
+00007FF72BF3F906  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F90D  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F914  call    sub_7FF7278E75E0
+00007FF72BF3F919  movzx   edx, byte ptr [rbx-1]
+00007FF72BF3F91D  lea     rcx, aSatvectfield5D; "\tSatVectField5 =%d"
+00007FF72BF3F924  call    sub_7FF7278E75E0
+00007FF72BF3F929  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F930  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F937  call    sub_7FF7278E75E0
+00007FF72BF3F93C  movzx   edx, byte ptr [rbx]
+00007FF72BF3F93F  lea     rcx, aHuevectfield0D; "\tHueVectField0 =%d"
+00007FF72BF3F946  call    sub_7FF7278E75E0
+00007FF72BF3F94B  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F952  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F959  call    sub_7FF7278E75E0
+00007FF72BF3F95E  movzx   edx, byte ptr [rbx+1]
+00007FF72BF3F962  lea     rcx, aHuevectfield1D; "\tHueVectField1 =%d"
+00007FF72BF3F969  call    sub_7FF7278E75E0
+00007FF72BF3F96E  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F975  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F97C  call    sub_7FF7278E75E0
+00007FF72BF3F981  movzx   edx, byte ptr [rbx+2]
+00007FF72BF3F985  lea     rcx, aHuevectfield2D; "\tHueVectField2 =%d"
+00007FF72BF3F98C  call    sub_7FF7278E75E0
+00007FF72BF3F991  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F998  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F99F  call    sub_7FF7278E75E0
+00007FF72BF3F9A4  movzx   edx, byte ptr [rbx+3]
+00007FF72BF3F9A8  lea     rcx, aHuevectfield3D; "\tHueVectField3 =%d"
+00007FF72BF3F9AF  call    sub_7FF7278E75E0
+00007FF72BF3F9B4  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F9BB  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F9C2  call    sub_7FF7278E75E0
+00007FF72BF3F9C7  movzx   edx, byte ptr [rbx+4]
+00007FF72BF3F9CB  lea     rcx, aHuevectfield4D; "\tHueVectField4 =%d"
+00007FF72BF3F9D2  call    sub_7FF7278E75E0
+00007FF72BF3F9D7  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3F9DE  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3F9E5  call    sub_7FF7278E75E0
+00007FF72BF3F9EA  movzx   edx, byte ptr [rbx+5]
+00007FF72BF3F9EE  lea     rcx, aHuevectfield5D; "\tHueVectField5 =%d"
+00007FF72BF3F9F5  call    sub_7FF7278E75E0
+00007FF72BF3F9FA  jmp     loc_7FF72BF3FF2C
+00007FF72BF3F9FF  cmp     al, 9
+00007FF72BF3FA01  jnz     loc_7FF72BF3FB81
+00007FF72BF3FA07  call    sub_7FF7278E75E0
+00007FF72BF3FA0C  movzx   edx, byte ptr [rbx-17h]
+00007FF72BF3FA10  lea     rcx, aSourceidD; "\tSourceId      =%d"
+00007FF72BF3FA17  call    sub_7FF7278E75E0
+00007FF72BF3FA1C  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FA23  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FA2A  call    sub_7FF7278E75E0
+00007FF72BF3FA2F  movzx   edx, byte ptr [rbx-16h]
+00007FF72BF3FA33  lea     rcx, aRxD; "\tRx            =%d"
+00007FF72BF3FA3A  movzx   eax, byte ptr [rbx-15h]
+00007FF72BF3FA3E  shl     edx, 8
+00007FF72BF3FA41  or      edx, eax
+00007FF72BF3FA43  call    sub_7FF7278E75E0
+00007FF72BF3FA48  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FA4F  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FA56  call    sub_7FF7278E75E0
+00007FF72BF3FA5B  movzx   edx, byte ptr [rbx-14h]
+00007FF72BF3FA5F  lea     rcx, aRyD; "\tRy            =%d"
+00007FF72BF3FA66  movzx   eax, byte ptr [rbx-13h]
+00007FF72BF3FA6A  shl     edx, 8
+00007FF72BF3FA6D  or      edx, eax
+00007FF72BF3FA6F  call    sub_7FF7278E75E0
+00007FF72BF3FA74  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FA7B  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FA82  call    sub_7FF7278E75E0
+00007FF72BF3FA87  movzx   edx, byte ptr [rbx-12h]
+00007FF72BF3FA8B  lea     rcx, aGxD; "\tGx            =%d"
+00007FF72BF3FA92  movzx   eax, byte ptr [rbx-11h]
+00007FF72BF3FA96  shl     edx, 8
+00007FF72BF3FA99  or      edx, eax
+00007FF72BF3FA9B  call    sub_7FF7278E75E0
+00007FF72BF3FAA0  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FAA7  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FAAE  call    sub_7FF7278E75E0
+00007FF72BF3FAB3  movzx   edx, byte ptr [rbx-10h]
+00007FF72BF3FAB7  lea     rcx, aGyD; "\tGy            =%d"
+00007FF72BF3FABE  movzx   eax, byte ptr [rbx-0Fh]
+00007FF72BF3FAC2  shl     edx, 8
+00007FF72BF3FAC5  or      edx, eax
+00007FF72BF3FAC7  call    sub_7FF7278E75E0
+00007FF72BF3FACC  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FAD3  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FADA  call    sub_7FF7278E75E0
+00007FF72BF3FADF  movzx   edx, byte ptr [rbx-0Eh]
+00007FF72BF3FAE3  lea     rcx, aBxD; "\tBx            =%d"
+00007FF72BF3FAEA  movzx   eax, byte ptr [rbx-0Dh]
+00007FF72BF3FAEE  shl     edx, 8
+00007FF72BF3FAF1  or      edx, eax
+00007FF72BF3FAF3  call    sub_7FF7278E75E0
+00007FF72BF3FAF8  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FAFF  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FB06  call    sub_7FF7278E75E0
+00007FF72BF3FB0B  movzx   edx, byte ptr [rbx-0Ch]
+00007FF72BF3FB0F  lea     rcx, aByD; "\tBy            =%d"
+00007FF72BF3FB16  movzx   eax, byte ptr [rbx-0Bh]
+00007FF72BF3FB1A  shl     edx, 8
+00007FF72BF3FB1D  or      edx, eax
+00007FF72BF3FB1F  call    sub_7FF7278E75E0
+00007FF72BF3FB24  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FB2B  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FB32  call    sub_7FF7278E75E0
+00007FF72BF3FB37  movzx   edx, byte ptr [rbx-0Ah]
+00007FF72BF3FB3B  lea     rcx, aWxD; "\tWx            =%d"
+00007FF72BF3FB42  movzx   eax, byte ptr [rbx-9]
+00007FF72BF3FB46  shl     edx, 8
+00007FF72BF3FB49  or      edx, eax
+00007FF72BF3FB4B  call    sub_7FF7278E75E0
+00007FF72BF3FB50  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FB57  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FB5E  call    sub_7FF7278E75E0
+00007FF72BF3FB63  movzx   edx, byte ptr [rbx-8]
+00007FF72BF3FB67  lea     rcx, aWyD; "\tWy            =%d"
+00007FF72BF3FB6E  movzx   eax, byte ptr [rbx-7]
+00007FF72BF3FB72  shl     edx, 8
+00007FF72BF3FB75  or      edx, eax
+00007FF72BF3FB77  call    sub_7FF7278E75E0
+00007FF72BF3FB7C  jmp     loc_7FF72BF3FF2C
+00007FF72BF3FB81  cmp     al, 0Ah
+00007FF72BF3FB83  jnz     loc_7FF72BF3FD7E
+00007FF72BF3FB89  call    sub_7FF7278E75E0
+00007FF72BF3FB8E  movzx   edx, byte ptr [rbx-17h]
+00007FF72BF3FB92  lea     rcx, aTargetdisplayi; "\tTargetDisplayId=%d"
+00007FF72BF3FB99  call    sub_7FF7278E75E0
+00007FF72BF3FB9E  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FBA5  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FBAC  call    sub_7FF7278E75E0
+00007FF72BF3FBB1  movzx   edx, byte ptr [rbx-16h]
+00007FF72BF3FBB5  lea     rcx, aTargetMaxPqD; "\ttarget_max_PQ =%d"
+00007FF72BF3FBBC  movzx   eax, byte ptr [rbx-15h]
+00007FF72BF3FBC0  shl     edx, 8
+00007FF72BF3FBC3  or      edx, eax
+00007FF72BF3FBC5  call    sub_7FF7278E75E0
+00007FF72BF3FBCA  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FBD1  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FBD8  call    sub_7FF7278E75E0
+00007FF72BF3FBDD  movzx   edx, byte ptr [rbx-14h]
+00007FF72BF3FBE1  lea     rcx, aTargetMinPqD; "\ttarget_min_PQ =%d"
+00007FF72BF3FBE8  movzx   eax, byte ptr [rbx-13h]
+00007FF72BF3FBEC  shl     edx, 8
+00007FF72BF3FBEF  or      edx, eax
+00007FF72BF3FBF1  call    sub_7FF7278E75E0
+00007FF72BF3FBF6  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FBFD  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FC04  call    sub_7FF7278E75E0
+00007FF72BF3FC09  movzx   edx, byte ptr [rbx-12h]
+00007FF72BF3FC0D  lea     rcx, aTargetprimaryD; "\tTargetPrimary =%d"
+00007FF72BF3FC14  call    sub_7FF7278E75E0
+00007FF72BF3FC19  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FC20  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FC27  call    sub_7FF7278E75E0
+00007FF72BF3FC2C  movzx   edx, byte ptr [rbx-11h]
+00007FF72BF3FC30  lea     rcx, aRxD; "\tRx            =%d"
+00007FF72BF3FC37  movzx   eax, byte ptr [rbx-10h]
+00007FF72BF3FC3B  shl     edx, 8
+00007FF72BF3FC3E  or      edx, eax
+00007FF72BF3FC40  call    sub_7FF7278E75E0
+00007FF72BF3FC45  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FC4C  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FC53  call    sub_7FF7278E75E0
+00007FF72BF3FC58  movzx   edx, byte ptr [rbx-0Fh]
+00007FF72BF3FC5C  lea     rcx, aRyD; "\tRy            =%d"
+00007FF72BF3FC63  movzx   eax, byte ptr [rbx-0Eh]
+00007FF72BF3FC67  shl     edx, 8
+00007FF72BF3FC6A  or      edx, eax
+00007FF72BF3FC6C  call    sub_7FF7278E75E0
+00007FF72BF3FC71  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FC78  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FC7F  call    sub_7FF7278E75E0
+00007FF72BF3FC84  movzx   edx, byte ptr [rbx-0Dh]
+00007FF72BF3FC88  lea     rcx, aGxD; "\tGx            =%d"
+00007FF72BF3FC8F  movzx   eax, byte ptr [rbx-0Ch]
+00007FF72BF3FC93  shl     edx, 8
+00007FF72BF3FC96  or      edx, eax
+00007FF72BF3FC98  call    sub_7FF7278E75E0
+00007FF72BF3FC9D  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FCA4  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FCAB  call    sub_7FF7278E75E0
+00007FF72BF3FCB0  movzx   edx, byte ptr [rbx-0Bh]
+00007FF72BF3FCB4  lea     rcx, aGyD; "\tGy            =%d"
+00007FF72BF3FCBB  movzx   eax, byte ptr [rbx-0Ah]
+00007FF72BF3FCBF  shl     edx, 8
+00007FF72BF3FCC2  or      edx, eax
+00007FF72BF3FCC4  call    sub_7FF7278E75E0
+00007FF72BF3FCC9  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FCD0  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FCD7  call    sub_7FF7278E75E0
+00007FF72BF3FCDC  movzx   edx, byte ptr [rbx-9]
+00007FF72BF3FCE0  lea     rcx, aBxD; "\tBx            =%d"
+00007FF72BF3FCE7  movzx   eax, byte ptr [rbx-8]
+00007FF72BF3FCEB  shl     edx, 8
+00007FF72BF3FCEE  or      edx, eax
+00007FF72BF3FCF0  call    sub_7FF7278E75E0
+00007FF72BF3FCF5  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FCFC  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FD03  call    sub_7FF7278E75E0
+00007FF72BF3FD08  movzx   edx, byte ptr [rbx-7]
+00007FF72BF3FD0C  lea     rcx, aByD; "\tBy            =%d"
+00007FF72BF3FD13  movzx   eax, byte ptr [rbx-6]
+00007FF72BF3FD17  shl     edx, 8
+00007FF72BF3FD1A  or      edx, eax
+00007FF72BF3FD1C  call    sub_7FF7278E75E0
+00007FF72BF3FD21  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FD28  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FD2F  call    sub_7FF7278E75E0
+00007FF72BF3FD34  movzx   edx, byte ptr [rbx-5]
+00007FF72BF3FD38  lea     rcx, aWxD; "\tWx            =%d"
+00007FF72BF3FD3F  movzx   eax, byte ptr [rbx-4]
+00007FF72BF3FD43  shl     edx, 8
+00007FF72BF3FD46  or      edx, eax
+00007FF72BF3FD48  call    sub_7FF7278E75E0
+00007FF72BF3FD4D  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FD54  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FD5B  call    sub_7FF7278E75E0
+00007FF72BF3FD60  movzx   edx, byte ptr [rbx-3]
+00007FF72BF3FD64  lea     rcx, aWyD; "\tWy            =%d"
+00007FF72BF3FD6B  movzx   eax, byte ptr [rbx-2]
+00007FF72BF3FD6F  shl     edx, 8
+00007FF72BF3FD72  or      edx, eax
+00007FF72BF3FD74  call    sub_7FF7278E75E0
+00007FF72BF3FD79  jmp     loc_7FF72BF3FF2C
+00007FF72BF3FD7E  cmp     al, 0Bh
+00007FF72BF3FD80  jnz     loc_7FF72BF3FE09
+00007FF72BF3FD86  call    sub_7FF7278E75E0
+00007FF72BF3FD8B  movzx   edx, byte ptr [rbx-17h]
+00007FF72BF3FD8F  lea     rcx, aContenttypeD; "\tContentType   =%d"
+00007FF72BF3FD96  call    sub_7FF7278E75E0
+00007FF72BF3FD9B  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FDA2  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FDA9  call    sub_7FF7278E75E0
+00007FF72BF3FDAE  movzx   edx, byte ptr [rbx-16h]
+00007FF72BF3FDB2  lea     rcx, aWhitepointD; "\tWhitePoint    =%d"
+00007FF72BF3FDB9  call    sub_7FF7278E75E0
+00007FF72BF3FDBE  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FDC5  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FDCC  call    sub_7FF7278E75E0
+00007FF72BF3FDD1  movzx   edx, byte ptr [rbx-15h]
+00007FF72BF3FDD5  lea     rcx, aByte2D; "\tbyte2         =%d"
+00007FF72BF3FDDC  call    sub_7FF7278E75E0
+00007FF72BF3FDE1  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FDE8  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FDEF  call    sub_7FF7278E75E0
+00007FF72BF3FDF4  movzx   edx, byte ptr [rbx-14h]
+00007FF72BF3FDF8  lea     rcx, aByte3D; "\tbyte3         =%d"
+00007FF72BF3FDFF  call    sub_7FF7278E75E0
+00007FF72BF3FE04  jmp     loc_7FF72BF3FF2C
+00007FF72BF3FE09  cmp     al, 0FEh
+00007FF72BF3FE0B  jnz     short loc_7FF72BF3FE4A
+00007FF72BF3FE0D  call    sub_7FF7278E75E0
+00007FF72BF3FE12  movzx   edx, byte ptr [rbx-17h]
+00007FF72BF3FE16  lea     rcx, aDmmodeD; "\tDMMode        =%d"
+00007FF72BF3FE1D  call    sub_7FF7278E75E0
+00007FF72BF3FE22  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FE29  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FE30  call    sub_7FF7278E75E0
+00007FF72BF3FE35  movzx   edx, byte ptr [rbx-16h]
+00007FF72BF3FE39  lea     rcx, aDmversionidxD; "\tDMVersionIdx  =%d"
+00007FF72BF3FE40  call    sub_7FF7278E75E0
+00007FF72BF3FE45  jmp     loc_7FF72BF3FF2C
+00007FF72BF3FE4A  cmp     al, 0FFh
+00007FF72BF3FE4C  jnz     loc_7FF72BF3FEF5
+00007FF72BF3FE52  call    sub_7FF7278E75E0
+00007FF72BF3FE57  movzx   edx, byte ptr [rbx-17h]
+00007FF72BF3FE5B  lea     rcx, aDmrunmodeD; "\tDMRunMode     =%d"
+00007FF72BF3FE62  call    sub_7FF7278E75E0
+00007FF72BF3FE67  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FE6E  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FE75  call    sub_7FF7278E75E0
+00007FF72BF3FE7A  movzx   edx, byte ptr [rbx-16h]
+00007FF72BF3FE7E  lea     rcx, aDmrunversionD; "\tDMRunVersion  =%d"
+00007FF72BF3FE85  call    sub_7FF7278E75E0
+00007FF72BF3FE8A  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FE91  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FE98  call    sub_7FF7278E75E0
+00007FF72BF3FE9D  movzx   edx, byte ptr [rbx-15h]
+00007FF72BF3FEA1  lea     rcx, aDmdebug0D; "\tDMDebug0      =%d"
+00007FF72BF3FEA8  call    sub_7FF7278E75E0
+00007FF72BF3FEAD  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FEB4  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FEBB  call    sub_7FF7278E75E0
+00007FF72BF3FEC0  movzx   edx, byte ptr [rbx-14h]
+00007FF72BF3FEC4  lea     rcx, aDmdebug1D; "\tDMDebug1      =%d"
+00007FF72BF3FECB  call    sub_7FF7278E75E0
+00007FF72BF3FED0  lea     rdx, aDmmetadata; "DmMetaData"
+00007FF72BF3FED7  lea     rcx, aS_43; "\n%s:"
+00007FF72BF3FEDE  call    sub_7FF7278E75E0
+00007FF72BF3FEE3  movzx   edx, byte ptr [rbx-13h]
+00007FF72BF3FEE7  lea     rcx, aDmdebug2D; "\tDMDebug2      =%d"
+00007FF72BF3FEEE  call    sub_7FF7278E75E0
+00007FF72BF3FEF3  jmp     short loc_7FF72BF3FF2C
+00007FF72BF3FEF5  movzx   eax, byte ptr [rbx-1Bh]
+00007FF72BF3FEF9  movzx   edi, byte ptr [rbx-1Ch]
+00007FF72BF3FEFD  shl     edi, 8
+00007FF72BF3FF00  add     edi, eax
+00007FF72BF3FF02  movzx   eax, byte ptr [rbx-1Ah]
+00007FF72BF3FF06  shl     edi, 8
+00007FF72BF3FF09  add     edi, eax
+00007FF72BF3FF0B  movzx   eax, byte ptr [rbx-19h]
+00007FF72BF3FF0F  shl     edi, 8
+00007FF72BF3FF12  add     edi, eax
+00007FF72BF3FF14  call    sub_7FF7278E75E0
+00007FF72BF3FF19  movzx   edx, byte ptr [rbx-18h]
+00007FF72BF3FF1D  lea     rcx, aUnknownLevelDL; "\tUnknown Level-%d length=%d found, Ski"...
+00007FF72BF3FF24  mov     r8d, edi
+00007FF72BF3FF27  call    sub_7FF7278E75E0
+00007FF72BF3FF2C  movzx   eax, byte ptr [rbp+46h]
+00007FF72BF3FF30  add     rbx, 105h
+00007FF72BF3FF37  cmp     esi, eax
+00007FF72BF3FF39  jl      loc_7FF72BF3F2A0
+00007FF72BF3FF3F  mov     rdi, [rsp+28h+arg_8]
+00007FF72BF3FF44  mov     rbx, [rsp+28h+arg_0]
+00007FF72BF3FF49  mov     rbp, [rsp+28h+arg_10]
+00007FF72BF3FF4E  xor     eax, eax
+00007FF72BF3FF50  add     rsp, 20h
+00007FF72BF3FF54  pop     rsi
+00007FF72BF3FF55  retn
+

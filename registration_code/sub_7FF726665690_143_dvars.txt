@@ -1,0 +1,597 @@
+// sub_7FF726665690 @ rva 0x6A85690 - registers 143 dvars
+
+00007FF726665690  sub     rsp, 28h
+00007FF726665694  mov     cs:word_7FF72EAA9C60, 0
+00007FF72666569D  xor     eax, eax
+00007FF72666569F  vcvtsi2ss xmm0, xmm5, eax
+00007FF7266656A3  lea     rax, String
+00007FF7266656AA  mov     cs:off_7FF72EAA9C68, rax
+00007FF7266656B1  lea     rax, aName; "name"
+00007FF7266656B8  mov     cs:off_7FF72EAA9C70, rax; "name"
+00007FF7266656BF  mov     cs:qword_7FF72EAA9C78, 0
+00007FF7266656CA  mov     cs:word_7FF72EAA9C80, 0E01h
+00007FF7266656D3  mov     cs:qword_7FF72EAA9C84, 0
+00007FF7266656DE  mov     cs:dword_7FF72EAA9C8C, 0
+00007FF7266656E8  vmovss  cs:dword_7FF72EAA9C90, xmm0
+00007FF7266656F0  mov     cs:qword_7FF72EAA9C98, 0
+00007FF7266656FB  mov     cs:word_7FF72EAA9CA0, 0
+00007FF726665704  mov     cs:qword_7FF72EAA9CA8, 0
+00007FF72666570F  mov     cs:dword_7FF72EAA9CB0, 3EFFFFFFh
+00007FF726665719  lea     rcx, unk_7FF72EAA9CC8; Buf1
+00007FF726665720  mov     r8d, 374h; Size
+00007FF726665726  xor     edx, edx; Buf2
+00007FF726665728  call    memcmp
+00007FF72666572D  lea     rcx, unk_7FF72EAAA040; Buf1
+00007FF726665734  mov     r8d, 17C4h; Size
+00007FF72666573A  xor     edx, edx; Buf2
+00007FF72666573C  call    memcmp
+00007FF726665741  lea     rcx, unk_7FF72EAAB810; Buf1
+00007FF726665748  mov     r8d, 374h; Size
+00007FF72666574E  xor     edx, edx; Buf2
+00007FF726665750  call    memcmp
+00007FF726665755  lea     rcx, unk_7FF72EAABB88; Buf1
+00007FF72666575C  mov     r8d, 17C4h; Size
+00007FF726665762  xor     edx, edx; Buf2
+00007FF726665764  call    memcmp
+00007FF726665769  lea     rcx, unk_7FF72EAAD358; Buf1
+00007FF726665770  mov     r8d, 374h; Size
+00007FF726665776  xor     edx, edx; Buf2
+00007FF726665778  call    memcmp
+00007FF72666577D  lea     rcx, unk_7FF72EAAD6D0; Buf1
+00007FF726665784  mov     r8d, 17C4h; Size
+00007FF72666578A  xor     edx, edx; Buf2
+00007FF72666578C  call    memcmp
+00007FF726665791  lea     rcx, unk_7FF72EAAEEA0; Buf1
+00007FF726665798  mov     r8d, 374h; Size
+00007FF72666579E  xor     edx, edx; Buf2
+00007FF7266657A0  call    memcmp
+00007FF7266657A5  lea     rcx, unk_7FF72EAAF218; Buf1
+00007FF7266657AC  mov     r8d, 17C4h; Size
+00007FF7266657B2  xor     edx, edx; Buf2
+00007FF7266657B4  call    memcmp
+00007FF7266657B9  lea     rcx, unk_7FF72EAB09E8; Buf1
+00007FF7266657C0  mov     r8d, 374h; Size
+00007FF7266657C6  xor     edx, edx; Buf2
+00007FF7266657C8  call    memcmp
+00007FF7266657CD  lea     rcx, unk_7FF72EAB0D60; Buf1
+00007FF7266657D4  mov     r8d, 17C4h; Size
+00007FF7266657DA  xor     edx, edx; Buf2
+00007FF7266657DC  call    memcmp
+00007FF7266657E1  lea     rcx, unk_7FF72EAB2530; Buf1
+00007FF7266657E8  mov     r8d, 374h; Size
+00007FF7266657EE  xor     edx, edx; Buf2
+00007FF7266657F0  call    memcmp
+00007FF7266657F5  lea     rcx, unk_7FF72EAB28A8; Buf1
+00007FF7266657FC  mov     r8d, 17C4h; Size
+00007FF726665802  xor     edx, edx; Buf2
+00007FF726665804  call    memcmp
+00007FF726665809  lea     rcx, unk_7FF72EAB4078; Buf1
+00007FF726665810  mov     r8d, 374h; Size
+00007FF726665816  xor     edx, edx; Buf2
+00007FF726665818  call    memcmp
+00007FF72666581D  lea     rcx, unk_7FF72EAB43F0; Buf1
+00007FF726665824  mov     r8d, 17C4h; Size
+00007FF72666582A  xor     edx, edx; Buf2
+00007FF72666582C  call    memcmp
+00007FF726665831  lea     rcx, unk_7FF72EAB5BC0; Buf1
+00007FF726665838  mov     r8d, 374h; Size
+00007FF72666583E  xor     edx, edx; Buf2
+00007FF726665840  call    memcmp
+00007FF726665845  lea     rcx, unk_7FF72EAB5F38; Buf1
+00007FF72666584C  mov     r8d, 17C4h; Size
+00007FF726665852  xor     edx, edx; Buf2
+00007FF726665854  call    memcmp
+00007FF726665859  lea     rcx, unk_7FF72EAB7708; Buf1
+00007FF726665860  mov     r8d, 374h; Size
+00007FF726665866  xor     edx, edx; Buf2
+00007FF726665868  call    memcmp
+00007FF72666586D  lea     rcx, unk_7FF72EAB7A80; Buf1
+00007FF726665874  mov     r8d, 17C4h; Size
+00007FF72666587A  xor     edx, edx; Buf2
+00007FF72666587C  call    memcmp
+00007FF726665881  lea     rcx, unk_7FF72EAB9250; Buf1
+00007FF726665888  mov     r8d, 374h; Size
+00007FF72666588E  xor     edx, edx; Buf2
+00007FF726665890  call    memcmp
+00007FF726665895  lea     rcx, unk_7FF72EAB95C8; Buf1
+00007FF72666589C  mov     r8d, 17C4h; Size
+00007FF7266658A2  xor     edx, edx; Buf2
+00007FF7266658A4  call    memcmp
+00007FF7266658A9  lea     rcx, unk_7FF72EABAD98; Buf1
+00007FF7266658B0  mov     r8d, 374h; Size
+00007FF7266658B6  xor     edx, edx; Buf2
+00007FF7266658B8  call    memcmp
+00007FF7266658BD  lea     rcx, unk_7FF72EABB110; Buf1
+00007FF7266658C4  mov     r8d, 17C4h; Size
+00007FF7266658CA  xor     edx, edx; Buf2
+00007FF7266658CC  call    memcmp
+00007FF7266658D1  lea     rcx, unk_7FF72EABC8E0; Buf1
+00007FF7266658D8  mov     r8d, 374h; Size
+00007FF7266658DE  xor     edx, edx; Buf2
+00007FF7266658E0  call    memcmp
+00007FF7266658E5  lea     rcx, unk_7FF72EABCC58; Buf1
+00007FF7266658EC  mov     r8d, 17C4h; Size
+00007FF7266658F2  xor     edx, edx; Buf2
+00007FF7266658F4  call    memcmp
+00007FF7266658F9  lea     rcx, unk_7FF72EABE428; Buf1
+00007FF726665900  mov     r8d, 374h; Size
+00007FF726665906  xor     edx, edx; Buf2
+00007FF726665908  call    memcmp
+00007FF72666590D  lea     rcx, unk_7FF72EABE7A0; Buf1
+00007FF726665914  mov     r8d, 17C4h; Size
+00007FF72666591A  xor     edx, edx; Buf2
+00007FF72666591C  call    memcmp
+00007FF726665921  lea     rcx, unk_7FF72EABFF70; Buf1
+00007FF726665928  mov     r8d, 374h; Size
+00007FF72666592E  xor     edx, edx; Buf2
+00007FF726665930  call    memcmp
+00007FF726665935  lea     rcx, unk_7FF72EAC02E8; Buf1
+00007FF72666593C  mov     r8d, 17C4h; Size
+00007FF726665942  xor     edx, edx; Buf2
+00007FF726665944  call    memcmp
+00007FF726665949  lea     rcx, unk_7FF72EAC1AB8; Buf1
+00007FF726665950  mov     r8d, 374h; Size
+00007FF726665956  xor     edx, edx; Buf2
+00007FF726665958  call    memcmp
+00007FF72666595D  lea     rcx, unk_7FF72EAC1E30; Buf1
+00007FF726665964  mov     r8d, 17C4h; Size
+00007FF72666596A  xor     edx, edx; Buf2
+00007FF72666596C  call    memcmp
+00007FF726665971  lea     rcx, unk_7FF72EAC3600; Buf1
+00007FF726665978  mov     r8d, 374h; Size
+00007FF72666597E  xor     edx, edx; Buf2
+00007FF726665980  call    memcmp
+00007FF726665985  lea     rcx, unk_7FF72EAC3978; Buf1
+00007FF72666598C  mov     r8d, 17C4h; Size
+00007FF726665992  xor     edx, edx; Buf2
+00007FF726665994  call    memcmp
+00007FF726665999  lea     rcx, unk_7FF72EAC5148; Buf1
+00007FF7266659A0  mov     r8d, 374h; Size
+00007FF7266659A6  xor     edx, edx; Buf2
+00007FF7266659A8  call    memcmp
+00007FF7266659AD  lea     rcx, unk_7FF72EAC54C0; Buf1
+00007FF7266659B4  mov     r8d, 17C4h; Size
+00007FF7266659BA  xor     edx, edx; Buf2
+00007FF7266659BC  call    memcmp
+00007FF7266659C1  lea     rcx, unk_7FF72EAC6C90; Buf1
+00007FF7266659C8  mov     r8d, 374h; Size
+00007FF7266659CE  xor     edx, edx; Buf2
+00007FF7266659D0  call    memcmp
+00007FF7266659D5  lea     rcx, unk_7FF72EAC7008; Buf1
+00007FF7266659DC  mov     r8d, 17C4h; Size
+00007FF7266659E2  xor     edx, edx; Buf2
+00007FF7266659E4  call    memcmp
+00007FF7266659E9  lea     rcx, unk_7FF72EAC87D8; Buf1
+00007FF7266659F0  mov     r8d, 374h; Size
+00007FF7266659F6  xor     edx, edx; Buf2
+00007FF7266659F8  call    memcmp
+00007FF7266659FD  lea     rcx, unk_7FF72EAC8B50; Buf1
+00007FF726665A04  mov     r8d, 17C4h; Size
+00007FF726665A0A  xor     edx, edx; Buf2
+00007FF726665A0C  call    memcmp
+00007FF726665A11  lea     rcx, unk_7FF72EACA320; Buf1
+00007FF726665A18  mov     r8d, 374h; Size
+00007FF726665A1E  xor     edx, edx; Buf2
+00007FF726665A20  call    memcmp
+00007FF726665A25  lea     rcx, unk_7FF72EACA698; Buf1
+00007FF726665A2C  mov     r8d, 17C4h; Size
+00007FF726665A32  xor     edx, edx; Buf2
+00007FF726665A34  call    memcmp
+00007FF726665A39  lea     rcx, unk_7FF72EACBE68; Buf1
+00007FF726665A40  mov     r8d, 374h; Size
+00007FF726665A46  xor     edx, edx; Buf2
+00007FF726665A48  call    memcmp
+00007FF726665A4D  lea     rcx, unk_7FF72EACC1E0; Buf1
+00007FF726665A54  mov     r8d, 17C4h; Size
+00007FF726665A5A  xor     edx, edx; Buf2
+00007FF726665A5C  call    memcmp
+00007FF726665A61  lea     rcx, unk_7FF72EACD9B0; Buf1
+00007FF726665A68  mov     r8d, 374h; Size
+00007FF726665A6E  xor     edx, edx; Buf2
+00007FF726665A70  call    memcmp
+00007FF726665A75  lea     rcx, unk_7FF72EACDD28; Buf1
+00007FF726665A7C  mov     r8d, 17C4h; Size
+00007FF726665A82  xor     edx, edx; Buf2
+00007FF726665A84  call    memcmp
+00007FF726665A89  lea     rcx, unk_7FF72EACF4F8; Buf1
+00007FF726665A90  mov     r8d, 374h; Size
+00007FF726665A96  xor     edx, edx; Buf2
+00007FF726665A98  call    memcmp
+00007FF726665A9D  lea     rcx, unk_7FF72EACF870; Buf1
+00007FF726665AA4  mov     r8d, 17C4h; Size
+00007FF726665AAA  xor     edx, edx; Buf2
+00007FF726665AAC  call    memcmp
+00007FF726665AB1  lea     rcx, unk_7FF72EAD1040; Buf1
+00007FF726665AB8  mov     r8d, 374h; Size
+00007FF726665ABE  xor     edx, edx; Buf2
+00007FF726665AC0  call    memcmp
+00007FF726665AC5  lea     rcx, unk_7FF72EAD13B8; Buf1
+00007FF726665ACC  mov     r8d, 17C4h; Size
+00007FF726665AD2  xor     edx, edx; Buf2
+00007FF726665AD4  call    memcmp
+00007FF726665AD9  lea     rcx, unk_7FF72EAD2B88; Buf1
+00007FF726665AE0  mov     r8d, 374h; Size
+00007FF726665AE6  xor     edx, edx; Buf2
+00007FF726665AE8  call    memcmp
+00007FF726665AED  lea     rcx, unk_7FF72EAD2F00; Buf1
+00007FF726665AF4  mov     r8d, 17C4h; Size
+00007FF726665AFA  xor     edx, edx; Buf2
+00007FF726665AFC  call    memcmp
+00007FF726665B01  lea     rcx, unk_7FF72EAD46D0; Buf1
+00007FF726665B08  mov     r8d, 374h; Size
+00007FF726665B0E  xor     edx, edx; Buf2
+00007FF726665B10  call    memcmp
+00007FF726665B15  lea     rcx, unk_7FF72EAD4A48; Buf1
+00007FF726665B1C  mov     r8d, 17C4h; Size
+00007FF726665B22  xor     edx, edx; Buf2
+00007FF726665B24  call    memcmp
+00007FF726665B29  lea     rcx, unk_7FF72EAD6218; Buf1
+00007FF726665B30  mov     r8d, 374h; Size
+00007FF726665B36  xor     edx, edx; Buf2
+00007FF726665B38  call    memcmp
+00007FF726665B3D  lea     rcx, unk_7FF72EAD6590; Buf1
+00007FF726665B44  mov     r8d, 17C4h; Size
+00007FF726665B4A  xor     edx, edx; Buf2
+00007FF726665B4C  call    memcmp
+00007FF726665B51  lea     rcx, unk_7FF72EAD7D60; Buf1
+00007FF726665B58  mov     r8d, 374h; Size
+00007FF726665B5E  xor     edx, edx; Buf2
+00007FF726665B60  call    memcmp
+00007FF726665B65  lea     rcx, unk_7FF72EAD80D8; Buf1
+00007FF726665B6C  mov     r8d, 17C4h; Size
+00007FF726665B72  xor     edx, edx; Buf2
+00007FF726665B74  call    memcmp
+00007FF726665B79  lea     rcx, unk_7FF72EAD98A8; Buf1
+00007FF726665B80  mov     r8d, 374h; Size
+00007FF726665B86  xor     edx, edx; Buf2
+00007FF726665B88  call    memcmp
+00007FF726665B8D  lea     rcx, unk_7FF72EAD9C20; Buf1
+00007FF726665B94  mov     r8d, 17C4h; Size
+00007FF726665B9A  xor     edx, edx; Buf2
+00007FF726665B9C  call    memcmp
+00007FF726665BA1  lea     rcx, unk_7FF72EADB3F0; Buf1
+00007FF726665BA8  mov     r8d, 374h; Size
+00007FF726665BAE  xor     edx, edx; Buf2
+00007FF726665BB0  call    memcmp
+00007FF726665BB5  lea     rcx, unk_7FF72EADB768; Buf1
+00007FF726665BBC  mov     r8d, 17C4h; Size
+00007FF726665BC2  xor     edx, edx; Buf2
+00007FF726665BC4  call    memcmp
+00007FF726665BC9  lea     rcx, unk_7FF72EADCF38; Buf1
+00007FF726665BD0  mov     r8d, 374h; Size
+00007FF726665BD6  xor     edx, edx; Buf2
+00007FF726665BD8  call    memcmp
+00007FF726665BDD  lea     rcx, unk_7FF72EADD2B0; Buf1
+00007FF726665BE4  mov     r8d, 17C4h; Size
+00007FF726665BEA  xor     edx, edx; Buf2
+00007FF726665BEC  call    memcmp
+00007FF726665BF1  lea     rcx, unk_7FF72EADEA80; Buf1
+00007FF726665BF8  mov     r8d, 374h; Size
+00007FF726665BFE  xor     edx, edx; Buf2
+00007FF726665C00  call    memcmp
+00007FF726665C05  lea     rcx, unk_7FF72EADEDF8; Buf1
+00007FF726665C0C  mov     r8d, 17C4h; Size
+00007FF726665C12  xor     edx, edx; Buf2
+00007FF726665C14  call    memcmp
+00007FF726665C19  lea     rcx, unk_7FF72EAE05C8; Buf1
+00007FF726665C20  mov     r8d, 374h; Size
+00007FF726665C26  xor     edx, edx; Buf2
+00007FF726665C28  call    memcmp
+00007FF726665C2D  lea     rcx, unk_7FF72EAE0940; Buf1
+00007FF726665C34  mov     r8d, 17C4h; Size
+00007FF726665C3A  xor     edx, edx; Buf2
+00007FF726665C3C  call    memcmp
+00007FF726665C41  lea     rcx, unk_7FF72EAE2110; Buf1
+00007FF726665C48  mov     r8d, 374h; Size
+00007FF726665C4E  xor     edx, edx; Buf2
+00007FF726665C50  call    memcmp
+00007FF726665C55  lea     rcx, unk_7FF72EAE2488; Buf1
+00007FF726665C5C  mov     r8d, 17C4h; Size
+00007FF726665C62  xor     edx, edx; Buf2
+00007FF726665C64  call    memcmp
+00007FF726665C69  lea     rcx, unk_7FF72EAE3C58; Buf1
+00007FF726665C70  mov     r8d, 374h; Size
+00007FF726665C76  xor     edx, edx; Buf2
+00007FF726665C78  call    memcmp
+00007FF726665C7D  lea     rcx, unk_7FF72EAE3FD0; Buf1
+00007FF726665C84  mov     r8d, 17C4h; Size
+00007FF726665C8A  xor     edx, edx; Buf2
+00007FF726665C8C  call    memcmp
+00007FF726665C91  lea     rcx, unk_7FF72EAE57A0; Buf1
+00007FF726665C98  mov     r8d, 374h; Size
+00007FF726665C9E  xor     edx, edx; Buf2
+00007FF726665CA0  call    memcmp
+00007FF726665CA5  lea     rcx, unk_7FF72EAE5B18; Buf1
+00007FF726665CAC  mov     r8d, 17C4h; Size
+00007FF726665CB2  xor     edx, edx; Buf2
+00007FF726665CB4  call    memcmp
+00007FF726665CB9  lea     rcx, unk_7FF72EAE72E8; Buf1
+00007FF726665CC0  mov     r8d, 374h; Size
+00007FF726665CC6  xor     edx, edx; Buf2
+00007FF726665CC8  call    memcmp
+00007FF726665CCD  lea     rcx, unk_7FF72EAE7660; Buf1
+00007FF726665CD4  mov     r8d, 17C4h; Size
+00007FF726665CDA  xor     edx, edx; Buf2
+00007FF726665CDC  call    memcmp
+00007FF726665CE1  lea     rcx, unk_7FF72EAE8E30; Buf1
+00007FF726665CE8  mov     r8d, 374h; Size
+00007FF726665CEE  xor     edx, edx; Buf2
+00007FF726665CF0  call    memcmp
+00007FF726665CF5  lea     rcx, unk_7FF72EAE91A8; Buf1
+00007FF726665CFC  mov     r8d, 17C4h; Size
+00007FF726665D02  xor     edx, edx; Buf2
+00007FF726665D04  call    memcmp
+00007FF726665D09  lea     rcx, unk_7FF72EAEA978; Buf1
+00007FF726665D10  mov     r8d, 374h; Size
+00007FF726665D16  xor     edx, edx; Buf2
+00007FF726665D18  call    memcmp
+00007FF726665D1D  lea     rcx, unk_7FF72EAEACF0; Buf1
+00007FF726665D24  mov     r8d, 17C4h; Size
+00007FF726665D2A  xor     edx, edx; Buf2
+00007FF726665D2C  call    memcmp
+00007FF726665D31  lea     rcx, unk_7FF72EAEC4C0; Buf1
+00007FF726665D38  mov     r8d, 374h; Size
+00007FF726665D3E  xor     edx, edx; Buf2
+00007FF726665D40  call    memcmp
+00007FF726665D45  lea     rcx, unk_7FF72EAEC838; Buf1
+00007FF726665D4C  mov     r8d, 17C4h; Size
+00007FF726665D52  xor     edx, edx; Buf2
+00007FF726665D54  call    memcmp
+00007FF726665D59  lea     rcx, unk_7FF72EAEE008; Buf1
+00007FF726665D60  mov     r8d, 374h; Size
+00007FF726665D66  xor     edx, edx; Buf2
+00007FF726665D68  call    memcmp
+00007FF726665D6D  lea     rcx, unk_7FF72EAEE380; Buf1
+00007FF726665D74  mov     r8d, 17C4h; Size
+00007FF726665D7A  xor     edx, edx; Buf2
+00007FF726665D7C  call    memcmp
+00007FF726665D81  lea     rcx, unk_7FF72EAEFB50; Buf1
+00007FF726665D88  mov     r8d, 374h; Size
+00007FF726665D8E  xor     edx, edx; Buf2
+00007FF726665D90  call    memcmp
+00007FF726665D95  lea     rcx, unk_7FF72EAEFEC8; Buf1
+00007FF726665D9C  mov     r8d, 17C4h; Size
+00007FF726665DA2  xor     edx, edx; Buf2
+00007FF726665DA4  call    memcmp
+00007FF726665DA9  lea     rcx, unk_7FF72EAF1698; Buf1
+00007FF726665DB0  mov     r8d, 374h; Size
+00007FF726665DB6  xor     edx, edx; Buf2
+00007FF726665DB8  call    memcmp
+00007FF726665DBD  lea     rcx, unk_7FF72EAF1A10; Buf1
+00007FF726665DC4  mov     r8d, 17C4h; Size
+00007FF726665DCA  xor     edx, edx; Buf2
+00007FF726665DCC  call    memcmp
+00007FF726665DD1  lea     rcx, unk_7FF72EAF31E0; Buf1
+00007FF726665DD8  mov     r8d, 374h; Size
+00007FF726665DDE  xor     edx, edx; Buf2
+00007FF726665DE0  call    memcmp
+00007FF726665DE5  lea     rcx, unk_7FF72EAF3558; Buf1
+00007FF726665DEC  mov     r8d, 17C4h; Size
+00007FF726665DF2  xor     edx, edx; Buf2
+00007FF726665DF4  call    memcmp
+00007FF726665DF9  lea     rcx, unk_7FF72EAF4D28; Buf1
+00007FF726665E00  mov     r8d, 374h; Size
+00007FF726665E06  xor     edx, edx; Buf2
+00007FF726665E08  call    memcmp
+00007FF726665E0D  lea     rcx, unk_7FF72EAF50A0; Buf1
+00007FF726665E14  mov     r8d, 17C4h; Size
+00007FF726665E1A  xor     edx, edx; Buf2
+00007FF726665E1C  call    memcmp
+00007FF726665E21  lea     rcx, unk_7FF72EAF6870; Buf1
+00007FF726665E28  mov     r8d, 374h; Size
+00007FF726665E2E  xor     edx, edx; Buf2
+00007FF726665E30  call    memcmp
+00007FF726665E35  lea     rcx, unk_7FF72EAF6BE8; Buf1
+00007FF726665E3C  mov     r8d, 17C4h; Size
+00007FF726665E42  xor     edx, edx; Buf2
+00007FF726665E44  call    memcmp
+00007FF726665E49  lea     rcx, unk_7FF72EAF83B8; Buf1
+00007FF726665E50  mov     r8d, 374h; Size
+00007FF726665E56  xor     edx, edx; Buf2
+00007FF726665E58  call    memcmp
+00007FF726665E5D  lea     rcx, unk_7FF72EAF8730; Buf1
+00007FF726665E64  mov     r8d, 17C4h; Size
+00007FF726665E6A  xor     edx, edx; Buf2
+00007FF726665E6C  call    memcmp
+00007FF726665E71  lea     rcx, unk_7FF72EAF9F00; Buf1
+00007FF726665E78  mov     r8d, 374h; Size
+00007FF726665E7E  xor     edx, edx; Buf2
+00007FF726665E80  call    memcmp
+00007FF726665E85  lea     rcx, unk_7FF72EAFA278; Buf1
+00007FF726665E8C  mov     r8d, 17C4h; Size
+00007FF726665E92  xor     edx, edx; Buf2
+00007FF726665E94  call    memcmp
+00007FF726665E99  lea     rcx, unk_7FF72EAFBA48; Buf1
+00007FF726665EA0  mov     r8d, 374h; Size
+00007FF726665EA6  xor     edx, edx; Buf2
+00007FF726665EA8  call    memcmp
+00007FF726665EAD  lea     rcx, unk_7FF72EAFBDC0; Buf1
+00007FF726665EB4  mov     r8d, 17C4h; Size
+00007FF726665EBA  xor     edx, edx; Buf2
+00007FF726665EBC  call    memcmp
+00007FF726665EC1  lea     rcx, unk_7FF72EAFD590; Buf1
+00007FF726665EC8  mov     r8d, 374h; Size
+00007FF726665ECE  xor     edx, edx; Buf2
+00007FF726665ED0  call    memcmp
+00007FF726665ED5  lea     rcx, unk_7FF72EAFD908; Buf1
+00007FF726665EDC  mov     r8d, 17C4h; Size
+00007FF726665EE2  xor     edx, edx; Buf2
+00007FF726665EE4  call    memcmp
+00007FF726665EE9  lea     rcx, unk_7FF72EAFF0D8; Buf1
+00007FF726665EF0  mov     r8d, 374h; Size
+00007FF726665EF6  xor     edx, edx; Buf2
+00007FF726665EF8  call    memcmp
+00007FF726665EFD  lea     rcx, unk_7FF72EAFF450; Buf1
+00007FF726665F04  mov     r8d, 17C4h; Size
+00007FF726665F0A  xor     edx, edx; Buf2
+00007FF726665F0C  call    memcmp
+00007FF726665F11  lea     rcx, unk_7FF72EB00C20; Buf1
+00007FF726665F18  mov     r8d, 374h; Size
+00007FF726665F1E  xor     edx, edx; Buf2
+00007FF726665F20  call    memcmp
+00007FF726665F25  lea     rcx, unk_7FF72EB00F98; Buf1
+00007FF726665F2C  mov     r8d, 17C4h; Size
+00007FF726665F32  xor     edx, edx; Buf2
+00007FF726665F34  call    memcmp
+00007FF726665F39  lea     rcx, unk_7FF72EB02768; Buf1
+00007FF726665F40  mov     r8d, 374h; Size
+00007FF726665F46  xor     edx, edx; Buf2
+00007FF726665F48  call    memcmp
+00007FF726665F4D  lea     rcx, unk_7FF72EB02AE0; Buf1
+00007FF726665F54  mov     r8d, 17C4h; Size
+00007FF726665F5A  xor     edx, edx; Buf2
+00007FF726665F5C  call    memcmp
+00007FF726665F61  lea     rcx, unk_7FF72EB042B0; Buf1
+00007FF726665F68  mov     r8d, 374h; Size
+00007FF726665F6E  xor     edx, edx; Buf2
+00007FF726665F70  call    memcmp
+00007FF726665F75  lea     rcx, unk_7FF72EB04628; Buf1
+00007FF726665F7C  mov     r8d, 17C4h; Size
+00007FF726665F82  xor     edx, edx; Buf2
+00007FF726665F84  call    memcmp
+00007FF726665F89  lea     rcx, unk_7FF72EB05DF8; Buf1
+00007FF726665F90  mov     r8d, 374h; Size
+00007FF726665F96  xor     edx, edx; Buf2
+00007FF726665F98  call    memcmp
+00007FF726665F9D  lea     rcx, unk_7FF72EB06170; Buf1
+00007FF726665FA4  mov     r8d, 17C4h; Size
+00007FF726665FAA  xor     edx, edx; Buf2
+00007FF726665FAC  call    memcmp
+00007FF726665FB1  lea     rcx, unk_7FF72EB07940; Buf1
+00007FF726665FB8  mov     r8d, 374h; Size
+00007FF726665FBE  xor     edx, edx; Buf2
+00007FF726665FC0  call    memcmp
+00007FF726665FC5  lea     rcx, unk_7FF72EB07CB8; Buf1
+00007FF726665FCC  mov     r8d, 17C4h; Size
+00007FF726665FD2  xor     edx, edx; Buf2
+00007FF726665FD4  call    memcmp
+00007FF726665FD9  lea     rcx, unk_7FF72EB09488; Buf1
+00007FF726665FE0  mov     r8d, 374h; Size
+00007FF726665FE6  xor     edx, edx; Buf2
+00007FF726665FE8  call    memcmp
+00007FF726665FED  lea     rcx, unk_7FF72EB09800; Buf1
+00007FF726665FF4  mov     r8d, 17C4h; Size
+00007FF726665FFA  xor     edx, edx; Buf2
+00007FF726665FFC  call    memcmp
+00007FF726666001  lea     rcx, unk_7FF72EB0AFD0; Buf1
+00007FF726666008  mov     r8d, 374h; Size
+00007FF72666600E  xor     edx, edx; Buf2
+00007FF726666010  call    memcmp
+00007FF726666015  lea     rcx, unk_7FF72EB0B348; Buf1
+00007FF72666601C  mov     r8d, 17C4h; Size
+00007FF726666022  xor     edx, edx; Buf2
+00007FF726666024  call    memcmp
+00007FF726666029  lea     rcx, unk_7FF72EB0CB18; Buf1
+00007FF726666030  mov     r8d, 374h; Size
+00007FF726666036  xor     edx, edx; Buf2
+00007FF726666038  call    memcmp
+00007FF72666603D  lea     rcx, unk_7FF72EB0CE90; Buf1
+00007FF726666044  mov     r8d, 17C4h; Size
+00007FF72666604A  xor     edx, edx; Buf2
+00007FF72666604C  call    memcmp
+00007FF726666051  lea     rcx, unk_7FF72EB0E660; Buf1
+00007FF726666058  mov     r8d, 374h; Size
+00007FF72666605E  xor     edx, edx; Buf2
+00007FF726666060  call    memcmp
+00007FF726666065  lea     rcx, unk_7FF72EB0E9D8; Buf1
+00007FF72666606C  mov     r8d, 17C4h; Size
+00007FF726666072  xor     edx, edx; Buf2
+00007FF726666074  call    memcmp
+00007FF726666079  lea     rcx, unk_7FF72EB101A8; Buf1
+00007FF726666080  mov     r8d, 374h; Size
+00007FF726666086  xor     edx, edx; Buf2
+00007FF726666088  call    memcmp
+00007FF72666608D  lea     rcx, unk_7FF72EB10520; Buf1
+00007FF726666094  mov     r8d, 17C4h; Size
+00007FF72666609A  xor     edx, edx; Buf2
+00007FF72666609C  call    memcmp
+00007FF7266660A1  lea     rcx, unk_7FF72EB11CF0; Buf1
+00007FF7266660A8  mov     r8d, 374h; Size
+00007FF7266660AE  xor     edx, edx; Buf2
+00007FF7266660B0  call    memcmp
+00007FF7266660B5  lea     rcx, unk_7FF72EB12068; Buf1
+00007FF7266660BC  mov     r8d, 17C4h; Size
+00007FF7266660C2  xor     edx, edx; Buf2
+00007FF7266660C4  call    memcmp
+00007FF7266660C9  lea     rcx, unk_7FF72EB13838; Buf1
+00007FF7266660D0  mov     r8d, 374h; Size
+00007FF7266660D6  xor     edx, edx; Buf2
+00007FF7266660D8  call    memcmp
+00007FF7266660DD  lea     rcx, unk_7FF72EB13BB0; Buf1
+00007FF7266660E4  mov     r8d, 17C4h; Size
+00007FF7266660EA  xor     edx, edx; Buf2
+00007FF7266660EC  call    memcmp
+00007FF7266660F1  lea     rcx, unk_7FF72EB15380; Buf1
+00007FF7266660F8  mov     r8d, 374h; Size
+00007FF7266660FE  xor     edx, edx; Buf2
+00007FF726666100  call    memcmp
+00007FF726666105  lea     rcx, unk_7FF72EB156F8; Buf1
+00007FF72666610C  mov     r8d, 17C4h; Size
+00007FF726666112  xor     edx, edx; Buf2
+00007FF726666114  call    memcmp
+00007FF726666119  lea     rcx, unk_7FF72EB16EC8; Buf1
+00007FF726666120  mov     r8d, 374h; Size
+00007FF726666126  xor     edx, edx; Buf2
+00007FF726666128  call    memcmp
+00007FF72666612D  lea     rcx, unk_7FF72EB17240; Buf1
+00007FF726666134  mov     r8d, 17C4h; Size
+00007FF72666613A  xor     edx, edx; Buf2
+00007FF72666613C  call    memcmp
+00007FF726666141  lea     rcx, unk_7FF72EB18A10; Buf1
+00007FF726666148  mov     r8d, 374h; Size
+00007FF72666614E  xor     edx, edx; Buf2
+00007FF726666150  call    memcmp
+00007FF726666155  lea     rcx, unk_7FF72EB18D88; Buf1
+00007FF72666615C  mov     r8d, 17C4h; Size
+00007FF726666162  xor     edx, edx; Buf2
+00007FF726666164  call    memcmp
+00007FF726666169  lea     rcx, unk_7FF72EB1A558; Buf1
+00007FF726666170  mov     r8d, 374h; Size
+00007FF726666176  xor     edx, edx; Buf2
+00007FF726666178  call    memcmp
+00007FF72666617D  lea     rcx, unk_7FF72EB1A8D0; Buf1
+00007FF726666184  mov     r8d, 17C4h; Size
+00007FF72666618A  xor     edx, edx; Buf2
+00007FF72666618C  call    memcmp
+00007FF726666191  lea     rcx, unk_7FF72EB1C0A0; Buf1
+00007FF726666198  mov     r8d, 374h; Size
+00007FF72666619E  xor     edx, edx; Buf2
+00007FF7266661A0  call    memcmp
+00007FF7266661A5  lea     rcx, unk_7FF72EB1C418; Buf1
+00007FF7266661AC  mov     r8d, 17C4h; Size
+00007FF7266661B2  xor     edx, edx; Buf2
+00007FF7266661B4  call    memcmp
+00007FF7266661B9  lea     rcx, unk_7FF72EB1DBE8; Buf1
+00007FF7266661C0  mov     r8d, 374h; Size
+00007FF7266661C6  xor     edx, edx; Buf2
+00007FF7266661C8  call    memcmp
+00007FF7266661CD  lea     rcx, unk_7FF72EB1DF60; Buf1
+00007FF7266661D4  mov     r8d, 17C4h; Size
+00007FF7266661DA  xor     edx, edx; Buf2
+00007FF7266661DC  call    memcmp
+00007FF7266661E1  lea     rcx, unk_7FF72EB1F730; Buf1
+00007FF7266661E8  mov     r8d, 374h; Size
+00007FF7266661EE  xor     edx, edx; Buf2
+00007FF7266661F0  call    memcmp
+00007FF7266661F5  lea     rcx, unk_7FF72EB1FAA8; Buf1
+00007FF7266661FC  mov     r8d, 17C4h; Size
+00007FF726666202  xor     edx, edx; Buf2
+00007FF726666204  call    memcmp
+00007FF726666209  lea     rcx, unk_7FF72EB21278; Buf1
+00007FF726666210  mov     r8d, 374h; Size
+00007FF726666216  xor     edx, edx; Buf2
+00007FF726666218  call    memcmp
+00007FF72666621D  lea     rcx, unk_7FF72EB215F0; Buf1
+00007FF726666224  mov     r8d, 17C4h; Size
+00007FF72666622A  xor     edx, edx; Buf2
+00007FF72666622C  call    memcmp
+00007FF726666231  lea     rcx, unk_7FF72EB22DC0; Buf1
+00007FF726666238  mov     r8d, 374h; Size
+00007FF72666623E  xor     edx, edx; Buf2
+00007FF726666240  call    memcmp
+00007FF726666245  lea     rcx, unk_7FF72EB23138; Buf1
+00007FF72666624C  mov     r8d, 17C4h; Size
+00007FF726666252  xor     edx, edx; Buf2
+00007FF726666254  add     rsp, 28h
+00007FF726666258  jmp     memcmp
+

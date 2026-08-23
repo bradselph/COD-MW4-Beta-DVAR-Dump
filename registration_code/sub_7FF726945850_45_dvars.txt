@@ -1,0 +1,339 @@
+// sub_7FF726945850 @ rva 0x6D65850 - registers 45 dvars
+
+00007FF726945850  sub     rsp, 38h
+00007FF726945854  mov     rax, cs:__security_cookie
+00007FF72694585B  xor     rax, rsp
+00007FF72694585E  mov     [rsp+38h+var_8], rax
+00007FF726945863  lea     rcx, dword_7FF72ED2FDC0; Buf1
+00007FF72694586A  mov     r8d, 2B8Ch; Size
+00007FF726945870  xor     edx, edx; Buf2
+00007FF726945872  call    memcmp
+00007FF726945877  call    sub_7FF726945F00
+00007FF72694587C  lea     rdx, aCustom_0; "<custom>"
+00007FF726945883  lea     rcx, [rsp+38h+var_C]
+00007FF726945888  mov     r8d, 20h ; ' '
+00007FF72694588E  mov     r9b, 1
+00007FF726945891  call    sub_7FF72A2FA400
+00007FF726945896  mov     eax, [rsp+38h+var_C]
+00007FF72694589A  mov     cs:dword_7FF72ED32898, eax
+00007FF7269458A0  lea     rdx, aAlert; "alert"
+00007FF7269458A7  lea     rcx, [rsp+38h+var_C]
+00007FF7269458AC  mov     r8d, 20h ; ' '
+00007FF7269458B2  mov     r9b, 1
+00007FF7269458B5  call    sub_7FF72A2FA400
+00007FF7269458BA  mov     eax, [rsp+38h+var_C]
+00007FF7269458BE  mov     cs:dword_7FF72ED3289C, eax
+00007FF7269458C4  lea     rdx, aAmbush; "ambush"
+00007FF7269458CB  lea     rcx, [rsp+38h+var_C]
+00007FF7269458D0  mov     r8d, 20h ; ' '
+00007FF7269458D6  mov     r9b, 1
+00007FF7269458D9  call    sub_7FF72A2FA400
+00007FF7269458DE  mov     eax, [rsp+38h+var_C]
+00007FF7269458E2  mov     cs:dword_7FF72ED328A0, eax
+00007FF7269458E8  lea     rdx, aAmbushNodesOnl; "ambush_nodes_only"
+00007FF7269458EF  lea     rcx, [rsp+38h+var_C]
+00007FF7269458F4  mov     r8d, 20h ; ' '
+00007FF7269458FA  mov     r9b, 1
+00007FF7269458FD  call    sub_7FF72A2FA400
+00007FF726945902  mov     eax, [rsp+38h+var_C]
+00007FF726945906  mov     cs:dword_7FF72ED328A4, eax
+00007FF72694590C  lea     rdx, aAngleDeltas; "angle deltas"
+00007FF726945913  lea     rcx, [rsp+38h+var_C]
+00007FF726945918  mov     r8d, 20h ; ' '
+00007FF72694591E  mov     r9b, 1
+00007FF726945921  call    sub_7FF72A2FA400
+00007FF726945926  mov     eax, [rsp+38h+var_C]
+00007FF72694592A  mov     cs:dword_7FF72ED328A8, eax
+00007FF726945930  lea     rdx, aAsleep; "asleep"
+00007FF726945937  lea     rcx, [rsp+38h+var_C]
+00007FF72694593C  mov     r8d, 20h ; ' '
+00007FF726945942  mov     r9b, 1
+00007FF726945945  call    sub_7FF72A2FA400
+00007FF72694594A  mov     eax, [rsp+38h+var_C]
+00007FF72694594E  mov     cs:dword_7FF72ED328AC, eax
+00007FF726945954  lea     rdx, aBackwards; "backwards"
+00007FF72694595B  lea     rcx, [rsp+38h+var_C]
+00007FF726945960  mov     r8d, 20h ; ' '
+00007FF726945966  mov     r9b, 1
+00007FF726945969  call    sub_7FF72A2FA400
+00007FF72694596E  mov     eax, [rsp+38h+var_C]
+00007FF726945972  mov     cs:dword_7FF72ED328B0, eax
+00007FF726945978  lea     rdx, aCombat; "combat"
+00007FF72694597F  lea     rcx, [rsp+38h+var_C]
+00007FF726945984  mov     r8d, 20h ; ' '
+00007FF72694598A  mov     r9b, 1
+00007FF72694598D  call    sub_7FF72A2FA400
+00007FF726945992  mov     eax, [rsp+38h+var_C]
+00007FF726945996  mov     cs:dword_7FF72ED328B4, eax
+00007FF72694599C  lea     rdx, aCorner; "corner"
+00007FF7269459A3  lea     rcx, [rsp+38h+var_C]
+00007FF7269459A8  mov     r8d, 20h ; ' '
+00007FF7269459AE  mov     r9b, 1
+00007FF7269459B1  call    sub_7FF72A2FA400
+00007FF7269459B6  mov     eax, [rsp+38h+var_C]
+00007FF7269459BA  mov     cs:dword_7FF72ED328B8, eax
+00007FF7269459C0  lea     rdx, aCover; "cover"
+00007FF7269459C7  lea     rcx, [rsp+38h+var_C]
+00007FF7269459CC  mov     r8d, 20h ; ' '
+00007FF7269459D2  mov     r9b, 1
+00007FF7269459D5  call    sub_7FF72A2FA400
+00007FF7269459DA  mov     eax, [rsp+38h+var_C]
+00007FF7269459DE  mov     cs:dword_7FF72ED328BC, eax
+00007FF7269459E4  lea     rdx, aCover3d; "cover3d"
+00007FF7269459EB  lea     rcx, [rsp+38h+var_C]
+00007FF7269459F0  mov     r8d, 20h ; ' '
+00007FF7269459F6  mov     r9b, 1
+00007FF7269459F9  call    sub_7FF72A2FA400
+00007FF7269459FE  mov     eax, [rsp+38h+var_C]
+00007FF726945A02  mov     cs:dword_7FF72ED328C0, eax
+00007FF726945A08  lea     rdx, aDamageNotdone; "damage_notdone"
+00007FF726945A0F  lea     rcx, [rsp+38h+var_C]
+00007FF726945A14  mov     r8d, 20h ; ' '
+00007FF726945A1A  mov     r9b, 1
+00007FF726945A1D  call    sub_7FF72A2FA400
+00007FF726945A22  mov     eax, [rsp+38h+var_C]
+00007FF726945A26  mov     cs:dword_7FF72ED328C4, eax
+00007FF726945A2C  lea     rdx, aDeathplant; "deathplant"
+00007FF726945A33  lea     rcx, [rsp+38h+var_C]
+00007FF726945A38  mov     r8d, 20h ; ' '
+00007FF726945A3E  mov     r9b, 1
+00007FF726945A41  call    sub_7FF72A2FA400
+00007FF726945A46  mov     eax, [rsp+38h+var_C]
+00007FF726945A4A  mov     cs:dword_7FF72ED328C8, eax
+00007FF726945A50  lea     rdx, aFaceAngle; "face angle"
+00007FF726945A57  lea     rcx, [rsp+38h+var_C]
+00007FF726945A5C  mov     r8d, 20h ; ' '
+00007FF726945A62  mov     r9b, 1
+00007FF726945A65  call    sub_7FF72A2FA400
+00007FF726945A6A  mov     eax, [rsp+38h+var_C]
+00007FF726945A6E  mov     cs:dword_7FF72ED328CC, eax
+00007FF726945A74  lea     rdx, aFaceAngle3d; "face angle 3d"
+00007FF726945A7B  lea     rcx, [rsp+38h+var_C]
+00007FF726945A80  mov     r8d, 20h ; ' '
+00007FF726945A86  mov     r9b, 1
+00007FF726945A89  call    sub_7FF72A2FA400
+00007FF726945A8E  mov     eax, [rsp+38h+var_C]
+00007FF726945A92  mov     cs:dword_7FF72ED328D0, eax
+00007FF726945A98  lea     rdx, aFaceCurrent; "face current"
+00007FF726945A9F  lea     rcx, [rsp+38h+var_C]
+00007FF726945AA4  mov     r8d, 20h ; ' '
+00007FF726945AAA  mov     r9b, 1
+00007FF726945AAD  call    sub_7FF72A2FA400
+00007FF726945AB2  mov     eax, [rsp+38h+var_C]
+00007FF726945AB6  mov     cs:dword_7FF72ED328D4, eax
+00007FF726945ABC  lea     rdx, aFaceDirection; "face direction"
+00007FF726945AC3  lea     rcx, [rsp+38h+var_C]
+00007FF726945AC8  mov     r8d, 20h ; ' '
+00007FF726945ACE  mov     r9b, 1
+00007FF726945AD1  call    sub_7FF72A2FA400
+00007FF726945AD6  mov     eax, [rsp+38h+var_C]
+00007FF726945ADA  mov     cs:dword_7FF72ED328D8, eax
+00007FF726945AE0  lea     rdx, aFaceGoal; "face goal"
+00007FF726945AE7  lea     rcx, [rsp+38h+var_C]
+00007FF726945AEC  mov     r8d, 20h ; ' '
+00007FF726945AF2  mov     r9b, 1
+00007FF726945AF5  call    sub_7FF72A2FA400
+00007FF726945AFA  mov     eax, [rsp+38h+var_C]
+00007FF726945AFE  mov     cs:dword_7FF72ED328DC, eax
+00007FF726945B04  lea     rdx, aFacePoint; "face point"
+00007FF726945B0B  lea     rcx, [rsp+38h+var_C]
+00007FF726945B10  mov     r8d, 20h ; ' '
+00007FF726945B16  mov     r9b, 1
+00007FF726945B19  call    sub_7FF72A2FA400
+00007FF726945B1E  mov     eax, [rsp+38h+var_C]
+00007FF726945B22  mov     cs:dword_7FF72ED328E0, eax
+00007FF726945B28  lea     rdx, aInfoPlayerStar; "info_player_start"
+00007FF726945B2F  lea     rcx, [rsp+38h+var_C]
+00007FF726945B34  mov     r8d, 20h ; ' '
+00007FF726945B3A  mov     r9b, 1
+00007FF726945B3D  call    sub_7FF72A2FA400
+00007FF726945B42  mov     eax, [rsp+38h+var_C]
+00007FF726945B46  mov     cs:dword_7FF72ED328E4, eax
+00007FF726945B4C  lea     rdx, aInfiniteEnergy; "infinite energy"
+00007FF726945B53  lea     rcx, [rsp+38h+var_C]
+00007FF726945B58  mov     r8d, 20h ; ' '
+00007FF726945B5E  mov     r9b, 1
+00007FF726945B61  call    sub_7FF72A2FA400
+00007FF726945B66  mov     eax, [rsp+38h+var_C]
+00007FF726945B6A  mov     cs:dword_7FF72ED328E8, eax
+00007FF726945B70  lea     rdx, aObstacle; "obstacle"
+00007FF726945B77  lea     rcx, [rsp+38h+var_C]
+00007FF726945B7C  mov     r8d, 20h ; ' '
+00007FF726945B82  mov     r9b, 1
+00007FF726945B85  call    sub_7FF72A2FA400
+00007FF726945B8A  mov     eax, [rsp+38h+var_C]
+00007FF726945B8E  mov     cs:dword_7FF72ED328EC, eax
+00007FF726945B94  lea     rdx, aNoCover; "no_cover"
+00007FF726945B9B  lea     rcx, [rsp+38h+var_C]
+00007FF726945BA0  mov     r8d, 20h ; ' '
+00007FF726945BA6  mov     r9b, 1
+00007FF726945BA9  call    sub_7FF72A2FA400
+00007FF726945BAE  mov     eax, [rsp+38h+var_C]
+00007FF726945BB2  mov     cs:dword_7FF72ED328F0, eax
+00007FF726945BB8  lea     rdx, aNogravity; "nogravity"
+00007FF726945BBF  lea     rcx, [rsp+38h+var_C]
+00007FF726945BC4  mov     r8d, 20h ; ' '
+00007FF726945BCA  mov     r9b, 1
+00007FF726945BCD  call    sub_7FF72A2FA400
+00007FF726945BD2  mov     eax, [rsp+38h+var_C]
+00007FF726945BD6  mov     cs:dword_7FF72ED328F4, eax
+00007FF726945BDC  lea     rdx, aPhysicsDrift; "physics_drift"
+00007FF726945BE3  lea     rcx, [rsp+38h+var_C]
+00007FF726945BE8  mov     r8d, 20h ; ' '
+00007FF726945BEE  mov     r9b, 1
+00007FF726945BF1  call    sub_7FF72A2FA400
+00007FF726945BF6  mov     eax, [rsp+38h+var_C]
+00007FF726945BFA  mov     cs:dword_7FF72ED328F8, eax
+00007FF726945C00  lea     rdx, aNoncombat; "noncombat"
+00007FF726945C07  lea     rcx, [rsp+38h+var_C]
+00007FF726945C0C  mov     r8d, 20h ; ' '
+00007FF726945C12  mov     r9b, 1
+00007FF726945C15  call    sub_7FF72A2FA400
+00007FF726945C1A  mov     eax, [rsp+38h+var_C]
+00007FF726945C1E  mov     cs:dword_7FF72ED328FC, eax
+00007FF726945C24  lea     rdx, aNophysics; "nophysics"
+00007FF726945C2B  lea     rcx, [rsp+38h+var_C]
+00007FF726945C30  mov     r8d, 20h ; ' '
+00007FF726945C36  mov     r9b, 1
+00007FF726945C39  call    sub_7FF72A2FA400
+00007FF726945C3E  mov     eax, [rsp+38h+var_C]
+00007FF726945C42  mov     cs:dword_7FF72ED32900, eax
+00007FF726945C48  lea     rdx, aStop; "stop"
+00007FF726945C4F  lea     rcx, [rsp+38h+var_C]
+00007FF726945C54  mov     r8d, 20h ; ' '
+00007FF726945C5A  mov     r9b, 1
+00007FF726945C5D  call    sub_7FF72A2FA400
+00007FF726945C62  mov     eax, [rsp+38h+var_C]
+00007FF726945C66  mov     cs:dword_7FF72ED32904, eax
+00007FF726945C6C  lea     rdx, aTraverseExtern; "traverse_external"
+00007FF726945C73  lea     rcx, [rsp+38h+var_C]
+00007FF726945C78  mov     r8d, 20h ; ' '
+00007FF726945C7E  mov     r9b, 1
+00007FF726945C81  call    sub_7FF72A2FA400
+00007FF726945C86  mov     eax, [rsp+38h+var_C]
+00007FF726945C8A  mov     cs:dword_7FF72ED32908, eax
+00007FF726945C90  lea     rdx, aWorld_0; "world"
+00007FF726945C97  lea     rcx, [rsp+38h+var_C]
+00007FF726945C9C  mov     r8d, 20h ; ' '
+00007FF726945CA2  mov     r9b, 1
+00007FF726945CA5  call    sub_7FF72A2FA400
+00007FF726945CAA  mov     eax, [rsp+38h+var_C]
+00007FF726945CAE  mov     cs:dword_7FF72ED3290C, eax
+00007FF726945CB4  lea     rdx, aZonlyPhysics; "zonly_physics"
+00007FF726945CBB  lea     rcx, [rsp+38h+var_C]
+00007FF726945CC0  mov     r8d, 20h ; ' '
+00007FF726945CC6  mov     r9b, 1
+00007FF726945CC9  call    sub_7FF72A2FA400
+00007FF726945CCE  mov     eax, [rsp+38h+var_C]
+00007FF726945CD2  mov     cs:dword_7FF72ED32910, eax
+00007FF726945CD8  lea     rdx, aDown; "down"
+00007FF726945CDF  lea     rcx, [rsp+38h+var_C]
+00007FF726945CE4  mov     r8d, 20h ; ' '
+00007FF726945CEA  mov     r9b, 1
+00007FF726945CED  call    sub_7FF72A2FA400
+00007FF726945CF2  mov     eax, [rsp+38h+var_C]
+00007FF726945CF6  mov     cs:dword_7FF72ED32914, eax
+00007FF726945CFC  lea     rdx, aLeanyaw; "leanyaw"
+00007FF726945D03  lea     rcx, [rsp+38h+var_C]
+00007FF726945D08  mov     r8d, 20h ; ' '
+00007FF726945D0E  mov     r9b, 1
+00007FF726945D11  call    sub_7FF72A2FA400
+00007FF726945D16  mov     eax, [rsp+38h+var_C]
+00007FF726945D1A  mov     cs:dword_7FF72ED32918, eax
+00007FF726945D20  lea     rdx, aLook; "look"
+00007FF726945D27  lea     rcx, [rsp+38h+var_C]
+00007FF726945D2C  mov     r8d, 20h ; ' '
+00007FF726945D32  mov     r9b, 1
+00007FF726945D35  call    sub_7FF72A2FA400
+00007FF726945D3A  mov     eax, [rsp+38h+var_C]
+00007FF726945D3E  mov     cs:dword_7FF72ED3291C, eax
+00007FF726945D44  lea     rdx, aAddmoverveltop; "addmoverveltoprojectiles"
+00007FF726945D4B  lea     rcx, [rsp+38h+var_C]
+00007FF726945D50  mov     r8d, 20h ; ' '
+00007FF726945D56  mov     r9b, 1
+00007FF726945D59  call    sub_7FF72A2FA400
+00007FF726945D5E  mov     eax, [rsp+38h+var_C]
+00007FF726945D62  mov     cs:dword_7FF72ED32920, eax
+00007FF726945D68  lea     rdx, aAddmoverdrawon; "addmoverdrawonradialsensor"
+00007FF726945D6F  lea     rcx, [rsp+38h+var_C]
+00007FF726945D74  mov     r8d, 20h ; ' '
+00007FF726945D7A  mov     r9b, 1
+00007FF726945D7D  call    sub_7FF72A2FA400
+00007FF726945D82  mov     eax, [rsp+38h+var_C]
+00007FF726945D86  mov     cs:dword_7FF72ED32924, eax
+00007FF726945D8C  lea     rdx, aSharpTurn; "sharp_turn"
+00007FF726945D93  lea     rcx, [rsp+38h+var_C]
+00007FF726945D98  mov     r8d, 20h ; ' '
+00007FF726945D9E  mov     r9b, 1
+00007FF726945DA1  call    sub_7FF72A2FA400
+00007FF726945DA6  mov     eax, [rsp+38h+var_C]
+00007FF726945DAA  mov     cs:dword_7FF72ED32928, eax
+00007FF726945DB0  lea     rdx, aDurationNone; "duration_none"
+00007FF726945DB7  lea     rcx, [rsp+38h+var_C]
+00007FF726945DBC  mov     r8d, 20h ; ' '
+00007FF726945DC2  mov     r9b, 1
+00007FF726945DC5  call    sub_7FF72A2FA400
+00007FF726945DCA  mov     eax, [rsp+38h+var_C]
+00007FF726945DCE  mov     cs:dword_7FF72ED3292C, eax
+00007FF726945DD4  lea     rdx, aDurationShort; "duration_short"
+00007FF726945DDB  lea     rcx, [rsp+38h+var_C]
+00007FF726945DE0  mov     r8d, 20h ; ' '
+00007FF726945DE6  mov     r9b, 1
+00007FF726945DE9  call    sub_7FF72A2FA400
+00007FF726945DEE  mov     eax, [rsp+38h+var_C]
+00007FF726945DF2  mov     cs:dword_7FF72ED32930, eax
+00007FF726945DF8  lea     rdx, aDurationMedium; "duration_medium"
+00007FF726945DFF  lea     rcx, [rsp+38h+var_C]
+00007FF726945E04  mov     r8d, 20h ; ' '
+00007FF726945E0A  mov     r9b, 1
+00007FF726945E0D  call    sub_7FF72A2FA400
+00007FF726945E12  mov     eax, [rsp+38h+var_C]
+00007FF726945E16  mov     cs:dword_7FF72ED32934, eax
+00007FF726945E1C  lea     rdx, aDurationLong; "duration_long"
+00007FF726945E23  lea     rcx, [rsp+38h+var_C]
+00007FF726945E28  mov     r8d, 20h ; ' '
+00007FF726945E2E  mov     r9b, 1
+00007FF726945E31  call    sub_7FF72A2FA400
+00007FF726945E36  mov     eax, [rsp+38h+var_C]
+00007FF726945E3A  mov     cs:dword_7FF72ED32938, eax
+00007FF726945E40  lea     rdx, aJumping; "jumping"
+00007FF726945E47  lea     rcx, [rsp+38h+var_C]
+00007FF726945E4C  mov     r8d, 20h ; ' '
+00007FF726945E52  mov     r9b, 1
+00007FF726945E55  call    sub_7FF72A2FA400
+00007FF726945E5A  mov     eax, [rsp+38h+var_C]
+00007FF726945E5E  mov     cs:dword_7FF72ED3293C, eax
+00007FF726945E64  lea     rdx, aLock; "lock"
+00007FF726945E6B  lea     rcx, [rsp+38h+var_C]
+00007FF726945E70  mov     r8d, 20h ; ' '
+00007FF726945E76  mov     r9b, 1
+00007FF726945E79  call    sub_7FF72A2FA400
+00007FF726945E7E  mov     eax, [rsp+38h+var_C]
+00007FF726945E82  mov     cs:dword_7FF72ED32940, eax
+00007FF726945E88  lea     rdx, aLockRelative; "lock_relative"
+00007FF726945E8F  lea     rcx, [rsp+38h+var_C]
+00007FF726945E94  mov     r8d, 20h ; ' '
+00007FF726945E9A  mov     r9b, 1
+00007FF726945E9D  call    sub_7FF72A2FA400
+00007FF726945EA2  mov     eax, [rsp+38h+var_C]
+00007FF726945EA6  mov     cs:dword_7FF72ED32944, eax
+00007FF726945EAC  lea     rdx, aInterpolate; "interpolate"
+00007FF726945EB3  lea     rcx, [rsp+38h+var_C]
+00007FF726945EB8  mov     r8d, 20h ; ' '
+00007FF726945EBE  mov     r9b, 1
+00007FF726945EC1  call    sub_7FF72A2FA400
+00007FF726945EC6  mov     eax, [rsp+38h+var_C]
+00007FF726945ECA  mov     cs:dword_7FF72ED32948, eax
+00007FF726945ED0  call    sub_7FF72695B000
+00007FF726945ED5  mov     rax, [rsp+38h+var_8]
+00007FF726945EDA  xor     rax, rsp
+00007FF726945EDD  mov     rcx, cs:__security_cookie
+00007FF726945EE4  cmp     rcx, rax
+00007FF726945EE7  jnz     short loc_7FF726945EEE
+00007FF726945EE9  add     rsp, 38h
+00007FF726945EED  retn
+00007FF726945EEE  mov     rcx, [rsp+38h+var_8]
+00007FF726945EF3  xor     rcx, rsp; StackCookie
+00007FF726945EF6  call    __security_check_cookie
+00007FF726945EFB  int     3; Trap to Debugger
+

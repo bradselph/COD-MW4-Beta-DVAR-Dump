@@ -1,0 +1,41 @@
+00007FF72BF7BFD0  mov     r10, rdx
+00007FF72BF7BFD3  mov     r9, rcx
+00007FF72BF7BFD6  test    rcx, rcx
+00007FF72BF7BFD9  jz      short loc_7FF72BF7C037
+00007FF72BF7BFDB  test    rdx, rdx
+00007FF72BF7BFDE  jz      short loc_7FF72BF7C047
+00007FF72BF7BFE0  cmp     byte ptr [rcx], 0
+00007FF72BF7BFE3  lea     r11, unk_7FF72C60DAA0
+00007FF72BF7BFEA  jz      short loc_7FF72BF7C01B
+00007FF72BF7BFEC  nop     dword ptr [rax+00h]
+00007FF72BF7BFF0  movzx   eax, byte ptr [r10]
+00007FF72BF7BFF4  test    al, al
+00007FF72BF7BFF6  jz      short loc_7FF72BF7C01B
+00007FF72BF7BFF8  test    r8, r8
+00007FF72BF7BFFB  jz      short loc_7FF72BF7C041
+00007FF72BF7BFFD  movzx   ecx, byte ptr [r9]
+00007FF72BF7C001  movzx   eax, byte ptr [rax+r11]
+00007FF72BF7C006  cmp     [rcx+r11], al
+00007FF72BF7C00A  jnz     short loc_7FF72BF7C047
+00007FF72BF7C00C  inc     r9
+00007FF72BF7C00F  dec     r8
+00007FF72BF7C012  inc     r10
+00007FF72BF7C015  cmp     byte ptr [r9], 0
+00007FF72BF7C019  jnz     short loc_7FF72BF7BFF0
+00007FF72BF7C01B  test    r8, r8
+00007FF72BF7C01E  jz      short loc_7FF72BF7C041
+00007FF72BF7C020  movzx   ecx, byte ptr [r10]
+00007FF72BF7C024  xor     eax, eax
+00007FF72BF7C026  movzx   edx, byte ptr [r9]
+00007FF72BF7C02A  movzx   ecx, byte ptr [rcx+r11]
+00007FF72BF7C02F  cmp     [rdx+r11], cl
+00007FF72BF7C033  setz    al
+00007FF72BF7C036  retn
+00007FF72BF7C037  test    rdx, rdx
+00007FF72BF7C03A  jnz     short loc_7FF72BF7C047
+00007FF72BF7C03C  test    r8, r8
+00007FF72BF7C03F  jz      short loc_7FF72BF7C047
+00007FF72BF7C041  mov     eax, 1
+00007FF72BF7C046  retn
+00007FF72BF7C047  xor     eax, eax
+00007FF72BF7C049  retn

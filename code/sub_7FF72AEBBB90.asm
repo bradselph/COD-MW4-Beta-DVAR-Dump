@@ -1,0 +1,64 @@
+00007FF72AEBBB90  push    rsi
+00007FF72AEBBB91  push    rdi
+00007FF72AEBBB92  sub     rsp, 28h
+00007FF72AEBBB96  mov     rax, [rsp+38h]
+00007FF72AEBBB9B  lea     r8, __ImageBase
+00007FF72AEBBBA2  cmp     rax, r8
+00007FF72AEBBBA5  setb    r9b
+00007FF72AEBBBA9  add     r8, 20000000h
+00007FF72AEBBBB0  cmp     rax, r8
+00007FF72AEBBBB3  setnbe  r8b
+00007FF72AEBBBB7  or      r8b, r9b
+00007FF72AEBBBBA  jnz     loc_7FF72AEBBC4F
+00007FF72AEBBBC0  cmp     byte ptr [rax-5], 0E8h
+00007FF72AEBBBC4  jz      short loc_7FF72AEBBBE4
+00007FF72AEBBBC6  cmp     byte ptr [rax-2], 0FFh
+00007FF72AEBBBCA  jz      short loc_7FF72AEBBBE4
+00007FF72AEBBBCC  cmp     byte ptr [rax-3], 0FFh
+00007FF72AEBBBD0  jz      short loc_7FF72AEBBBE4
+00007FF72AEBBBD2  cmp     byte ptr [rax-4], 0FFh
+00007FF72AEBBBD6  jz      short loc_7FF72AEBBBE4
+00007FF72AEBBBD8  cmp     byte ptr [rax-6], 0FFh
+00007FF72AEBBBDC  jz      short loc_7FF72AEBBBE4
+00007FF72AEBBBDE  cmp     byte ptr [rax-7], 0FFh
+00007FF72AEBBBE2  jnz     short loc_7FF72AEBBC4F
+00007FF72AEBBBE4  test    rdx, rdx
+00007FF72AEBBBE7  jz      short loc_7FF72AEBBC32
+00007FF72AEBBBE9  mov     rsi, rcx
+00007FF72AEBBBEC  mov     rax, [rcx+18h]
+00007FF72AEBBBF0  mov     rcx, [rax+120h]
+00007FF72AEBBBF7  cmp     rcx, [rax+128h]
+00007FF72AEBBBFE  jnb     short loc_7FF72AEBBC61
+00007FF72AEBBC00  mov     rcx, rdx; Destination
+00007FF72AEBBC03  mov     rdi, rdx
+00007FF72AEBBC06  call    strcpy
+00007FF72AEBBC0B  mov     rcx, rsi
+00007FF72AEBBC0E  mov     rdx, rdi
+00007FF72AEBBC11  mov     r8, rax
+00007FF72AEBBC14  call    sub_7FF72AE467B0
+00007FF72AEBBC19  mov     rcx, rsi
+00007FF72AEBBC1C  mov     rdx, [rsi+38h]
+00007FF72AEBBC20  mov     r8, 0FFFD800000000000h
+00007FF72AEBBC2A  or      r8, rax
+00007FF72AEBBC2D  mov     [rdx], r8
+00007FF72AEBBC30  jmp     short loc_7FF72AEBBC3D
+00007FF72AEBBC32  mov     rax, [rcx+38h]
+00007FF72AEBBC36  mov     qword ptr [rax], 0FFFFFFFFFFFFFFFFh
+00007FF72AEBBC3D  mov     rax, [rcx+38h]
+00007FF72AEBBC41  add     rax, 8
+00007FF72AEBBC45  mov     [rcx+38h], rax
+00007FF72AEBBC49  cmp     rax, [rcx+28h]
+00007FF72AEBBC4D  jnb     short loc_7FF72AEBBC56
+00007FF72AEBBC4F  add     rsp, 28h
+00007FF72AEBBC53  pop     rdi
+00007FF72AEBBC54  pop     rsi
+00007FF72AEBBC55  retn
+00007FF72AEBBC56  add     rsp, 28h
+00007FF72AEBBC5A  pop     rdi
+00007FF72AEBBC5B  pop     rsi
+00007FF72AEBBC5C  jmp     sub_7FF72AE40720
+00007FF72AEBBC61  mov     rcx, rsi
+00007FF72AEBBC64  mov     rdi, rdx
+00007FF72AEBBC67  call    sub_7FF72AE3E7A0
+00007FF72AEBBC6C  mov     rdx, rdi
+00007FF72AEBBC6F  jmp     short loc_7FF72AEBBC00

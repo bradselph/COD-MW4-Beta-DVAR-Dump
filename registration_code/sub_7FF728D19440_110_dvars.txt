@@ -1,0 +1,2581 @@
+// sub_7FF728D19440 @ rva 0x9139440 - registers 110 dvars
+
+00007FF728D19440  push    r14
+00007FF728D19442  push    rsi
+00007FF728D19443  push    rdi
+00007FF728D19444  push    rbx
+00007FF728D19445  sub     rsp, 48h
+00007FF728D19449  mov     cs:word_7FF7318C5740, 0
+00007FF728D19452  lea     rax, String
+00007FF728D19459  mov     cs:off_7FF7318C5748, rax
+00007FF728D19460  xor     eax, eax
+00007FF728D19462  vcvtsi2ss xmm0, xmm5, eax
+00007FF728D19466  lea     rax, aName; "name"
+00007FF728D1946D  mov     cs:off_7FF7318C5750, rax; "name"
+00007FF728D19474  mov     cs:qword_7FF7318C5758, 0
+00007FF728D1947F  mov     cs:word_7FF7318C5760, 0E01h
+00007FF728D19488  mov     cs:qword_7FF7318C5764, 0
+00007FF728D19493  mov     cs:dword_7FF7318C576C, 0
+00007FF728D1949D  vmovss  cs:dword_7FF7318C5770, xmm0
+00007FF728D194A5  mov     cs:qword_7FF7318C5778, 0
+00007FF728D194B0  mov     cs:word_7FF7318C5780, 0
+00007FF728D194B9  lea     rax, aErrorClienterr; "Error:ClientError:Forbidden:ACLError"
+00007FF728D194C0  mov     cs:off_7FF7318C5790, rax; "Error:ClientError:Forbidden:ACLError"
+00007FF728D194C7  mov     cs:dword_7FF7318C5798, 4E21h
+00007FF728D194D1  lea     rax, aErrorClienterr_0; "Error:ClientError:BadRequest:ObjectTooB"...
+00007FF728D194D8  mov     cs:off_7FF7318C57A0, rax; "Error:ClientError:BadRequest:ObjectTooB"...
+00007FF728D194DF  mov     cs:dword_7FF7318C57A8, 4E23h
+00007FF728D194E9  lea     rax, aErrorClienterr_1; "Error:ClientError:BadRequest:ObjectTooB"...
+00007FF728D194F0  mov     cs:off_7FF7318C57B0, rax; "Error:ClientError:BadRequest:ObjectTooB"...
+00007FF728D194F7  mov     cs:dword_7FF7318C57B8, 4E24h
+00007FF728D19501  lea     rax, aErrorClienterr_2; "Error:ClientError:NotFound"
+00007FF728D19508  mov     cs:off_7FF7318C57C0, rax; "Error:ClientError:NotFound"
+00007FF728D1950F  mov     cs:dword_7FF7318C57C8, 4E20h
+00007FF728D19519  lea     rax, aErrorClienterr_3; "Error:ClientError:Forbidden:SubjectNotP"...
+00007FF728D19520  mov     cs:off_7FF7318C57D0, rax; "Error:ClientError:Forbidden:SubjectNotP"...
+00007FF728D19527  mov     cs:dword_7FF7318C57D8, 4E21h
+00007FF728D19531  lea     rax, aErrorClienterr_4; "Error:ClientError:BadRequest:UserObject"...
+00007FF728D19538  mov     cs:off_7FF7318C57E0, rax; "Error:ClientError:BadRequest:UserObject"...
+00007FF728D1953F  mov     cs:dword_7FF7318C57E8, 4E87h
+00007FF728D19549  mov     cs:qword_7FF7318C57F0, 0
+00007FF728D19554  lea     rax, aErrorClienterr_5; "Error:ClientError:BadRequest:MissingReq"...
+00007FF728D1955B  mov     cs:off_7FF7318C5800, rax; "Error:ClientError:BadRequest:MissingReq"...
+00007FF728D19562  mov     cs:dword_7FF7318C5808, 1F8Ah
+00007FF728D1956C  lea     rax, aErrorClienterr_6; "Error:ClientError:BadRequest:MissingReq"...
+00007FF728D19573  mov     cs:off_7FF7318C5810, rax; "Error:ClientError:BadRequest:MissingReq"...
+00007FF728D1957A  mov     cs:dword_7FF7318C5818, 1F8Bh
+00007FF728D19584  lea     rax, aErrorClienterr_7; "Error:ClientError:BadRequest:MissingReq"...
+00007FF728D1958B  mov     cs:off_7FF7318C5820, rax; "Error:ClientError:BadRequest:MissingReq"...
+00007FF728D19592  mov     cs:dword_7FF7318C5828, 1F8Ch
+00007FF728D1959C  lea     rax, aErrorClienterr_8; "Error:ClientError:BadRequest:Insufficie"...
+00007FF728D195A3  mov     cs:off_7FF7318C5830, rax; "Error:ClientError:BadRequest:Insufficie"...
+00007FF728D195AA  mov     cs:dword_7FF7318C5838, 1F6Ah
+00007FF728D195B4  lea     rax, aErrorClienterr_9; "Error:ClientError:BadRequest:Insufficie"...
+00007FF728D195BB  mov     cs:off_7FF7318C5840, rax; "Error:ClientError:BadRequest:Insufficie"...
+00007FF728D195C2  mov     cs:dword_7FF7318C5848, 1F47h
+00007FF728D195CC  lea     rax, aErrorClienterr_10; "Error:ClientError:BadRequest:ExceededIt"...
+00007FF728D195D3  mov     cs:off_7FF7318C5850, rax; "Error:ClientError:BadRequest:ExceededIt"...
+00007FF728D195DA  mov     cs:dword_7FF7318C5858, 1F69h
+00007FF728D195E4  lea     rax, aErrorClienterr_11; "Error:ClientError:BadRequest:ItemAlread"...
+00007FF728D195EB  mov     cs:off_7FF7318C5860, rax; "Error:ClientError:BadRequest:ItemAlread"...
+00007FF728D195F2  mov     cs:dword_7FF7318C5868, 1F97h
+00007FF728D195FC  lea     rax, aErrorClienterr_12; "Error:ClientError:BadRequest:ExceededIt"...
+00007FF728D19603  mov     cs:off_7FF7318C5870, rax; "Error:ClientError:BadRequest:ExceededIt"...
+00007FF728D1960A  mov     cs:dword_7FF7318C5878, 1F98h
+00007FF728D19614  lea     rax, aErrorClienterr_13; "Error:ClientError:DailyGiftLimitReached"
+00007FF728D1961B  mov     cs:off_7FF7318C5880, rax; "Error:ClientError:DailyGiftLimitReached"
+00007FF728D19622  mov     cs:dword_7FF7318C5888, 41A1h
+00007FF728D1962C  lea     rax, aErrorClienterr_14; "Error:ClientError:WeeklyGiftLimitReache"...
+00007FF728D19633  mov     cs:off_7FF7318C5890, rax; "Error:ClientError:WeeklyGiftLimitReache"...
+00007FF728D1963A  mov     cs:dword_7FF7318C5898, 41A2h
+00007FF728D19644  lea     rax, aErrorClienterr_15; "Error:ClientError:maxQuantityExceeded"
+00007FF728D1964B  mov     cs:off_7FF7318C58A0, rax; "Error:ClientError:maxQuantityExceeded"
+00007FF728D19652  mov     cs:dword_7FF7318C58A8, 41A3h
+00007FF728D1965C  mov     cs:dword_7FF7318C58B0, 3EFFFFFFh
+00007FF728D19666  mov     r8, 5803072E0AA16538h
+00007FF728D19670  mov     [rsp+68h+var_30], r8
+00007FF728D19675  mov     rcx, [rsp+68h+var_30]
+00007FF728D1967A  mov     rax, 0B5E4AF7363E40F76h
+00007FF728D19684  add     rcx, rax
+00007FF728D19687  mov     [rsp+68h+var_28], rcx
+00007FF728D1968C  mov     rcx, [rsp+68h+var_28]
+00007FF728D19691  mov     rdx, 43F0AA4C12EEEA35h
+00007FF728D1969B  and     rcx, rdx
+00007FF728D1969E  mov     r10, 42808A4002E00A05h
+00007FF728D196A8  xor     r10, rcx
+00007FF728D196AB  mov     [rsp+68h+var_30], r8
+00007FF728D196B0  mov     rcx, [rsp+68h+var_30]
+00007FF728D196B5  add     rcx, rax
+00007FF728D196B8  mov     [rsp+68h+var_28], rcx
+00007FF728D196BD  mov     rcx, [rsp+68h+var_28]
+00007FF728D196C2  mov     r11, 0BC0F55B3ED1115CAh
+00007FF728D196CC  and     r11, rcx
+00007FF728D196CF  mov     r9, 0C3F1AE6CF6EEEF3Dh
+00007FF728D196D9  xor     r9, r11
+00007FF728D196DC  add     r9, r10
+00007FF728D196DF  mov     [rsp+68h+var_30], r8
+00007FF728D196E4  mov     rcx, [rsp+68h+var_30]
+00007FF728D196E9  add     rcx, rax
+00007FF728D196EC  mov     [rsp+68h+var_28], rcx
+00007FF728D196F1  mov     rcx, [rsp+68h+var_28]
+00007FF728D196F6  not     ecx
+00007FF728D196F8  mov     [rsp+68h+var_30], r8
+00007FF728D196FD  mov     r10, [rsp+68h+var_30]
+00007FF728D19702  add     r10, rax
+00007FF728D19705  mov     [rsp+68h+var_28], r10
+00007FF728D1970A  mov     rsi, [rsp+68h+var_28]
+00007FF728D1970F  or      esi, 2
+00007FF728D19712  add     esi, ecx
+00007FF728D19714  and     esi, 2
+00007FF728D19717  mov     [rsp+68h+var_30], r8
+00007FF728D1971C  mov     rcx, [rsp+68h+var_30]
+00007FF728D19721  add     rcx, rax
+00007FF728D19724  mov     [rsp+68h+var_28], rcx
+00007FF728D19729  mov     r10, [rsp+68h+var_28]
+00007FF728D1972E  mov     rcx, 0C2818E60E6E00F0Dh
+00007FF728D19738  xor     r10, rcx
+00007FF728D1973B  lea     rdi, [r10+rdx]
+00007FF728D1973F  inc     rdi
+00007FF728D19742  mov     [rsp+68h+var_30], r8
+00007FF728D19747  mov     r10, [rsp+68h+var_30]
+00007FF728D1974C  add     r10, rax
+00007FF728D1974F  mov     [rsp+68h+var_28], r10
+00007FF728D19754  mov     r10, [rsp+68h+var_28]
+00007FF728D19759  and     r10, rdx
+00007FF728D1975C  mov     r11, 0BD7F75BFFD1FF5FAh
+00007FF728D19766  xor     r10, r11
+00007FF728D19769  add     r10, rdi
+00007FF728D1976C  or      r10, 2
+00007FF728D19770  imul    r10, rsi
+00007FF728D19774  mov     [rsp+68h+var_30], r8
+00007FF728D19779  mov     rsi, [rsp+68h+var_30]
+00007FF728D1977E  add     rsi, rax
+00007FF728D19781  mov     [rsp+68h+var_28], rsi
+00007FF728D19786  mov     rdi, [rsp+68h+var_28]
+00007FF728D1978B  not     edi
+00007FF728D1978D  mov     [rsp+68h+var_30], r8
+00007FF728D19792  mov     rsi, [rsp+68h+var_30]
+00007FF728D19797  add     rsi, rax
+00007FF728D1979A  mov     [rsp+68h+var_28], rsi
+00007FF728D1979F  mov     rsi, [rsp+68h+var_28]
+00007FF728D197A4  or      esi, 2
+00007FF728D197A7  add     esi, edi
+00007FF728D197A9  or      rsi, 0FFFFFFFFFFFFFFFDh
+00007FF728D197AD  inc     rsi
+00007FF728D197B0  mov     [rsp+68h+var_30], r8
+00007FF728D197B5  mov     rdi, [rsp+68h+var_30]
+00007FF728D197BA  add     rdi, rax
+00007FF728D197BD  mov     [rsp+68h+var_28], rdi
+00007FF728D197C2  mov     rdi, [rsp+68h+var_28]
+00007FF728D197C7  xor     rdi, rcx
+00007FF728D197CA  add     rdi, rdx
+00007FF728D197CD  inc     rdi
+00007FF728D197D0  mov     [rsp+68h+var_30], r8
+00007FF728D197D5  mov     rbx, [rsp+68h+var_30]
+00007FF728D197DA  add     rbx, rax
+00007FF728D197DD  mov     [rsp+68h+var_28], rbx
+00007FF728D197E2  mov     rbx, [rsp+68h+var_28]
+00007FF728D197E7  and     rbx, rdx
+00007FF728D197EA  xor     rbx, r11
+00007FF728D197ED  add     rbx, rdi
+00007FF728D197F0  mov     rdx, 7FFFFFFFFFFFFFFDh
+00007FF728D197FA  and     rbx, rdx
+00007FF728D197FD  imul    rbx, rsi
+00007FF728D19801  add     rbx, r9
+00007FF728D19804  not     r10
+00007FF728D19807  add     r10, rbx
+00007FF728D1980A  mov     cs:qword_7FF7318C71A0, r10
+00007FF728D19811  mov     [rsp+68h+var_30], r8
+00007FF728D19816  mov     r9, [rsp+68h+var_30]
+00007FF728D1981B  add     r9, rax
+00007FF728D1981E  mov     [rsp+68h+var_28], r9
+00007FF728D19823  mov     r10, [rsp+68h+var_28]
+00007FF728D19828  mov     r9, 3099C73E19F5ED2Fh
+00007FF728D19832  and     r10, r9
+00007FF728D19835  mov     r11, 81862000E00D0Dh
+00007FF728D1983F  xor     r11, r10
+00007FF728D19842  mov     [rsp+68h+var_30], r8
+00007FF728D19847  mov     r10, [rsp+68h+var_30]
+00007FF728D1984C  add     r10, rax
+00007FF728D1984F  mov     [rsp+68h+var_28], r10
+00007FF728D19854  mov     r10, [rsp+68h+var_28]
+00007FF728D19859  mov     rsi, 0CF6638C1E60A12D0h
+00007FF728D19863  and     rsi, r10
+00007FF728D19866  mov     r10, 0F299CF7EFFF5EF2Fh
+00007FF728D19870  xor     r10, rsi
+00007FF728D19873  add     r10, r11
+00007FF728D19876  mov     [rsp+68h+var_30], r8
+00007FF728D1987B  mov     r11, [rsp+68h+var_30]
+00007FF728D19880  add     r11, rax
+00007FF728D19883  mov     [rsp+68h+var_28], r11
+00007FF728D19888  mov     r11, [rsp+68h+var_28]
+00007FF728D1988D  xor     r11d, 1
+00007FF728D19891  mov     [rsp+68h+var_30], r8
+00007FF728D19896  mov     rsi, [rsp+68h+var_30]
+00007FF728D1989B  add     rsi, rax
+00007FF728D1989E  mov     [rsp+68h+var_28], rsi
+00007FF728D198A3  mov     rdi, [rsp+68h+var_28]
+00007FF728D198A8  xor     edi, 2
+00007FF728D198AB  add     edi, r11d
+00007FF728D198AE  and     edi, 2
+00007FF728D198B1  mov     [rsp+68h+var_30], r8
+00007FF728D198B6  mov     r11, [rsp+68h+var_30]
+00007FF728D198BB  add     r11, rax
+00007FF728D198BE  mov     [rsp+68h+var_28], r11
+00007FF728D198C3  mov     r11, [rsp+68h+var_28]
+00007FF728D198C8  xor     r11, rcx
+00007FF728D198CB  lea     rbx, [r11+r9]
+00007FF728D198CF  inc     rbx
+00007FF728D198D2  mov     [rsp+68h+var_30], r8
+00007FF728D198D7  mov     r11, [rsp+68h+var_30]
+00007FF728D198DC  add     r11, rax
+00007FF728D198DF  mov     [rsp+68h+var_28], r11
+00007FF728D198E4  mov     r11, [rsp+68h+var_28]
+00007FF728D198E9  and     r11, r9
+00007FF728D198EC  mov     rsi, 0FF7E79DFFF1FF2F2h
+00007FF728D198F6  xor     r11, rsi
+00007FF728D198F9  add     r11, rbx
+00007FF728D198FC  or      r11, 2
+00007FF728D19900  imul    r11, rdi
+00007FF728D19904  mov     [rsp+68h+var_30], r8
+00007FF728D19909  mov     rdi, [rsp+68h+var_30]
+00007FF728D1990E  add     rdi, rax
+00007FF728D19911  mov     [rsp+68h+var_28], rdi
+00007FF728D19916  mov     rbx, [rsp+68h+var_28]
+00007FF728D1991B  xor     ebx, 1
+00007FF728D1991E  mov     [rsp+68h+var_30], r8
+00007FF728D19923  mov     rdi, [rsp+68h+var_30]
+00007FF728D19928  add     rdi, rax
+00007FF728D1992B  mov     [rsp+68h+var_28], rdi
+00007FF728D19930  mov     rdi, [rsp+68h+var_28]
+00007FF728D19935  xor     edi, 2
+00007FF728D19938  add     edi, ebx
+00007FF728D1993A  or      rdi, 0FFFFFFFFFFFFFFFDh
+00007FF728D1993E  inc     rdi
+00007FF728D19941  mov     [rsp+68h+var_30], r8
+00007FF728D19946  mov     rbx, [rsp+68h+var_30]
+00007FF728D1994B  add     rbx, rax
+00007FF728D1994E  mov     [rsp+68h+var_28], rbx
+00007FF728D19953  mov     rbx, [rsp+68h+var_28]
+00007FF728D19958  xor     rbx, rcx
+00007FF728D1995B  add     rbx, r9
+00007FF728D1995E  inc     rbx
+00007FF728D19961  mov     [rsp+68h+var_30], r8
+00007FF728D19966  mov     r8, [rsp+68h+var_30]
+00007FF728D1996B  add     r8, rax
+00007FF728D1996E  mov     [rsp+68h+var_28], r8
+00007FF728D19973  mov     r8, [rsp+68h+var_28]
+00007FF728D19978  and     r8, r9
+00007FF728D1997B  xor     r8, rsi
+00007FF728D1997E  add     r8, rbx
+00007FF728D19981  and     r8, rdx
+00007FF728D19984  imul    r8, rdi
+00007FF728D19988  add     r8, r10
+00007FF728D1998B  not     r11
+00007FF728D1998E  add     r11, r8
+00007FF728D19991  mov     cs:qword_7FF7318C71A8, r11
+00007FF728D19998  mov     r8, 9E23EE86E1AF0785h
+00007FF728D199A2  mov     [rsp+68h+var_30], r8
+00007FF728D199A7  mov     r9, [rsp+68h+var_30]
+00007FF728D199AC  add     r9, rax
+00007FF728D199AF  mov     [rsp+68h+var_28], r9
+00007FF728D199B4  mov     r10, [rsp+68h+var_28]
+00007FF728D199B9  mov     r9, 1E19881132F9896Ah
+00007FF728D199C3  and     r10, r9
+00007FF728D199C6  mov     r11, 201880022E00908h
+00007FF728D199D0  xor     r11, r10
+00007FF728D199D3  mov     [rsp+68h+var_30], r8
+00007FF728D199D8  mov     r10, [rsp+68h+var_30]
+00007FF728D199DD  add     r10, rax
+00007FF728D199E0  mov     [rsp+68h+var_28], r10
+00007FF728D199E5  mov     r10, [rsp+68h+var_28]
+00007FF728D199EA  mov     rsi, 0E1E677EECD067695h
+00007FF728D199F4  and     rsi, r10
+00007FF728D199F7  mov     r10, 0DE998E71F6F98F6Fh
+00007FF728D19A01  xor     r10, rsi
+00007FF728D19A04  add     r10, r11
+00007FF728D19A07  mov     [rsp+68h+var_30], r8
+00007FF728D19A0C  mov     r11, [rsp+68h+var_30]
+00007FF728D19A11  add     r11, rax
+00007FF728D19A14  mov     [rsp+68h+var_28], r11
+00007FF728D19A19  mov     r11, [rsp+68h+var_28]
+00007FF728D19A1E  xor     r11d, 1
+00007FF728D19A22  mov     [rsp+68h+var_30], r8
+00007FF728D19A27  mov     rsi, [rsp+68h+var_30]
+00007FF728D19A2C  add     rsi, rax
+00007FF728D19A2F  mov     [rsp+68h+var_28], rsi
+00007FF728D19A34  mov     rsi, [rsp+68h+var_28]
+00007FF728D19A39  not     esi
+00007FF728D19A3B  or      esi, 1
+00007FF728D19A3E  lea     edi, [r11+rsi]
+00007FF728D19A42  dec     edi
+00007FF728D19A44  and     edi, 2
+00007FF728D19A47  mov     [rsp+68h+var_30], r8
+00007FF728D19A4C  mov     r11, [rsp+68h+var_30]
+00007FF728D19A51  add     r11, rax
+00007FF728D19A54  mov     [rsp+68h+var_28], r11
+00007FF728D19A59  mov     r11, [rsp+68h+var_28]
+00007FF728D19A5E  xor     r11, rcx
+00007FF728D19A61  lea     rbx, [r11+r9]
+00007FF728D19A65  inc     rbx
+00007FF728D19A68  mov     [rsp+68h+var_30], r8
+00007FF728D19A6D  mov     r11, [rsp+68h+var_30]
+00007FF728D19A72  add     r11, rax
+00007FF728D19A75  mov     [rsp+68h+var_28], r11
+00007FF728D19A7A  mov     r11, [rsp+68h+var_28]
+00007FF728D19A7F  and     r11, r9
+00007FF728D19A82  mov     rsi, 0FDFE77FFDD1FF6F7h
+00007FF728D19A8C  xor     r11, rsi
+00007FF728D19A8F  add     r11, rbx
+00007FF728D19A92  or      r11, 2
+00007FF728D19A96  imul    r11, rdi
+00007FF728D19A9A  mov     [rsp+68h+var_30], r8
+00007FF728D19A9F  mov     rdi, [rsp+68h+var_30]
+00007FF728D19AA4  add     rdi, rax
+00007FF728D19AA7  mov     [rsp+68h+var_28], rdi
+00007FF728D19AAC  mov     rdi, [rsp+68h+var_28]
+00007FF728D19AB1  xor     edi, 1
+00007FF728D19AB4  mov     [rsp+68h+var_30], r8
+00007FF728D19AB9  mov     rbx, [rsp+68h+var_30]
+00007FF728D19ABE  add     rbx, rax
+00007FF728D19AC1  mov     [rsp+68h+var_28], rbx
+00007FF728D19AC6  mov     rbx, [rsp+68h+var_28]
+00007FF728D19ACB  not     ebx
+00007FF728D19ACD  or      ebx, 1
+00007FF728D19AD0  add     edi, ebx
+00007FF728D19AD2  dec     edi
+00007FF728D19AD4  or      rdi, 0FFFFFFFFFFFFFFFDh
+00007FF728D19AD8  inc     rdi
+00007FF728D19ADB  mov     [rsp+68h+var_30], r8
+00007FF728D19AE0  mov     rbx, [rsp+68h+var_30]
+00007FF728D19AE5  add     rbx, rax
+00007FF728D19AE8  mov     [rsp+68h+var_28], rbx
+00007FF728D19AED  mov     rbx, [rsp+68h+var_28]
+00007FF728D19AF2  xor     rbx, rcx
+00007FF728D19AF5  add     rbx, r9
+00007FF728D19AF8  inc     rbx
+00007FF728D19AFB  mov     [rsp+68h+var_30], r8
+00007FF728D19B00  mov     r14, [rsp+68h+var_30]
+00007FF728D19B05  add     r14, rax
+00007FF728D19B08  mov     [rsp+68h+var_28], r14
+00007FF728D19B0D  mov     r14, [rsp+68h+var_28]
+00007FF728D19B12  and     r14, r9
+00007FF728D19B15  xor     r14, rsi
+00007FF728D19B18  add     r14, rbx
+00007FF728D19B1B  and     r14, rdx
+00007FF728D19B1E  imul    r14, rdi
+00007FF728D19B22  not     r11
+00007FF728D19B25  add     r11, r10
+00007FF728D19B28  add     r11, r14
+00007FF728D19B2B  mov     cs:qword_7FF7318C71B0, r11
+00007FF728D19B32  mov     [rsp+68h+var_30], r8
+00007FF728D19B37  mov     r9, [rsp+68h+var_30]
+00007FF728D19B3C  add     r9, rax
+00007FF728D19B3F  mov     [rsp+68h+var_28], r9
+00007FF728D19B44  mov     r10, [rsp+68h+var_28]
+00007FF728D19B49  mov     r9, 6976EC655C8CE667h
+00007FF728D19B53  and     r10, r9
+00007FF728D19B56  mov     r11, 40008C6044800605h
+00007FF728D19B60  xor     r11, r10
+00007FF728D19B63  mov     [rsp+68h+var_30], r8
+00007FF728D19B68  mov     r10, [rsp+68h+var_30]
+00007FF728D19B6D  add     r10, rax
+00007FF728D19B70  mov     [rsp+68h+var_28], r10
+00007FF728D19B75  mov     r10, [rsp+68h+var_28]
+00007FF728D19B7A  mov     rsi, 9689139AA3731998h
+00007FF728D19B84  and     rsi, r10
+00007FF728D19B87  mov     r10, 0EBF7EE65FEECEF6Fh
+00007FF728D19B91  xor     r10, rsi
+00007FF728D19B94  add     r10, r11
+00007FF728D19B97  mov     [rsp+68h+var_30], r8
+00007FF728D19B9C  mov     r11, [rsp+68h+var_30]
+00007FF728D19BA1  add     r11, rax
+00007FF728D19BA4  mov     [rsp+68h+var_28], r11
+00007FF728D19BA9  mov     r11, [rsp+68h+var_28]
+00007FF728D19BAE  xor     r11d, 1
+00007FF728D19BB2  mov     [rsp+68h+var_30], r8
+00007FF728D19BB7  mov     rsi, [rsp+68h+var_30]
+00007FF728D19BBC  add     rsi, rax
+00007FF728D19BBF  mov     [rsp+68h+var_28], rsi
+00007FF728D19BC4  mov     rdi, [rsp+68h+var_28]
+00007FF728D19BC9  xor     edi, 2
+00007FF728D19BCC  add     edi, r11d
+00007FF728D19BCF  and     edi, 2
+00007FF728D19BD2  mov     [rsp+68h+var_30], r8
+00007FF728D19BD7  mov     r11, [rsp+68h+var_30]
+00007FF728D19BDC  add     r11, rax
+00007FF728D19BDF  mov     [rsp+68h+var_28], r11
+00007FF728D19BE4  mov     r11, [rsp+68h+var_28]
+00007FF728D19BE9  xor     r11, rcx
+00007FF728D19BEC  lea     rbx, [r11+r9]
+00007FF728D19BF0  inc     rbx
+00007FF728D19BF3  mov     [rsp+68h+var_30], r8
+00007FF728D19BF8  mov     r11, [rsp+68h+var_30]
+00007FF728D19BFD  add     r11, rax
+00007FF728D19C00  mov     [rsp+68h+var_28], r11
+00007FF728D19C05  mov     r11, [rsp+68h+var_28]
+00007FF728D19C0A  and     r11, r9
+00007FF728D19C0D  mov     rsi, 0BFFF739FBB7FF9FAh
+00007FF728D19C17  xor     r11, rsi
+00007FF728D19C1A  add     r11, rbx
+00007FF728D19C1D  or      r11, 2
+00007FF728D19C21  imul    r11, rdi
+00007FF728D19C25  mov     [rsp+68h+var_30], r8
+00007FF728D19C2A  mov     rdi, [rsp+68h+var_30]
+00007FF728D19C2F  add     rdi, rax
+00007FF728D19C32  mov     [rsp+68h+var_28], rdi
+00007FF728D19C37  mov     rbx, [rsp+68h+var_28]
+00007FF728D19C3C  xor     ebx, 1
+00007FF728D19C3F  mov     [rsp+68h+var_30], r8
+00007FF728D19C44  mov     rdi, [rsp+68h+var_30]
+00007FF728D19C49  add     rdi, rax
+00007FF728D19C4C  mov     [rsp+68h+var_28], rdi
+00007FF728D19C51  mov     rdi, [rsp+68h+var_28]
+00007FF728D19C56  xor     edi, 2
+00007FF728D19C59  add     edi, ebx
+00007FF728D19C5B  or      rdi, 0FFFFFFFFFFFFFFFDh
+00007FF728D19C5F  inc     rdi
+00007FF728D19C62  mov     [rsp+68h+var_30], r8
+00007FF728D19C67  mov     rbx, [rsp+68h+var_30]
+00007FF728D19C6C  add     rbx, rax
+00007FF728D19C6F  mov     [rsp+68h+var_28], rbx
+00007FF728D19C74  mov     rbx, [rsp+68h+var_28]
+00007FF728D19C79  xor     rbx, rcx
+00007FF728D19C7C  add     rbx, r9
+00007FF728D19C7F  inc     rbx
+00007FF728D19C82  mov     [rsp+68h+var_30], r8
+00007FF728D19C87  mov     r8, [rsp+68h+var_30]
+00007FF728D19C8C  add     r8, rax
+00007FF728D19C8F  mov     [rsp+68h+var_28], r8
+00007FF728D19C94  mov     r8, [rsp+68h+var_28]
+00007FF728D19C99  and     r8, r9
+00007FF728D19C9C  xor     r8, rsi
+00007FF728D19C9F  add     r8, rbx
+00007FF728D19CA2  and     r8, rdx
+00007FF728D19CA5  imul    r8, rdi
+00007FF728D19CA9  add     r8, r10
+00007FF728D19CAC  not     r11
+00007FF728D19CAF  add     r11, r8
+00007FF728D19CB2  mov     cs:qword_7FF7318C71B8, r11
+00007FF728D19CB9  mov     r8, 1BCAC560B26E050Ah
+00007FF728D19CC3  mov     [rsp+68h+var_30], r8
+00007FF728D19CC8  mov     r9, [rsp+68h+var_30]
+00007FF728D19CCD  add     r9, rax
+00007FF728D19CD0  mov     [rsp+68h+var_28], r9
+00007FF728D19CD5  mov     r10, [rsp+68h+var_28]
+00007FF728D19CDA  mov     r9, 0B3B4682A68128A1Bh
+00007FF728D19CE4  and     r10, r9
+00007FF728D19CE7  mov     r11, 8280082060000A09h
+00007FF728D19CF1  xor     r11, r10
+00007FF728D19CF4  mov     [rsp+68h+var_30], r8
+00007FF728D19CF9  mov     r10, [rsp+68h+var_30]
+00007FF728D19CFE  add     r10, rax
+00007FF728D19D01  mov     [rsp+68h+var_28], r10
+00007FF728D19D06  mov     r10, [rsp+68h+var_28]
+00007FF728D19D0B  mov     rsi, 4C4B97D597ED75E4h
+00007FF728D19D15  and     rsi, r10
+00007FF728D19D18  mov     r10, 0F3B5EE6AEEF28F1Fh
+00007FF728D19D22  xor     r10, rsi
+00007FF728D19D25  add     r10, r11
+00007FF728D19D28  mov     [rsp+68h+var_30], r8
+00007FF728D19D2D  mov     r11, [rsp+68h+var_30]
+00007FF728D19D32  add     r11, rax
+00007FF728D19D35  mov     [rsp+68h+var_28], r11
+00007FF728D19D3A  mov     r11, [rsp+68h+var_28]
+00007FF728D19D3F  xor     r11d, 1
+00007FF728D19D43  mov     [rsp+68h+var_30], r8
+00007FF728D19D48  mov     rsi, [rsp+68h+var_30]
+00007FF728D19D4D  add     rsi, rax
+00007FF728D19D50  mov     [rsp+68h+var_28], rsi
+00007FF728D19D55  mov     rdi, [rsp+68h+var_28]
+00007FF728D19D5A  xor     edi, 2
+00007FF728D19D5D  add     edi, r11d
+00007FF728D19D60  and     edi, 2
+00007FF728D19D63  mov     [rsp+68h+var_30], r8
+00007FF728D19D68  mov     r11, [rsp+68h+var_30]
+00007FF728D19D6D  add     r11, rax
+00007FF728D19D70  mov     [rsp+68h+var_28], r11
+00007FF728D19D75  mov     r11, [rsp+68h+var_28]
+00007FF728D19D7A  xor     r11, rcx
+00007FF728D19D7D  lea     rbx, [r11+r9]
+00007FF728D19D81  inc     rbx
+00007FF728D19D84  mov     [rsp+68h+var_30], r8
+00007FF728D19D89  mov     r11, [rsp+68h+var_30]
+00007FF728D19D8E  add     r11, rax
+00007FF728D19D91  mov     [rsp+68h+var_28], r11
+00007FF728D19D96  mov     r11, [rsp+68h+var_28]
+00007FF728D19D9B  and     r11, r9
+00007FF728D19D9E  mov     rsi, 7D7FF7DF9FFFF5F6h
+00007FF728D19DA8  xor     r11, rsi
+00007FF728D19DAB  add     r11, rbx
+00007FF728D19DAE  or      r11, 2
+00007FF728D19DB2  imul    r11, rdi
+00007FF728D19DB6  mov     [rsp+68h+var_30], r8
+00007FF728D19DBB  mov     rdi, [rsp+68h+var_30]
+00007FF728D19DC0  add     rdi, rax
+00007FF728D19DC3  mov     [rsp+68h+var_28], rdi
+00007FF728D19DC8  mov     rbx, [rsp+68h+var_28]
+00007FF728D19DCD  xor     ebx, 1
+00007FF728D19DD0  mov     [rsp+68h+var_30], r8
+00007FF728D19DD5  mov     rdi, [rsp+68h+var_30]
+00007FF728D19DDA  add     rdi, rax
+00007FF728D19DDD  mov     [rsp+68h+var_28], rdi
+00007FF728D19DE2  mov     rdi, [rsp+68h+var_28]
+00007FF728D19DE7  xor     edi, 2
+00007FF728D19DEA  add     edi, ebx
+00007FF728D19DEC  or      rdi, 0FFFFFFFFFFFFFFFDh
+00007FF728D19DF0  inc     rdi
+00007FF728D19DF3  mov     [rsp+68h+var_30], r8
+00007FF728D19DF8  mov     rbx, [rsp+68h+var_30]
+00007FF728D19DFD  add     rbx, rax
+00007FF728D19E00  mov     [rsp+68h+var_28], rbx
+00007FF728D19E05  mov     rbx, [rsp+68h+var_28]
+00007FF728D19E0A  xor     rbx, rcx
+00007FF728D19E0D  add     rbx, r9
+00007FF728D19E10  inc     rbx
+00007FF728D19E13  mov     [rsp+68h+var_30], r8
+00007FF728D19E18  mov     r14, [rsp+68h+var_30]
+00007FF728D19E1D  add     r14, rax
+00007FF728D19E20  mov     [rsp+68h+var_28], r14
+00007FF728D19E25  mov     r14, [rsp+68h+var_28]
+00007FF728D19E2A  and     r14, r9
+00007FF728D19E2D  xor     r14, rsi
+00007FF728D19E30  add     r14, rbx
+00007FF728D19E33  and     r14, rdx
+00007FF728D19E36  imul    r14, rdi
+00007FF728D19E3A  add     r14, r10
+00007FF728D19E3D  not     r11
+00007FF728D19E40  add     r11, r14
+00007FF728D19E43  mov     cs:qword_7FF7318C71C0, r11
+00007FF728D19E4A  mov     [rsp+68h+var_30], r8
+00007FF728D19E4F  mov     r9, [rsp+68h+var_30]
+00007FF728D19E54  add     r9, rax
+00007FF728D19E57  mov     [rsp+68h+var_28], r9
+00007FF728D19E5C  mov     r10, [rsp+68h+var_28]
+00007FF728D19E61  mov     r9, 84B2712A62289602h
+00007FF728D19E6B  and     r10, r9
+00007FF728D19E6E  mov     r11, 8080002062200600h
+00007FF728D19E78  xor     r11, r10
+00007FF728D19E7B  mov     [rsp+68h+var_30], r8
+00007FF728D19E80  mov     r10, [rsp+68h+var_30]
+00007FF728D19E85  add     r10, rax
+00007FF728D19E88  mov     [rsp+68h+var_28], r10
+00007FF728D19E8D  mov     r10, [rsp+68h+var_28]
+00007FF728D19E92  mov     rsi, 7B4D8ED59DD769FDh
+00007FF728D19E9C  and     rsi, r10
+00007FF728D19E9F  mov     r10, 0C6B3FF6AE6E89F0Fh
+00007FF728D19EA9  xor     r10, rsi
+00007FF728D19EAC  add     r10, r11
+00007FF728D19EAF  mov     [rsp+68h+var_30], r8
+00007FF728D19EB4  mov     r11, [rsp+68h+var_30]
+00007FF728D19EB9  add     r11, rax
+00007FF728D19EBC  mov     [rsp+68h+var_28], r11
+00007FF728D19EC1  mov     r11, [rsp+68h+var_28]
+00007FF728D19EC6  xor     r11d, 1
+00007FF728D19ECA  mov     [rsp+68h+var_30], r8
+00007FF728D19ECF  mov     rsi, [rsp+68h+var_30]
+00007FF728D19ED4  add     rsi, rax
+00007FF728D19ED7  mov     [rsp+68h+var_28], rsi
+00007FF728D19EDC  mov     rsi, [rsp+68h+var_28]
+00007FF728D19EE1  not     esi
+00007FF728D19EE3  or      esi, 1
+00007FF728D19EE6  lea     edi, [r11+rsi]
+00007FF728D19EEA  dec     edi
+00007FF728D19EEC  and     edi, 2
+00007FF728D19EEF  mov     [rsp+68h+var_30], r8
+00007FF728D19EF4  mov     r11, [rsp+68h+var_30]
+00007FF728D19EF9  add     r11, rax
+00007FF728D19EFC  mov     [rsp+68h+var_28], r11
+00007FF728D19F01  mov     r11, [rsp+68h+var_28]
+00007FF728D19F06  xor     r11, rcx
+00007FF728D19F09  lea     rbx, [r11+r9]
+00007FF728D19F0D  inc     rbx
+00007FF728D19F10  mov     [rsp+68h+var_30], r8
+00007FF728D19F15  mov     r11, [rsp+68h+var_30]
+00007FF728D19F1A  add     r11, rax
+00007FF728D19F1D  mov     [rsp+68h+var_28], r11
+00007FF728D19F22  mov     r11, [rsp+68h+var_28]
+00007FF728D19F27  and     r11, r9
+00007FF728D19F2A  mov     rsi, 7F7FFFDF9DDFF9FFh
+00007FF728D19F34  xor     r11, rsi
+00007FF728D19F37  add     r11, rbx
+00007FF728D19F3A  or      r11, 2
+00007FF728D19F3E  imul    r11, rdi
+00007FF728D19F42  mov     [rsp+68h+var_30], r8
+00007FF728D19F47  mov     rdi, [rsp+68h+var_30]
+00007FF728D19F4C  add     rdi, rax
+00007FF728D19F4F  mov     [rsp+68h+var_28], rdi
+00007FF728D19F54  mov     rdi, [rsp+68h+var_28]
+00007FF728D19F59  xor     edi, 1
+00007FF728D19F5C  mov     [rsp+68h+var_30], r8
+00007FF728D19F61  mov     rbx, [rsp+68h+var_30]
+00007FF728D19F66  add     rbx, rax
+00007FF728D19F69  mov     [rsp+68h+var_28], rbx
+00007FF728D19F6E  mov     rbx, [rsp+68h+var_28]
+00007FF728D19F73  not     ebx
+00007FF728D19F75  or      ebx, 1
+00007FF728D19F78  add     edi, ebx
+00007FF728D19F7A  dec     edi
+00007FF728D19F7C  or      rdi, 0FFFFFFFFFFFFFFFDh
+00007FF728D19F80  inc     rdi
+00007FF728D19F83  mov     [rsp+68h+var_30], r8
+00007FF728D19F88  mov     rbx, [rsp+68h+var_30]
+00007FF728D19F8D  add     rbx, rax
+00007FF728D19F90  mov     [rsp+68h+var_28], rbx
+00007FF728D19F95  mov     rbx, [rsp+68h+var_28]
+00007FF728D19F9A  xor     rbx, rcx
+00007FF728D19F9D  add     rbx, r9
+00007FF728D19FA0  inc     rbx
+00007FF728D19FA3  mov     [rsp+68h+var_30], r8
+00007FF728D19FA8  mov     r14, [rsp+68h+var_30]
+00007FF728D19FAD  add     r14, rax
+00007FF728D19FB0  mov     [rsp+68h+var_28], r14
+00007FF728D19FB5  mov     r14, [rsp+68h+var_28]
+00007FF728D19FBA  and     r14, r9
+00007FF728D19FBD  xor     r14, rsi
+00007FF728D19FC0  add     r14, rbx
+00007FF728D19FC3  and     r14, rdx
+00007FF728D19FC6  imul    r14, rdi
+00007FF728D19FCA  not     r11
+00007FF728D19FCD  add     r11, r10
+00007FF728D19FD0  add     r11, r14
+00007FF728D19FD3  mov     cs:qword_7FF7318C71C8, r11
+00007FF728D19FDA  mov     [rsp+68h+var_30], r8
+00007FF728D19FDF  mov     r9, [rsp+68h+var_30]
+00007FF728D19FE4  add     r9, rax
+00007FF728D19FE7  mov     [rsp+68h+var_28], r9
+00007FF728D19FEC  mov     r10, [rsp+68h+var_28]
+00007FF728D19FF1  mov     r9, 0ECD1054B0F4DE472h
+00007FF728D19FFB  and     r10, r9
+00007FF728D19FFE  mov     r11, 0C081044006400400h
+00007FF728D1A008  xor     r11, r10
+00007FF728D1A00B  mov     [rsp+68h+var_30], r8
+00007FF728D1A010  mov     r10, [rsp+68h+var_30]
+00007FF728D1A015  add     r10, rax
+00007FF728D1A018  mov     [rsp+68h+var_28], r10
+00007FF728D1A01D  mov     r10, [rsp+68h+var_28]
+00007FF728D1A022  mov     rsi, 132EFAB4F0B21B8Dh
+00007FF728D1A02C  and     rsi, r10
+00007FF728D1A02F  mov     r10, 0EED18F6BEFEDEF7Fh
+00007FF728D1A039  xor     r10, rsi
+00007FF728D1A03C  add     r10, r11
+00007FF728D1A03F  mov     [rsp+68h+var_30], r8
+00007FF728D1A044  mov     r11, [rsp+68h+var_30]
+00007FF728D1A049  add     r11, rax
+00007FF728D1A04C  mov     [rsp+68h+var_28], r11
+00007FF728D1A051  mov     r11, [rsp+68h+var_28]
+00007FF728D1A056  xor     r11d, 1
+00007FF728D1A05A  mov     [rsp+68h+var_30], r8
+00007FF728D1A05F  mov     rsi, [rsp+68h+var_30]
+00007FF728D1A064  add     rsi, rax
+00007FF728D1A067  mov     [rsp+68h+var_28], rsi
+00007FF728D1A06C  mov     rsi, [rsp+68h+var_28]
+00007FF728D1A071  not     esi
+00007FF728D1A073  or      esi, 1
+00007FF728D1A076  lea     edi, [r11+rsi]
+00007FF728D1A07A  dec     edi
+00007FF728D1A07C  and     edi, 2
+00007FF728D1A07F  mov     [rsp+68h+var_30], r8
+00007FF728D1A084  mov     r11, [rsp+68h+var_30]
+00007FF728D1A089  add     r11, rax
+00007FF728D1A08C  mov     [rsp+68h+var_28], r11
+00007FF728D1A091  mov     r11, [rsp+68h+var_28]
+00007FF728D1A096  xor     r11, rcx
+00007FF728D1A099  lea     rbx, [r11+r9]
+00007FF728D1A09D  inc     rbx
+00007FF728D1A0A0  mov     [rsp+68h+var_30], r8
+00007FF728D1A0A5  mov     r11, [rsp+68h+var_30]
+00007FF728D1A0AA  add     r11, rax
+00007FF728D1A0AD  mov     [rsp+68h+var_28], r11
+00007FF728D1A0B2  mov     r11, [rsp+68h+var_28]
+00007FF728D1A0B7  and     r11, r9
+00007FF728D1A0BA  mov     rsi, 3F7EFBBFF9BFFBFFh
+00007FF728D1A0C4  xor     r11, rsi
+00007FF728D1A0C7  add     r11, rbx
+00007FF728D1A0CA  or      r11, 2
+00007FF728D1A0CE  imul    r11, rdi
+00007FF728D1A0D2  mov     [rsp+68h+var_30], r8
+00007FF728D1A0D7  mov     rdi, [rsp+68h+var_30]
+00007FF728D1A0DC  add     rdi, rax
+00007FF728D1A0DF  mov     [rsp+68h+var_28], rdi
+00007FF728D1A0E4  mov     rdi, [rsp+68h+var_28]
+00007FF728D1A0E9  xor     edi, 1
+00007FF728D1A0EC  mov     [rsp+68h+var_30], r8
+00007FF728D1A0F1  mov     rbx, [rsp+68h+var_30]
+00007FF728D1A0F6  add     rbx, rax
+00007FF728D1A0F9  mov     [rsp+68h+var_28], rbx
+00007FF728D1A0FE  mov     rbx, [rsp+68h+var_28]
+00007FF728D1A103  not     ebx
+00007FF728D1A105  or      ebx, 1
+00007FF728D1A108  add     edi, ebx
+00007FF728D1A10A  dec     edi
+00007FF728D1A10C  or      rdi, 0FFFFFFFFFFFFFFFDh
+00007FF728D1A110  inc     rdi
+00007FF728D1A113  mov     [rsp+68h+var_30], r8
+00007FF728D1A118  mov     rbx, [rsp+68h+var_30]
+00007FF728D1A11D  add     rbx, rax
+00007FF728D1A120  mov     [rsp+68h+var_28], rbx
+00007FF728D1A125  mov     rbx, [rsp+68h+var_28]
+00007FF728D1A12A  xor     rbx, rcx
+00007FF728D1A12D  add     rbx, r9
+00007FF728D1A130  inc     rbx
+00007FF728D1A133  mov     [rsp+68h+var_30], r8
+00007FF728D1A138  mov     r8, [rsp+68h+var_30]
+00007FF728D1A13D  add     r8, rax
+00007FF728D1A140  mov     [rsp+68h+var_28], r8
+00007FF728D1A145  mov     r8, [rsp+68h+var_28]
+00007FF728D1A14A  and     r8, r9
+00007FF728D1A14D  xor     r8, rsi
+00007FF728D1A150  add     r8, rbx
+00007FF728D1A153  and     r8, rdx
+00007FF728D1A156  imul    r8, rdi
+00007FF728D1A15A  not     r11
+00007FF728D1A15D  add     r11, r10
+00007FF728D1A160  add     r11, r8
+00007FF728D1A163  mov     cs:qword_7FF7318C71D0, r11
+00007FF728D1A16A  mov     r8, 0B1365AC2FDAE339Fh
+00007FF728D1A174  mov     [rsp+68h+var_30], r8
+00007FF728D1A179  mov     r9, [rsp+68h+var_30]
+00007FF728D1A17E  add     r9, rax
+00007FF728D1A181  mov     [rsp+68h+var_30], r9
+00007FF728D1A186  mov     r10, [rsp+68h+var_30]
+00007FF728D1A18B  mov     r9, 5A0016C81FD2DD8Eh
+00007FF728D1A195  and     r10, r9
+00007FF728D1A198  mov     r11, 4200064006C00D0Ch
+00007FF728D1A1A2  xor     r11, r10
+00007FF728D1A1A5  mov     [rsp+68h+var_30], r8
+00007FF728D1A1AA  mov     r10, [rsp+68h+var_30]
+00007FF728D1A1AF  add     r10, rax
+00007FF728D1A1B2  mov     [rsp+68h+var_30], r10
+00007FF728D1A1B7  mov     r10, [rsp+68h+var_30]
+00007FF728D1A1BC  mov     rsi, 0A5FFE937E02D2271h
+00007FF728D1A1C6  and     rsi, r10
+00007FF728D1A1C9  mov     r10, 0DA819EE8FFF2DF8Fh
+00007FF728D1A1D3  xor     r10, rsi
+00007FF728D1A1D6  add     r10, r11
+00007FF728D1A1D9  mov     [rsp+68h+var_30], r8
+00007FF728D1A1DE  mov     r11, [rsp+68h+var_30]
+00007FF728D1A1E3  add     r11, rax
+00007FF728D1A1E6  mov     [rsp+68h+var_30], r11
+00007FF728D1A1EB  mov     r11, [rsp+68h+var_30]
+00007FF728D1A1F0  xor     r11d, 1
+00007FF728D1A1F4  mov     [rsp+68h+var_30], r8
+00007FF728D1A1F9  mov     rsi, [rsp+68h+var_30]
+00007FF728D1A1FE  add     rsi, rax
+00007FF728D1A201  mov     [rsp+68h+var_30], rsi
+00007FF728D1A206  mov     rsi, [rsp+68h+var_30]
+00007FF728D1A20B  not     esi
+00007FF728D1A20D  or      esi, 1
+00007FF728D1A210  lea     edi, [r11+rsi]
+00007FF728D1A214  dec     edi
+00007FF728D1A216  and     edi, 2
+00007FF728D1A219  mov     [rsp+68h+var_30], r8
+00007FF728D1A21E  mov     r11, [rsp+68h+var_30]
+00007FF728D1A223  add     r11, rax
+00007FF728D1A226  mov     [rsp+68h+var_30], r11
+00007FF728D1A22B  mov     r11, [rsp+68h+var_30]
+00007FF728D1A230  xor     r11, rcx
+00007FF728D1A233  lea     rbx, [r11+r9]
+00007FF728D1A237  inc     rbx
+00007FF728D1A23A  mov     [rsp+68h+var_30], r8
+00007FF728D1A23F  mov     r11, [rsp+68h+var_30]
+00007FF728D1A244  add     r11, rax
+00007FF728D1A247  mov     [rsp+68h+var_30], r11
+00007FF728D1A24C  mov     r11, [rsp+68h+var_30]
+00007FF728D1A251  and     r11, r9
+00007FF728D1A254  mov     rsi, 0BDFFF9BFF93FF2F3h
+00007FF728D1A25E  xor     r11, rsi
+00007FF728D1A261  add     r11, rbx
+00007FF728D1A264  or      r11, 2
+00007FF728D1A268  imul    r11, rdi
+00007FF728D1A26C  mov     [rsp+68h+var_30], r8
+00007FF728D1A271  mov     rdi, [rsp+68h+var_30]
+00007FF728D1A276  add     rdi, rax
+00007FF728D1A279  mov     [rsp+68h+var_30], rdi
+00007FF728D1A27E  mov     rbx, [rsp+68h+var_30]
+00007FF728D1A283  mov     [rsp+68h+var_30], r8
+00007FF728D1A288  mov     rdi, [rsp+68h+var_30]
+00007FF728D1A28D  add     rdi, rax
+00007FF728D1A290  mov     [rsp+68h+var_30], rdi
+00007FF728D1A295  mov     rdi, [rsp+68h+var_30]
+00007FF728D1A29A  and     edi, 2
+00007FF728D1A29D  sub     edi, ebx
+00007FF728D1A29F  inc     edi
+00007FF728D1A2A1  and     edi, 2
+00007FF728D1A2A4  mov     [rsp+68h+var_30], r8
+00007FF728D1A2A9  mov     rbx, [rsp+68h+var_30]
+00007FF728D1A2AE  add     rbx, rax
+00007FF728D1A2B1  mov     [rsp+68h+var_30], rbx
+00007FF728D1A2B6  mov     rbx, [rsp+68h+var_30]
+00007FF728D1A2BB  xor     rbx, rcx
+00007FF728D1A2BE  add     rbx, r9
+00007FF728D1A2C1  inc     rbx
+00007FF728D1A2C4  mov     [rsp+68h+var_30], r8
+00007FF728D1A2C9  mov     r8, [rsp+68h+var_30]
+00007FF728D1A2CE  add     r8, rax
+00007FF728D1A2D1  mov     [rsp+68h+var_30], r8
+00007FF728D1A2D6  mov     r8, [rsp+68h+var_30]
+00007FF728D1A2DB  and     r8, r9
+00007FF728D1A2DE  xor     r8, rsi
+00007FF728D1A2E1  add     r8, rbx
+00007FF728D1A2E4  and     r8, rdx
+00007FF728D1A2E7  imul    r8, rdi
+00007FF728D1A2EB  add     r8, r11
+00007FF728D1A2EE  not     r8
+00007FF728D1A2F1  add     r8, r10
+00007FF728D1A2F4  mov     cs:qword_7FF7318C71D8, r8
+00007FF728D1A2FB  mov     r8, 0AD3A8EE79EF2B714h
+00007FF728D1A305  mov     [rsp+68h+var_30], r8
+00007FF728D1A30A  mov     r9, [rsp+68h+var_30]
+00007FF728D1A30F  add     r9, rax
+00007FF728D1A312  mov     [rsp+68h+var_28], r9
+00007FF728D1A317  mov     r10, [rsp+68h+var_28]
+00007FF728D1A31C  mov     r9, 3A0F2A9B7EA4571Fh
+00007FF728D1A326  and     r10, r9
+00007FF728D1A329  mov     r11, 2010A0066A0070Dh
+00007FF728D1A333  xor     r11, r10
+00007FF728D1A336  mov     [rsp+68h+var_30], r8
+00007FF728D1A33B  mov     r10, [rsp+68h+var_30]
+00007FF728D1A340  add     r10, rax
+00007FF728D1A343  mov     [rsp+68h+var_28], r10
+00007FF728D1A348  mov     r10, [rsp+68h+var_28]
+00007FF728D1A34D  mov     rsi, 0C5F0D564815BA8E0h
+00007FF728D1A357  and     rsi, r10
+00007FF728D1A35A  mov     r10, 0FA8FAEFBFEE45F1Fh
+00007FF728D1A364  xor     r10, rsi
+00007FF728D1A367  add     r10, r11
+00007FF728D1A36A  mov     [rsp+68h+var_30], r8
+00007FF728D1A36F  mov     r11, [rsp+68h+var_30]
+00007FF728D1A374  add     r11, rax
+00007FF728D1A377  mov     [rsp+68h+var_28], r11
+00007FF728D1A37C  mov     r11, [rsp+68h+var_28]
+00007FF728D1A381  xor     r11d, 1
+00007FF728D1A385  mov     [rsp+68h+var_30], r8
+00007FF728D1A38A  mov     rsi, [rsp+68h+var_30]
+00007FF728D1A38F  add     rsi, rax
+00007FF728D1A392  mov     [rsp+68h+var_28], rsi
+00007FF728D1A397  mov     rdi, [rsp+68h+var_28]
+00007FF728D1A39C  xor     edi, 2
+00007FF728D1A39F  add     edi, r11d
+00007FF728D1A3A2  and     edi, 2
+00007FF728D1A3A5  mov     [rsp+68h+var_30], r8
+00007FF728D1A3AA  mov     r11, [rsp+68h+var_30]
+00007FF728D1A3AF  add     r11, rax
+00007FF728D1A3B2  mov     [rsp+68h+var_28], r11
+00007FF728D1A3B7  mov     r11, [rsp+68h+var_28]
+00007FF728D1A3BC  xor     r11, rcx
+00007FF728D1A3BF  lea     rbx, [r11+r9]
+00007FF728D1A3C3  inc     rbx
+00007FF728D1A3C6  mov     [rsp+68h+var_30], r8
+00007FF728D1A3CB  mov     r11, [rsp+68h+var_30]
+00007FF728D1A3D0  add     r11, rax
+00007FF728D1A3D3  mov     [rsp+68h+var_28], r11
+00007FF728D1A3D8  mov     r11, [rsp+68h+var_28]
+00007FF728D1A3DD  and     r11, r9
+00007FF728D1A3E0  mov     rsi, 0FDFEF5FF995FF8F2h
+00007FF728D1A3EA  xor     r11, rsi
+00007FF728D1A3ED  add     r11, rbx
+00007FF728D1A3F0  or      r11, 2
+00007FF728D1A3F4  imul    r11, rdi
+00007FF728D1A3F8  mov     [rsp+68h+var_30], r8
+00007FF728D1A3FD  mov     rdi, [rsp+68h+var_30]
+00007FF728D1A402  add     rdi, rax
+00007FF728D1A405  mov     [rsp+68h+var_28], rdi
+00007FF728D1A40A  mov     rbx, [rsp+68h+var_28]
+00007FF728D1A40F  xor     ebx, 1
+00007FF728D1A412  mov     [rsp+68h+var_30], r8
+00007FF728D1A417  mov     rdi, [rsp+68h+var_30]
+00007FF728D1A41C  add     rdi, rax
+00007FF728D1A41F  mov     [rsp+68h+var_28], rdi
+00007FF728D1A424  mov     rdi, [rsp+68h+var_28]
+00007FF728D1A429  xor     edi, 2
+00007FF728D1A42C  add     edi, ebx
+00007FF728D1A42E  or      rdi, 0FFFFFFFFFFFFFFFDh
+00007FF728D1A432  inc     rdi
+00007FF728D1A435  mov     [rsp+68h+var_30], r8
+00007FF728D1A43A  mov     rbx, [rsp+68h+var_30]
+00007FF728D1A43F  add     rbx, rax
+00007FF728D1A442  mov     [rsp+68h+var_28], rbx
+00007FF728D1A447  mov     rbx, [rsp+68h+var_28]
+00007FF728D1A44C  xor     rbx, rcx
+00007FF728D1A44F  add     rbx, r9
+00007FF728D1A452  inc     rbx
+00007FF728D1A455  mov     [rsp+68h+var_30], r8
+00007FF728D1A45A  mov     r14, [rsp+68h+var_30]
+00007FF728D1A45F  add     r14, rax
+00007FF728D1A462  mov     [rsp+68h+var_28], r14
+00007FF728D1A467  mov     r14, [rsp+68h+var_28]
+00007FF728D1A46C  and     r14, r9
+00007FF728D1A46F  xor     r14, rsi
+00007FF728D1A472  add     r14, rbx
+00007FF728D1A475  and     r14, rdx
+00007FF728D1A478  imul    r14, rdi
+00007FF728D1A47C  add     r14, r10
+00007FF728D1A47F  not     r11
+00007FF728D1A482  add     r11, r14
+00007FF728D1A485  mov     cs:qword_7FF7318C71E0, r11
+00007FF728D1A48C  mov     [rsp+68h+var_30], r8
+00007FF728D1A491  mov     r9, [rsp+68h+var_30]
+00007FF728D1A496  add     r9, rax
+00007FF728D1A499  mov     [rsp+68h+var_28], r9
+00007FF728D1A49E  mov     r10, [rsp+68h+var_28]
+00007FF728D1A4A3  mov     r9, 5E614FC41BC9521Dh
+00007FF728D1A4AD  and     r10, r9
+00007FF728D1A4B0  mov     r11, 42010E4002C0020Dh
+00007FF728D1A4BA  xor     r11, r10
+00007FF728D1A4BD  mov     [rsp+68h+var_30], r8
+00007FF728D1A4C2  mov     r10, [rsp+68h+var_30]
+00007FF728D1A4C7  add     r10, rax
+00007FF728D1A4CA  mov     [rsp+68h+var_28], r10
+00007FF728D1A4CF  mov     r10, [rsp+68h+var_28]
+00007FF728D1A4D4  mov     rsi, 0A19EB03BE436ADE2h
+00007FF728D1A4DE  and     rsi, r10
+00007FF728D1A4E1  mov     r10, 0DEE1CFE4FFE95F1Dh
+00007FF728D1A4EB  xor     r10, rsi
+00007FF728D1A4EE  add     r10, r11
+00007FF728D1A4F1  mov     [rsp+68h+var_30], r8
+00007FF728D1A4F6  mov     r11, [rsp+68h+var_30]
+00007FF728D1A4FB  add     r11, rax
+00007FF728D1A4FE  mov     [rsp+68h+var_28], r11
+00007FF728D1A503  mov     r11, [rsp+68h+var_28]
+00007FF728D1A508  not     r11d
+00007FF728D1A50B  mov     [rsp+68h+var_30], r8
+00007FF728D1A510  mov     rsi, [rsp+68h+var_30]
+00007FF728D1A515  add     rsi, rax
+00007FF728D1A518  mov     [rsp+68h+var_28], rsi
+00007FF728D1A51D  mov     rdi, [rsp+68h+var_28]
+00007FF728D1A522  or      edi, 2
+00007FF728D1A525  add     edi, r11d
+00007FF728D1A528  and     edi, 2
+00007FF728D1A52B  mov     [rsp+68h+var_30], r8
+00007FF728D1A530  mov     r11, [rsp+68h+var_30]
+00007FF728D1A535  add     r11, rax
+00007FF728D1A538  mov     [rsp+68h+var_28], r11
+00007FF728D1A53D  mov     r11, [rsp+68h+var_28]
+00007FF728D1A542  xor     r11, rcx
+00007FF728D1A545  lea     rbx, [r11+r9]
+00007FF728D1A549  inc     rbx
+00007FF728D1A54C  mov     [rsp+68h+var_30], r8
+00007FF728D1A551  mov     r11, [rsp+68h+var_30]
+00007FF728D1A556  add     r11, rax
+00007FF728D1A559  mov     [rsp+68h+var_28], r11
+00007FF728D1A55E  mov     r11, [rsp+68h+var_28]
+00007FF728D1A563  and     r11, r9
+00007FF728D1A566  mov     rsi, 0BDFEF1BFFD3FFDF2h
+00007FF728D1A570  xor     r11, rsi
+00007FF728D1A573  add     r11, rbx
+00007FF728D1A576  or      r11, 2
+00007FF728D1A57A  imul    r11, rdi
+00007FF728D1A57E  mov     [rsp+68h+var_30], r8
+00007FF728D1A583  mov     rdi, [rsp+68h+var_30]
+00007FF728D1A588  add     rdi, rax
+00007FF728D1A58B  mov     [rsp+68h+var_28], rdi
+00007FF728D1A590  mov     rbx, [rsp+68h+var_28]
+00007FF728D1A595  not     ebx
+00007FF728D1A597  mov     [rsp+68h+var_30], r8
+00007FF728D1A59C  mov     rdi, [rsp+68h+var_30]
+00007FF728D1A5A1  add     rdi, rax
+00007FF728D1A5A4  mov     [rsp+68h+var_28], rdi
+00007FF728D1A5A9  mov     rdi, [rsp+68h+var_28]
+00007FF728D1A5AE  or      edi, 2
+00007FF728D1A5B1  add     edi, ebx
+00007FF728D1A5B3  or      rdi, 0FFFFFFFFFFFFFFFDh
+00007FF728D1A5B7  inc     rdi
+00007FF728D1A5BA  mov     [rsp+68h+var_30], r8
+00007FF728D1A5BF  mov     rbx, [rsp+68h+var_30]
+00007FF728D1A5C4  add     rbx, rax
+00007FF728D1A5C7  mov     [rsp+68h+var_28], rbx
+00007FF728D1A5CC  mov     rbx, [rsp+68h+var_28]
+00007FF728D1A5D1  xor     rbx, rcx
+00007FF728D1A5D4  add     rbx, r9
+00007FF728D1A5D7  inc     rbx
+00007FF728D1A5DA  mov     [rsp+68h+var_30], r8
+00007FF728D1A5DF  mov     r8, [rsp+68h+var_30]
+00007FF728D1A5E4  add     r8, rax
+00007FF728D1A5E7  mov     [rsp+68h+var_28], r8
+00007FF728D1A5EC  mov     r8, [rsp+68h+var_28]
+00007FF728D1A5F1  and     r8, r9
+00007FF728D1A5F4  xor     r8, rsi
+00007FF728D1A5F7  add     r8, rbx
+00007FF728D1A5FA  and     r8, rdx
+00007FF728D1A5FD  imul    r8, rdi
+00007FF728D1A601  add     r8, r10
+00007FF728D1A604  not     r11
+00007FF728D1A607  add     r11, r8
+00007FF728D1A60A  mov     cs:qword_7FF7318C71E8, r11
+00007FF728D1A611  mov     r8, 1AFC235BE091D891h
+00007FF728D1A61B  mov     [rsp+68h+var_30], r8
+00007FF728D1A620  mov     r9, [rsp+68h+var_30]
+00007FF728D1A625  add     r9, rax
+00007FF728D1A628  mov     [rsp+68h+var_28], r9
+00007FF728D1A62D  mov     r10, [rsp+68h+var_28]
+00007FF728D1A632  mov     r9, 89F0C60F38077992h
+00007FF728D1A63C  and     r10, r9
+00007FF728D1A63F  mov     r11, 8080860020000900h
+00007FF728D1A649  xor     r11, r10
+00007FF728D1A64C  mov     [rsp+68h+var_30], r8
+00007FF728D1A651  mov     r10, [rsp+68h+var_30]
+00007FF728D1A656  add     r10, rax
+00007FF728D1A659  mov     [rsp+68h+var_28], r10
+00007FF728D1A65E  mov     r10, [rsp+68h+var_28]
+00007FF728D1A663  mov     rsi, 760F39F0C7F8866Dh
+00007FF728D1A66D  and     rsi, r10
+00007FF728D1A670  mov     r10, 0CBF1CE6FFEE77F9Fh
+00007FF728D1A67A  xor     r10, rsi
+00007FF728D1A67D  add     r10, r11
+00007FF728D1A680  mov     [rsp+68h+var_30], r8
+00007FF728D1A685  mov     r11, [rsp+68h+var_30]
+00007FF728D1A68A  add     r11, rax
+00007FF728D1A68D  mov     [rsp+68h+var_28], r11
+00007FF728D1A692  mov     r11, [rsp+68h+var_28]
+00007FF728D1A697  xor     r11d, 1
+00007FF728D1A69B  mov     [rsp+68h+var_30], r8
+00007FF728D1A6A0  mov     rsi, [rsp+68h+var_30]
+00007FF728D1A6A5  add     rsi, rax
+00007FF728D1A6A8  mov     [rsp+68h+var_28], rsi
+00007FF728D1A6AD  mov     rsi, [rsp+68h+var_28]
+00007FF728D1A6B2  not     esi
+00007FF728D1A6B4  or      esi, 1
+00007FF728D1A6B7  lea     edi, [r11+rsi]
+00007FF728D1A6BB  dec     edi
+00007FF728D1A6BD  and     edi, 2
+00007FF728D1A6C0  mov     [rsp+68h+var_30], r8
+00007FF728D1A6C5  mov     r11, [rsp+68h+var_30]
+00007FF728D1A6CA  add     r11, rax
+00007FF728D1A6CD  mov     [rsp+68h+var_28], r11
+00007FF728D1A6D2  mov     r11, [rsp+68h+var_28]
+00007FF728D1A6D7  xor     r11, rcx
+00007FF728D1A6DA  lea     rbx, [r11+r9]
+00007FF728D1A6DE  inc     rbx
+00007FF728D1A6E1  mov     [rsp+68h+var_30], r8
+00007FF728D1A6E6  mov     r11, [rsp+68h+var_30]
+00007FF728D1A6EB  add     r11, rax
+00007FF728D1A6EE  mov     [rsp+68h+var_28], r11
+00007FF728D1A6F3  mov     r11, [rsp+68h+var_28]
+00007FF728D1A6F8  and     r11, r9
+00007FF728D1A6FB  mov     rsi, 7F7F79FFDFFFF6FFh
+00007FF728D1A705  xor     r11, rsi
+00007FF728D1A708  add     r11, rbx
+00007FF728D1A70B  or      r11, 2
+00007FF728D1A70F  imul    r11, rdi
+00007FF728D1A713  mov     [rsp+68h+var_30], r8
+00007FF728D1A718  mov     rdi, [rsp+68h+var_30]
+00007FF728D1A71D  add     rdi, rax
+00007FF728D1A720  mov     [rsp+68h+var_28], rdi
+00007FF728D1A725  mov     rdi, [rsp+68h+var_28]
+00007FF728D1A72A  xor     edi, 1
+00007FF728D1A72D  mov     [rsp+68h+var_30], r8
+00007FF728D1A732  mov     rbx, [rsp+68h+var_30]
+00007FF728D1A737  add     rbx, rax
+00007FF728D1A73A  mov     [rsp+68h+var_28], rbx
+00007FF728D1A73F  mov     rbx, [rsp+68h+var_28]
+00007FF728D1A744  not     ebx
+00007FF728D1A746  or      ebx, 1
+00007FF728D1A749  add     edi, ebx
+00007FF728D1A74B  dec     edi
+00007FF728D1A74D  or      rdi, 0FFFFFFFFFFFFFFFDh
+00007FF728D1A751  inc     rdi
+00007FF728D1A754  mov     [rsp+68h+var_30], r8
+00007FF728D1A759  mov     rbx, [rsp+68h+var_30]
+00007FF728D1A75E  add     rbx, rax
+00007FF728D1A761  mov     [rsp+68h+var_28], rbx
+00007FF728D1A766  mov     rbx, [rsp+68h+var_28]
+00007FF728D1A76B  xor     rbx, rcx
+00007FF728D1A76E  add     rbx, r9
+00007FF728D1A771  inc     rbx
+00007FF728D1A774  mov     [rsp+68h+var_30], r8
+00007FF728D1A779  mov     r14, [rsp+68h+var_30]
+00007FF728D1A77E  add     r14, rax
+00007FF728D1A781  mov     [rsp+68h+var_28], r14
+00007FF728D1A786  mov     r14, [rsp+68h+var_28]
+00007FF728D1A78B  and     r14, r9
+00007FF728D1A78E  xor     r14, rsi
+00007FF728D1A791  add     r14, rbx
+00007FF728D1A794  and     r14, rdx
+00007FF728D1A797  imul    r14, rdi
+00007FF728D1A79B  not     r11
+00007FF728D1A79E  add     r11, r10
+00007FF728D1A7A1  add     r11, r14
+00007FF728D1A7A4  mov     cs:qword_7FF7318C71F0, r11
+00007FF728D1A7AB  mov     [rsp+68h+var_30], r8
+00007FF728D1A7B0  mov     r9, [rsp+68h+var_30]
+00007FF728D1A7B5  add     r9, rax
+00007FF728D1A7B8  mov     [rsp+68h+var_28], r9
+00007FF728D1A7BD  mov     r10, [rsp+68h+var_28]
+00007FF728D1A7C2  mov     r9, 0ED9EA3505D6A7C90h
+00007FF728D1A7CC  and     r10, r9
+00007FF728D1A7CF  mov     r11, 0C080824044600C00h
+00007FF728D1A7D9  xor     r11, r10
+00007FF728D1A7DC  mov     [rsp+68h+var_30], r8
+00007FF728D1A7E1  mov     r10, [rsp+68h+var_30]
+00007FF728D1A7E6  add     r10, rax
+00007FF728D1A7E9  mov     [rsp+68h+var_28], r10
+00007FF728D1A7EE  mov     r10, [rsp+68h+var_28]
+00007FF728D1A7F3  mov     rsi, 12615CAFA295836Fh
+00007FF728D1A7FD  and     rsi, r10
+00007FF728D1A800  mov     r10, 0EF9FAF70FFEA7F9Dh
+00007FF728D1A80A  xor     r10, rsi
+00007FF728D1A80D  add     r10, r11
+00007FF728D1A810  mov     [rsp+68h+var_30], r8
+00007FF728D1A815  mov     r11, [rsp+68h+var_30]
+00007FF728D1A81A  add     r11, rax
+00007FF728D1A81D  mov     [rsp+68h+var_28], r11
+00007FF728D1A822  mov     rdi, [rsp+68h+var_28]
+00007FF728D1A827  mov     [rsp+68h+var_30], r8
+00007FF728D1A82C  mov     r11, [rsp+68h+var_30]
+00007FF728D1A831  add     r11, rax
+00007FF728D1A834  mov     [rsp+68h+var_28], r11
+00007FF728D1A839  mov     r11, [rsp+68h+var_28]
+00007FF728D1A83E  and     edi, 2
+00007FF728D1A841  mov     [rsp+68h+var_30], r8
+00007FF728D1A846  mov     r11, [rsp+68h+var_30]
+00007FF728D1A84B  add     r11, rax
+00007FF728D1A84E  mov     [rsp+68h+var_28], r11
+00007FF728D1A853  mov     r11, [rsp+68h+var_28]
+00007FF728D1A858  xor     r11, rcx
+00007FF728D1A85B  lea     rbx, [r11+r9]
+00007FF728D1A85F  inc     rbx
+00007FF728D1A862  mov     [rsp+68h+var_30], r8
+00007FF728D1A867  mov     r11, [rsp+68h+var_30]
+00007FF728D1A86C  add     r11, rax
+00007FF728D1A86F  mov     [rsp+68h+var_28], r11
+00007FF728D1A874  mov     r11, [rsp+68h+var_28]
+00007FF728D1A879  and     r11, r9
+00007FF728D1A87C  mov     rsi, 3F7F7DBFBB9FF3FFh
+00007FF728D1A886  xor     r11, rsi
+00007FF728D1A889  add     r11, rbx
+00007FF728D1A88C  or      r11, 2
+00007FF728D1A890  imul    r11, rdi
+00007FF728D1A894  mov     [rsp+68h+var_30], r8
+00007FF728D1A899  mov     rdi, [rsp+68h+var_30]
+00007FF728D1A89E  add     rdi, rax
+00007FF728D1A8A1  mov     [rsp+68h+var_28], rdi
+00007FF728D1A8A6  mov     rdi, [rsp+68h+var_28]
+00007FF728D1A8AB  mov     [rsp+68h+var_30], r8
+00007FF728D1A8B0  mov     rbx, [rsp+68h+var_30]
+00007FF728D1A8B5  add     rbx, rax
+00007FF728D1A8B8  mov     [rsp+68h+var_28], rbx
+00007FF728D1A8BD  mov     rbx, [rsp+68h+var_28]
+00007FF728D1A8C2  or      rdi, 0FFFFFFFFFFFFFFFDh
+00007FF728D1A8C6  inc     rdi
+00007FF728D1A8C9  mov     [rsp+68h+var_30], r8
+00007FF728D1A8CE  mov     rbx, [rsp+68h+var_30]
+00007FF728D1A8D3  add     rbx, rax
+00007FF728D1A8D6  mov     [rsp+68h+var_28], rbx
+00007FF728D1A8DB  mov     rbx, [rsp+68h+var_28]
+00007FF728D1A8E0  xor     rbx, rcx
+00007FF728D1A8E3  lea     rcx, [rbx+r9]
+00007FF728D1A8E7  inc     rcx
+00007FF728D1A8EA  mov     [rsp+68h+var_30], r8
+00007FF728D1A8EF  mov     r8, [rsp+68h+var_30]
+00007FF728D1A8F4  add     r8, rax
+00007FF728D1A8F7  mov     [rsp+68h+var_28], r8
+00007FF728D1A8FC  mov     rax, [rsp+68h+var_28]
+00007FF728D1A901  and     rax, r9
+00007FF728D1A904  xor     rax, rsi
+00007FF728D1A907  add     rax, rcx
+00007FF728D1A90A  and     rax, rdx
+00007FF728D1A90D  imul    rax, rdi
+00007FF728D1A911  add     rax, r10
+00007FF728D1A914  not     r11
+00007FF728D1A917  add     r11, rax
+00007FF728D1A91A  mov     cs:qword_7FF7318C71F8, r11
+00007FF728D1A921  lea     rcx, off_7FF7318C58B8
+00007FF728D1A928  lea     rdx, off_7FF72CBA5DC0; "Error:ClientError:NotFound:ChannelNotFo"...
+00007FF728D1A92F  mov     r8d, 0Ch
+00007FF728D1A935  call    sub_7FF72AE6A350
+00007FF728D1A93A  vxorps  xmm0, xmm0, xmm0
+00007FF728D1A93E  vmovaps cs:xmmword_7FF7318C58D0, xmm0
+00007FF728D1A946  vmovups cs:xmmword_7FF7318C58D0+0Ch, xmm0
+00007FF728D1A94E  vmovaps ymm0, cs:ymmword_7FF72BFFD0C0
+00007FF728D1A956  vmovups cs:ymmword_7FF7318C58EC, ymm0
+00007FF728D1A95E  vmovaps xmm0, cs:xmmword_7FF72BFFD0E0
+00007FF728D1A966  vmovups cs:xmmword_7FF7318C590C, xmm0
+00007FF728D1A96E  vmovsd  xmm0, qword ptr cs:xmmword_7FF72BFFD0F0
+00007FF728D1A976  vmovsd  cs:qword_7FF7318C591C, xmm0
+00007FF728D1A97E  vbroadcastss xmm0, cs:dword_7FF72C049170
+00007FF728D1A987  vmovaps cs:xmmword_7FF7318C5930, xmm0
+00007FF728D1A98F  vbroadcastss xmm0, cs:dword_7FF72C049174
+00007FF728D1A998  vmovaps cs:xmmword_7FF7318C5940, xmm0
+00007FF728D1A9A0  lea     rax, aErrorClienterr_89; "Error:ClientError:NotFound:StreamerNotF"...
+00007FF728D1A9A7  mov     cs:off_7FF7318C5950, rax; "Error:ClientError:NotFound:StreamerNotF"...
+00007FF728D1A9AE  lea     rdx, off_7FF7318C5950; "Error:ClientError:NotFound:StreamerNotF"...
+00007FF728D1A9B5  mov     cs:dword_7FF7318C5958, 5AA0h
+00007FF728D1A9BF  lea     rax, aErrorClienterr_90; "Error:ClientError:Unauthorized:NoLinked"...
+00007FF728D1A9C6  mov     cs:off_7FF7318C5960, rax; "Error:ClientError:Unauthorized:NoLinked"...
+00007FF728D1A9CD  mov     cs:dword_7FF7318C5968, 5AA1h
+00007FF728D1A9D7  lea     rax, aErrorClienterr_91; "Error:ClientError:Unauthorized:NoOAuthA"...
+00007FF728D1A9DE  mov     cs:off_7FF7318C5970, rax; "Error:ClientError:Unauthorized:NoOAuthA"...
+00007FF728D1A9E5  mov     cs:dword_7FF7318C5978, 5AA2h
+00007FF728D1A9EF  lea     rax, aErrorClienterr_92; "Error:ClientError:Conflict:Precondition"...
+00007FF728D1A9F6  mov     cs:off_7FF7318C5980, rax; "Error:ClientError:Conflict:Precondition"...
+00007FF728D1A9FD  mov     cs:dword_7FF7318C5988, 5AA3h
+00007FF728D1AA07  lea     rax, aErrorClienterr_93; "Error:ClientError:Conflict:BadRequest:T"...
+00007FF728D1AA0E  mov     cs:off_7FF7318C5990, rax; "Error:ClientError:Conflict:BadRequest:T"...
+00007FF728D1AA15  mov     cs:dword_7FF7318C5998, 5AA5h
+00007FF728D1AA1F  lea     rax, aErrorClienterr_94; "Error:ClientError:Conflict:Precondition"...
+00007FF728D1AA26  mov     cs:off_7FF7318C59A0, rax; "Error:ClientError:Conflict:Precondition"...
+00007FF728D1AA2D  mov     cs:dword_7FF7318C59A8, 5AA4h
+00007FF728D1AA37  lea     rax, aErrorClienterr_95; "Error:ClientError:BadRequest:Incompatib"...
+00007FF728D1AA3E  mov     cs:off_7FF7318C59B0, rax; "Error:ClientError:BadRequest:Incompatib"...
+00007FF728D1AA45  mov     cs:dword_7FF7318C59B8, 5AA6h
+00007FF728D1AA4F  lea     rcx, off_7FF7318C59C0
+00007FF728D1AA56  mov     r8d, 7
+00007FF728D1AA5C  vzeroupper
+00007FF728D1AA5F  call    sub_7FF72AE6A350
+00007FF728D1AA64  lea     rax, sub_7FF728CCC2E0
+00007FF728D1AA6B  mov     [rsp+68h+var_48], rax
+00007FF728D1AA70  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1AA75  lea     rsi, off_7FF7318C59D0; "cg.player.health"
+00007FF728D1AA7C  lea     rdx, aCgPlayerHealth; "cg.player.health"
+00007FF728D1AA83  mov     rcx, rsi
+00007FF728D1AA86  mov     r8b, 1
+00007FF728D1AA89  mov     r9b, 1
+00007FF728D1AA8C  call    sub_7FF728C5C9F0
+00007FF728D1AA91  lea     rcx, unk_7FF7318C5A00
+00007FF728D1AA98  mov     rdx, rsi
+00007FF728D1AA9B  mov     r8b, 1
+00007FF728D1AA9E  call    sub_7FF728C594E0
+00007FF728D1AAA3  lea     rax, sub_7FF728CCC390
+00007FF728D1AAAA  mov     [rsp+68h+var_48], rax
+00007FF728D1AAAF  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1AAB4  lea     rsi, off_7FF7318C5A08; "cg.player.maxHealth"
+00007FF728D1AABB  lea     rdx, aCgPlayerMaxhea; "cg.player.maxHealth"
+00007FF728D1AAC2  mov     rcx, rsi
+00007FF728D1AAC5  mov     r8b, 1
+00007FF728D1AAC8  mov     r9b, 1
+00007FF728D1AACB  call    sub_7FF728C5C9F0
+00007FF728D1AAD0  lea     rcx, unk_7FF7318C5A38
+00007FF728D1AAD7  mov     rdx, rsi
+00007FF728D1AADA  mov     r8b, 1
+00007FF728D1AADD  call    sub_7FF728C594E0
+00007FF728D1AAE2  lea     rax, sub_7FF728CCC440
+00007FF728D1AAE9  mov     [rsp+68h+var_48], rax
+00007FF728D1AAEE  mov     [rsp+68h+var_40], 0
+00007FF728D1AAF3  lea     rsi, off_7FF7318C5A40; "cg.player.poise"
+00007FF728D1AAFA  lea     rdx, aCgPlayerPoise; "cg.player.poise"
+00007FF728D1AB01  mov     rcx, rsi
+00007FF728D1AB04  mov     r8b, 1
+00007FF728D1AB07  mov     r9b, 1
+00007FF728D1AB0A  call    sub_7FF728C5C9F0
+00007FF728D1AB0F  lea     rcx, unk_7FF7318C5A70
+00007FF728D1AB16  mov     rdx, rsi
+00007FF728D1AB19  mov     r8b, 1
+00007FF728D1AB1C  call    sub_7FF728C594E0
+00007FF728D1AB21  lea     rax, sub_7FF728CCC4F0
+00007FF728D1AB28  mov     [rsp+68h+var_48], rax
+00007FF728D1AB2D  mov     [rsp+68h+var_40], 0
+00007FF728D1AB32  lea     rsi, off_7FF7318C5A78; "cg.player.maxPoise"
+00007FF728D1AB39  lea     rdx, aCgPlayerMaxpoi; "cg.player.maxPoise"
+00007FF728D1AB40  mov     rcx, rsi
+00007FF728D1AB43  mov     r8b, 1
+00007FF728D1AB46  mov     r9b, 1
+00007FF728D1AB49  call    sub_7FF728C5C9F0
+00007FF728D1AB4E  lea     rcx, unk_7FF7318C5AA8
+00007FF728D1AB55  mov     rdx, rsi
+00007FF728D1AB58  mov     r8b, 1
+00007FF728D1AB5B  call    sub_7FF728C594E0
+00007FF728D1AB60  lea     rax, sub_7FF728CCC5A0
+00007FF728D1AB67  mov     [rsp+68h+var_48], rax
+00007FF728D1AB6C  mov     [rsp+68h+var_40], 0
+00007FF728D1AB71  lea     rsi, off_7FF7318C5AB0; "cg.player.affectedByEMP"
+00007FF728D1AB78  lea     rdx, aCgPlayerAffect_1; "cg.player.affectedByEMP"
+00007FF728D1AB7F  mov     rcx, rsi
+00007FF728D1AB82  mov     r8b, 1
+00007FF728D1AB85  mov     r9b, 1
+00007FF728D1AB88  call    sub_7FF728C5C870
+00007FF728D1AB8D  lea     rcx, unk_7FF7318C5AE0
+00007FF728D1AB94  mov     rdx, rsi
+00007FF728D1AB97  mov     r8b, 1
+00007FF728D1AB9A  call    sub_7FF728C594E0
+00007FF728D1AB9F  lea     rax, sub_7FF728CCC650
+00007FF728D1ABA6  mov     [rsp+68h+var_48], rax
+00007FF728D1ABAB  mov     [rsp+68h+var_40], 0
+00007FF728D1ABB0  lea     rsi, off_7FF7318C5AE8; "cg.player.affectedByUAVJam"
+00007FF728D1ABB7  lea     rdx, aCgPlayerAffect_0; "cg.player.affectedByUAVJam"
+00007FF728D1ABBE  mov     rcx, rsi
+00007FF728D1ABC1  mov     r8b, 1
+00007FF728D1ABC4  mov     r9b, 1
+00007FF728D1ABC7  call    sub_7FF728C5C870
+00007FF728D1ABCC  lea     rcx, unk_7FF7318C5B18
+00007FF728D1ABD3  mov     rdx, rsi
+00007FF728D1ABD6  mov     r8b, 1
+00007FF728D1ABD9  call    sub_7FF728C594E0
+00007FF728D1ABDE  lea     rax, sub_7FF728CCC700
+00007FF728D1ABE5  mov     [rsp+68h+var_48], rax
+00007FF728D1ABEA  mov     [rsp+68h+var_40], 0
+00007FF728D1ABEF  lea     rsi, off_7FF7318C5B20; "cg.player.affectedByRSD"
+00007FF728D1ABF6  lea     rdx, aCgPlayerAffect_2; "cg.player.affectedByRSD"
+00007FF728D1ABFD  mov     rcx, rsi
+00007FF728D1AC00  mov     r8b, 1
+00007FF728D1AC03  mov     r9b, 1
+00007FF728D1AC06  call    sub_7FF728C5C870
+00007FF728D1AC0B  lea     rcx, unk_7FF7318C5B50
+00007FF728D1AC12  mov     rdx, rsi
+00007FF728D1AC15  mov     r8b, 1
+00007FF728D1AC18  call    sub_7FF728C594E0
+00007FF728D1AC1D  lea     rax, sub_7FF728CCC7E0
+00007FF728D1AC24  mov     [rsp+68h+var_48], rax
+00007FF728D1AC29  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1AC2E  lea     rsi, off_7FF7318C5B58; "cg.player.affectedByFlashbang"
+00007FF728D1AC35  lea     rdx, aCgPlayerAffect; "cg.player.affectedByFlashbang"
+00007FF728D1AC3C  mov     rcx, rsi
+00007FF728D1AC3F  mov     r8b, 1
+00007FF728D1AC42  mov     r9b, 1
+00007FF728D1AC45  call    sub_7FF728C5C870
+00007FF728D1AC4A  lea     rcx, unk_7FF7318C5B88
+00007FF728D1AC51  mov     rdx, rsi
+00007FF728D1AC54  mov     r8b, 1
+00007FF728D1AC57  call    sub_7FF728C594E0
+00007FF728D1AC5C  lea     rax, sub_7FF728CCC800
+00007FF728D1AC63  mov     [rsp+68h+var_48], rax
+00007FF728D1AC68  mov     [rsp+68h+var_40], 0
+00007FF728D1AC6D  lea     rsi, off_7FF7318C5B90; "cg.player.hasPerkMarksman"
+00007FF728D1AC74  lea     rdx, aCgPlayerHasper; "cg.player.hasPerkMarksman"
+00007FF728D1AC7B  mov     rcx, rsi
+00007FF728D1AC7E  mov     r8b, 1
+00007FF728D1AC81  mov     r9b, 1
+00007FF728D1AC84  call    sub_7FF728C5C870
+00007FF728D1AC89  lea     rcx, unk_7FF7318C5BC0
+00007FF728D1AC90  mov     rdx, rsi
+00007FF728D1AC93  mov     r8b, 1
+00007FF728D1AC96  call    sub_7FF728C594E0
+00007FF728D1AC9B  lea     rax, sub_7FF728CCC910
+00007FF728D1ACA2  mov     [rsp+68h+var_48], rax
+00007FF728D1ACA7  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1ACAC  lea     rsi, off_7FF7318C5BC8; "cg.player.viewPitch"
+00007FF728D1ACB3  lea     rdx, aCgPlayerViewpi; "cg.player.viewPitch"
+00007FF728D1ACBA  mov     rcx, rsi
+00007FF728D1ACBD  mov     r8b, 1
+00007FF728D1ACC0  mov     r9b, 1
+00007FF728D1ACC3  call    sub_7FF728C5CB70
+00007FF728D1ACC8  lea     rcx, unk_7FF7318C5BF8
+00007FF728D1ACCF  mov     rdx, rsi
+00007FF728D1ACD2  mov     r8b, 1
+00007FF728D1ACD5  call    sub_7FF728C594E0
+00007FF728D1ACDA  lea     rax, sub_7FF728CCCA20
+00007FF728D1ACE1  mov     [rsp+68h+var_48], rax
+00007FF728D1ACE6  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1ACEB  lea     rsi, off_7FF7318C5C00; "cg.player.camera.angles.roll"
+00007FF728D1ACF2  lea     rdx, aCgPlayerCamera; "cg.player.camera.angles.roll"
+00007FF728D1ACF9  mov     rcx, rsi
+00007FF728D1ACFC  mov     r8b, 1
+00007FF728D1ACFF  mov     r9b, 1
+00007FF728D1AD02  call    sub_7FF728C5CB70
+00007FF728D1AD07  lea     rcx, unk_7FF7318C5C30
+00007FF728D1AD0E  mov     rdx, rsi
+00007FF728D1AD11  mov     r8b, 1
+00007FF728D1AD14  call    sub_7FF728C594E0
+00007FF728D1AD19  lea     rax, sub_7FF728CCCB10
+00007FF728D1AD20  mov     [rsp+68h+var_48], rax
+00007FF728D1AD25  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1AD2A  lea     rsi, off_7FF7318C5C38; "cg.player.camera.angles.pitch"
+00007FF728D1AD31  lea     rdx, aCgPlayerCamera_0; "cg.player.camera.angles.pitch"
+00007FF728D1AD38  mov     rcx, rsi
+00007FF728D1AD3B  mov     r8b, 1
+00007FF728D1AD3E  mov     r9b, 1
+00007FF728D1AD41  call    sub_7FF728C5CB70
+00007FF728D1AD46  lea     rcx, unk_7FF7318C5C68
+00007FF728D1AD4D  mov     rdx, rsi
+00007FF728D1AD50  mov     r8b, 1
+00007FF728D1AD53  call    sub_7FF728C594E0
+00007FF728D1AD58  lea     rax, sub_7FF728CCCC00
+00007FF728D1AD5F  mov     [rsp+68h+var_48], rax
+00007FF728D1AD64  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1AD69  lea     rsi, off_7FF7318C5C70; "cg.player.camera.angles.yaw"
+00007FF728D1AD70  lea     rdx, aCgPlayerCamera_1; "cg.player.camera.angles.yaw"
+00007FF728D1AD77  mov     rcx, rsi
+00007FF728D1AD7A  mov     r8b, 1
+00007FF728D1AD7D  mov     r9b, 1
+00007FF728D1AD80  call    sub_7FF728C5CB70
+00007FF728D1AD85  lea     rcx, unk_7FF7318C5CA0
+00007FF728D1AD8C  mov     rdx, rsi
+00007FF728D1AD8F  mov     r8b, 1
+00007FF728D1AD92  call    sub_7FF728C594E0
+00007FF728D1AD97  lea     rax, sub_7FF728CCCCF0
+00007FF728D1AD9E  mov     [rsp+68h+var_48], rax
+00007FF728D1ADA3  mov     [rsp+68h+var_40], 0
+00007FF728D1ADA8  lea     rsi, off_7FF7318C5CA8; "cg.player.camera.pos.x"
+00007FF728D1ADAF  lea     rdx, aCgPlayerCamera_2; "cg.player.camera.pos.x"
+00007FF728D1ADB6  mov     rcx, rsi
+00007FF728D1ADB9  mov     r8b, 1
+00007FF728D1ADBC  mov     r9b, 1
+00007FF728D1ADBF  call    sub_7FF728C5CB70
+00007FF728D1ADC4  lea     rcx, unk_7FF7318C5CD8
+00007FF728D1ADCB  mov     rdx, rsi
+00007FF728D1ADCE  mov     r8b, 1
+00007FF728D1ADD1  call    sub_7FF728C594E0
+00007FF728D1ADD6  lea     rax, sub_7FF728CCCDF0
+00007FF728D1ADDD  mov     [rsp+68h+var_48], rax
+00007FF728D1ADE2  mov     [rsp+68h+var_40], 0
+00007FF728D1ADE7  lea     rsi, off_7FF7318C5CE0; "cg.player.camera.pos.y"
+00007FF728D1ADEE  lea     rdx, aCgPlayerCamera_3; "cg.player.camera.pos.y"
+00007FF728D1ADF5  mov     rcx, rsi
+00007FF728D1ADF8  mov     r8b, 1
+00007FF728D1ADFB  mov     r9b, 1
+00007FF728D1ADFE  call    sub_7FF728C5CB70
+00007FF728D1AE03  lea     rcx, unk_7FF7318C5D10
+00007FF728D1AE0A  mov     rdx, rsi
+00007FF728D1AE0D  mov     r8b, 1
+00007FF728D1AE10  call    sub_7FF728C594E0
+00007FF728D1AE15  lea     rax, sub_7FF728CCCEF0
+00007FF728D1AE1C  mov     [rsp+68h+var_48], rax
+00007FF728D1AE21  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1AE26  lea     rsi, off_7FF7318C5D18; "cg.player.camera.pos.z"
+00007FF728D1AE2D  lea     rdx, aCgPlayerCamera_4; "cg.player.camera.pos.z"
+00007FF728D1AE34  mov     rcx, rsi
+00007FF728D1AE37  mov     r8b, 1
+00007FF728D1AE3A  mov     r9b, 1
+00007FF728D1AE3D  call    sub_7FF728C5CB70
+00007FF728D1AE42  lea     rcx, unk_7FF7318C5D48
+00007FF728D1AE49  mov     rdx, rsi
+00007FF728D1AE4C  mov     r8b, 1
+00007FF728D1AE4F  call    sub_7FF728C594E0
+00007FF728D1AE54  lea     rax, sub_7FF728CCCFF0
+00007FF728D1AE5B  mov     [rsp+68h+var_48], rax
+00007FF728D1AE60  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1AE65  lea     rsi, off_7FF7318C5D50; "cg.player.fixedPitch"
+00007FF728D1AE6C  lea     rdx, aCgPlayerFixedp; "cg.player.fixedPitch"
+00007FF728D1AE73  mov     rcx, rsi
+00007FF728D1AE76  mov     r8b, 1
+00007FF728D1AE79  mov     r9b, 1
+00007FF728D1AE7C  call    sub_7FF728C5CB70
+00007FF728D1AE81  lea     rcx, unk_7FF7318C5D80
+00007FF728D1AE88  mov     rdx, rsi
+00007FF728D1AE8B  mov     r8b, 1
+00007FF728D1AE8E  call    sub_7FF728C594E0
+00007FF728D1AE93  lea     rax, sub_7FF728CCD0C0
+00007FF728D1AE9A  mov     [rsp+68h+var_48], rax
+00007FF728D1AE9F  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1AEA4  lea     rsi, off_7FF7318C5D88; "cg.player.fixedYaw"
+00007FF728D1AEAB  lea     rdx, aCgPlayerFixedy; "cg.player.fixedYaw"
+00007FF728D1AEB2  mov     rcx, rsi
+00007FF728D1AEB5  mov     r8b, 1
+00007FF728D1AEB8  mov     r9b, 1
+00007FF728D1AEBB  call    sub_7FF728C5CB70
+00007FF728D1AEC0  lea     rcx, unk_7FF7318C5DB8
+00007FF728D1AEC7  mov     rdx, rsi
+00007FF728D1AECA  mov     r8b, 1
+00007FF728D1AECD  call    sub_7FF728C594E0
+00007FF728D1AED2  lea     rax, sub_7FF728CCD190
+00007FF728D1AED9  mov     [rsp+68h+var_48], rax
+00007FF728D1AEDE  mov     [rsp+68h+var_40], 0
+00007FF728D1AEE3  lea     rsi, off_7FF7318C5DC0; "cg.player.posx"
+00007FF728D1AEEA  lea     rdx, aCgPlayerPosx; "cg.player.posx"
+00007FF728D1AEF1  mov     rcx, rsi
+00007FF728D1AEF4  mov     r8b, 1
+00007FF728D1AEF7  mov     r9b, 1
+00007FF728D1AEFA  call    sub_7FF728C5CB70
+00007FF728D1AEFF  lea     rcx, unk_7FF7318C5DF0
+00007FF728D1AF06  mov     rdx, rsi
+00007FF728D1AF09  mov     r8b, 1
+00007FF728D1AF0C  call    sub_7FF728C594E0
+00007FF728D1AF11  lea     rax, sub_7FF728CCD240
+00007FF728D1AF18  mov     [rsp+68h+var_48], rax
+00007FF728D1AF1D  mov     [rsp+68h+var_40], 0
+00007FF728D1AF22  lea     rsi, off_7FF7318C5DF8; "cg.player.semtex_attached"
+00007FF728D1AF29  lea     rdx, aCgPlayerSemtex; "cg.player.semtex_attached"
+00007FF728D1AF30  mov     rcx, rsi
+00007FF728D1AF33  mov     r8b, 1
+00007FF728D1AF36  mov     r9b, 1
+00007FF728D1AF39  call    sub_7FF728C5C870
+00007FF728D1AF3E  lea     rcx, unk_7FF7318C5E28
+00007FF728D1AF45  mov     rdx, rsi
+00007FF728D1AF48  mov     r8b, 1
+00007FF728D1AF4B  call    sub_7FF728C594E0
+00007FF728D1AF50  lea     rax, sub_7FF728CCD2F0
+00007FF728D1AF57  mov     [rsp+68h+var_48], rax
+00007FF728D1AF5C  mov     [rsp+68h+var_40], 0
+00007FF728D1AF61  lea     rsi, off_7FF7318C5E30; "cg.player.spawnCount"
+00007FF728D1AF68  lea     rdx, aCgPlayerSpawnc; "cg.player.spawnCount"
+00007FF728D1AF6F  mov     rcx, rsi
+00007FF728D1AF72  mov     r8b, 1
+00007FF728D1AF75  mov     r9b, 1
+00007FF728D1AF78  call    sub_7FF728C5C9F0
+00007FF728D1AF7D  lea     rcx, unk_7FF7318C5E60
+00007FF728D1AF84  mov     rdx, rsi
+00007FF728D1AF87  mov     r8b, 1
+00007FF728D1AF8A  call    sub_7FF728C594E0
+00007FF728D1AF8F  lea     rax, sub_7FF728CCD3A0
+00007FF728D1AF96  mov     [rsp+68h+var_48], rax
+00007FF728D1AF9B  mov     [rsp+68h+var_40], 0
+00007FF728D1AFA0  lea     rsi, off_7FF7318C5E68; "cg.player.isPlayerFalling"
+00007FF728D1AFA7  lea     rdx, aCgPlayerIsplay; "cg.player.isPlayerFalling"
+00007FF728D1AFAE  mov     rcx, rsi
+00007FF728D1AFB1  mov     r8b, 1
+00007FF728D1AFB4  mov     r9b, 1
+00007FF728D1AFB7  call    sub_7FF728C5C870
+00007FF728D1AFBC  lea     rcx, unk_7FF7318C5E98
+00007FF728D1AFC3  mov     rdx, rsi
+00007FF728D1AFC6  mov     r8b, 1
+00007FF728D1AFC9  call    sub_7FF728C594E0
+00007FF728D1AFCE  lea     rax, sub_7FF728CCD490
+00007FF728D1AFD5  mov     [rsp+68h+var_48], rax
+00007FF728D1AFDA  mov     [rsp+68h+var_40], 0
+00007FF728D1AFDF  lea     rsi, off_7FF7318C5EA0; "cg.player.isPlayerOnGround"
+00007FF728D1AFE6  lea     rdx, aCgPlayerIsplay_0; "cg.player.isPlayerOnGround"
+00007FF728D1AFED  mov     rcx, rsi
+00007FF728D1AFF0  mov     r8b, 1
+00007FF728D1AFF3  mov     r9b, 1
+00007FF728D1AFF6  call    sub_7FF728C5C870
+00007FF728D1AFFB  lea     rcx, unk_7FF7318C5ED0
+00007FF728D1B002  mov     rdx, rsi
+00007FF728D1B005  mov     r8b, 1
+00007FF728D1B008  call    sub_7FF728C594E0
+00007FF728D1B00D  lea     rax, sub_7FF728CCD540
+00007FF728D1B014  mov     [rsp+68h+var_48], rax
+00007FF728D1B019  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1B01E  lea     rsi, off_7FF7318C5ED8; "cg.player.isInKillCam"
+00007FF728D1B025  lea     rdx, aCgPlayerIsinki; "cg.player.isInKillCam"
+00007FF728D1B02C  mov     rcx, rsi
+00007FF728D1B02F  mov     r8b, 1
+00007FF728D1B032  mov     r9b, 1
+00007FF728D1B035  call    sub_7FF728C5C870
+00007FF728D1B03A  lea     rcx, unk_7FF7318C5F08
+00007FF728D1B041  mov     rdx, rsi
+00007FF728D1B044  mov     r8b, 1
+00007FF728D1B047  call    sub_7FF728C594E0
+00007FF728D1B04C  lea     rax, sub_7FF728CCD630
+00007FF728D1B053  mov     [rsp+68h+var_48], rax
+00007FF728D1B058  mov     [rsp+68h+var_40], 0
+00007FF728D1B05D  lea     rsi, off_7FF7318C5F10; "cg.player.isInActionCam"
+00007FF728D1B064  lea     rdx, aCgPlayerIsinac; "cg.player.isInActionCam"
+00007FF728D1B06B  mov     rcx, rsi
+00007FF728D1B06E  mov     r8b, 1
+00007FF728D1B071  mov     r9b, 1
+00007FF728D1B074  call    sub_7FF728C5C870
+00007FF728D1B079  lea     rcx, unk_7FF7318C5F40
+00007FF728D1B080  mov     rdx, rsi
+00007FF728D1B083  mov     r8b, 1
+00007FF728D1B086  call    sub_7FF728C594E0
+00007FF728D1B08B  lea     rax, sub_7FF728CCD640
+00007FF728D1B092  mov     [rsp+68h+var_48], rax
+00007FF728D1B097  mov     [rsp+68h+var_40], 0
+00007FF728D1B09C  lea     rsi, off_7FF7318C5F48; "cg.player.isKillCamEntityActive"
+00007FF728D1B0A3  lea     rdx, aCgPlayerIskill; "cg.player.isKillCamEntityActive"
+00007FF728D1B0AA  mov     rcx, rsi
+00007FF728D1B0AD  mov     r8b, 1
+00007FF728D1B0B0  mov     r9b, 1
+00007FF728D1B0B3  call    sub_7FF728C5C870
+00007FF728D1B0B8  lea     rcx, unk_7FF7318C5F78
+00007FF728D1B0BF  mov     rdx, rsi
+00007FF728D1B0C2  mov     r8b, 1
+00007FF728D1B0C5  call    sub_7FF728C594E0
+00007FF728D1B0CA  lea     rax, sub_7FF728CCD650
+00007FF728D1B0D1  mov     [rsp+68h+var_48], rax
+00007FF728D1B0D6  mov     [rsp+68h+var_40], 0
+00007FF728D1B0DB  lea     rsi, off_7FF7318C5F80; "cg.player.isInExecution"
+00007FF728D1B0E2  lea     rdx, aCgPlayerIsinex; "cg.player.isInExecution"
+00007FF728D1B0E9  mov     rcx, rsi
+00007FF728D1B0EC  mov     r8b, 1
+00007FF728D1B0EF  mov     r9b, 1
+00007FF728D1B0F2  call    sub_7FF728C5C870
+00007FF728D1B0F7  lea     rcx, unk_7FF7318C5FB0
+00007FF728D1B0FE  mov     rdx, rsi
+00007FF728D1B101  mov     r8b, 1
+00007FF728D1B104  call    sub_7FF728C594E0
+00007FF728D1B109  lea     rax, sub_7FF728CCD700
+00007FF728D1B110  mov     [rsp+68h+var_48], rax
+00007FF728D1B115  mov     [rsp+68h+var_40], 0
+00007FF728D1B11A  lea     rsi, off_7FF7318C5FB8; "cg.player.name"
+00007FF728D1B121  lea     rdx, aCgPlayerName; "cg.player.name"
+00007FF728D1B128  mov     rcx, rsi
+00007FF728D1B12B  mov     r8b, 1
+00007FF728D1B12E  mov     r9b, 1
+00007FF728D1B131  call    sub_7FF728C5D5F0
+00007FF728D1B136  lea     rcx, unk_7FF7318C5FE8
+00007FF728D1B13D  mov     rdx, rsi
+00007FF728D1B140  mov     r8b, 1
+00007FF728D1B143  call    sub_7FF728C594E0
+00007FF728D1B148  lea     rax, sub_7FF728CCD800
+00007FF728D1B14F  mov     [rsp+68h+var_48], rax
+00007FF728D1B154  mov     [rsp+68h+var_40], 0
+00007FF728D1B159  lea     rsi, off_7FF7318C5FF0; "cg.player.stance"
+00007FF728D1B160  lea     rdx, aCgPlayerStance; "cg.player.stance"
+00007FF728D1B167  mov     rcx, rsi
+00007FF728D1B16A  mov     r8b, 1
+00007FF728D1B16D  mov     r9b, 1
+00007FF728D1B170  call    sub_7FF728C5D5F0
+00007FF728D1B175  lea     rcx, unk_7FF7318C6020
+00007FF728D1B17C  mov     rdx, rsi
+00007FF728D1B17F  mov     r8b, 1
+00007FF728D1B182  call    sub_7FF728C594E0
+00007FF728D1B187  lea     rax, sub_7FF728CCDE10
+00007FF728D1B18E  mov     [rsp+68h+var_48], rax
+00007FF728D1B193  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1B198  lea     rsi, off_7FF7318C6028; "cg.player.clientNum"
+00007FF728D1B19F  lea     rdx, aCgPlayerClient; "cg.player.clientNum"
+00007FF728D1B1A6  mov     rcx, rsi
+00007FF728D1B1A9  mov     r8b, 1
+00007FF728D1B1AC  mov     r9b, 1
+00007FF728D1B1AF  call    sub_7FF728C5C9F0
+00007FF728D1B1B4  lea     rcx, unk_7FF7318C6058
+00007FF728D1B1BB  mov     rdx, rsi
+00007FF728D1B1BE  mov     r8b, 1
+00007FF728D1B1C1  call    sub_7FF728C594E0
+00007FF728D1B1C6  lea     rax, sub_7FF728CCDEF0
+00007FF728D1B1CD  mov     [rsp+68h+var_48], rax
+00007FF728D1B1D2  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1B1D7  lea     rsi, off_7FF7318C6060; "cg.player.playerStateClientNum"
+00007FF728D1B1DE  lea     rdx, aCgPlayerPlayer; "cg.player.playerStateClientNum"
+00007FF728D1B1E5  mov     rcx, rsi
+00007FF728D1B1E8  mov     r8b, 1
+00007FF728D1B1EB  mov     r9b, 1
+00007FF728D1B1EE  call    sub_7FF728C5C9F0
+00007FF728D1B1F3  lea     rcx, unk_7FF7318C6090
+00007FF728D1B1FA  mov     rdx, rsi
+00007FF728D1B1FD  mov     r8b, 1
+00007FF728D1B200  call    sub_7FF728C594E0
+00007FF728D1B205  lea     rax, sub_7FF728CCDF00
+00007FF728D1B20C  mov     [rsp+68h+var_48], rax
+00007FF728D1B211  mov     [rsp+68h+var_40], 0
+00007FF728D1B216  lea     rcx, off_7FF7318C6098; "cg.player.isKeyboardConnected"
+00007FF728D1B21D  lea     rdx, aCgPlayerIskeyb; "cg.player.isKeyboardConnected"
+00007FF728D1B224  mov     r8b, 1
+00007FF728D1B227  mov     r9b, 1
+00007FF728D1B22A  call    sub_7FF728C5C870
+00007FF728D1B22F  lea     rax, sub_7FF728CCDF20
+00007FF728D1B236  mov     [rsp+68h+var_48], rax
+00007FF728D1B23B  mov     [rsp+68h+var_40], 0
+00007FF728D1B240  lea     rsi, off_7FF7318C60C8; "cg.player.isCrawling"
+00007FF728D1B247  lea     rdx, aCgPlayerIscraw; "cg.player.isCrawling"
+00007FF728D1B24E  mov     rcx, rsi
+00007FF728D1B251  mov     r8b, 1
+00007FF728D1B254  mov     r9b, 1
+00007FF728D1B257  call    sub_7FF728C5C870
+00007FF728D1B25C  lea     rcx, unk_7FF7318C60F8
+00007FF728D1B263  mov     rdx, rsi
+00007FF728D1B266  mov     r8b, 1
+00007FF728D1B269  call    sub_7FF728C594E0
+00007FF728D1B26E  lea     rax, sub_7FF728CCE010
+00007FF728D1B275  mov     [rsp+68h+var_48], rax
+00007FF728D1B27A  mov     [rsp+68h+var_40], 0
+00007FF728D1B27F  lea     rsi, off_7FF7318C6100; "cg.player.isSprinting"
+00007FF728D1B286  lea     rdx, aCgPlayerIsspri; "cg.player.isSprinting"
+00007FF728D1B28D  mov     rcx, rsi
+00007FF728D1B290  mov     r8b, 1
+00007FF728D1B293  mov     r9b, 1
+00007FF728D1B296  call    sub_7FF728C5C870
+00007FF728D1B29B  lea     rcx, unk_7FF7318C6130
+00007FF728D1B2A2  mov     rdx, rsi
+00007FF728D1B2A5  mov     r8b, 1
+00007FF728D1B2A8  call    sub_7FF728C594E0
+00007FF728D1B2AD  lea     rax, sub_7FF728CCE110
+00007FF728D1B2B4  mov     [rsp+68h+var_48], rax
+00007FF728D1B2B9  mov     [rsp+68h+var_40], 0
+00007FF728D1B2BE  lea     rsi, off_7FF7318C6138; "cg.player.isFollowingJumpLeader"
+00007FF728D1B2C5  lea     rdx, aCgPlayerIsfoll; "cg.player.isFollowingJumpLeader"
+00007FF728D1B2CC  mov     rcx, rsi
+00007FF728D1B2CF  mov     r8b, 1
+00007FF728D1B2D2  mov     r9b, 1
+00007FF728D1B2D5  call    sub_7FF728C5C870
+00007FF728D1B2DA  lea     rcx, unk_7FF7318C6168
+00007FF728D1B2E1  mov     rdx, rsi
+00007FF728D1B2E4  mov     r8b, 1
+00007FF728D1B2E7  call    sub_7FF728C594E0
+00007FF728D1B2EC  lea     rax, sub_7FF728CCE1C0
+00007FF728D1B2F3  mov     [rsp+68h+var_48], rax
+00007FF728D1B2F8  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1B2FD  lea     rsi, off_7FF7318C6170; "cg.player.playerStamina"
+00007FF728D1B304  lea     rdx, aCgPlayerPlayer_0; "cg.player.playerStamina"
+00007FF728D1B30B  mov     rcx, rsi
+00007FF728D1B30E  mov     r8b, 1
+00007FF728D1B311  mov     r9b, 1
+00007FF728D1B314  call    sub_7FF728C5CB70
+00007FF728D1B319  lea     rcx, unk_7FF7318C61A0
+00007FF728D1B320  mov     rdx, rsi
+00007FF728D1B323  mov     r8b, 1
+00007FF728D1B326  call    sub_7FF728C594E0
+00007FF728D1B32B  lea     rax, sub_7FF728CCE2C0
+00007FF728D1B332  mov     [rsp+68h+var_48], rax
+00007FF728D1B337  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1B33C  lea     rsi, off_7FF7318C61A8; "cg.player.isAttemptingDashLowStamina"
+00007FF728D1B343  lea     rdx, aCgPlayerIsatte; "cg.player.isAttemptingDashLowStamina"
+00007FF728D1B34A  mov     rcx, rsi
+00007FF728D1B34D  mov     r8b, 1
+00007FF728D1B350  mov     r9b, 1
+00007FF728D1B353  call    sub_7FF728C5C870
+00007FF728D1B358  lea     rcx, unk_7FF7318C61D8
+00007FF728D1B35F  mov     rdx, rsi
+00007FF728D1B362  mov     r8b, 1
+00007FF728D1B365  call    sub_7FF728C594E0
+00007FF728D1B36A  lea     rax, sub_7FF728CDDD30
+00007FF728D1B371  mov     [rsp+68h+var_48], rax
+00007FF728D1B376  mov     [rsp+68h+var_40], 0
+00007FF728D1B37B  lea     rsi, off_7FF7318C61E0; "cg.player.isInLowReadyState"
+00007FF728D1B382  lea     rdx, aCgPlayerIsinlo; "cg.player.isInLowReadyState"
+00007FF728D1B389  mov     rcx, rsi
+00007FF728D1B38C  mov     r8b, 1
+00007FF728D1B38F  mov     r9b, 1
+00007FF728D1B392  call    sub_7FF728C5C870
+00007FF728D1B397  lea     rcx, unk_7FF7318C6210
+00007FF728D1B39E  mov     rdx, rsi
+00007FF728D1B3A1  mov     r8b, 1
+00007FF728D1B3A4  call    sub_7FF728C594E0
+00007FF728D1B3A9  lea     rax, sub_7FF728CDDDF0
+00007FF728D1B3B0  mov     [rsp+68h+var_48], rax
+00007FF728D1B3B5  mov     [rsp+68h+var_40], 0
+00007FF728D1B3BA  lea     rsi, off_7FF7318C6218; "cg.player.jukeCooldownTimeLeftMS"
+00007FF728D1B3C1  lea     rdx, aCgPlayerJukeco; "cg.player.jukeCooldownTimeLeftMS"
+00007FF728D1B3C8  mov     rcx, rsi
+00007FF728D1B3CB  mov     r8b, 1
+00007FF728D1B3CE  mov     r9b, 1
+00007FF728D1B3D1  call    sub_7FF728C5C9F0
+00007FF728D1B3D6  lea     rcx, unk_7FF7318C6248
+00007FF728D1B3DD  mov     rdx, rsi
+00007FF728D1B3E0  mov     r8b, 1
+00007FF728D1B3E3  call    sub_7FF728C594E0
+00007FF728D1B3E8  lea     rax, sub_7FF728CDDEA0
+00007FF728D1B3EF  mov     [rsp+68h+var_48], rax
+00007FF728D1B3F4  mov     [rsp+68h+var_40], 0
+00007FF728D1B3F9  lea     rcx, off_7FF7318C6250; "cg.player.jukeCooldownMaxTimeMS"
+00007FF728D1B400  lea     rdx, aCgPlayerJukeco_0; "cg.player.jukeCooldownMaxTimeMS"
+00007FF728D1B407  mov     r8b, 1
+00007FF728D1B40A  mov     r9b, 1
+00007FF728D1B40D  call    sub_7FF728C5C9F0
+00007FF728D1B412  lea     rax, sub_7FF728CDDEB0
+00007FF728D1B419  mov     [rsp+68h+var_48], rax
+00007FF728D1B41E  mov     [rsp+68h+var_40], 0
+00007FF728D1B423  lea     rsi, off_7FF7318C6280; "cg.player.isSuperSprinting"
+00007FF728D1B42A  lea     rdx, aCgPlayerIssupe; "cg.player.isSuperSprinting"
+00007FF728D1B431  mov     rcx, rsi
+00007FF728D1B434  mov     r8b, 1
+00007FF728D1B437  mov     r9b, 1
+00007FF728D1B43A  call    sub_7FF728C5C870
+00007FF728D1B43F  lea     rcx, unk_7FF7318C62B0
+00007FF728D1B446  mov     rdx, rsi
+00007FF728D1B449  mov     r8b, 1
+00007FF728D1B44C  call    sub_7FF728C594E0
+00007FF728D1B451  lea     rax, sub_7FF728CDDF60
+00007FF728D1B458  mov     [rsp+68h+var_48], rax
+00007FF728D1B45D  mov     [rsp+68h+var_40], 0
+00007FF728D1B462  lea     rsi, off_7FF7318C62B8; "cg.player.superSprintTimeLeft"
+00007FF728D1B469  lea     rdx, aCgPlayerSupers; "cg.player.superSprintTimeLeft"
+00007FF728D1B470  mov     rcx, rsi
+00007FF728D1B473  mov     r8b, 1
+00007FF728D1B476  mov     r9b, 1
+00007FF728D1B479  call    sub_7FF728C5C9F0
+00007FF728D1B47E  lea     rcx, unk_7FF7318C62E8
+00007FF728D1B485  mov     rdx, rsi
+00007FF728D1B488  mov     r8b, 1
+00007FF728D1B48B  call    sub_7FF728C594E0
+00007FF728D1B490  lea     rax, sub_7FF728CDE010
+00007FF728D1B497  mov     [rsp+68h+var_48], rax
+00007FF728D1B49C  mov     [rsp+68h+var_40], 0
+00007FF728D1B4A1  lea     rsi, off_7FF7318C62F0; "cg.player.superSprintMaxTime"
+00007FF728D1B4A8  lea     rdx, aCgPlayerSupers_0; "cg.player.superSprintMaxTime"
+00007FF728D1B4AF  mov     rcx, rsi
+00007FF728D1B4B2  mov     r8b, 1
+00007FF728D1B4B5  mov     r9b, 1
+00007FF728D1B4B8  call    sub_7FF728C5C9F0
+00007FF728D1B4BD  lea     rcx, unk_7FF7318C6320
+00007FF728D1B4C4  mov     rdx, rsi
+00007FF728D1B4C7  mov     r8b, 1
+00007FF728D1B4CA  call    sub_7FF728C594E0
+00007FF728D1B4CF  lea     rax, sub_7FF728CDE110
+00007FF728D1B4D6  mov     [rsp+68h+var_48], rax
+00007FF728D1B4DB  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1B4E0  lea     rcx, off_7FF7318C6328; "cg.player.isMovingForward"
+00007FF728D1B4E7  lea     rdx, aCgPlayerIsmovi; "cg.player.isMovingForward"
+00007FF728D1B4EE  mov     r8b, 1
+00007FF728D1B4F1  mov     r9b, 1
+00007FF728D1B4F4  call    sub_7FF728C5C870
+00007FF728D1B4F9  lea     rax, sub_7FF728CE8360
+00007FF728D1B500  mov     [rsp+68h+var_48], rax
+00007FF728D1B505  mov     [rsp+68h+var_40], 0
+00007FF728D1B50A  lea     rcx, off_7FF7318C6358; "cg.player.isMoving"
+00007FF728D1B511  lea     rdx, aCgPlayerIsmovi_0; "cg.player.isMoving"
+00007FF728D1B518  mov     r8b, 1
+00007FF728D1B51B  mov     r9b, 1
+00007FF728D1B51E  call    sub_7FF728C5C870
+00007FF728D1B523  lea     rax, sub_7FF728CF25B0
+00007FF728D1B52A  mov     [rsp+68h+var_48], rax
+00007FF728D1B52F  mov     [rsp+68h+var_40], 0
+00007FF728D1B534  lea     rsi, off_7FF7318C6388; "cg.player.isJogging"
+00007FF728D1B53B  lea     rdx, aCgPlayerIsjogg; "cg.player.isJogging"
+00007FF728D1B542  mov     rcx, rsi
+00007FF728D1B545  mov     r8b, 1
+00007FF728D1B548  mov     r9b, 1
+00007FF728D1B54B  call    sub_7FF728C5C870
+00007FF728D1B550  lea     rcx, unk_7FF7318C63B8
+00007FF728D1B557  mov     rdx, rsi
+00007FF728D1B55A  mov     r8b, 1
+00007FF728D1B55D  call    sub_7FF728C594E0
+00007FF728D1B562  lea     rax, sub_7FF728CF25C0
+00007FF728D1B569  mov     [rsp+68h+var_48], rax
+00007FF728D1B56E  mov     [rsp+68h+var_40], 0
+00007FF728D1B573  lea     rsi, off_7FF7318C63C0; "cg.player.isWeaponInspecting"
+00007FF728D1B57A  lea     rdx, aCgPlayerIsweap; "cg.player.isWeaponInspecting"
+00007FF728D1B581  mov     rcx, rsi
+00007FF728D1B584  mov     r8b, 1
+00007FF728D1B587  mov     r9b, 1
+00007FF728D1B58A  call    sub_7FF728C5C870
+00007FF728D1B58F  lea     rcx, unk_7FF7318C63F0
+00007FF728D1B596  mov     rdx, rsi
+00007FF728D1B599  mov     r8b, 1
+00007FF728D1B59C  call    sub_7FF728C594E0
+00007FF728D1B5A1  lea     rax, sub_7FF728CF25D0
+00007FF728D1B5A8  mov     [rsp+68h+var_48], rax
+00007FF728D1B5AD  mov     [rsp+68h+var_40], 0
+00007FF728D1B5B2  lea     rcx, off_7FF7318C63F8; "cg.player.operatorUtilityEmoteVariant"
+00007FF728D1B5B9  lea     rdx, aCgPlayerOperat; "cg.player.operatorUtilityEmoteVariant"
+00007FF728D1B5C0  mov     r8b, 1
+00007FF728D1B5C3  mov     r9b, 1
+00007FF728D1B5C6  call    sub_7FF728C5C9F0
+00007FF728D1B5CB  lea     rax, sub_7FF728CF2680
+00007FF728D1B5D2  mov     [rsp+68h+var_48], rax
+00007FF728D1B5D7  mov     [rsp+68h+var_40], 0
+00007FF728D1B5DC  lea     rsi, off_7FF7318C6428; "cg.player.isInThirdPersonMode"
+00007FF728D1B5E3  lea     rdx, aCgPlayerIsinth; "cg.player.isInThirdPersonMode"
+00007FF728D1B5EA  mov     rcx, rsi
+00007FF728D1B5ED  mov     r8b, 1
+00007FF728D1B5F0  mov     r9b, 1
+00007FF728D1B5F3  call    sub_7FF728C5C870
+00007FF728D1B5F8  lea     rcx, unk_7FF7318C6458
+00007FF728D1B5FF  mov     rdx, rsi
+00007FF728D1B602  mov     r8b, 1
+00007FF728D1B605  call    sub_7FF728C594E0
+00007FF728D1B60A  lea     rax, sub_7FF728CF2770
+00007FF728D1B611  mov     [rsp+68h+var_48], rax
+00007FF728D1B616  mov     [rsp+68h+var_40], 0
+00007FF728D1B61B  lea     rsi, off_7FF7318C6460; "cg.player.canThirdPersonSwitchShoulder"
+00007FF728D1B622  lea     rdx, aCgPlayerCanthi; "cg.player.canThirdPersonSwitchShoulder"
+00007FF728D1B629  mov     rcx, rsi
+00007FF728D1B62C  mov     r8b, 1
+00007FF728D1B62F  mov     r9b, 1
+00007FF728D1B632  call    sub_7FF728C5C870
+00007FF728D1B637  lea     rcx, unk_7FF7318C6490
+00007FF728D1B63E  mov     rdx, rsi
+00007FF728D1B641  mov     r8b, 1
+00007FF728D1B644  call    sub_7FF728C594E0
+00007FF728D1B649  lea     rax, sub_7FF728CF2780
+00007FF728D1B650  mov     [rsp+68h+var_48], rax
+00007FF728D1B655  mov     [rsp+68h+var_40], 0
+00007FF728D1B65A  lea     rsi, off_7FF7318C6498; "cg.player.isNotADSInThirdPerson"
+00007FF728D1B661  lea     rdx, aCgPlayerIsnota; "cg.player.isNotADSInThirdPerson"
+00007FF728D1B668  mov     rcx, rsi
+00007FF728D1B66B  mov     r8b, 1
+00007FF728D1B66E  mov     r9b, 1
+00007FF728D1B671  call    sub_7FF728C5C870
+00007FF728D1B676  lea     rcx, unk_7FF7318C64C8
+00007FF728D1B67D  mov     rdx, rsi
+00007FF728D1B680  mov     r8b, 1
+00007FF728D1B683  call    sub_7FF728C594E0
+00007FF728D1B688  lea     rax, sub_7FF728CF2870
+00007FF728D1B68F  mov     [rsp+68h+var_48], rax
+00007FF728D1B694  mov     [rsp+68h+var_40], 0
+00007FF728D1B699  lea     rsi, off_7FF7318C64D0; "cg.player.accessoryIndex"
+00007FF728D1B6A0  lea     rdx, aCgPlayerAccess; "cg.player.accessoryIndex"
+00007FF728D1B6A7  mov     rcx, rsi
+00007FF728D1B6AA  mov     r8b, 1
+00007FF728D1B6AD  mov     r9b, 1
+00007FF728D1B6B0  call    sub_7FF728C5C9F0
+00007FF728D1B6B5  lea     rcx, unk_7FF7318C6500
+00007FF728D1B6BC  mov     rdx, rsi
+00007FF728D1B6BF  mov     r8b, 1
+00007FF728D1B6C2  call    sub_7FF728C594E0
+00007FF728D1B6C7  lea     rax, sub_7FF728CF2880
+00007FF728D1B6CE  mov     [rsp+68h+var_48], rax
+00007FF728D1B6D3  mov     [rsp+68h+var_40], 0
+00007FF728D1B6D8  lea     rsi, off_7FF7318C6508; "cg.player.footstepCount"
+00007FF728D1B6DF  lea     rdx, aCgPlayerFootst; "cg.player.footstepCount"
+00007FF728D1B6E6  mov     rcx, rsi
+00007FF728D1B6E9  mov     r8b, 1
+00007FF728D1B6EC  mov     r9b, 1
+00007FF728D1B6EF  call    sub_7FF728C5C9F0
+00007FF728D1B6F4  lea     rcx, unk_7FF7318C6538
+00007FF728D1B6FB  mov     rdx, rsi
+00007FF728D1B6FE  mov     r8b, 1
+00007FF728D1B701  call    sub_7FF728C594E0
+00007FF728D1B706  lea     rax, sub_7FF728CF2930
+00007FF728D1B70D  mov     [rsp+68h+var_48], rax
+00007FF728D1B712  mov     [rsp+68h+var_40], 0
+00007FF728D1B717  lea     rsi, off_7FF7318C6540; "cg.player.mountHintType"
+00007FF728D1B71E  lea     rdx, aCgPlayerMounth; "cg.player.mountHintType"
+00007FF728D1B725  mov     rcx, rsi
+00007FF728D1B728  mov     r8b, 1
+00007FF728D1B72B  mov     r9b, 1
+00007FF728D1B72E  call    sub_7FF728C5D5F0
+00007FF728D1B733  lea     rcx, unk_7FF7318C6570
+00007FF728D1B73A  mov     rdx, rsi
+00007FF728D1B73D  mov     r8b, 1
+00007FF728D1B740  call    sub_7FF728C594E0
+00007FF728D1B745  lea     rax, sub_7FF728CF37D0
+00007FF728D1B74C  mov     [rsp+68h+var_48], rax
+00007FF728D1B751  mov     [rsp+68h+var_40], 0
+00007FF728D1B756  lea     rcx, off_7FF7318C6578; "cg.player.gpadEnabled"
+00007FF728D1B75D  lea     rdx, aCgPlayerGpaden; "cg.player.gpadEnabled"
+00007FF728D1B764  mov     r8b, 1
+00007FF728D1B767  mov     r9b, 1
+00007FF728D1B76A  call    sub_7FF728C5C870
+00007FF728D1B76F  lea     rax, sub_7FF728CF37F0
+00007FF728D1B776  mov     [rsp+68h+var_48], rax
+00007FF728D1B77B  mov     [rsp+68h+var_40], 0
+00007FF728D1B780  lea     rcx, off_7FF7318C65A8; "cg.player.useReloadProfile"
+00007FF728D1B787  lea     rdx, aCgPlayerUserel; "cg.player.useReloadProfile"
+00007FF728D1B78E  mov     r8b, 1
+00007FF728D1B791  mov     r9b, 1
+00007FF728D1B794  call    sub_7FF728C5C9F0
+00007FF728D1B799  lea     rax, sub_7FF728CF3810
+00007FF728D1B7A0  mov     [rsp+68h+var_48], rax
+00007FF728D1B7A5  mov     [rsp+68h+var_40], 0
+00007FF728D1B7AA  lea     rcx, off_7FF7318C65D8; "cg.player.cutParachuteInputSharedKBMEna"...
+00007FF728D1B7B1  lea     rdx, aCgPlayerCutpar; "cg.player.cutParachuteInputSharedKBMEna"...
+00007FF728D1B7B8  mov     r8b, 1
+00007FF728D1B7BB  mov     r9b, 1
+00007FF728D1B7BE  call    sub_7FF728C5C870
+00007FF728D1B7C3  lea     rax, sub_7FF728CF3830
+00007FF728D1B7CA  mov     [rsp+68h+var_48], rax
+00007FF728D1B7CF  mov     [rsp+68h+var_40], 0
+00007FF728D1B7D4  lea     rcx, off_7FF7318C6608; "cg.player.openParachuteInputSharedKBMEn"...
+00007FF728D1B7DB  lea     rdx, aCgPlayerOpenpa; "cg.player.openParachuteInputSharedKBMEn"...
+00007FF728D1B7E2  mov     r8b, 1
+00007FF728D1B7E5  mov     r9b, 1
+00007FF728D1B7E8  call    sub_7FF728C5C870
+00007FF728D1B7ED  lea     rax, sub_7FF728CF3850
+00007FF728D1B7F4  mov     [rsp+68h+var_48], rax
+00007FF728D1B7F9  mov     [rsp+68h+var_40], 0
+00007FF728D1B7FE  lea     rcx, off_7FF7318C6638; "cg.player.freeLookParachuteInputSharedK"...
+00007FF728D1B805  lea     rdx, aCgPlayerFreelo; "cg.player.freeLookParachuteInputSharedK"...
+00007FF728D1B80C  mov     r8b, 1
+00007FF728D1B80F  mov     r9b, 1
+00007FF728D1B812  call    sub_7FF728C5C870
+00007FF728D1B817  lea     rax, sub_7FF728CF3870
+00007FF728D1B81E  mov     [rsp+68h+var_48], rax
+00007FF728D1B823  mov     [rsp+68h+var_40], 0
+00007FF728D1B828  lea     rcx, off_7FF7318C6668; "cg.player.executionSystemEnabled"
+00007FF728D1B82F  lea     rdx, aCgPlayerExecut_1; "cg.player.executionSystemEnabled"
+00007FF728D1B836  mov     r8b, 1
+00007FF728D1B839  mov     r9b, 1
+00007FF728D1B83C  call    sub_7FF728C5C870
+00007FF728D1B841  lea     rax, sub_7FF728CF3880
+00007FF728D1B848  mov     [rsp+68h+var_48], rax
+00007FF728D1B84D  mov     [rsp+68h+var_40], 0
+00007FF728D1B852  lea     rsi, off_7FF7318C6698; "cg.player.executionHintEnabled"
+00007FF728D1B859  lea     rdx, aCgPlayerExecut_0; "cg.player.executionHintEnabled"
+00007FF728D1B860  mov     rcx, rsi
+00007FF728D1B863  mov     r8b, 1
+00007FF728D1B866  mov     r9b, 1
+00007FF728D1B869  call    sub_7FF728C5C870
+00007FF728D1B86E  lea     rcx, unk_7FF7318C66C8
+00007FF728D1B875  mov     rdx, rsi
+00007FF728D1B878  mov     r8b, 1
+00007FF728D1B87B  call    sub_7FF728C594E0
+00007FF728D1B880  lea     rax, sub_7FF728CF3930
+00007FF728D1B887  mov     [rsp+68h+var_48], rax
+00007FF728D1B88C  mov     [rsp+68h+var_40], 0
+00007FF728D1B891  lea     rsi, off_7FF7318C66D0; "cg.player.executionHoldTime"
+00007FF728D1B898  lea     rdx, aCgPlayerExecut; "cg.player.executionHoldTime"
+00007FF728D1B89F  mov     rcx, rsi
+00007FF728D1B8A2  mov     r8b, 1
+00007FF728D1B8A5  mov     r9b, 1
+00007FF728D1B8A8  call    sub_7FF728C5C9F0
+00007FF728D1B8AD  lea     rcx, unk_7FF7318C6700
+00007FF728D1B8B4  mov     rdx, rsi
+00007FF728D1B8B7  mov     r8b, 1
+00007FF728D1B8BA  call    sub_7FF728C594E0
+00007FF728D1B8BF  lea     rax, sub_7FF728CF39E0
+00007FF728D1B8C6  mov     [rsp+68h+var_48], rax
+00007FF728D1B8CB  mov     [rsp+68h+var_40], 0
+00007FF728D1B8D0  lea     rsi, off_7FF7318C6708; "cg.player.gunfuHintEnabled"
+00007FF728D1B8D7  lea     rdx, aCgPlayerGunfuh; "cg.player.gunfuHintEnabled"
+00007FF728D1B8DE  mov     rcx, rsi
+00007FF728D1B8E1  mov     r8b, 1
+00007FF728D1B8E4  mov     r9b, 1
+00007FF728D1B8E7  call    sub_7FF728C5C870
+00007FF728D1B8EC  lea     rcx, unk_7FF7318C6738
+00007FF728D1B8F3  mov     rdx, rsi
+00007FF728D1B8F6  mov     r8b, 1
+00007FF728D1B8F9  call    sub_7FF728C594E0
+00007FF728D1B8FE  lea     rax, sub_7FF728CF3A90
+00007FF728D1B905  mov     [rsp+68h+var_48], rax
+00007FF728D1B90A  mov     [rsp+68h+var_40], 0
+00007FF728D1B90F  lea     rsi, off_7FF7318C6740; "cg.player.gunfuActivationTimeLeft"
+00007FF728D1B916  lea     rdx, aCgPlayerGunfua; "cg.player.gunfuActivationTimeLeft"
+00007FF728D1B91D  mov     rcx, rsi
+00007FF728D1B920  mov     r8b, 1
+00007FF728D1B923  mov     r9b, 1
+00007FF728D1B926  call    sub_7FF728C5C9F0
+00007FF728D1B92B  lea     rcx, unk_7FF7318C6770
+00007FF728D1B932  mov     rdx, rsi
+00007FF728D1B935  mov     r8b, 1
+00007FF728D1B938  call    sub_7FF728C594E0
+00007FF728D1B93D  lea     rax, sub_7FF728CF3B40
+00007FF728D1B944  mov     [rsp+68h+var_48], rax
+00007FF728D1B949  mov     [rsp+68h+var_40], 0
+00007FF728D1B94E  lea     rsi, off_7FF7318C6778; "cg.player.meatShieldHintEnabled"
+00007FF728D1B955  lea     rdx, aCgPlayerMeatsh; "cg.player.meatShieldHintEnabled"
+00007FF728D1B95C  mov     rcx, rsi
+00007FF728D1B95F  mov     r8b, 1
+00007FF728D1B962  mov     r9b, 1
+00007FF728D1B965  call    sub_7FF728C5C870
+00007FF728D1B96A  lea     rcx, unk_7FF7318C67A8
+00007FF728D1B971  mov     rdx, rsi
+00007FF728D1B974  mov     r8b, 1
+00007FF728D1B977  call    sub_7FF728C594E0
+00007FF728D1B97C  lea     rax, sub_7FF728CF3C50
+00007FF728D1B983  mov     [rsp+68h+var_48], rax
+00007FF728D1B988  mov     [rsp+68h+var_40], 0
+00007FF728D1B98D  lea     rsi, off_7FF7318C67B0; "cg.player.meatShieldAlternativeHintEnab"...
+00007FF728D1B994  lea     rdx, aCgPlayerMeatsh_0; "cg.player.meatShieldAlternativeHintEnab"...
+00007FF728D1B99B  mov     rcx, rsi
+00007FF728D1B99E  mov     r8b, 1
+00007FF728D1B9A1  mov     r9b, 1
+00007FF728D1B9A4  call    sub_7FF728C5C870
+00007FF728D1B9A9  lea     rcx, unk_7FF7318C67E0
+00007FF728D1B9B0  mov     rdx, rsi
+00007FF728D1B9B3  mov     r8b, 1
+00007FF728D1B9B6  call    sub_7FF728C594E0
+00007FF728D1B9BB  lea     rax, sub_7FF728CF3D00
+00007FF728D1B9C2  mov     [rsp+68h+var_48], rax
+00007FF728D1B9C7  mov     [rsp+68h+var_40], 0
+00007FF728D1B9CC  lea     rsi, off_7FF7318C67E8; "cg.player.isMeatShieldAttacker"
+00007FF728D1B9D3  lea     rdx, aCgPlayerIsmeat; "cg.player.isMeatShieldAttacker"
+00007FF728D1B9DA  mov     rcx, rsi
+00007FF728D1B9DD  mov     r8b, 1
+00007FF728D1B9E0  mov     r9b, 1
+00007FF728D1B9E3  call    sub_7FF728C5C870
+00007FF728D1B9E8  lea     rcx, unk_7FF7318C6818
+00007FF728D1B9EF  mov     rdx, rsi
+00007FF728D1B9F2  mov     r8b, 1
+00007FF728D1B9F5  call    sub_7FF728C594E0
+00007FF728D1B9FA  lea     rax, sub_7FF728CF3DB0
+00007FF728D1BA01  mov     [rsp+68h+var_48], rax
+00007FF728D1BA06  mov     [rsp+68h+var_40], 0
+00007FF728D1BA0B  lea     rsi, off_7FF7318C6820; "cg.player.isMeatShieldVictim"
+00007FF728D1BA12  lea     rdx, aCgPlayerIsmeat_0; "cg.player.isMeatShieldVictim"
+00007FF728D1BA19  mov     rcx, rsi
+00007FF728D1BA1C  mov     r8b, 1
+00007FF728D1BA1F  mov     r9b, 1
+00007FF728D1BA22  call    sub_7FF728C5C870
+00007FF728D1BA27  lea     rcx, unk_7FF7318C6850
+00007FF728D1BA2E  mov     rdx, rsi
+00007FF728D1BA31  mov     r8b, 1
+00007FF728D1BA34  call    sub_7FF728C594E0
+00007FF728D1BA39  lea     rax, sub_7FF728CF3E60
+00007FF728D1BA40  mov     [rsp+68h+var_48], rax
+00007FF728D1BA45  mov     [rsp+68h+var_40], 0
+00007FF728D1BA4A  lea     rsi, off_7FF7318C6858; "cg.player.meatShieldHoldTime"
+00007FF728D1BA51  lea     rdx, aCgPlayerMeatsh_1; "cg.player.meatShieldHoldTime"
+00007FF728D1BA58  mov     rcx, rsi
+00007FF728D1BA5B  mov     r8b, 1
+00007FF728D1BA5E  mov     r9b, 1
+00007FF728D1BA61  call    sub_7FF728C5CB70
+00007FF728D1BA66  lea     rcx, unk_7FF7318C6888
+00007FF728D1BA6D  mov     rdx, rsi
+00007FF728D1BA70  mov     r8b, 1
+00007FF728D1BA73  call    sub_7FF728C594E0
+00007FF728D1BA78  lea     rax, sub_7FF728CF3F20
+00007FF728D1BA7F  mov     [rsp+68h+var_48], rax
+00007FF728D1BA84  mov     [rsp+68h+var_40], 0
+00007FF728D1BA89  lea     rsi, off_7FF7318C6890; "cg.player.meatShieldIsHoldForRelease"
+00007FF728D1BA90  lea     rdx, aCgPlayerMeatsh_2; "cg.player.meatShieldIsHoldForRelease"
+00007FF728D1BA97  mov     rcx, rsi
+00007FF728D1BA9A  mov     r8b, 1
+00007FF728D1BA9D  mov     r9b, 1
+00007FF728D1BAA0  call    sub_7FF728C5C870
+00007FF728D1BAA5  lea     rcx, unk_7FF7318C68C0
+00007FF728D1BAAC  mov     rdx, rsi
+00007FF728D1BAAF  mov     r8b, 1
+00007FF728D1BAB2  call    sub_7FF728C594E0
+00007FF728D1BAB7  lea     rax, sub_7FF728CF3FD0
+00007FF728D1BABE  mov     [rsp+68h+var_48], rax
+00007FF728D1BAC3  mov     [rsp+68h+var_40], 0
+00007FF728D1BAC8  lea     rsi, off_7FF7318C68C8; "cg.player.isMeatShieldVictimPingSent"
+00007FF728D1BACF  lea     rdx, aCgPlayerIsmeat_1; "cg.player.isMeatShieldVictimPingSent"
+00007FF728D1BAD6  mov     rcx, rsi
+00007FF728D1BAD9  mov     r8b, 1
+00007FF728D1BADC  mov     r9b, 1
+00007FF728D1BADF  call    sub_7FF728C5C870
+00007FF728D1BAE4  lea     rcx, unk_7FF7318C68F8
+00007FF728D1BAEB  mov     rdx, rsi
+00007FF728D1BAEE  mov     r8b, 1
+00007FF728D1BAF1  call    sub_7FF728C594E0
+00007FF728D1BAF6  lea     rax, sub_7FF728CF40B0
+00007FF728D1BAFD  mov     [rsp+68h+var_48], rax
+00007FF728D1BB02  mov     [rsp+68h+var_40], 0
+00007FF728D1BB07  lea     rsi, off_7FF7318C6900; "cg.player.meatShieldPartnerClientNum"
+00007FF728D1BB0E  lea     rdx, aCgPlayerMeatsh_3; "cg.player.meatShieldPartnerClientNum"
+00007FF728D1BB15  mov     rcx, rsi
+00007FF728D1BB18  mov     r8b, 1
+00007FF728D1BB1B  mov     r9b, 1
+00007FF728D1BB1E  call    sub_7FF728C5C9F0
+00007FF728D1BB23  lea     rcx, unk_7FF7318C6930
+00007FF728D1BB2A  mov     rdx, rsi
+00007FF728D1BB2D  mov     r8b, 1
+00007FF728D1BB30  call    sub_7FF728C594E0
+00007FF728D1BB35  lea     rax, sub_7FF728CF41C0
+00007FF728D1BB3C  mov     [rsp+68h+var_48], rax
+00007FF728D1BB41  mov     [rsp+68h+var_40], 0
+00007FF728D1BB46  lea     rsi, off_7FF7318C6938; "cg.player.isMeatShieldPartnerMuted"
+00007FF728D1BB4D  lea     rdx, aCgPlayerIsmeat_2; "cg.player.isMeatShieldPartnerMuted"
+00007FF728D1BB54  mov     rcx, rsi
+00007FF728D1BB57  mov     r8b, 1
+00007FF728D1BB5A  mov     r9b, 1
+00007FF728D1BB5D  call    sub_7FF728C5C870
+00007FF728D1BB62  lea     rcx, unk_7FF7318C6968
+00007FF728D1BB69  mov     rdx, rsi
+00007FF728D1BB6C  mov     r8b, 1
+00007FF728D1BB6F  call    sub_7FF728C594E0
+00007FF728D1BB74  lea     rax, sub_7FF728CF42E0
+00007FF728D1BB7B  mov     [rsp+68h+var_48], rax
+00007FF728D1BB80  mov     [rsp+68h+var_40], 0
+00007FF728D1BB85  lea     rsi, off_7FF7318C6970; "cg.player.meatShieldBreakoutTime"
+00007FF728D1BB8C  lea     rdx, aCgPlayerMeatsh_4; "cg.player.meatShieldBreakoutTime"
+00007FF728D1BB93  mov     rcx, rsi
+00007FF728D1BB96  mov     r8b, 1
+00007FF728D1BB99  mov     r9b, 1
+00007FF728D1BB9C  call    sub_7FF728C5CB70
+00007FF728D1BBA1  lea     rcx, unk_7FF7318C69A0
+00007FF728D1BBA8  mov     rdx, rsi
+00007FF728D1BBAB  mov     r8b, 1
+00007FF728D1BBAE  call    sub_7FF728C594E0
+00007FF728D1BBB3  lea     rax, sub_7FF728CF43C0
+00007FF728D1BBBA  mov     [rsp+68h+var_48], rax
+00007FF728D1BBBF  mov     [rsp+68h+var_40], 0
+00007FF728D1BBC4  lea     rsi, off_7FF7318C69A8; "cg.player.isInExecutionAsAttacker"
+00007FF728D1BBCB  lea     rdx, aCgPlayerIsinex_0; "cg.player.isInExecutionAsAttacker"
+00007FF728D1BBD2  mov     rcx, rsi
+00007FF728D1BBD5  mov     r8b, 1
+00007FF728D1BBD8  mov     r9b, 1
+00007FF728D1BBDB  call    sub_7FF728C5C870
+00007FF728D1BBE0  lea     rcx, unk_7FF7318C69D8
+00007FF728D1BBE7  mov     rdx, rsi
+00007FF728D1BBEA  mov     r8b, 1
+00007FF728D1BBED  call    sub_7FF728C594E0
+00007FF728D1BBF2  lea     rax, sub_7FF728CF44C0
+00007FF728D1BBF9  mov     [rsp+68h+var_48], rax
+00007FF728D1BBFE  mov     [rsp+68h+var_40], 0
+00007FF728D1BC03  lea     rsi, off_7FF7318C69E0; "cg.player.isInExecutionAsVictim"
+00007FF728D1BC0A  lea     rdx, aCgPlayerIsinex_1; "cg.player.isInExecutionAsVictim"
+00007FF728D1BC11  mov     rcx, rsi
+00007FF728D1BC14  mov     r8b, 1
+00007FF728D1BC17  mov     r9b, 1
+00007FF728D1BC1A  call    sub_7FF728C5C870
+00007FF728D1BC1F  lea     rcx, unk_7FF7318C6A10
+00007FF728D1BC26  mov     rdx, rsi
+00007FF728D1BC29  mov     r8b, 1
+00007FF728D1BC2C  call    sub_7FF728C594E0
+00007FF728D1BC31  lea     rax, sub_7FF728CF45B0
+00007FF728D1BC38  mov     [rsp+68h+var_48], rax
+00007FF728D1BC3D  mov     [rsp+68h+var_40], 0
+00007FF728D1BC42  lea     rcx, off_7FF7318C6A18; "cg.player.holdKBMEnabled"
+00007FF728D1BC49  lea     rdx, aCgPlayerHoldkb; "cg.player.holdKBMEnabled"
+00007FF728D1BC50  mov     r8b, 1
+00007FF728D1BC53  mov     r9b, 1
+00007FF728D1BC56  call    sub_7FF728C5C870
+00007FF728D1BC5B  lea     rax, sub_7FF728CF45E0
+00007FF728D1BC62  mov     [rsp+68h+var_48], rax
+00007FF728D1BC67  mov     [rsp+68h+var_40], 0
+00007FF728D1BC6C  lea     rsi, off_7FF7318C6A48; "cg.player.equipDeployLocationValid"
+00007FF728D1BC73  lea     rdx, aCgPlayerEquipd; "cg.player.equipDeployLocationValid"
+00007FF728D1BC7A  mov     rcx, rsi
+00007FF728D1BC7D  mov     r8b, 1
+00007FF728D1BC80  mov     r9b, 1
+00007FF728D1BC83  call    sub_7FF728C5C870
+00007FF728D1BC88  lea     rcx, unk_7FF7318C6A78
+00007FF728D1BC8F  mov     rdx, rsi
+00007FF728D1BC92  mov     r8b, 1
+00007FF728D1BC95  call    sub_7FF728C594E0
+00007FF728D1BC9A  lea     rax, sub_7FF728CF46D0
+00007FF728D1BCA1  mov     [rsp+68h+var_48], rax
+00007FF728D1BCA6  mov     [rsp+68h+var_40], 0
+00007FF728D1BCAB  lea     rsi, off_7FF7318C6A80; "cg.player.locationHasCollision"
+00007FF728D1BCB2  lea     rdx, aCgPlayerLocati; "cg.player.locationHasCollision"
+00007FF728D1BCB9  mov     rcx, rsi
+00007FF728D1BCBC  mov     r8b, 1
+00007FF728D1BCBF  mov     r9b, 1
+00007FF728D1BCC2  call    sub_7FF728C5C870
+00007FF728D1BCC7  lea     rcx, unk_7FF7318C6AB0
+00007FF728D1BCCE  mov     rdx, rsi
+00007FF728D1BCD1  mov     r8b, 1
+00007FF728D1BCD4  call    sub_7FF728C594E0
+00007FF728D1BCD9  lea     rax, sub_7FF728CF4810
+00007FF728D1BCE0  mov     [rsp+68h+var_48], rax
+00007FF728D1BCE5  mov     [rsp+68h+var_40], 0
+00007FF728D1BCEA  lea     rsi, off_7FF7318C6AB8; "cg.player.isOnLadder"
+00007FF728D1BCF1  lea     rdx, aCgPlayerIsonla; "cg.player.isOnLadder"
+00007FF728D1BCF8  mov     rcx, rsi
+00007FF728D1BCFB  mov     r8b, 1
+00007FF728D1BCFE  mov     r9b, 1
+00007FF728D1BD01  call    sub_7FF728C5C870
+00007FF728D1BD06  lea     rcx, unk_7FF7318C6AE8
+00007FF728D1BD0D  mov     rdx, rsi
+00007FF728D1BD10  mov     r8b, 1
+00007FF728D1BD13  call    sub_7FF728C594E0
+00007FF728D1BD18  lea     rax, sub_7FF728CF4900
+00007FF728D1BD1F  mov     [rsp+68h+var_48], rax
+00007FF728D1BD24  mov     [rsp+68h+var_40], 0
+00007FF728D1BD29  lea     rsi, off_7FF7318C6AF0; "cg.player.isOnPipe"
+00007FF728D1BD30  lea     rdx, aCgPlayerIsonpi; "cg.player.isOnPipe"
+00007FF728D1BD37  mov     rcx, rsi
+00007FF728D1BD3A  mov     r8b, 1
+00007FF728D1BD3D  mov     r9b, 1
+00007FF728D1BD40  call    sub_7FF728C5C870
+00007FF728D1BD45  lea     rcx, unk_7FF7318C6B20
+00007FF728D1BD4C  mov     rdx, rsi
+00007FF728D1BD4F  mov     r8b, 1
+00007FF728D1BD52  call    sub_7FF728C594E0
+00007FF728D1BD57  lea     rax, sub_7FF728CF49F0
+00007FF728D1BD5E  mov     [rsp+68h+var_48], rax
+00007FF728D1BD63  mov     [rsp+68h+var_40], 0
+00007FF728D1BD68  lea     rsi, off_7FF7318C6B28; "cg.player.isOnAscender"
+00007FF728D1BD6F  lea     rdx, aCgPlayerIsonas; "cg.player.isOnAscender"
+00007FF728D1BD76  mov     rcx, rsi
+00007FF728D1BD79  mov     r8b, 1
+00007FF728D1BD7C  mov     r9b, 1
+00007FF728D1BD7F  call    sub_7FF728C5C870
+00007FF728D1BD84  lea     rcx, unk_7FF7318C6B58
+00007FF728D1BD8B  mov     rdx, rsi
+00007FF728D1BD8E  mov     r8b, 1
+00007FF728D1BD91  call    sub_7FF728C594E0
+00007FF728D1BD96  lea     rax, sub_7FF728CF4AD0
+00007FF728D1BD9D  mov     [rsp+68h+var_48], rax
+00007FF728D1BDA2  mov     [rsp+68h+var_40], 0
+00007FF728D1BDA7  lea     rsi, off_7FF7318C6B60; "cg.player.isOnMovingPlatform"
+00007FF728D1BDAE  lea     rdx, aCgPlayerIsonmo; "cg.player.isOnMovingPlatform"
+00007FF728D1BDB5  mov     rcx, rsi
+00007FF728D1BDB8  mov     r8b, 1
+00007FF728D1BDBB  mov     r9b, 1
+00007FF728D1BDBE  call    sub_7FF728C5C870
+00007FF728D1BDC3  lea     rcx, unk_7FF7318C6B90
+00007FF728D1BDCA  mov     rdx, rsi
+00007FF728D1BDCD  mov     r8b, 1
+00007FF728D1BDD0  call    sub_7FF728C594E0
+00007FF728D1BDD5  lea     rax, sub_7FF728CF4BB0
+00007FF728D1BDDC  mov     [rsp+68h+var_48], rax
+00007FF728D1BDE1  mov     [rsp+68h+var_40], 0
+00007FF728D1BDE6  lea     rsi, off_7FF7318C6B98; "cg.player.canSlide"
+00007FF728D1BDED  lea     rdx, aCgPlayerCansli; "cg.player.canSlide"
+00007FF728D1BDF4  mov     rcx, rsi
+00007FF728D1BDF7  mov     r8b, 1
+00007FF728D1BDFA  mov     r9b, 1
+00007FF728D1BDFD  call    sub_7FF728C5C870
+00007FF728D1BE02  lea     rcx, unk_7FF7318C6BC8
+00007FF728D1BE09  mov     rdx, rsi
+00007FF728D1BE0C  mov     r8b, 1
+00007FF728D1BE0F  call    sub_7FF728C594E0
+00007FF728D1BE14  lea     rax, sub_7FF728CF4C80
+00007FF728D1BE1B  mov     [rsp+68h+var_48], rax
+00007FF728D1BE20  mov     [rsp+68h+var_40], 0
+00007FF728D1BE25  lea     rsi, off_7FF7318C6BD0; "cg.player.isSliding"
+00007FF728D1BE2C  lea     rdx, aCgPlayerIsslid; "cg.player.isSliding"
+00007FF728D1BE33  mov     rcx, rsi
+00007FF728D1BE36  mov     r8b, 1
+00007FF728D1BE39  mov     r9b, 1
+00007FF728D1BE3C  call    sub_7FF728C5C870
+00007FF728D1BE41  lea     rcx, unk_7FF7318C6C00
+00007FF728D1BE48  mov     rdx, rsi
+00007FF728D1BE4B  mov     r8b, 1
+00007FF728D1BE4E  call    sub_7FF728C594E0
+00007FF728D1BE53  lea     rax, sub_7FF728CF4D30
+00007FF728D1BE5A  mov     [rsp+68h+var_48], rax
+00007FF728D1BE5F  mov     [rsp+68h+var_40], 0
+00007FF728D1BE64  lea     rsi, off_7FF7318C6C08; "cg.player.isDiveToProneFireDisabled"
+00007FF728D1BE6B  lea     rdx, aCgPlayerIsdive; "cg.player.isDiveToProneFireDisabled"
+00007FF728D1BE72  mov     rcx, rsi
+00007FF728D1BE75  mov     r8b, 1
+00007FF728D1BE78  mov     r9b, 1
+00007FF728D1BE7B  call    sub_7FF728C5C870
+00007FF728D1BE80  lea     rcx, unk_7FF7318C6C38
+00007FF728D1BE87  mov     rdx, rsi
+00007FF728D1BE8A  mov     r8b, 1
+00007FF728D1BE8D  call    sub_7FF728C594E0
+00007FF728D1BE92  lea     rax, sub_7FF728CF4E30
+00007FF728D1BE99  mov     [rsp+68h+var_48], rax
+00007FF728D1BE9E  mov     [rsp+68h+var_40], 0
+00007FF728D1BEA3  lea     rsi, off_7FF7318C6C40; "cg.player.isSlideFireDisabled"
+00007FF728D1BEAA  lea     rdx, aCgPlayerIsslid_0; "cg.player.isSlideFireDisabled"
+00007FF728D1BEB1  mov     rcx, rsi
+00007FF728D1BEB4  mov     r8b, 1
+00007FF728D1BEB7  mov     r9b, 1
+00007FF728D1BEBA  call    sub_7FF728C5C870
+00007FF728D1BEBF  lea     rcx, unk_7FF7318C6C70
+00007FF728D1BEC6  mov     rdx, rsi
+00007FF728D1BEC9  mov     r8b, 1
+00007FF728D1BECC  call    sub_7FF728C594E0
+00007FF728D1BED1  lea     rax, sub_7FF728CF4F30
+00007FF728D1BED8  mov     [rsp+68h+var_48], rax
+00007FF728D1BEDD  mov     [rsp+68h+var_40], 0
+00007FF728D1BEE2  lea     rsi, off_7FF7318C6C78; "cg.player.isActiveRollFireDisabled"
+00007FF728D1BEE9  lea     rdx, aCgPlayerIsacti; "cg.player.isActiveRollFireDisabled"
+00007FF728D1BEF0  mov     rcx, rsi
+00007FF728D1BEF3  mov     r8b, 1
+00007FF728D1BEF6  mov     r9b, 1
+00007FF728D1BEF9  call    sub_7FF728C5C870
+00007FF728D1BEFE  lea     rcx, unk_7FF7318C6CA8
+00007FF728D1BF05  mov     rdx, rsi
+00007FF728D1BF08  mov     r8b, 1
+00007FF728D1BF0B  call    sub_7FF728C594E0
+00007FF728D1BF10  lea     rax, sub_7FF728CF4FE0
+00007FF728D1BF17  mov     [rsp+68h+var_48], rax
+00007FF728D1BF1C  mov     [rsp+68h+var_40], 0
+00007FF728D1BF21  lea     rsi, off_7FF7318C6CB0; "cg.player.active_roll_vignette_active"
+00007FF728D1BF28  lea     rdx, aCgPlayerActive; "cg.player.active_roll_vignette_active"
+00007FF728D1BF2F  mov     rcx, rsi
+00007FF728D1BF32  mov     r8b, 1
+00007FF728D1BF35  mov     r9b, 1
+00007FF728D1BF38  call    sub_7FF728C5C870
+00007FF728D1BF3D  lea     rcx, unk_7FF7318C6CE0
+00007FF728D1BF44  mov     rdx, rsi
+00007FF728D1BF47  mov     r8b, 1
+00007FF728D1BF4A  call    sub_7FF728C594E0
+00007FF728D1BF4F  lea     rax, sub_7FF728CF50E0
+00007FF728D1BF56  mov     [rsp+68h+var_48], rax
+00007FF728D1BF5B  mov     [rsp+68h+var_40], 0
+00007FF728D1BF60  lea     rsi, off_7FF7318C6CE8; "cg.player.isMeleeGrappleVictimCombatDis"...
+00007FF728D1BF67  lea     rdx, aCgPlayerIsmele; "cg.player.isMeleeGrappleVictimCombatDis"...
+00007FF728D1BF6E  mov     rcx, rsi
+00007FF728D1BF71  mov     r8b, 1
+00007FF728D1BF74  mov     r9b, 1
+00007FF728D1BF77  call    sub_7FF728C5C870
+00007FF728D1BF7C  lea     rcx, unk_7FF7318C6D18
+00007FF728D1BF83  mov     rdx, rsi
+00007FF728D1BF86  mov     r8b, 1
+00007FF728D1BF89  call    sub_7FF728C594E0
+00007FF728D1BF8E  lea     rax, sub_7FF728CF5190
+00007FF728D1BF95  mov     [rsp+68h+var_48], rax
+00007FF728D1BF9A  mov     [rsp+68h+var_40], 0
+00007FF728D1BF9F  lea     rsi, off_7FF7318C6D20; "cg.player.isLeaningOutOfVehicle"
+00007FF728D1BFA6  lea     rdx, aCgPlayerIslean; "cg.player.isLeaningOutOfVehicle"
+00007FF728D1BFAD  mov     rcx, rsi
+00007FF728D1BFB0  mov     r8b, 1
+00007FF728D1BFB3  mov     r9b, 1
+00007FF728D1BFB6  call    sub_7FF728C5C870
+00007FF728D1BFBB  lea     rcx, unk_7FF7318C6D50
+00007FF728D1BFC2  mov     rdx, rsi
+00007FF728D1BFC5  mov     r8b, 1
+00007FF728D1BFC8  call    sub_7FF728C594E0
+00007FF728D1BFCD  lea     rax, sub_7FF728CF5240
+00007FF728D1BFD4  mov     [rsp+68h+var_48], rax
+00007FF728D1BFD9  mov     [rsp+68h+var_40], 0
+00007FF728D1BFDE  lea     rsi, off_7FF7318C6D58; "cg.player.isVehicleLeanOutAvailable"
+00007FF728D1BFE5  lea     rdx, aCgPlayerIsvehi; "cg.player.isVehicleLeanOutAvailable"
+00007FF728D1BFEC  mov     rcx, rsi
+00007FF728D1BFEF  mov     r8b, 1
+00007FF728D1BFF2  mov     r9b, 1
+00007FF728D1BFF5  call    sub_7FF728C5C870
+00007FF728D1BFFA  lea     rcx, unk_7FF7318C6D88
+00007FF728D1C001  mov     rdx, rsi
+00007FF728D1C004  mov     r8b, 1
+00007FF728D1C007  call    sub_7FF728C594E0
+00007FF728D1C00C  lea     rax, sub_7FF728CF5330
+00007FF728D1C013  mov     [rsp+68h+var_48], rax
+00007FF728D1C018  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1C01D  lea     rsi, off_7FF7318C6D90; "cg.player.isInVehicle"
+00007FF728D1C024  lea     rdx, aCgPlayerIsinve; "cg.player.isInVehicle"
+00007FF728D1C02B  mov     rcx, rsi
+00007FF728D1C02E  mov     r8b, 1
+00007FF728D1C031  mov     r9b, 1
+00007FF728D1C034  call    sub_7FF728C5C870
+00007FF728D1C039  lea     rcx, unk_7FF7318C6DC0
+00007FF728D1C040  mov     rdx, rsi
+00007FF728D1C043  mov     r8b, 1
+00007FF728D1C046  call    sub_7FF728C594E0
+00007FF728D1C04B  lea     rax, sub_7FF728CF5420
+00007FF728D1C052  mov     [rsp+68h+var_48], rax
+00007FF728D1C057  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1C05C  lea     rsi, off_7FF7318C6DC8; "cg.player.isVehicleHandbrakeFireContext"
+00007FF728D1C063  lea     rdx, aCgPlayerIsvehi_0; "cg.player.isVehicleHandbrakeFireContext"
+00007FF728D1C06A  mov     rcx, rsi
+00007FF728D1C06D  mov     r8b, 1
+00007FF728D1C070  mov     r9b, 1
+00007FF728D1C073  call    sub_7FF728C5C870
+00007FF728D1C078  lea     rcx, unk_7FF7318C6DF8
+00007FF728D1C07F  mov     rdx, rsi
+00007FF728D1C082  mov     r8b, 1
+00007FF728D1C085  call    sub_7FF728C594E0
+00007FF728D1C08A  lea     rax, sub_7FF728CF5430
+00007FF728D1C091  mov     [rsp+68h+var_48], rax
+00007FF728D1C096  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1C09B  lea     rcx, off_7FF7318C6E00; "cg.player.activeCtxComboGameplay"
+00007FF728D1C0A2  lea     rdx, aCgPlayerActive_0; "cg.player.activeCtxComboGameplay"
+00007FF728D1C0A9  mov     r8b, 1
+00007FF728D1C0AC  mov     r9b, 1
+00007FF728D1C0AF  call    sub_7FF728C5C9F0
+00007FF728D1C0B4  lea     rax, sub_7FF728CF5450
+00007FF728D1C0BB  mov     [rsp+68h+var_48], rax
+00007FF728D1C0C0  mov     [rsp+68h+var_40], 0
+00007FF728D1C0C5  lea     rsi, off_7FF7318C6E30; "cg.player.drivingVehicleAmphibiousMode"
+00007FF728D1C0CC  lea     rdx, aCgPlayerDrivin; "cg.player.drivingVehicleAmphibiousMode"
+00007FF728D1C0D3  mov     rcx, rsi
+00007FF728D1C0D6  mov     r8b, 1
+00007FF728D1C0D9  mov     r9b, 1
+00007FF728D1C0DC  call    sub_7FF728C5D5F0
+00007FF728D1C0E1  lea     rcx, unk_7FF7318C6E60
+00007FF728D1C0E8  mov     rdx, rsi
+00007FF728D1C0EB  mov     r8b, 1
+00007FF728D1C0EE  call    sub_7FF728C594E0
+00007FF728D1C0F3  lea     rax, sub_7FF728CFA860
+00007FF728D1C0FA  mov     [rsp+68h+var_48], rax
+00007FF728D1C0FF  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1C104  lea     rcx, off_7FF7318C6E68; "cg.player.remoteControlAnglePitch"
+00007FF728D1C10B  lea     rdx, aCgPlayerRemote; "cg.player.remoteControlAnglePitch"
+00007FF728D1C112  mov     r8b, 1
+00007FF728D1C115  mov     r9b, 1
+00007FF728D1C118  call    sub_7FF728C5CB70
+00007FF728D1C11D  lea     rax, sub_7FF728D04AD0
+00007FF728D1C124  mov     [rsp+68h+var_48], rax
+00007FF728D1C129  mov     [rsp+68h+var_40], 0FFh
+00007FF728D1C12E  lea     rcx, off_7FF7318C6E98; "cg.player.remoteControlAngleYaw"
+00007FF728D1C135  lea     rdx, aCgPlayerRemote_0; "cg.player.remoteControlAngleYaw"
+00007FF728D1C13C  mov     r8b, 1
+00007FF728D1C13F  mov     r9b, 1
+00007FF728D1C142  call    sub_7FF728C5CB70
+00007FF728D1C147  lea     rax, sub_7FF728D0ED40
+00007FF728D1C14E  mov     [rsp+68h+var_48], rax
+00007FF728D1C153  mov     [rsp+68h+var_40], 0
+00007FF728D1C158  lea     rsi, off_7FF7318C6EC8; "cg.player.playerVelocity"
+00007FF728D1C15F  lea     rdx, aCgPlayerPlayer_1; "cg.player.playerVelocity"
+00007FF728D1C166  mov     rcx, rsi
+00007FF728D1C169  mov     r8b, 1
+00007FF728D1C16C  mov     r9b, 1
+00007FF728D1C16F  call    sub_7FF728C5CB70
+00007FF728D1C174  lea     rcx, unk_7FF7318C6EF8
+00007FF728D1C17B  mov     rdx, rsi
+00007FF728D1C17E  mov     r8b, 1
+00007FF728D1C181  call    sub_7FF728C594E0
+00007FF728D1C186  lea     rax, sub_7FF728D13B20
+00007FF728D1C18D  mov     [rsp+68h+var_48], rax
+00007FF728D1C192  mov     [rsp+68h+var_40], 0
+00007FF728D1C197  lea     rsi, off_7FF7318C6F00; "cg.player.isDivingToProne"
+00007FF728D1C19E  lea     rdx, aCgPlayerIsdivi; "cg.player.isDivingToProne"
+00007FF728D1C1A5  mov     rcx, rsi
+00007FF728D1C1A8  mov     r8b, 1
+00007FF728D1C1AB  mov     r9b, 1
+00007FF728D1C1AE  call    sub_7FF728C5C870
+00007FF728D1C1B3  lea     rcx, unk_7FF7318C6F30
+00007FF728D1C1BA  mov     rdx, rsi
+00007FF728D1C1BD  mov     r8b, 1
+00007FF728D1C1C0  call    sub_7FF728C594E0
+00007FF728D1C1C5  lea     rax, sub_7FF728D13C10
+00007FF728D1C1CC  mov     [rsp+68h+var_48], rax
+00007FF728D1C1D1  mov     [rsp+68h+var_40], 0
+00007FF728D1C1D6  lea     rsi, off_7FF7318C6F38; "cg.player.isOnZipline"
+00007FF728D1C1DD  lea     rdx, aCgPlayerIsonzi; "cg.player.isOnZipline"
+00007FF728D1C1E4  mov     rcx, rsi
+00007FF728D1C1E7  mov     r8b, 1
+00007FF728D1C1EA  mov     r9b, 1
+00007FF728D1C1ED  call    sub_7FF728C5C870
+00007FF728D1C1F2  lea     rcx, unk_7FF7318C6F68
+00007FF728D1C1F9  mov     rdx, rsi
+00007FF728D1C1FC  mov     r8b, 1
+00007FF728D1C1FF  call    sub_7FF728C594E0
+00007FF728D1C204  lea     rax, sub_7FF728D13D00
+00007FF728D1C20B  mov     [rsp+68h+var_48], rax
+00007FF728D1C210  mov     [rsp+68h+var_40], 0
+00007FF728D1C215  lea     rsi, off_7FF7318C6F70; "cg.player.isPlayerLinked"
+00007FF728D1C21C  lea     rdx, aCgPlayerIsplay_1; "cg.player.isPlayerLinked"
+00007FF728D1C223  mov     rcx, rsi
+00007FF728D1C226  mov     r8b, 1
+00007FF728D1C229  mov     r9b, 1
+00007FF728D1C22C  call    sub_7FF728C5C870
+00007FF728D1C231  lea     rcx, unk_7FF7318C6FA0
+00007FF728D1C238  mov     rdx, rsi
+00007FF728D1C23B  mov     r8b, 1
+00007FF728D1C23E  call    sub_7FF728C594E0
+00007FF728D1C243  lea     rax, sub_7FF728D13DF0
+00007FF728D1C24A  mov     [rsp+68h+var_48], rax
+00007FF728D1C24F  mov     [rsp+68h+var_40], 0
+00007FF728D1C254  lea     rsi, off_7FF7318C6FA8; "cg.player.collectedLoot.index"
+00007FF728D1C25B  lea     rdx, aCgPlayerCollec; "cg.player.collectedLoot.index"
+00007FF728D1C262  mov     rcx, rsi
+00007FF728D1C265  mov     r8b, 1
+00007FF728D1C268  mov     r9b, 1
+00007FF728D1C26B  call    sub_7FF728C5C9F0
+00007FF728D1C270  lea     rcx, unk_7FF7318C6FD8
+00007FF728D1C277  mov     rdx, rsi
+00007FF728D1C27A  mov     r8b, 1
+00007FF728D1C27D  call    sub_7FF728C594E0
+00007FF728D1C282  lea     rax, sub_7FF728D13ED0
+00007FF728D1C289  mov     [rsp+68h+var_48], rax
+00007FF728D1C28E  mov     [rsp+68h+var_40], 0
+00007FF728D1C293  lea     rsi, off_7FF7318C6FE0; "cg.player.collectedLoot.quantity"
+00007FF728D1C29A  lea     rdx, aCgPlayerCollec_0; "cg.player.collectedLoot.quantity"
+00007FF728D1C2A1  mov     rcx, rsi
+00007FF728D1C2A4  mov     r8b, 1
+00007FF728D1C2A7  mov     r9b, 1
+00007FF728D1C2AA  call    sub_7FF728C5C9F0
+00007FF728D1C2AF  lea     rcx, unk_7FF7318C7010
+00007FF728D1C2B6  mov     rdx, rsi
+00007FF728D1C2B9  mov     r8b, 1
+00007FF728D1C2BC  call    sub_7FF728C594E0
+00007FF728D1C2C1  lea     rax, sub_7FF728D13FB0
+00007FF728D1C2C8  mov     [rsp+68h+var_48], rax
+00007FF728D1C2CD  mov     [rsp+68h+var_40], 0
+00007FF728D1C2D2  lea     rsi, off_7FF7318C7018; "cg.player.collectedLoot.inLootTable"
+00007FF728D1C2D9  lea     rdx, aCgPlayerCollec_1; "cg.player.collectedLoot.inLootTable"
+00007FF728D1C2E0  mov     rcx, rsi
+00007FF728D1C2E3  mov     r8b, 1
+00007FF728D1C2E6  mov     r9b, 1
+00007FF728D1C2E9  call    sub_7FF728C5C870
+00007FF728D1C2EE  lea     rcx, unk_7FF7318C7048
+00007FF728D1C2F5  mov     rdx, rsi
+00007FF728D1C2F8  mov     r8b, 1
+00007FF728D1C2FB  call    sub_7FF728C594E0
+00007FF728D1C300  lea     rax, sub_7FF728D14090
+00007FF728D1C307  mov     [rsp+68h+var_48], rax
+00007FF728D1C30C  mov     [rsp+68h+var_40], 0
+00007FF728D1C311  lea     rsi, off_7FF7318C7050; "cg.player.isInTopDownCamera"
+00007FF728D1C318  lea     rdx, aCgPlayerIsinto; "cg.player.isInTopDownCamera"
+00007FF728D1C31F  mov     rcx, rsi
+00007FF728D1C322  mov     r8b, 1
+00007FF728D1C325  mov     r9b, 1
+00007FF728D1C328  call    sub_7FF728C5C870
+00007FF728D1C32D  lea     rcx, unk_7FF7318C7080
+00007FF728D1C334  mov     rdx, rsi
+00007FF728D1C337  mov     r8b, 1
+00007FF728D1C33A  call    sub_7FF728C594E0
+00007FF728D1C33F  lea     rax, sub_7FF728D14170
+00007FF728D1C346  mov     [rsp+68h+var_48], rax
+00007FF728D1C34B  mov     [rsp+68h+var_40], 0
+00007FF728D1C350  lea     rsi, off_7FF7318C7088; "cg.player.isTopDownCameraFlipped"
+00007FF728D1C357  lea     rdx, aCgPlayerIstopd; "cg.player.isTopDownCameraFlipped"
+00007FF728D1C35E  mov     rcx, rsi
+00007FF728D1C361  mov     r8b, 1
+00007FF728D1C364  mov     r9b, 1
+00007FF728D1C367  call    sub_7FF728C5C870
+00007FF728D1C36C  lea     rcx, unk_7FF7318C70B8
+00007FF728D1C373  mov     rdx, rsi
+00007FF728D1C376  mov     r8b, 1
+00007FF728D1C379  call    sub_7FF728C594E0
+00007FF728D1C37E  lea     rax, sub_7FF728D14250
+00007FF728D1C385  mov     [rsp+68h+var_48], rax
+00007FF728D1C38A  mov     [rsp+68h+var_40], 0
+00007FF728D1C38F  lea     rsi, off_7FF7318C70C0; "cg.player.is_top_player"
+00007FF728D1C396  lea     rdx, aCgPlayerIsTopP; "cg.player.is_top_player"
+00007FF728D1C39D  mov     rcx, rsi
+00007FF728D1C3A0  mov     r8b, 1
+00007FF728D1C3A3  mov     r9b, 1
+00007FF728D1C3A6  call    sub_7FF728C5C870
+00007FF728D1C3AB  lea     rcx, unk_7FF7318C70F0
+00007FF728D1C3B2  mov     rdx, rsi
+00007FF728D1C3B5  mov     r8b, 1
+00007FF728D1C3B8  call    sub_7FF728C594E0
+00007FF728D1C3BD  lea     rax, sub_7FF728D14300
+00007FF728D1C3C4  mov     [rsp+68h+var_48], rax
+00007FF728D1C3C9  mov     [rsp+68h+var_40], 0
+00007FF728D1C3CE  lea     rsi, off_7FF7318C70F8; "cg.player.thrusters_remaining_charge"
+00007FF728D1C3D5  lea     rdx, aCgPlayerThrust; "cg.player.thrusters_remaining_charge"
+00007FF728D1C3DC  mov     rcx, rsi
+00007FF728D1C3DF  mov     r8b, 1
+00007FF728D1C3E2  mov     r9b, 1
+00007FF728D1C3E5  call    sub_7FF728C5CB70
+00007FF728D1C3EA  lea     rcx, unk_7FF7318C7128
+00007FF728D1C3F1  mov     rdx, rsi
+00007FF728D1C3F4  mov     r8b, 1
+00007FF728D1C3F7  call    sub_7FF728C594E0
+00007FF728D1C3FC  lea     rax, sub_7FF728D143B0
+00007FF728D1C403  mov     [rsp+68h+var_48], rax
+00007FF728D1C408  mov     [rsp+68h+var_40], 0
+00007FF728D1C40D  lea     rsi, off_7FF7318C7130; "cg.player.are_thrusters_in_cooldown"
+00007FF728D1C414  lea     rdx, aCgPlayerAreThr; "cg.player.are_thrusters_in_cooldown"
+00007FF728D1C41B  mov     rcx, rsi
+00007FF728D1C41E  mov     r8b, 1
+00007FF728D1C421  mov     r9b, 1
+00007FF728D1C424  call    sub_7FF728C5C870
+00007FF728D1C429  lea     rcx, unk_7FF7318C7160
+00007FF728D1C430  mov     rdx, rsi
+00007FF728D1C433  mov     r8b, 1
+00007FF728D1C436  call    sub_7FF728C594E0
+00007FF728D1C43B  lea     rax, sub_7FF728D14460
+00007FF728D1C442  mov     [rsp+68h+var_48], rax
+00007FF728D1C447  mov     [rsp+68h+var_40], 0
+00007FF728D1C44C  lea     rsi, off_7FF7318C7168; "cg.player.is_participating_in_cinematic"...
+00007FF728D1C453  lea     rdx, aCgPlayerIsPart; "cg.player.is_participating_in_cinematic"...
+00007FF728D1C45A  mov     rcx, rsi
+00007FF728D1C45D  mov     r8b, 1
+00007FF728D1C460  mov     r9b, 1
+00007FF728D1C463  call    sub_7FF728C5C870
+00007FF728D1C468  lea     rcx, unk_7FF7318C7198
+00007FF728D1C46F  mov     rdx, rsi
+00007FF728D1C472  mov     r8b, 1
+00007FF728D1C475  call    sub_7FF728C594E0
+00007FF728D1C47A  nop
+00007FF728D1C47B  add     rsp, 48h
+00007FF728D1C47F  pop     rbx
+00007FF728D1C480  pop     rdi
+00007FF728D1C481  pop     rsi
+00007FF728D1C482  pop     r14
+00007FF728D1C484  retn
+

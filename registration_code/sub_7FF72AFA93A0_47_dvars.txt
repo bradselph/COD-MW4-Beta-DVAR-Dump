@@ -1,0 +1,1426 @@
+// sub_7FF72AFA93A0 @ rva 0xB3C93A0 - registers 47 dvars
+
+00007FF72AFA93A0  push    r15
+00007FF72AFA93A2  push    r14
+00007FF72AFA93A4  push    r13
+00007FF72AFA93A6  push    r12
+00007FF72AFA93A8  push    rsi
+00007FF72AFA93A9  push    rdi
+00007FF72AFA93AA  push    rbp
+00007FF72AFA93AB  push    rbx
+00007FF72AFA93AC  sub     rsp, 0B8h
+00007FF72AFA93B3  mov     r13, rcx
+00007FF72AFA93B6  mov     rax, cs:__security_cookie
+00007FF72AFA93BD  xor     rax, rsp
+00007FF72AFA93C0  mov     [rsp+0F8h+var_48], rax
+00007FF72AFA93C8  xor     eax, eax
+00007FF72AFA93CA  lea     r14, byte_7FF734B8B190
+00007FF72AFA93D1  lea     rbx, unk_7FF72C3B2ED0
+00007FF72AFA93D8  lea     rcx, jpt_7FF72AFA9422
+00007FF72AFA93DF  jmp     short loc_7FF72AFA9405
+00007FF72AFA93E1  align 10h
+00007FF72AFA93F0  mov     dword ptr [r14+rax*8+10h], 0; jumptable 00007FF72AFA9422 cases 1,3,5
+00007FF72AFA93F9  add     rax, 44h ; 'D'; jumptable 00007FF72AFA9422 default case
+00007FF72AFA93FD  cmp     rax, 0BB0h
+00007FF72AFA9403  jz      short loc_7FF72AFA9449
+00007FF72AFA9405  mov     byte ptr [r14+rax*8], 0
+00007FF72AFA940A  movzx   edx, byte ptr [rax+rbx+43h]
+00007FF72AFA940F  mov     [r14+rax*8+8], dl
+00007FF72AFA9414  dec     edx; switch 9 cases
+00007FF72AFA9416  cmp     edx, 8
+00007FF72AFA9419  ja      short def_7FF72AFA9422; jumptable 00007FF72AFA9422 default case
+00007FF72AFA941B  movsxd  rdx, ds:(jpt_7FF72AFA9422 - 7FF72C3B520Ch)[rcx+rdx*4]
+00007FF72AFA941F  add     rdx, rcx
+00007FF72AFA9422  jmp     rdx; switch jump
+00007FF72AFA9424  mov     qword ptr [r14+rax*8+10h], 0; jumptable 00007FF72AFA9422 cases 2,4
+00007FF72AFA942D  jmp     short def_7FF72AFA9422; jumptable 00007FF72AFA9422 default case
+00007FF72AFA942F  mov     byte ptr [r14+rax*8+10h], 0; jumptable 00007FF72AFA9422 cases 6,9
+00007FF72AFA9435  jmp     short def_7FF72AFA9422; jumptable 00007FF72AFA9422 default case
+00007FF72AFA9437  mov     word ptr [r14+rax*8+10h], 0; jumptable 00007FF72AFA9422 case 7
+00007FF72AFA943F  jmp     short def_7FF72AFA9422; jumptable 00007FF72AFA9422 default case
+00007FF72AFA9441  mov     byte ptr [r14+rax*8+10h], 4; jumptable 00007FF72AFA9422 case 8
+00007FF72AFA9447  jmp     short def_7FF72AFA9422; jumptable 00007FF72AFA9422 default case
+00007FF72AFA9449  mov     rax, [r13+38h]
+00007FF72AFA944D  test    rax, rax
+00007FF72AFA9450  jz      short loc_7FF72AFA9476
+00007FF72AFA9452  mov     [rsp+0F8h+lpDirectory], rax; char
+00007FF72AFA9457  lea     rcx, stru_7FF734B88100; Stream
+00007FF72AFA945E  lea     r9, stru_7FF72C043B45; ArgList
+00007FF72AFA9465  mov     edx, 80h; Format
+00007FF72AFA946A  mov     r8, 0FFFFFFFFFFFFFFFFh; Locale
+00007FF72AFA9471  call    sub_7FF7208E1440
+00007FF72AFA9476  cmp     cs:byte_7FF734B8B190, 0
+00007FF72AFA947D  jz      short loc_7FF72AFA9497
+00007FF72AFA947F  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFA9486  lea     rdx, aProject_2; "--project"
+00007FF72AFA948D  call    sub_7FF72AFAC990
+00007FF72AFA9492  jmp     loc_7FF72AFA9792
+00007FF72AFA9497  movzx   eax, cs:byte_7FF734B8B198
+00007FF72AFA949E  cmp     rax, 9; switch 10 cases
+00007FF72AFA94A2  ja      def_7FF72AFA94B6; jumptable 00007FF72AFA94B6 default case
+00007FF72AFA94A8  lea     rcx, jpt_7FF72AFA94B6
+00007FF72AFA94AF  movsxd  rax, ds:(jpt_7FF72AFA94B6 - 7FF72C3B5230h)[rcx+rax*4]
+00007FF72AFA94B3  add     rax, rcx
+00007FF72AFA94B6  jmp     rax; switch jump
+00007FF72AFA94B8  lea     r8, aNone_3; jumptable 00007FF72AFA94B6 case 0
+00007FF72AFA94BF  jmp     loc_7FF72AFA9778
+00007FF72AFA94C4  lea     r8, aUint64; jumptable 00007FF72AFA94B6 case 4
+00007FF72AFA94CB  jmp     loc_7FF72AFA9778
+00007FF72AFA94D0  lea     r8, aCrashhandleren; jumptable 00007FF72AFA94B6 case 9
+00007FF72AFA94D7  jmp     loc_7FF72AFA9778
+00007FF72AFA94DC  lea     r8, aInt64; jumptable 00007FF72AFA94B6 case 2
+00007FF72AFA94E3  jmp     loc_7FF72AFA9778
+00007FF72AFA94E8  lea     r8, aUint32; jumptable 00007FF72AFA94B6 case 3
+00007FF72AFA94EF  jmp     loc_7FF72AFA9778
+00007FF72AFA94F4  lea     r8, aWstring; jumptable 00007FF72AFA94B6 case 7
+00007FF72AFA94FB  jmp     loc_7FF72AFA9778
+00007FF72AFA9500  lea     r8, aInt32; jumptable 00007FF72AFA94B6 case 1
+00007FF72AFA9507  jmp     loc_7FF72AFA9778
+00007FF72AFA950C  lea     r8, aFloat; jumptable 00007FF72AFA94B6 case 5
+00007FF72AFA9513  jmp     loc_7FF72AFA9778
+00007FF72AFA9518  mov     r8, [r13+40h]; jumptable 00007FF72AFA94B6 case 6
+00007FF72AFA951C  lea     rcx, unk_7FF734B8B1A0
+00007FF72AFA9523  mov     edx, 105h
+00007FF72AFA9528  call    sub_7FF72AE78470
+00007FF72AFA952D  mov     r15b, 1
+00007FF72AFA9530  mov     al, 1
+00007FF72AFA9532  mov     cs:byte_7FF734B8B190, al
+00007FF72AFA9538  cmp     cs:byte_7FF734B8B3B0, 0
+00007FF72AFA953F  jnz     loc_7FF72AFA97AA
+00007FF72AFA9545  movzx   eax, cs:byte_7FF734B8B3B8
+00007FF72AFA954C  cmp     rax, 9; switch 10 cases
+00007FF72AFA9550  ja      def_7FF72AFA9564; jumptable 00007FF72AFA9564 default case
+00007FF72AFA9556  lea     rcx, jpt_7FF72AFA9564
+00007FF72AFA955D  movsxd  rax, ds:(jpt_7FF72AFA9564 - 7FF72C3B5258h)[rcx+rax*4]
+00007FF72AFA9561  add     rax, rcx
+00007FF72AFA9564  jmp     rax; switch jump
+00007FF72AFA9566  lea     r8, aNone_3; jumptable 00007FF72AFA9564 case 0
+00007FF72AFA956D  jmp     loc_7FF72AFA97C6
+00007FF72AFA9572  lea     r8, aUint64; jumptable 00007FF72AFA9564 case 4
+00007FF72AFA9579  jmp     loc_7FF72AFA97C6
+00007FF72AFA957E  lea     r8, aCrashhandleren; jumptable 00007FF72AFA9564 case 9
+00007FF72AFA9585  jmp     loc_7FF72AFA97C6
+00007FF72AFA958A  lea     r8, aInt64; jumptable 00007FF72AFA9564 case 2
+00007FF72AFA9591  jmp     loc_7FF72AFA97C6
+00007FF72AFA9596  lea     r8, aUint32; jumptable 00007FF72AFA9564 case 3
+00007FF72AFA959D  jmp     loc_7FF72AFA97C6
+00007FF72AFA95A2  mov     r8, [r13+50h]; jumptable 00007FF72AFA9564 case 7
+00007FF72AFA95A6  lea     rcx, aCallOfDutyMode_0; "Call of Duty®: Modern Warfare® 4"
+00007FF72AFA95AD  mov     edx, 105h; Control
+00007FF72AFA95B2  mov     r9, 0FFFFFFFFFFFFFFFFh
+00007FF72AFA95B9  call    cs:wcscspn; api-ms-win-crt-string-l1-1-0
+00007FF72AFA95BF  mov     sil, 1
+00007FF72AFA95C2  mov     al, 1
+00007FF72AFA95C4  mov     cs:byte_7FF734B8B3B0, al
+00007FF72AFA95CA  call    cs:GetCurrentDirectoryA; KERNEL32
+00007FF72AFA95D0  cmp     cs:byte_7FF734B8B5D0, 0
+00007FF72AFA95D7  jnz     loc_7FF72AFA97FD
+00007FF72AFA95DD  movzx   ecx, cs:byte_7FF734B8B5D8
+00007FF72AFA95E4  cmp     rcx, 9; switch 10 cases
+00007FF72AFA95E8  ja      def_7FF72AFA95FC; jumptable 00007FF72AFA95FC default case
+00007FF72AFA95EE  lea     rdx, jpt_7FF72AFA95FC
+00007FF72AFA95F5  movsxd  rcx, ds:(jpt_7FF72AFA95FC - 7FF72C3B5280h)[rdx+rcx*4]
+00007FF72AFA95F9  add     rcx, rdx
+00007FF72AFA95FC  jmp     rcx; switch jump
+00007FF72AFA95FE  lea     r8, aNone_3; jumptable 00007FF72AFA95FC case 0
+00007FF72AFA9605  jmp     loc_7FF72AFA9819
+00007FF72AFA960A  lea     r8, aUint64; jumptable 00007FF72AFA95FC case 4
+00007FF72AFA9611  jmp     loc_7FF72AFA9819
+00007FF72AFA9616  lea     r8, aCrashhandleren; jumptable 00007FF72AFA95FC case 9
+00007FF72AFA961D  jmp     loc_7FF72AFA9819
+00007FF72AFA9622  lea     r8, aInt64; jumptable 00007FF72AFA95FC case 2
+00007FF72AFA9629  jmp     loc_7FF72AFA9819
+00007FF72AFA962E  mov     cs:dword_7FF734B8B5E0, eax; jumptable 00007FF72AFA95FC case 3
+00007FF72AFA9634  mov     dl, 1
+00007FF72AFA9636  mov     al, 1
+00007FF72AFA9638  mov     cs:byte_7FF734B8B5D0, al
+00007FF72AFA963E  cmp     cs:byte_7FF734B8B7F0, 0
+00007FF72AFA9645  mov     [rsp+0F8h+var_60], edx
+00007FF72AFA964C  jnz     loc_7FF72AFA9851
+00007FF72AFA9652  movzx   eax, cs:byte_7FF734B8B7F8
+00007FF72AFA9659  cmp     rax, 9; switch 10 cases
+00007FF72AFA965D  ja      def_7FF72AFA9671; jumptable 00007FF72AFA9671 default case
+00007FF72AFA9663  lea     rcx, jpt_7FF72AFA9671
+00007FF72AFA966A  movsxd  rax, ds:(jpt_7FF72AFA9671 - 7FF72C3B52A8h)[rcx+rax*4]
+00007FF72AFA966E  add     rax, rcx
+00007FF72AFA9671  jmp     rax; switch jump
+00007FF72AFA9673  lea     r8, aNone_3; jumptable 00007FF72AFA9671 case 0
+00007FF72AFA967A  jmp     loc_7FF72AFA9752
+00007FF72AFA967F  lea     r8, aUint64; jumptable 00007FF72AFA9671 case 4
+00007FF72AFA9686  jmp     loc_7FF72AFA9752
+00007FF72AFA968B  lea     r8, aCrashhandleren; jumptable 00007FF72AFA9671 case 9
+00007FF72AFA9692  jmp     loc_7FF72AFA9752
+00007FF72AFA9697  lea     r8, aInt64; jumptable 00007FF72AFA9671 case 2
+00007FF72AFA969E  jmp     loc_7FF72AFA9752
+00007FF72AFA96A3  lea     r8, aUint32; jumptable 00007FF72AFA9671 case 3
+00007FF72AFA96AA  jmp     loc_7FF72AFA9752
+00007FF72AFA96AF  lea     r8, aWstring; jumptable 00007FF72AFA95FC case 7
+00007FF72AFA96B6  jmp     loc_7FF72AFA9819
+00007FF72AFA96BB  lea     r8, aWstring; jumptable 00007FF72AFA9671 case 7
+00007FF72AFA96C2  jmp     loc_7FF72AFA9752
+00007FF72AFA96C7  lea     r8, aInt32; jumptable 00007FF72AFA9564 case 1
+00007FF72AFA96CE  jmp     loc_7FF72AFA97C6
+00007FF72AFA96D3  lea     r8, aInt32; jumptable 00007FF72AFA95FC case 1
+00007FF72AFA96DA  jmp     loc_7FF72AFA9819
+00007FF72AFA96DF  lea     r8, aInt32; jumptable 00007FF72AFA9671 case 1
+00007FF72AFA96E6  jmp     short loc_7FF72AFA9752
+00007FF72AFA96E8  lea     r8, aFloat; jumptable 00007FF72AFA9564 case 5
+00007FF72AFA96EF  jmp     loc_7FF72AFA97C6
+00007FF72AFA96F4  lea     r8, aFloat; jumptable 00007FF72AFA95FC case 5
+00007FF72AFA96FB  jmp     loc_7FF72AFA9819
+00007FF72AFA9700  lea     r8, aFloat; jumptable 00007FF72AFA9671 case 5
+00007FF72AFA9707  jmp     short loc_7FF72AFA9752
+00007FF72AFA9709  lea     r8, aString; jumptable 00007FF72AFA9564 case 6
+00007FF72AFA9710  jmp     loc_7FF72AFA97C6
+00007FF72AFA9715  lea     r8, aString; jumptable 00007FF72AFA95FC case 6
+00007FF72AFA971C  jmp     loc_7FF72AFA9819
+00007FF72AFA9721  lea     r8, aString; jumptable 00007FF72AFA9671 case 6
+00007FF72AFA9728  jmp     short loc_7FF72AFA9752
+00007FF72AFA972A  lea     r8, aInvalid_1; jumptable 00007FF72AFA94B6 default case
+00007FF72AFA9731  jmp     short loc_7FF72AFA9778
+00007FF72AFA9733  lea     r8, aInvalid_1; jumptable 00007FF72AFA9564 default case
+00007FF72AFA973A  jmp     loc_7FF72AFA97C6
+00007FF72AFA973F  lea     r8, aInvalid_1; jumptable 00007FF72AFA95FC default case
+00007FF72AFA9746  jmp     loc_7FF72AFA9819
+00007FF72AFA974B  lea     r8, aInvalid_1; jumptable 00007FF72AFA9671 default case
+00007FF72AFA9752  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFA9759  lea     rdx, aEngineBuild; "--engine_build"
+00007FF72AFA9760  lea     r9, aCrashhandleren_0; "CrashHandlerEngineBuild"
+00007FF72AFA9767  call    sub_7FF72AFAC990
+00007FF72AFA976C  jmp     loc_7FF72AFA9864
+00007FF72AFA9771  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFA94B6 case 8
+00007FF72AFA9778  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFA977F  lea     rdx, aProject_2; "--project"
+00007FF72AFA9786  lea     r9, aString; "string"
+00007FF72AFA978D  call    sub_7FF72AFAC990
+00007FF72AFA9792  mov     al, 2
+00007FF72AFA9794  xor     r15d, r15d
+00007FF72AFA9797  mov     cs:byte_7FF734B8B190, al
+00007FF72AFA979D  cmp     cs:byte_7FF734B8B3B0, 0
+00007FF72AFA97A4  jz      loc_7FF72AFA9545
+00007FF72AFA97AA  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFA97B1  lea     rdx, aProjectDescrip; "--project_description_wide"
+00007FF72AFA97B8  call    sub_7FF72AFAC990
+00007FF72AFA97BD  jmp     short loc_7FF72AFA97E0
+00007FF72AFA97BF  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFA9564 case 8
+00007FF72AFA97C6  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFA97CD  lea     rdx, aProjectDescrip; "--project_description_wide"
+00007FF72AFA97D4  lea     r9, aWstring; "wstring"
+00007FF72AFA97DB  call    sub_7FF72AFAC990
+00007FF72AFA97E0  mov     al, 2
+00007FF72AFA97E2  xor     esi, esi
+00007FF72AFA97E4  mov     cs:byte_7FF734B8B3B0, al
+00007FF72AFA97EA  call    cs:GetCurrentDirectoryA; KERNEL32
+00007FF72AFA97F0  cmp     cs:byte_7FF734B8B5D0, 0
+00007FF72AFA97F7  jz      loc_7FF72AFA95DD
+00007FF72AFA97FD  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFA9804  lea     rdx, aEnginePid; "--engine_pid"
+00007FF72AFA980B  call    sub_7FF72AFAC990
+00007FF72AFA9810  jmp     short loc_7FF72AFA9833
+00007FF72AFA9812  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFA95FC case 8
+00007FF72AFA9819  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFA9820  lea     rdx, aEnginePid; "--engine_pid"
+00007FF72AFA9827  lea     r9, aUint32; "uint32"
+00007FF72AFA982E  call    sub_7FF72AFAC990
+00007FF72AFA9833  mov     al, 2
+00007FF72AFA9835  xor     edx, edx
+00007FF72AFA9837  mov     cs:byte_7FF734B8B5D0, al
+00007FF72AFA983D  cmp     cs:byte_7FF734B8B7F0, 0
+00007FF72AFA9844  mov     [rsp+0F8h+var_60], edx
+00007FF72AFA984B  jz      loc_7FF72AFA9652
+00007FF72AFA9851  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFA9858  lea     rdx, aEngineBuild; "--engine_build"
+00007FF72AFA985F  call    sub_7FF72AFAC990
+00007FF72AFA9864  mov     al, 2
+00007FF72AFA9866  xor     ebp, ebp
+00007FF72AFA9868  mov     cs:byte_7FF734B8B7F0, al
+00007FF72AFA986E  call    sub_7FF72AFAB160
+00007FF72AFA9873  cmp     cs:byte_7FF734B8BA10, 0
+00007FF72AFA987A  jz      short loc_7FF72AFA98B8
+00007FF72AFA987C  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFA9883  lea     rdx, aEngineExecName; "--engine_exec_name"
+00007FF72AFA988A  call    sub_7FF72AFAC990
+00007FF72AFA988F  jmp     loc_7FF72AFAA41F
+00007FF72AFA9894  movzx   eax, byte ptr [r13+28h]; jumptable 00007FF72AFA9671 case 8
+00007FF72AFA9899  mov     cs:byte_7FF734B8B800, al
+00007FF72AFA989F  mov     bpl, 1
+00007FF72AFA98A2  mov     al, 1
+00007FF72AFA98A4  mov     cs:byte_7FF734B8B7F0, al
+00007FF72AFA98AA  call    sub_7FF72AFAB160
+00007FF72AFA98AF  cmp     cs:byte_7FF734B8BA10, 0
+00007FF72AFA98B6  jnz     short loc_7FF72AFA987C
+00007FF72AFA98B8  movzx   eax, cs:byte_7FF734B8BA18
+00007FF72AFA98BF  cmp     rax, 9; switch 10 cases
+00007FF72AFA98C3  ja      def_7FF72AFA98D7; jumptable 00007FF72AFA98D7 default case
+00007FF72AFA98C9  lea     rcx, jpt_7FF72AFA98D7
+00007FF72AFA98D0  movsxd  rax, ds:(jpt_7FF72AFA98D7 - 7FF72C3B52D0h)[rcx+rax*4]
+00007FF72AFA98D4  add     rax, rcx
+00007FF72AFA98D7  jmp     rax; switch jump
+00007FF72AFA98D9  lea     r8, aNone_3; jumptable 00007FF72AFA98D7 case 0
+00007FF72AFA98E0  jmp     loc_7FF72AFAA405
+00007FF72AFA98E5  lea     r8, aUint64; jumptable 00007FF72AFA98D7 case 4
+00007FF72AFA98EC  jmp     loc_7FF72AFAA405
+00007FF72AFA98F1  lea     r8, aCrashhandleren; jumptable 00007FF72AFA98D7 case 9
+00007FF72AFA98F8  jmp     loc_7FF72AFAA405
+00007FF72AFA98FD  lea     r8, aInt64; jumptable 00007FF72AFA98D7 case 2
+00007FF72AFA9904  jmp     loc_7FF72AFAA405
+00007FF72AFA9909  lea     r8, aUint32; jumptable 00007FF72AFA98D7 case 3
+00007FF72AFA9910  jmp     loc_7FF72AFAA405
+00007FF72AFA9915  lea     r8, aWstring; jumptable 00007FF72AFA98D7 case 7
+00007FF72AFA991C  jmp     loc_7FF72AFAA405
+00007FF72AFA9921  lea     r8, aInt32; jumptable 00007FF72AFA98D7 case 1
+00007FF72AFA9928  jmp     loc_7FF72AFAA405
+00007FF72AFA992D  lea     r8, aFloat; jumptable 00007FF72AFA98D7 case 5
+00007FF72AFA9934  jmp     loc_7FF72AFAA405
+00007FF72AFA9939  lea     rcx, aCod26CodExe; jumptable 00007FF72AFA98D7 case 6
+00007FF72AFA9940  lea     r8, stru_7FF734B8B040
+00007FF72AFA9947  mov     edx, 105h
+00007FF72AFA994C  call    sub_7FF72AE78470
+00007FF72AFA9951  mov     r12b, 1
+00007FF72AFA9954  mov     al, 1
+00007FF72AFA9956  mov     cs:byte_7FF734B8BA10, al
+00007FF72AFA995C  call    __safe_get_tls_index
+00007FF72AFA9961  cmp     cs:byte_7FF734B8BC30, 0
+00007FF72AFA9968  jnz     loc_7FF72AFAA43C
+00007FF72AFA996E  movzx   ecx, cs:byte_7FF734B8BC38
+00007FF72AFA9975  cmp     rcx, 9; switch 10 cases
+00007FF72AFA9979  ja      def_7FF72AFA998D; jumptable 00007FF72AFA998D default case
+00007FF72AFA997F  lea     rdx, jpt_7FF72AFA998D
+00007FF72AFA9986  movsxd  rcx, ds:(jpt_7FF72AFA998D - 7FF72C3B52F8h)[rdx+rcx*4]
+00007FF72AFA998A  add     rcx, rdx
+00007FF72AFA998D  jmp     rcx; switch jump
+00007FF72AFA998F  lea     r8, aNone_3; jumptable 00007FF72AFA998D case 0
+00007FF72AFA9996  jmp     loc_7FF72AFAA458
+00007FF72AFA999B  lea     r8, aUint64; jumptable 00007FF72AFA998D case 4
+00007FF72AFA99A2  jmp     loc_7FF72AFAA458
+00007FF72AFA99A7  lea     r8, aCrashhandleren; jumptable 00007FF72AFA998D case 9
+00007FF72AFA99AE  jmp     loc_7FF72AFAA458
+00007FF72AFA99B3  lea     r8, aInt64; jumptable 00007FF72AFA998D case 2
+00007FF72AFA99BA  jmp     loc_7FF72AFAA458
+00007FF72AFA99BF  lea     r8, aUint32; jumptable 00007FF72AFA998D case 3
+00007FF72AFA99C6  jmp     loc_7FF72AFAA458
+00007FF72AFA99CB  lea     r8, aWstring; jumptable 00007FF72AFA998D case 7
+00007FF72AFA99D2  jmp     loc_7FF72AFAA458
+00007FF72AFA99D7  mov     cs:dword_7FF734B8BC40, eax; jumptable 00007FF72AFA998D case 1
+00007FF72AFA99DD  mov     al, 1
+00007FF72AFA99DF  mov     [rsp+0F8h+var_90], eax
+00007FF72AFA99E3  mov     al, 1
+00007FF72AFA99E5  mov     cs:byte_7FF734B8BC30, al
+00007FF72AFA99EB  call    sub_7FF72AE72C10
+00007FF72AFA99F0  cmp     cs:byte_7FF734B8BE50, 0
+00007FF72AFA99F7  jnz     loc_7FF72AFAA494
+00007FF72AFA99FD  movzx   ecx, cs:byte_7FF734B8BE58
+00007FF72AFA9A04  cmp     rcx, 9; switch 10 cases
+00007FF72AFA9A08  ja      def_7FF72AFA9A1C; jumptable 00007FF72AFA9A1C default case
+00007FF72AFA9A0E  lea     rdx, jpt_7FF72AFA9A1C
+00007FF72AFA9A15  movsxd  rcx, ds:(jpt_7FF72AFA9A1C - 7FF72C3B5320h)[rdx+rcx*4]
+00007FF72AFA9A19  add     rcx, rdx
+00007FF72AFA9A1C  jmp     rcx; switch jump
+00007FF72AFA9A1E  lea     r8, aNone_3; jumptable 00007FF72AFA9A1C case 0
+00007FF72AFA9A25  jmp     loc_7FF72AFAA4B0
+00007FF72AFA9A2A  lea     r8, aUint64; jumptable 00007FF72AFA9A1C case 4
+00007FF72AFA9A31  jmp     loc_7FF72AFAA4B0
+00007FF72AFA9A36  lea     r8, aCrashhandleren; jumptable 00007FF72AFA9A1C case 9
+00007FF72AFA9A3D  jmp     loc_7FF72AFAA4B0
+00007FF72AFA9A42  lea     r8, aInt64; jumptable 00007FF72AFA9A1C case 2
+00007FF72AFA9A49  jmp     loc_7FF72AFAA4B0
+00007FF72AFA9A4E  lea     r8, aUint32; jumptable 00007FF72AFA9A1C case 3
+00007FF72AFA9A55  jmp     loc_7FF72AFAA4B0
+00007FF72AFA9A5A  lea     r8, aWstring; jumptable 00007FF72AFA9A1C case 7
+00007FF72AFA9A61  jmp     loc_7FF72AFAA4B0
+00007FF72AFA9A66  lea     r8, aInt32; jumptable 00007FF72AFA9A1C case 1
+00007FF72AFA9A6D  jmp     loc_7FF72AFAA4B0
+00007FF72AFA9A72  lea     r8, aFloat; jumptable 00007FF72AFA998D case 5
+00007FF72AFA9A79  jmp     loc_7FF72AFAA458
+00007FF72AFA9A7E  lea     r8, aFloat; jumptable 00007FF72AFA9A1C case 5
+00007FF72AFA9A85  jmp     loc_7FF72AFAA4B0
+00007FF72AFA9A8A  lea     r8, aString; jumptable 00007FF72AFA998D case 6
+00007FF72AFA9A91  jmp     loc_7FF72AFAA458
+00007FF72AFA9A96  lea     rcx, unk_7FF734B8BE60; jumptable 00007FF72AFA9A1C case 6
+00007FF72AFA9A9D  mov     edx, 105h
+00007FF72AFA9AA2  mov     r8, rax
+00007FF72AFA9AA5  call    sub_7FF72AE78470
+00007FF72AFA9AAA  mov     al, 1
+00007FF72AFA9AAC  mov     [rsp+0F8h+var_94], eax
+00007FF72AFA9AB0  mov     al, 1
+00007FF72AFA9AB2  mov     cs:byte_7FF734B8BE50, al
+00007FF72AFA9AB8  call    sub_7FF72AE72BF0
+00007FF72AFA9ABD  cmp     cs:byte_7FF734B8C070, 0
+00007FF72AFA9AC4  jnz     loc_7FF72AFAA4EC
+00007FF72AFA9ACA  movzx   ecx, cs:byte_7FF734B8C078
+00007FF72AFA9AD1  cmp     rcx, 9; switch 10 cases
+00007FF72AFA9AD5  ja      def_7FF72AFA9AE9; jumptable 00007FF72AFA9AE9 default case
+00007FF72AFA9ADB  lea     rdx, jpt_7FF72AFA9AE9
+00007FF72AFA9AE2  movsxd  rcx, ds:(jpt_7FF72AFA9AE9 - 7FF72C3B5348h)[rdx+rcx*4]
+00007FF72AFA9AE6  add     rcx, rdx
+00007FF72AFA9AE9  jmp     rcx; switch jump
+00007FF72AFA9AEB  lea     r8, aNone_3; jumptable 00007FF72AFA9AE9 case 0
+00007FF72AFA9AF2  jmp     loc_7FF72AFAA508
+00007FF72AFA9AF7  lea     r8, aUint64; jumptable 00007FF72AFA9AE9 case 4
+00007FF72AFA9AFE  jmp     loc_7FF72AFAA508
+00007FF72AFA9B03  lea     r8, aCrashhandleren; jumptable 00007FF72AFA9AE9 case 9
+00007FF72AFA9B0A  jmp     loc_7FF72AFAA508
+00007FF72AFA9B0F  lea     r8, aInt64; jumptable 00007FF72AFA9AE9 case 2
+00007FF72AFA9B16  jmp     loc_7FF72AFAA508
+00007FF72AFA9B1B  lea     r8, aUint32; jumptable 00007FF72AFA9AE9 case 3
+00007FF72AFA9B22  jmp     loc_7FF72AFAA508
+00007FF72AFA9B27  lea     r8, aWstring; jumptable 00007FF72AFA9AE9 case 7
+00007FF72AFA9B2E  jmp     loc_7FF72AFAA508
+00007FF72AFA9B33  lea     r8, aInt32; jumptable 00007FF72AFA9AE9 case 1
+00007FF72AFA9B3A  jmp     loc_7FF72AFAA508
+00007FF72AFA9B3F  lea     r8, aFloat; jumptable 00007FF72AFA9AE9 case 5
+00007FF72AFA9B46  jmp     loc_7FF72AFAA508
+00007FF72AFA9B4B  lea     rcx, aCert_1; jumptable 00007FF72AFA9AE9 case 6
+00007FF72AFA9B52  mov     edx, 105h
+00007FF72AFA9B57  mov     r8, rax
+00007FF72AFA9B5A  call    sub_7FF72AE78470
+00007FF72AFA9B5F  mov     dl, 1
+00007FF72AFA9B61  mov     al, 1
+00007FF72AFA9B63  mov     cs:byte_7FF734B8C070, al
+00007FF72AFA9B69  cmp     cs:byte_7FF734B8C290, 0
+00007FF72AFA9B70  mov     [rsp+0F8h+var_6C], edx
+00007FF72AFA9B77  jnz     loc_7FF72AFAA540
+00007FF72AFA9B7D  movzx   eax, cs:byte_7FF734B8C298
+00007FF72AFA9B84  cmp     rax, 9; switch 10 cases
+00007FF72AFA9B88  ja      def_7FF72AFA9B9C; jumptable 00007FF72AFA9B9C default case
+00007FF72AFA9B8E  lea     rcx, jpt_7FF72AFA9B9C
+00007FF72AFA9B95  movsxd  rax, ds:(jpt_7FF72AFA9B9C - 7FF72C3B5370h)[rcx+rax*4]
+00007FF72AFA9B99  add     rax, rcx
+00007FF72AFA9B9C  jmp     rax; switch jump
+00007FF72AFA9B9E  lea     r8, aNone_3; jumptable 00007FF72AFA9B9C case 0
+00007FF72AFA9BA5  jmp     loc_7FF72AFAA55C
+00007FF72AFA9BAA  lea     r8, aUint64; jumptable 00007FF72AFA9B9C case 4
+00007FF72AFA9BB1  jmp     loc_7FF72AFAA55C
+00007FF72AFA9BB6  lea     r8, aCrashhandleren; jumptable 00007FF72AFA9B9C case 9
+00007FF72AFA9BBD  jmp     loc_7FF72AFAA55C
+00007FF72AFA9BC2  lea     r8, aInt64; jumptable 00007FF72AFA9B9C case 2
+00007FF72AFA9BC9  jmp     loc_7FF72AFAA55C
+00007FF72AFA9BCE  lea     r8, aUint32; jumptable 00007FF72AFA9B9C case 3
+00007FF72AFA9BD5  jmp     loc_7FF72AFAA55C
+00007FF72AFA9BDA  lea     r8, aWstring; jumptable 00007FF72AFA9B9C case 7
+00007FF72AFA9BE1  jmp     loc_7FF72AFAA55C
+00007FF72AFA9BE6  lea     r8, aInt32; jumptable 00007FF72AFA9B9C case 1
+00007FF72AFA9BED  jmp     loc_7FF72AFAA55C
+00007FF72AFA9BF2  lea     r8, aFloat; jumptable 00007FF72AFA9B9C case 5
+00007FF72AFA9BF9  jmp     loc_7FF72AFAA55C
+00007FF72AFA9BFE  lea     rcx, a210_0; jumptable 00007FF72AFA9B9C case 6
+00007FF72AFA9C05  lea     r8, a210_1; "2.1.0"
+00007FF72AFA9C0C  mov     edx, 105h
+00007FF72AFA9C11  call    sub_7FF72AE78470
+00007FF72AFA9C16  mov     dl, 1; uSize
+00007FF72AFA9C18  mov     al, 1
+00007FF72AFA9C1A  mov     cs:byte_7FF734B8C290, al
+00007FF72AFA9C20  cmp     cs:byte_7FF734B8C4B0, 0
+00007FF72AFA9C27  mov     [rsp+0F8h+var_70], edx
+00007FF72AFA9C2E  jnz     loc_7FF72AFAA594
+00007FF72AFA9C34  movzx   eax, cs:byte_7FF734B8C4B8
+00007FF72AFA9C3B  cmp     rax, 9; switch 10 cases
+00007FF72AFA9C3F  ja      def_7FF72AFA9C53; jumptable 00007FF72AFA9C53 default case
+00007FF72AFA9C45  lea     rcx, jpt_7FF72AFA9C53
+00007FF72AFA9C4C  movsxd  rax, ds:(jpt_7FF72AFA9C53 - 7FF72C3B5398h)[rcx+rax*4]
+00007FF72AFA9C50  add     rax, rcx
+00007FF72AFA9C53  jmp     rax; switch jump
+00007FF72AFA9C55  lea     r8, aNone_3; jumptable 00007FF72AFA9C53 case 0
+00007FF72AFA9C5C  jmp     loc_7FF72AFAA5B0
+00007FF72AFA9C61  lea     rax, dword_7FF734B88180; jumptable 00007FF72AFA9C53 case 4
+00007FF72AFA9C68  mov     cs:off_7FF734B8C4C0, rax
+00007FF72AFA9C6F  mov     al, 1
+00007FF72AFA9C71  mov     [rsp+0F8h+var_98], eax
+00007FF72AFA9C75  mov     al, 1
+00007FF72AFA9C77  mov     cs:byte_7FF734B8C4B0, al
+00007FF72AFA9C7D  cmp     byte ptr cs:aNamedmutex2026, 0; "namedMutex-20260822-201027560"
+00007FF72AFA9C84  jnz     loc_7FF72AFAA5E7
+00007FF72AFA9C8A  cmp     byte ptr cs:Directory, 0; "20260822-201027560"
+00007FF72AFA9C91  jnz     loc_7FF72AFA9D20
+00007FF72AFA9C97  lea     rcx, [rsp+0F8h+Buffer]; lpBuffer
+00007FF72AFA9C9F  call    cs:GetSystemDirectoryW; KERNEL32
+00007FF72AFA9CA5  movzx   eax, [rsp+0F8h+var_4A]
+00007FF72AFA9CAD  movzx   ecx, [rsp+0F8h+var_4C]
+00007FF72AFA9CB5  movzx   edx, [rsp+0F8h+var_4E]
+00007FF72AFA9CBD  movzx   r8d, [rsp+0F8h+var_50]
+00007FF72AFA9CC6  movzx   r9d, [rsp+0F8h+var_52]
+00007FF72AFA9CCF  movzx   r10d, [rsp+0F8h+var_56]
+00007FF72AFA9CD8  movzx   r11d, [rsp+0F8h+Buffer]
+00007FF72AFA9CE1  mov     [rsp+0F8h+var_A8], eax
+00007FF72AFA9CE5  mov     [rsp+0F8h+var_B0], ecx
+00007FF72AFA9CE9  mov     [rsp+0F8h+var_B8], edx
+00007FF72AFA9CED  mov     dword ptr [rsp+0F8h+var_C0], r8d
+00007FF72AFA9CF2  mov     dword ptr [rsp+0F8h+var_C8], r9d
+00007FF72AFA9CF7  mov     [rsp+0F8h+nShowCmd], r10d; nShowCmd
+00007FF72AFA9CFC  mov     dword ptr [rsp+0F8h+lpDirectory], r11d; char
+00007FF72AFA9D01  lea     rcx, Directory; "20260822-201027560"
+00007FF72AFA9D08  lea     r9, a04hu02hu02hu02; "%04hu%02hu%02hu-%02hu%02hu%02hu%03hu"
+00007FF72AFA9D0F  mov     edx, 104h; Format
+00007FF72AFA9D14  mov     r8, 0FFFFFFFFFFFFFFFFh; Locale
+00007FF72AFA9D1B  call    sub_7FF7208E1440
+00007FF72AFA9D20  lea     rax, Directory; "20260822-201027560"
+00007FF72AFA9D27  mov     [rsp+0F8h+lpDirectory], rax; char
+00007FF72AFA9D2C  lea     rcx, aNamedmutex2026; "namedMutex-20260822-201027560"
+00007FF72AFA9D33  lea     r9, aNamedmutexS; "namedMutex-%s"
+00007FF72AFA9D3A  mov     edx, 104h; Format
+00007FF72AFA9D3F  mov     r8, 0FFFFFFFFFFFFFFFFh; Locale
+00007FF72AFA9D46  call    sub_7FF7208E1440
+00007FF72AFA9D4B  cmp     cs:byte_7FF734B8C6D0, 0
+00007FF72AFA9D52  jnz     loc_7FF72AFAA5F4
+00007FF72AFA9D58  movzx   eax, cs:byte_7FF734B8C6D8
+00007FF72AFA9D5F  cmp     rax, 9; switch 10 cases
+00007FF72AFA9D63  ja      def_7FF72AFA9D77; jumptable 00007FF72AFA9D77 default case
+00007FF72AFA9D69  lea     rcx, jpt_7FF72AFA9D77
+00007FF72AFA9D70  movsxd  rax, ds:(jpt_7FF72AFA9D77 - 7FF72C3B53C0h)[rcx+rax*4]
+00007FF72AFA9D74  add     rax, rcx
+00007FF72AFA9D77  jmp     rax; switch jump
+00007FF72AFA9D79  lea     r8, aNone_3; jumptable 00007FF72AFA9D77 case 0
+00007FF72AFA9D80  jmp     loc_7FF72AFAA610
+00007FF72AFA9D85  lea     r8, aUint64; jumptable 00007FF72AFA9D77 case 4
+00007FF72AFA9D8C  jmp     loc_7FF72AFAA610
+00007FF72AFA9D91  lea     r8, aCrashhandleren; jumptable 00007FF72AFA9C53 case 9
+00007FF72AFA9D98  jmp     loc_7FF72AFAA5B0
+00007FF72AFA9D9D  lea     r8, aCrashhandleren; jumptable 00007FF72AFA9D77 case 9
+00007FF72AFA9DA4  jmp     loc_7FF72AFAA610
+00007FF72AFA9DA9  lea     r8, aInt64; jumptable 00007FF72AFA9C53 case 2
+00007FF72AFA9DB0  jmp     loc_7FF72AFAA5B0
+00007FF72AFA9DB5  lea     r8, aInt64; jumptable 00007FF72AFA9D77 case 2
+00007FF72AFA9DBC  jmp     loc_7FF72AFAA610
+00007FF72AFA9DC1  lea     r8, aUint32; jumptable 00007FF72AFA9C53 case 3
+00007FF72AFA9DC8  jmp     loc_7FF72AFAA5B0
+00007FF72AFA9DCD  lea     r8, aUint32; jumptable 00007FF72AFA9D77 case 3
+00007FF72AFA9DD4  jmp     loc_7FF72AFAA610
+00007FF72AFA9DD9  lea     r8, aWstring; jumptable 00007FF72AFA9C53 case 7
+00007FF72AFA9DE0  jmp     loc_7FF72AFAA5B0
+00007FF72AFA9DE5  lea     r8, aWstring; jumptable 00007FF72AFA9D77 case 7
+00007FF72AFA9DEC  jmp     loc_7FF72AFAA610
+00007FF72AFA9DF1  lea     r8, aInt32; jumptable 00007FF72AFA9C53 case 1
+00007FF72AFA9DF8  jmp     loc_7FF72AFAA5B0
+00007FF72AFA9DFD  lea     r8, aInt32; jumptable 00007FF72AFA9D77 case 1
+00007FF72AFA9E04  jmp     loc_7FF72AFAA610
+00007FF72AFA9E09  lea     r8, aFloat; jumptable 00007FF72AFA9C53 case 5
+00007FF72AFA9E10  jmp     loc_7FF72AFAA5B0
+00007FF72AFA9E15  lea     r8, aFloat; jumptable 00007FF72AFA9D77 case 5
+00007FF72AFA9E1C  jmp     loc_7FF72AFAA610
+00007FF72AFA9E21  lea     r8, aString; jumptable 00007FF72AFA9C53 case 6
+00007FF72AFA9E28  jmp     loc_7FF72AFAA5B0
+00007FF72AFA9E2D  lea     rcx, aNamedmutex2026_0; jumptable 00007FF72AFA9D77 case 6
+00007FF72AFA9E34  lea     r8, aNamedmutex2026; "namedMutex-20260822-201027560"
+00007FF72AFA9E3B  mov     edx, 105h
+00007FF72AFA9E40  call    sub_7FF72AE78470
+00007FF72AFA9E45  mov     al, 1
+00007FF72AFA9E47  mov     [rsp+0F8h+var_9C], eax
+00007FF72AFA9E4B  mov     al, 1
+00007FF72AFA9E4D  mov     cs:byte_7FF734B8C6D0, al
+00007FF72AFA9E53  cmp     word ptr cs:aCUsersSelphApp_4, 0; "C:\\Users\\selph\\AppData\\Local\\Activ"...
+00007FF72AFA9E5B  jnz     loc_7FF72AFAA648
+00007FF72AFA9E61  cmp     cs:Parameters, 0
+00007FF72AFA9E69  jnz     short loc_7FF72AFA9E93
+00007FF72AFA9E6B  lea     rcx, hwnd; hwnd
+00007FF72AFA9E72  lea     r9, Parameters; lpParameters
+00007FF72AFA9E79  xor     edx, edx; lpOperation
+00007FF72AFA9E7B  xor     r8d, r8d; lpFile
+00007FF72AFA9E7E  call    ShellExecuteW
+00007FF72AFA9E83  test    eax, eax
+00007FF72AFA9E85  jz      short loc_7FF72AFA9E93
+00007FF72AFA9E87  lea     rcx, aImpossibleToCr; "Impossible to create the game executabl"...
+00007FF72AFA9E8E  call    sub_7FF72AFAC990
+00007FF72AFA9E93  mov     rax, cs:Parameters
+00007FF72AFA9E9A  lea     rcx, aCrashReports; "crash_reports"
+00007FF72AFA9EA1  mov     [rsp+0F8h+var_C0], rcx
+00007FF72AFA9EA6  lea     rcx, aCallOfDuty_0; "Call of Duty"
+00007FF72AFA9EAD  mov     [rsp+0F8h+var_C8], rcx
+00007FF72AFA9EB2  lea     rcx, aActivision_1; "Activision"
+00007FF72AFA9EB9  mov     qword ptr [rsp+0F8h+nShowCmd], rcx
+00007FF72AFA9EBE  mov     [rsp+0F8h+lpDirectory], rax; char
+00007FF72AFA9EC3  lea     rdi, aCUsersSelphApp_4; "C:\\Users\\selph\\AppData\\Local\\Activ"...
+00007FF72AFA9ECA  lea     r9, asc_7FF72C3B3EBE; "%"
+00007FF72AFA9ED1  mov     edx, 104h; Format
+00007FF72AFA9ED6  mov     rcx, rdi; Stream
+00007FF72AFA9ED9  mov     r8, 0FFFFFFFFFFFFFFFFh; Locale
+00007FF72AFA9EE0  call    sub_7FF7219243D0
+00007FF72AFA9EE5  xor     ecx, ecx; pExecInfo
+00007FF72AFA9EE7  mov     rdx, rdi
+00007FF72AFA9EEA  call    cs:ShellExecuteExA; SHELL32
+00007FF72AFA9EF0  cmp     cs:byte_7FF734B8C8F0, 0
+00007FF72AFA9EF7  mov     [rsp+0F8h+var_5C], esi
+00007FF72AFA9EFE  jnz     loc_7FF72AFAA65C
+00007FF72AFA9F04  movzx   eax, cs:byte_7FF734B8C8F8
+00007FF72AFA9F0B  cmp     rax, 9; switch 10 cases
+00007FF72AFA9F0F  ja      def_7FF72AFA9F23; jumptable 00007FF72AFA9F23 default case
+00007FF72AFA9F15  lea     rcx, jpt_7FF72AFA9F23
+00007FF72AFA9F1C  movsxd  rax, ds:(jpt_7FF72AFA9F23 - 7FF72C3B53E8h)[rcx+rax*4]
+00007FF72AFA9F20  add     rax, rcx
+00007FF72AFA9F23  jmp     rax; switch jump
+00007FF72AFA9F25  lea     r8, aNone_3; jumptable 00007FF72AFA9F23 case 0
+00007FF72AFA9F2C  jmp     loc_7FF72AFAA678
+00007FF72AFA9F31  lea     r8, aUint64; jumptable 00007FF72AFA9F23 case 4
+00007FF72AFA9F38  jmp     loc_7FF72AFAA678
+00007FF72AFA9F3D  lea     r8, aCrashhandleren; jumptable 00007FF72AFA9F23 case 9
+00007FF72AFA9F44  jmp     loc_7FF72AFAA678
+00007FF72AFA9F49  lea     r8, aInt64; jumptable 00007FF72AFA9F23 case 2
+00007FF72AFA9F50  jmp     loc_7FF72AFAA678
+00007FF72AFA9F55  lea     r8, aUint32; jumptable 00007FF72AFA9F23 case 3
+00007FF72AFA9F5C  jmp     loc_7FF72AFAA678
+00007FF72AFA9F61  lea     rcx, aCUsersSelphApp_5; jumptable 00007FF72AFA9F23 case 7
+00007FF72AFA9F68  lea     r8, aCUsersSelphApp_4; "C:\\Users\\selph\\AppData\\Local\\Activ"...
+00007FF72AFA9F6F  mov     edx, 105h; Control
+00007FF72AFA9F74  mov     r9, 0FFFFFFFFFFFFFFFFh
+00007FF72AFA9F7B  call    cs:wcscspn; api-ms-win-crt-string-l1-1-0
+00007FF72AFA9F81  mov     sil, 1
+00007FF72AFA9F84  mov     al, 1
+00007FF72AFA9F86  mov     cs:byte_7FF734B8C8F0, al
+00007FF72AFA9F8C  call    sub_7FF72AFAB430
+00007FF72AFA9F91  cmp     cs:byte_7FF734B8CB10, 0
+00007FF72AFA9F98  jnz     loc_7FF72AFAA6AE
+00007FF72AFA9F9E  movzx   eax, cs:byte_7FF734B8CB18
+00007FF72AFA9FA5  cmp     rax, 9; switch 10 cases
+00007FF72AFA9FA9  ja      def_7FF72AFA9FBD; jumptable 00007FF72AFA9FBD default case
+00007FF72AFA9FAF  lea     rcx, jpt_7FF72AFA9FBD
+00007FF72AFA9FB6  movsxd  rax, ds:(jpt_7FF72AFA9FBD - 7FF72C3B5410h)[rcx+rax*4]
+00007FF72AFA9FBA  add     rax, rcx
+00007FF72AFA9FBD  jmp     rax; switch jump
+00007FF72AFA9FBF  lea     r8, aNone_3; jumptable 00007FF72AFA9FBD case 0
+00007FF72AFA9FC6  jmp     loc_7FF72AFAA6CA
+00007FF72AFA9FCB  lea     r8, aUint64; jumptable 00007FF72AFA9FBD case 4
+00007FF72AFA9FD2  jmp     loc_7FF72AFAA6CA
+00007FF72AFA9FD7  lea     r8, aCrashhandleren; jumptable 00007FF72AFA9FBD case 9
+00007FF72AFA9FDE  jmp     loc_7FF72AFAA6CA
+00007FF72AFA9FE3  lea     r8, aInt64; jumptable 00007FF72AFA9FBD case 2
+00007FF72AFA9FEA  jmp     loc_7FF72AFAA6CA
+00007FF72AFA9FEF  lea     r8, aUint32; jumptable 00007FF72AFA9FBD case 3
+00007FF72AFA9FF6  jmp     loc_7FF72AFAA6CA
+00007FF72AFA9FFB  lea     rcx, aCUsersSelphApp_6; jumptable 00007FF72AFA9FBD case 7
+00007FF72AFAA002  lea     r8, aCUsersSelphApp_7; "C:\\Users\\selph\\AppData\\Local\\Temp"...
+00007FF72AFAA009  mov     edx, 105h; Control
+00007FF72AFAA00E  mov     r9, 0FFFFFFFFFFFFFFFFh
+00007FF72AFAA015  call    cs:wcscspn; api-ms-win-crt-string-l1-1-0
+00007FF72AFAA01B  mov     dil, 1
+00007FF72AFAA01E  mov     al, 1
+00007FF72AFAA020  mov     cs:byte_7FF734B8CB10, al
+00007FF72AFAA026  cmp     word ptr cs:stru_7FF734B8AE30._ptr, 0
+00007FF72AFAA02E  jnz     loc_7FF72AFAA6FC
+00007FF72AFAA034  call    sub_7FF72AFAB430
+00007FF72AFAA039  lea     rcx, aDatafileJson; "datafile.json"
+00007FF72AFAA040  mov     qword ptr [rsp+0F8h+nShowCmd], rcx
+00007FF72AFAA045  mov     [rsp+0F8h+lpDirectory], rax; char
+00007FF72AFAA04A  lea     rcx, stru_7FF734B8AE30; Stream
+00007FF72AFAA051  lea     r9, asc_7FF72C1B370A; "%"
+00007FF72AFAA058  mov     edx, 104h; Format
+00007FF72AFAA05D  mov     r8, 0FFFFFFFFFFFFFFFFh; Locale
+00007FF72AFAA064  call    sub_7FF7219243D0
+00007FF72AFAA069  cmp     cs:byte_7FF734B8CD30, 0
+00007FF72AFAA070  jnz     loc_7FF72AFAA709
+00007FF72AFAA076  movzx   eax, cs:byte_7FF734B8CD38
+00007FF72AFAA07D  cmp     rax, 9; switch 10 cases
+00007FF72AFAA081  ja      def_7FF72AFAA095; jumptable 00007FF72AFAA095 default case
+00007FF72AFAA087  lea     rcx, jpt_7FF72AFAA095
+00007FF72AFAA08E  movsxd  rax, ds:(jpt_7FF72AFAA095 - 7FF72C3B5438h)[rcx+rax*4]
+00007FF72AFAA092  add     rax, rcx
+00007FF72AFAA095  jmp     rax; switch jump
+00007FF72AFAA097  lea     r8, aNone_3; jumptable 00007FF72AFAA095 case 0
+00007FF72AFAA09E  jmp     loc_7FF72AFAA725
+00007FF72AFAA0A3  lea     r8, aUint64; jumptable 00007FF72AFAA095 case 4
+00007FF72AFAA0AA  jmp     loc_7FF72AFAA725
+00007FF72AFAA0AF  lea     r8, aCrashhandleren; jumptable 00007FF72AFAA095 case 9
+00007FF72AFAA0B6  jmp     loc_7FF72AFAA725
+00007FF72AFAA0BB  lea     r8, aInt64; jumptable 00007FF72AFAA095 case 2
+00007FF72AFAA0C2  jmp     loc_7FF72AFAA725
+00007FF72AFAA0C7  lea     r8, aUint32; jumptable 00007FF72AFAA095 case 3
+00007FF72AFAA0CE  jmp     loc_7FF72AFAA725
+00007FF72AFAA0D3  lea     rcx, aCUsersSelphApp_9; jumptable 00007FF72AFAA095 case 7
+00007FF72AFAA0DA  lea     r8, stru_7FF734B8AE30
+00007FF72AFAA0E1  mov     edx, 105h; Control
+00007FF72AFAA0E6  mov     r9, 0FFFFFFFFFFFFFFFFh
+00007FF72AFAA0ED  call    cs:wcscspn; api-ms-win-crt-string-l1-1-0
+00007FF72AFAA0F3  mov     dl, 1
+00007FF72AFAA0F5  mov     al, 1
+00007FF72AFAA0F7  mov     cs:byte_7FF734B8CD30, al
+00007FF72AFAA0FD  cmp     cs:byte_7FF734B8CF50, 0
+00007FF72AFAA104  mov     [rsp+0F8h+var_74], edx
+00007FF72AFAA10B  jnz     loc_7FF72AFAA75D
+00007FF72AFAA111  movzx   eax, cs:byte_7FF734B8CF58
+00007FF72AFAA118  cmp     rax, 9; switch 10 cases
+00007FF72AFAA11C  ja      def_7FF72AFAA130; jumptable 00007FF72AFAA130 default case
+00007FF72AFAA122  lea     rcx, jpt_7FF72AFAA130
+00007FF72AFAA129  movsxd  rax, ds:(jpt_7FF72AFAA130 - 7FF72C3B5460h)[rcx+rax*4]
+00007FF72AFAA12D  add     rax, rcx
+00007FF72AFAA130  jmp     rax; switch jump
+00007FF72AFAA132  lea     r8, aNone_3; jumptable 00007FF72AFAA130 case 0
+00007FF72AFAA139  jmp     loc_7FF72AFAA779
+00007FF72AFAA13E  lea     r8, aUint64; jumptable 00007FF72AFAA130 case 4
+00007FF72AFAA145  jmp     loc_7FF72AFAA779
+00007FF72AFAA14A  lea     r8, aCrashhandleren; jumptable 00007FF72AFAA130 case 9
+00007FF72AFAA151  jmp     loc_7FF72AFAA779
+00007FF72AFAA156  lea     r8, aInt64; jumptable 00007FF72AFAA130 case 2
+00007FF72AFAA15D  jmp     loc_7FF72AFAA779
+00007FF72AFAA162  lea     r8, aUint32; jumptable 00007FF72AFAA130 case 3
+00007FF72AFAA169  jmp     loc_7FF72AFAA779
+00007FF72AFAA16E  mov     r8, [r13+48h]; jumptable 00007FF72AFAA130 case 7
+00007FF72AFAA172  lea     rcx, word_7FF734B8CF60; String
+00007FF72AFAA179  mov     edx, 105h; Control
+00007FF72AFAA17E  mov     r9, 0FFFFFFFFFFFFFFFFh
+00007FF72AFAA185  call    cs:wcscspn; api-ms-win-crt-string-l1-1-0
+00007FF72AFAA18B  mov     al, 1
+00007FF72AFAA18D  mov     [rsp+0F8h+var_A0], eax
+00007FF72AFAA191  mov     al, 1
+00007FF72AFAA193  mov     cs:byte_7FF734B8CF50, al
+00007FF72AFAA199  cmp     byte ptr cs:Directory, 0; "20260822-201027560"
+00007FF72AFAA1A0  jnz     loc_7FF72AFAA7B0
+00007FF72AFAA1A6  lea     rcx, [rsp+0F8h+Buffer]; lpBuffer
+00007FF72AFAA1AE  call    cs:GetSystemDirectoryW; KERNEL32
+00007FF72AFAA1B4  movzx   eax, [rsp+0F8h+var_4A]
+00007FF72AFAA1BC  movzx   ecx, [rsp+0F8h+var_4C]
+00007FF72AFAA1C4  movzx   edx, [rsp+0F8h+var_4E]
+00007FF72AFAA1CC  movzx   r8d, [rsp+0F8h+var_50]
+00007FF72AFAA1D5  movzx   r9d, [rsp+0F8h+var_52]
+00007FF72AFAA1DE  movzx   r10d, [rsp+0F8h+var_56]
+00007FF72AFAA1E7  movzx   r11d, [rsp+0F8h+Buffer]
+00007FF72AFAA1F0  mov     [rsp+0F8h+var_A8], eax
+00007FF72AFAA1F4  mov     [rsp+0F8h+var_B0], ecx
+00007FF72AFAA1F8  mov     [rsp+0F8h+var_B8], edx
+00007FF72AFAA1FC  mov     dword ptr [rsp+0F8h+var_C0], r8d
+00007FF72AFAA201  mov     dword ptr [rsp+0F8h+var_C8], r9d
+00007FF72AFAA206  mov     [rsp+0F8h+nShowCmd], r10d
+00007FF72AFAA20B  mov     dword ptr [rsp+0F8h+lpDirectory], r11d; char
+00007FF72AFAA210  lea     rcx, Directory; "20260822-201027560"
+00007FF72AFAA217  lea     r9, a04hu02hu02hu02; "%04hu%02hu%02hu-%02hu%02hu%02hu%03hu"
+00007FF72AFAA21E  mov     edx, 104h; Format
+00007FF72AFAA223  mov     r8, 0FFFFFFFFFFFFFFFFh; Locale
+00007FF72AFAA22A  call    sub_7FF7208E1440
+00007FF72AFAA22F  cmp     cs:byte_7FF734B8D170, 0
+00007FF72AFAA236  jnz     loc_7FF72AFAA7BD
+00007FF72AFAA23C  movzx   eax, cs:byte_7FF734B8D178
+00007FF72AFAA243  cmp     rax, 9; switch 10 cases
+00007FF72AFAA247  ja      def_7FF72AFAA25B; jumptable 00007FF72AFAA25B default case
+00007FF72AFAA24D  lea     rcx, jpt_7FF72AFAA25B
+00007FF72AFAA254  movsxd  rax, ds:(jpt_7FF72AFAA25B - 7FF72C3B5488h)[rcx+rax*4]
+00007FF72AFAA258  add     rax, rcx
+00007FF72AFAA25B  jmp     rax; switch jump
+00007FF72AFAA25D  lea     r8, aNone_3; jumptable 00007FF72AFAA25B case 0
+00007FF72AFAA264  jmp     loc_7FF72AFAA7D9
+00007FF72AFAA269  lea     r8, aUint64; jumptable 00007FF72AFAA25B case 4
+00007FF72AFAA270  jmp     loc_7FF72AFAA7D9
+00007FF72AFAA275  lea     r8, aCrashhandleren; jumptable 00007FF72AFAA25B case 9
+00007FF72AFAA27C  jmp     loc_7FF72AFAA7D9
+00007FF72AFAA281  lea     r8, aInt64; jumptable 00007FF72AFAA25B case 2
+00007FF72AFAA288  jmp     loc_7FF72AFAA7D9
+00007FF72AFAA28D  lea     r8, aUint32; jumptable 00007FF72AFAA25B case 3
+00007FF72AFAA294  jmp     loc_7FF72AFAA7D9
+00007FF72AFAA299  lea     r8, aWstring; jumptable 00007FF72AFAA25B case 7
+00007FF72AFAA2A0  jmp     loc_7FF72AFAA7D9
+00007FF72AFAA2A5  lea     r8, aInt32; jumptable 00007FF72AFA9F23 case 1
+00007FF72AFAA2AC  jmp     loc_7FF72AFAA678
+00007FF72AFAA2B1  lea     r8, aInt32; jumptable 00007FF72AFA9FBD case 1
+00007FF72AFAA2B8  jmp     loc_7FF72AFAA6CA
+00007FF72AFAA2BD  lea     r8, aInt32; jumptable 00007FF72AFAA095 case 1
+00007FF72AFAA2C4  jmp     loc_7FF72AFAA725
+00007FF72AFAA2C9  lea     r8, aInt32; jumptable 00007FF72AFAA130 case 1
+00007FF72AFAA2D0  jmp     loc_7FF72AFAA779
+00007FF72AFAA2D5  lea     r8, aInt32; jumptable 00007FF72AFAA25B case 1
+00007FF72AFAA2DC  jmp     loc_7FF72AFAA7D9
+00007FF72AFAA2E1  lea     r8, aFloat; jumptable 00007FF72AFA9F23 case 5
+00007FF72AFAA2E8  jmp     loc_7FF72AFAA678
+00007FF72AFAA2ED  lea     r8, aFloat; jumptable 00007FF72AFA9FBD case 5
+00007FF72AFAA2F4  jmp     loc_7FF72AFAA6CA
+00007FF72AFAA2F9  lea     r8, aFloat; jumptable 00007FF72AFAA095 case 5
+00007FF72AFAA300  jmp     loc_7FF72AFAA725
+00007FF72AFAA305  lea     r8, aFloat; jumptable 00007FF72AFAA130 case 5
+00007FF72AFAA30C  jmp     loc_7FF72AFAA779
+00007FF72AFAA311  lea     r8, aFloat; jumptable 00007FF72AFAA25B case 5
+00007FF72AFAA318  jmp     loc_7FF72AFAA7D9
+00007FF72AFAA31D  lea     r8, aString; jumptable 00007FF72AFA9F23 case 6
+00007FF72AFAA324  jmp     loc_7FF72AFAA678
+00007FF72AFAA329  lea     r8, aString; jumptable 00007FF72AFA9FBD case 6
+00007FF72AFAA330  jmp     loc_7FF72AFAA6CA
+00007FF72AFAA335  lea     r8, aString; jumptable 00007FF72AFAA095 case 6
+00007FF72AFAA33C  jmp     loc_7FF72AFAA725
+00007FF72AFAA341  lea     r8, aString; jumptable 00007FF72AFAA130 case 6
+00007FF72AFAA348  jmp     loc_7FF72AFAA779
+00007FF72AFAA34D  lea     rcx, a20260822201027_0; jumptable 00007FF72AFAA25B case 6
+00007FF72AFAA354  lea     r8, Directory; "20260822-201027560"
+00007FF72AFAA35B  mov     edx, 105h
+00007FF72AFAA360  call    sub_7FF72AE78470
+00007FF72AFAA365  mov     dl, 1
+00007FF72AFAA367  mov     al, 1
+00007FF72AFAA369  jmp     loc_7FF72AFAA7F7
+00007FF72AFAA36E  lea     r8, aInvalid_1; jumptable 00007FF72AFA98D7 default case
+00007FF72AFAA375  jmp     loc_7FF72AFAA405
+00007FF72AFAA37A  lea     r8, aInvalid_1; jumptable 00007FF72AFA998D default case
+00007FF72AFAA381  jmp     loc_7FF72AFAA458
+00007FF72AFAA386  lea     r8, aInvalid_1; jumptable 00007FF72AFA9A1C default case
+00007FF72AFAA38D  jmp     loc_7FF72AFAA4B0
+00007FF72AFAA392  lea     r8, aInvalid_1; jumptable 00007FF72AFA9AE9 default case
+00007FF72AFAA399  jmp     loc_7FF72AFAA508
+00007FF72AFAA39E  lea     r8, aInvalid_1; jumptable 00007FF72AFA9B9C default case
+00007FF72AFAA3A5  jmp     loc_7FF72AFAA55C
+00007FF72AFAA3AA  lea     r8, aInvalid_1; jumptable 00007FF72AFA9C53 default case
+00007FF72AFAA3B1  jmp     loc_7FF72AFAA5B0
+00007FF72AFAA3B6  lea     r8, aInvalid_1; jumptable 00007FF72AFA9D77 default case
+00007FF72AFAA3BD  jmp     loc_7FF72AFAA610
+00007FF72AFAA3C2  lea     r8, aInvalid_1; jumptable 00007FF72AFA9F23 default case
+00007FF72AFAA3C9  jmp     loc_7FF72AFAA678
+00007FF72AFAA3CE  lea     r8, aInvalid_1; jumptable 00007FF72AFA9FBD default case
+00007FF72AFAA3D5  jmp     loc_7FF72AFAA6CA
+00007FF72AFAA3DA  lea     r8, aInvalid_1; jumptable 00007FF72AFAA095 default case
+00007FF72AFAA3E1  jmp     loc_7FF72AFAA725
+00007FF72AFAA3E6  lea     r8, aInvalid_1; jumptable 00007FF72AFAA130 default case
+00007FF72AFAA3ED  jmp     loc_7FF72AFAA779
+00007FF72AFAA3F2  lea     r8, aInvalid_1; jumptable 00007FF72AFAA25B default case
+00007FF72AFAA3F9  jmp     loc_7FF72AFAA7D9
+00007FF72AFAA3FE  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFA98D7 case 8
+00007FF72AFAA405  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAA40C  lea     rdx, aEngineExecName; "--engine_exec_name"
+00007FF72AFAA413  lea     r9, aString; "string"
+00007FF72AFAA41A  call    sub_7FF72AFAC990
+00007FF72AFAA41F  mov     al, 2
+00007FF72AFAA421  xor     r12d, r12d
+00007FF72AFAA424  mov     cs:byte_7FF734B8BA10, al
+00007FF72AFAA42A  call    __safe_get_tls_index
+00007FF72AFAA42F  cmp     cs:byte_7FF734B8BC30, 0
+00007FF72AFAA436  jz      loc_7FF72AFA996E
+00007FF72AFAA43C  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAA443  lea     rdx, aEngineChangeli; "--engine_changelist"
+00007FF72AFAA44A  call    sub_7FF72AFAC990
+00007FF72AFAA44F  jmp     short loc_7FF72AFAA472
+00007FF72AFAA451  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFA998D case 8
+00007FF72AFAA458  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAA45F  lea     rdx, aEngineChangeli; "--engine_changelist"
+00007FF72AFAA466  lea     r9, aInt32; "int32"
+00007FF72AFAA46D  call    sub_7FF72AFAC990
+00007FF72AFAA472  mov     al, 2
+00007FF72AFAA474  mov     [rsp+0F8h+var_90], 0
+00007FF72AFAA47C  mov     cs:byte_7FF734B8BC30, al
+00007FF72AFAA482  call    sub_7FF72AE72C10
+00007FF72AFAA487  cmp     cs:byte_7FF734B8BE50, 0
+00007FF72AFAA48E  jz      loc_7FF72AFA99FD
+00007FF72AFAA494  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAA49B  lea     rdx, aEngineDepot; "--engine_depot"
+00007FF72AFAA4A2  call    sub_7FF72AFAC990
+00007FF72AFAA4A7  jmp     short loc_7FF72AFAA4CA
+00007FF72AFAA4A9  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFA9A1C case 8
+00007FF72AFAA4B0  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAA4B7  lea     rdx, aEngineDepot; "--engine_depot"
+00007FF72AFAA4BE  lea     r9, aString; "string"
+00007FF72AFAA4C5  call    sub_7FF72AFAC990
+00007FF72AFAA4CA  mov     al, 2
+00007FF72AFAA4CC  mov     [rsp+0F8h+var_94], 0
+00007FF72AFAA4D4  mov     cs:byte_7FF734B8BE50, al
+00007FF72AFAA4DA  call    sub_7FF72AE72BF0
+00007FF72AFAA4DF  cmp     cs:byte_7FF734B8C070, 0
+00007FF72AFAA4E6  jz      loc_7FF72AFA9ACA
+00007FF72AFAA4EC  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAA4F3  lea     rdx, aEngineBranch; "--engine_branch"
+00007FF72AFAA4FA  call    sub_7FF72AFAC990
+00007FF72AFAA4FF  jmp     short loc_7FF72AFAA522
+00007FF72AFAA501  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFA9AE9 case 8
+00007FF72AFAA508  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAA50F  lea     rdx, aEngineBranch; "--engine_branch"
+00007FF72AFAA516  lea     r9, aString; "string"
+00007FF72AFAA51D  call    sub_7FF72AFAC990
+00007FF72AFAA522  mov     al, 2
+00007FF72AFAA524  xor     edx, edx
+00007FF72AFAA526  mov     cs:byte_7FF734B8C070, al
+00007FF72AFAA52C  cmp     cs:byte_7FF734B8C290, 0
+00007FF72AFAA533  mov     [rsp+0F8h+var_6C], edx
+00007FF72AFAA53A  jz      loc_7FF72AFA9B7D
+00007FF72AFAA540  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAA547  lea     rdx, aEngineVersion; "--engine_version"
+00007FF72AFAA54E  call    sub_7FF72AFAC990
+00007FF72AFAA553  jmp     short loc_7FF72AFAA576
+00007FF72AFAA555  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFA9B9C case 8
+00007FF72AFAA55C  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAA563  lea     rdx, aEngineVersion; "--engine_version"
+00007FF72AFAA56A  lea     r9, aString; "string"
+00007FF72AFAA571  call    sub_7FF72AFAC990
+00007FF72AFAA576  mov     al, 2
+00007FF72AFAA578  xor     edx, edx
+00007FF72AFAA57A  mov     cs:byte_7FF734B8C290, al
+00007FF72AFAA580  cmp     cs:byte_7FF734B8C4B0, 0
+00007FF72AFAA587  mov     [rsp+0F8h+var_70], edx
+00007FF72AFAA58E  jz      loc_7FF72AFA9C34
+00007FF72AFAA594  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAA59B  lea     rdx, aExceptionInfoA; "--exception_info_addr"
+00007FF72AFAA5A2  call    sub_7FF72AFAC990
+00007FF72AFAA5A7  jmp     short loc_7FF72AFAA5CA
+00007FF72AFAA5A9  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFA9C53 case 8
+00007FF72AFAA5B0  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAA5B7  lea     rdx, aExceptionInfoA; "--exception_info_addr"
+00007FF72AFAA5BE  lea     r9, aUint64; "uint64"
+00007FF72AFAA5C5  call    sub_7FF72AFAC990
+00007FF72AFAA5CA  mov     al, 2
+00007FF72AFAA5CC  mov     [rsp+0F8h+var_98], 0
+00007FF72AFAA5D4  mov     cs:byte_7FF734B8C4B0, al
+00007FF72AFAA5DA  cmp     byte ptr cs:aNamedmutex2026, 0; "namedMutex-20260822-201027560"
+00007FF72AFAA5E1  jz      loc_7FF72AFA9C8A
+00007FF72AFAA5E7  cmp     cs:byte_7FF734B8C6D0, 0
+00007FF72AFAA5EE  jz      loc_7FF72AFA9D58
+00007FF72AFAA5F4  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAA5FB  lea     rdx, aSharedMutexNam; "--shared_mutex_name"
+00007FF72AFAA602  call    sub_7FF72AFAC990
+00007FF72AFAA607  jmp     short loc_7FF72AFAA62A
+00007FF72AFAA609  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFA9D77 case 8
+00007FF72AFAA610  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAA617  lea     rdx, aSharedMutexNam; "--shared_mutex_name"
+00007FF72AFAA61E  lea     r9, aString; "string"
+00007FF72AFAA625  call    sub_7FF72AFAC990
+00007FF72AFAA62A  mov     al, 2
+00007FF72AFAA62C  mov     [rsp+0F8h+var_9C], 0
+00007FF72AFAA634  mov     cs:byte_7FF734B8C6D0, al
+00007FF72AFAA63A  cmp     word ptr cs:aCUsersSelphApp_4, 0; "C:\\Users\\selph\\AppData\\Local\\Activ"...
+00007FF72AFAA642  jz      loc_7FF72AFA9E61
+00007FF72AFAA648  cmp     cs:byte_7FF734B8C8F0, 0
+00007FF72AFAA64F  mov     [rsp+0F8h+var_5C], esi
+00007FF72AFAA656  jz      loc_7FF72AFA9F04
+00007FF72AFAA65C  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAA663  lea     rdx, aFolderCrashrep; "--folder_crashreport"
+00007FF72AFAA66A  call    sub_7FF72AFAC990
+00007FF72AFAA66F  jmp     short loc_7FF72AFAA692
+00007FF72AFAA671  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFA9F23 case 8
+00007FF72AFAA678  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAA67F  lea     rdx, aFolderCrashrep; "--folder_crashreport"
+00007FF72AFAA686  lea     r9, aWstring; "wstring"
+00007FF72AFAA68D  call    sub_7FF72AFAC990
+00007FF72AFAA692  mov     al, 2
+00007FF72AFAA694  xor     esi, esi
+00007FF72AFAA696  mov     cs:byte_7FF734B8C8F0, al
+00007FF72AFAA69C  call    sub_7FF72AFAB430
+00007FF72AFAA6A1  cmp     cs:byte_7FF734B8CB10, 0
+00007FF72AFAA6A8  jz      loc_7FF72AFA9F9E
+00007FF72AFAA6AE  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAA6B5  lea     rdx, aFolderTemp; "--folder_temp"
+00007FF72AFAA6BC  call    sub_7FF72AFAC990
+00007FF72AFAA6C1  jmp     short loc_7FF72AFAA6E4
+00007FF72AFAA6C3  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFA9FBD case 8
+00007FF72AFAA6CA  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAA6D1  lea     rdx, aFolderTemp; "--folder_temp"
+00007FF72AFAA6D8  lea     r9, aWstring; "wstring"
+00007FF72AFAA6DF  call    sub_7FF72AFAC990
+00007FF72AFAA6E4  mov     al, 2
+00007FF72AFAA6E6  xor     edi, edi
+00007FF72AFAA6E8  mov     cs:byte_7FF734B8CB10, al
+00007FF72AFAA6EE  cmp     word ptr cs:stru_7FF734B8AE30._ptr, 0
+00007FF72AFAA6F6  jz      loc_7FF72AFAA034
+00007FF72AFAA6FC  cmp     cs:byte_7FF734B8CD30, 0
+00007FF72AFAA703  jz      loc_7FF72AFAA076
+00007FF72AFAA709  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAA710  lea     rdx, aFullpathDatafi; "--fullpath_datafile"
+00007FF72AFAA717  call    sub_7FF72AFAC990
+00007FF72AFAA71C  jmp     short loc_7FF72AFAA73F
+00007FF72AFAA71E  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFAA095 case 8
+00007FF72AFAA725  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAA72C  lea     rdx, aFullpathDatafi; "--fullpath_datafile"
+00007FF72AFAA733  lea     r9, aWstring; "wstring"
+00007FF72AFAA73A  call    sub_7FF72AFAC990
+00007FF72AFAA73F  mov     al, 2
+00007FF72AFAA741  xor     edx, edx
+00007FF72AFAA743  mov     cs:byte_7FF734B8CD30, al
+00007FF72AFAA749  cmp     cs:byte_7FF734B8CF50, 0
+00007FF72AFAA750  mov     [rsp+0F8h+var_74], edx
+00007FF72AFAA757  jz      loc_7FF72AFAA111
+00007FF72AFAA75D  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAA764  lea     rdx, aFullpathBnetLa; "--fullpath_bnet_launcher"
+00007FF72AFAA76B  call    sub_7FF72AFAC990
+00007FF72AFAA770  jmp     short loc_7FF72AFAA793
+00007FF72AFAA772  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFAA130 case 8
+00007FF72AFAA779  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAA780  lea     rdx, aFullpathBnetLa; "--fullpath_bnet_launcher"
+00007FF72AFAA787  lea     r9, aWstring; "wstring"
+00007FF72AFAA78E  call    sub_7FF72AFAC990
+00007FF72AFAA793  mov     al, 2
+00007FF72AFAA795  mov     [rsp+0F8h+var_A0], 0
+00007FF72AFAA79D  mov     cs:byte_7FF734B8CF50, al
+00007FF72AFAA7A3  cmp     byte ptr cs:Directory, 0; "20260822-201027560"
+00007FF72AFAA7AA  jz      loc_7FF72AFAA1A6
+00007FF72AFAA7B0  cmp     cs:byte_7FF734B8D170, 0
+00007FF72AFAA7B7  jz      loc_7FF72AFAA23C
+00007FF72AFAA7BD  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAA7C4  lea     rdx, aTimeCode; "--time_code"
+00007FF72AFAA7CB  call    sub_7FF72AFAC990
+00007FF72AFAA7D0  jmp     short loc_7FF72AFAA7F3
+00007FF72AFAA7D2  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFAA25B case 8
+00007FF72AFAA7D9  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAA7E0  lea     rdx, aTimeCode; "--time_code"
+00007FF72AFAA7E7  lea     r9, aString; "string"
+00007FF72AFAA7EE  call    sub_7FF72AFAC990
+00007FF72AFAA7F3  mov     al, 2
+00007FF72AFAA7F5  xor     edx, edx
+00007FF72AFAA7F7  mov     cs:byte_7FF734B8D170, al
+00007FF72AFAA7FD  cmp     cs:byte_7FF734B8D390, 0
+00007FF72AFAA804  mov     [rsp+0F8h+var_64], ebp
+00007FF72AFAA80B  mov     [rsp+0F8h+var_78], edx
+00007FF72AFAA812  jz      short loc_7FF72AFAA82C
+00007FF72AFAA814  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAA81B  lea     rdx, aThrottleDev; "--throttle_dev"
+00007FF72AFAA822  call    sub_7FF72AFAC990
+00007FF72AFAA827  jmp     loc_7FF72AFAABB9
+00007FF72AFAA82C  movzx   eax, cs:byte_7FF734B8D398
+00007FF72AFAA833  cmp     rax, 9; switch 10 cases
+00007FF72AFAA837  ja      def_7FF72AFAA84B; jumptable 00007FF72AFAA84B default case
+00007FF72AFAA83D  lea     rcx, jpt_7FF72AFAA84B
+00007FF72AFAA844  movsxd  rax, ds:(jpt_7FF72AFAA84B - 7FF72C3B54B0h)[rcx+rax*4]
+00007FF72AFAA848  add     rax, rcx
+00007FF72AFAA84B  jmp     rax; switch jump
+00007FF72AFAA84D  lea     r8, aNone_3; jumptable 00007FF72AFAA84B case 0
+00007FF72AFAA854  jmp     loc_7FF72AFAAB9F
+00007FF72AFAA859  lea     r8, aUint64; jumptable 00007FF72AFAA84B case 4
+00007FF72AFAA860  jmp     loc_7FF72AFAAB9F
+00007FF72AFAA865  lea     r8, aCrashhandleren; jumptable 00007FF72AFAA84B case 9
+00007FF72AFAA86C  jmp     loc_7FF72AFAAB9F
+00007FF72AFAA871  lea     r8, aInt64; jumptable 00007FF72AFAA84B case 2
+00007FF72AFAA878  jmp     loc_7FF72AFAAB9F
+00007FF72AFAA87D  lea     r8, aUint32; jumptable 00007FF72AFAA84B case 3
+00007FF72AFAA884  jmp     loc_7FF72AFAAB9F
+00007FF72AFAA889  lea     r8, aWstring; jumptable 00007FF72AFAA84B case 7
+00007FF72AFAA890  jmp     loc_7FF72AFAAB9F
+00007FF72AFAA895  lea     r8, aInt32; jumptable 00007FF72AFAA84B case 1
+00007FF72AFAA89C  jmp     loc_7FF72AFAAB9F
+00007FF72AFAA8A1  vmovss  xmm0, dword ptr [r13+64h]; jumptable 00007FF72AFAA84B case 5
+00007FF72AFAA8A7  vmovss  cs:dword_7FF734B8D3A0, xmm0
+00007FF72AFAA8AF  mov     bpl, 1
+00007FF72AFAA8B2  mov     al, 1
+00007FF72AFAA8B4  mov     cs:byte_7FF734B8D390, al
+00007FF72AFAA8BA  cmp     cs:byte_7FF734B8D5B0, 0
+00007FF72AFAA8C1  jnz     loc_7FF72AFAABD0
+00007FF72AFAA8C7  movzx   eax, cs:byte_7FF734B8D5B8
+00007FF72AFAA8CE  cmp     rax, 9; switch 10 cases
+00007FF72AFAA8D2  ja      def_7FF72AFAA8E6; jumptable 00007FF72AFAA8E6 default case
+00007FF72AFAA8D8  lea     rcx, jpt_7FF72AFAA8E6
+00007FF72AFAA8DF  movsxd  rax, ds:(jpt_7FF72AFAA8E6 - 7FF72C3B54D8h)[rcx+rax*4]
+00007FF72AFAA8E3  add     rax, rcx
+00007FF72AFAA8E6  jmp     rax; switch jump
+00007FF72AFAA8E8  lea     r8, aNone_3; jumptable 00007FF72AFAA8E6 case 0
+00007FF72AFAA8EF  jmp     loc_7FF72AFAABEC
+00007FF72AFAA8F4  lea     r8, aUint64; jumptable 00007FF72AFAA8E6 case 4
+00007FF72AFAA8FB  jmp     loc_7FF72AFAABEC
+00007FF72AFAA900  lea     r8, aCrashhandleren; jumptable 00007FF72AFAA8E6 case 9
+00007FF72AFAA907  jmp     loc_7FF72AFAABEC
+00007FF72AFAA90C  lea     r8, aInt64; jumptable 00007FF72AFAA8E6 case 2
+00007FF72AFAA913  jmp     loc_7FF72AFAABEC
+00007FF72AFAA918  lea     r8, aUint32; jumptable 00007FF72AFAA8E6 case 3
+00007FF72AFAA91F  jmp     loc_7FF72AFAABEC
+00007FF72AFAA924  lea     r8, aWstring; jumptable 00007FF72AFAA8E6 case 7
+00007FF72AFAA92B  jmp     loc_7FF72AFAABEC
+00007FF72AFAA930  lea     r8, aInt32; jumptable 00007FF72AFAA8E6 case 1
+00007FF72AFAA937  jmp     loc_7FF72AFAABEC
+00007FF72AFAA93C  vmovss  xmm0, dword ptr [r13+68h]; jumptable 00007FF72AFAA8E6 case 5
+00007FF72AFAA942  vmovss  cs:dword_7FF734B8D5C0, xmm0
+00007FF72AFAA94A  mov     dl, 1
+00007FF72AFAA94C  mov     al, 1
+00007FF72AFAA94E  mov     cs:byte_7FF734B8D5B0, al
+00007FF72AFAA954  cmp     cs:byte_7FF734B8D7D0, 0
+00007FF72AFAA95B  mov     [rsp+0F8h+var_7C], edx
+00007FF72AFAA95F  jnz     loc_7FF72AFAAC21
+00007FF72AFAA965  movzx   eax, cs:byte_7FF734B8D7D8
+00007FF72AFAA96C  cmp     rax, 9; switch 10 cases
+00007FF72AFAA970  ja      def_7FF72AFAA984; jumptable 00007FF72AFAA984 default case
+00007FF72AFAA976  lea     rcx, jpt_7FF72AFAA984
+00007FF72AFAA97D  movsxd  rax, ds:(jpt_7FF72AFAA984 - 7FF72C3B5500h)[rcx+rax*4]
+00007FF72AFAA981  add     rax, rcx
+00007FF72AFAA984  jmp     rax; switch jump
+00007FF72AFAA986  lea     r8, aNone_3; jumptable 00007FF72AFAA984 case 0
+00007FF72AFAA98D  jmp     loc_7FF72AFAAC3D
+00007FF72AFAA992  lea     r8, aUint64; jumptable 00007FF72AFAA984 case 4
+00007FF72AFAA999  jmp     loc_7FF72AFAAC3D
+00007FF72AFAA99E  lea     r8, aCrashhandleren; jumptable 00007FF72AFAA984 case 9
+00007FF72AFAA9A5  jmp     loc_7FF72AFAAC3D
+00007FF72AFAA9AA  lea     r8, aInt64; jumptable 00007FF72AFAA984 case 2
+00007FF72AFAA9B1  jmp     loc_7FF72AFAAC3D
+00007FF72AFAA9B6  lea     r8, aUint32; jumptable 00007FF72AFAA984 case 3
+00007FF72AFAA9BD  jmp     loc_7FF72AFAAC3D
+00007FF72AFAA9C2  lea     r8, aWstring; jumptable 00007FF72AFAA984 case 7
+00007FF72AFAA9C9  jmp     loc_7FF72AFAAC3D
+00007FF72AFAA9CE  lea     r8, aInt32; jumptable 00007FF72AFAA984 case 1
+00007FF72AFAA9D5  jmp     loc_7FF72AFAAC3D
+00007FF72AFAA9DA  vmovss  xmm0, dword ptr [r13+6Ch]; jumptable 00007FF72AFAA984 case 5
+00007FF72AFAA9E0  vmovss  cs:dword_7FF734B8D7E0, xmm0
+00007FF72AFAA9E8  mov     dl, 1
+00007FF72AFAA9EA  mov     al, 1
+00007FF72AFAA9EC  mov     cs:byte_7FF734B8D7D0, al
+00007FF72AFAA9F2  cmp     cs:byte_7FF734B8D9F0, 0
+00007FF72AFAA9F9  mov     [rsp+0F8h+var_80], edx
+00007FF72AFAA9FD  jnz     loc_7FF72AFAAC72
+00007FF72AFAAA03  movzx   eax, cs:byte_7FF734B8D9F8
+00007FF72AFAAA0A  cmp     rax, 9; switch 10 cases
+00007FF72AFAAA0E  ja      def_7FF72AFAAA22; jumptable 00007FF72AFAAA22 default case
+00007FF72AFAAA14  lea     rcx, jpt_7FF72AFAAA22
+00007FF72AFAAA1B  movsxd  rax, ds:(jpt_7FF72AFAAA22 - 7FF72C3B5528h)[rcx+rax*4]
+00007FF72AFAAA1F  add     rax, rcx
+00007FF72AFAAA22  jmp     rax; switch jump
+00007FF72AFAAA24  lea     r8, aNone_3; jumptable 00007FF72AFAAA22 case 0
+00007FF72AFAAA2B  jmp     loc_7FF72AFAAC8E
+00007FF72AFAAA30  lea     r8, aUint64; jumptable 00007FF72AFAAA22 case 4
+00007FF72AFAAA37  jmp     loc_7FF72AFAAC8E
+00007FF72AFAAA3C  lea     r8, aCrashhandleren; jumptable 00007FF72AFAAA22 case 9
+00007FF72AFAAA43  jmp     loc_7FF72AFAAC8E
+00007FF72AFAAA48  lea     r8, aInt64; jumptable 00007FF72AFAAA22 case 2
+00007FF72AFAAA4F  jmp     loc_7FF72AFAAC8E
+00007FF72AFAAA54  lea     r8, aUint32; jumptable 00007FF72AFAAA22 case 3
+00007FF72AFAAA5B  jmp     loc_7FF72AFAAC8E
+00007FF72AFAAA60  lea     r8, aWstring; jumptable 00007FF72AFAAA22 case 7
+00007FF72AFAAA67  jmp     loc_7FF72AFAAC8E
+00007FF72AFAAA6C  lea     r8, aInt32; jumptable 00007FF72AFAAA22 case 1
+00007FF72AFAAA73  jmp     loc_7FF72AFAAC8E
+00007FF72AFAAA78  vmovss  xmm0, dword ptr [r13+70h]; jumptable 00007FF72AFAAA22 case 5
+00007FF72AFAAA7E  vmovss  cs:dword_7FF734B8DA00, xmm0
+00007FF72AFAAA86  mov     dl, 1
+00007FF72AFAAA88  mov     al, 1
+00007FF72AFAAA8A  mov     cs:byte_7FF734B8D9F0, al
+00007FF72AFAAA90  cmp     cs:byte_7FF734B8DC10, 0
+00007FF72AFAAA97  mov     [rsp+0F8h+var_84], edx
+00007FF72AFAAA9B  jnz     loc_7FF72AFAACC3
+00007FF72AFAAAA1  movzx   eax, cs:byte_7FF734B8DC18
+00007FF72AFAAAA8  cmp     rax, 9; switch 10 cases
+00007FF72AFAAAAC  ja      def_7FF72AFAAAC0; jumptable 00007FF72AFAAAC0 default case
+00007FF72AFAAAB2  lea     rcx, jpt_7FF72AFAAAC0
+00007FF72AFAAAB9  movsxd  rax, ds:(jpt_7FF72AFAAAC0 - 7FF72C3B5550h)[rcx+rax*4]
+00007FF72AFAAABD  add     rax, rcx
+00007FF72AFAAAC0  jmp     rax; switch jump
+00007FF72AFAAAC2  lea     r8, aNone_3; jumptable 00007FF72AFAAAC0 case 0
+00007FF72AFAAAC9  jmp     loc_7FF72AFAACDF
+00007FF72AFAAACE  lea     r8, aUint64; jumptable 00007FF72AFAAAC0 case 4
+00007FF72AFAAAD5  jmp     loc_7FF72AFAACDF
+00007FF72AFAAADA  lea     r8, aCrashhandleren; jumptable 00007FF72AFAAAC0 case 9
+00007FF72AFAAAE1  jmp     loc_7FF72AFAACDF
+00007FF72AFAAAE6  lea     r8, aInt64; jumptable 00007FF72AFAAAC0 case 2
+00007FF72AFAAAED  jmp     loc_7FF72AFAACDF
+00007FF72AFAAAF2  mov     eax, [r13+58h]; jumptable 00007FF72AFAAAC0 case 3
+00007FF72AFAAAF6  mov     cs:dword_7FF734B8DC20, eax
+00007FF72AFAAAFC  mov     dl, 1
+00007FF72AFAAAFE  mov     al, 1
+00007FF72AFAAB00  jmp     loc_7FF72AFAACFD
+00007FF72AFAAB05  lea     r8, aWstring; jumptable 00007FF72AFAAAC0 case 7
+00007FF72AFAAB0C  jmp     loc_7FF72AFAACDF
+00007FF72AFAAB11  lea     r8, aInt32; jumptable 00007FF72AFAAAC0 case 1
+00007FF72AFAAB18  jmp     loc_7FF72AFAACDF
+00007FF72AFAAB1D  lea     r8, aFloat; jumptable 00007FF72AFAAAC0 case 5
+00007FF72AFAAB24  jmp     loc_7FF72AFAACDF
+00007FF72AFAAB29  lea     r8, aString; jumptable 00007FF72AFAA84B case 6
+00007FF72AFAAB30  jmp     short loc_7FF72AFAAB9F
+00007FF72AFAAB32  lea     r8, aString; jumptable 00007FF72AFAA8E6 case 6
+00007FF72AFAAB39  jmp     loc_7FF72AFAABEC
+00007FF72AFAAB3E  lea     r8, aString; jumptable 00007FF72AFAA984 case 6
+00007FF72AFAAB45  jmp     loc_7FF72AFAAC3D
+00007FF72AFAAB4A  lea     r8, aString; jumptable 00007FF72AFAAA22 case 6
+00007FF72AFAAB51  jmp     loc_7FF72AFAAC8E
+00007FF72AFAAB56  lea     r8, aString; jumptable 00007FF72AFAAAC0 case 6
+00007FF72AFAAB5D  jmp     loc_7FF72AFAACDF
+00007FF72AFAAB62  lea     r8, aInvalid_1; jumptable 00007FF72AFAA84B default case
+00007FF72AFAAB69  jmp     short loc_7FF72AFAAB9F
+00007FF72AFAAB6B  lea     r8, aInvalid_1; jumptable 00007FF72AFAA8E6 default case
+00007FF72AFAAB72  jmp     short loc_7FF72AFAABEC
+00007FF72AFAAB74  lea     r8, aInvalid_1; jumptable 00007FF72AFAA984 default case
+00007FF72AFAAB7B  jmp     loc_7FF72AFAAC3D
+00007FF72AFAAB80  lea     r8, aInvalid_1; jumptable 00007FF72AFAAA22 default case
+00007FF72AFAAB87  jmp     loc_7FF72AFAAC8E
+00007FF72AFAAB8C  lea     r8, aInvalid_1; jumptable 00007FF72AFAAAC0 default case
+00007FF72AFAAB93  jmp     loc_7FF72AFAACDF
+00007FF72AFAAB98  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFAA84B case 8
+00007FF72AFAAB9F  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAABA6  lea     rdx, aThrottleDev; "--throttle_dev"
+00007FF72AFAABAD  lea     r9, aFloat; "float"
+00007FF72AFAABB4  call    sub_7FF72AFAC990
+00007FF72AFAABB9  mov     al, 2
+00007FF72AFAABBB  xor     ebp, ebp
+00007FF72AFAABBD  mov     cs:byte_7FF734B8D390, al
+00007FF72AFAABC3  cmp     cs:byte_7FF734B8D5B0, 0
+00007FF72AFAABCA  jz      loc_7FF72AFAA8C7
+00007FF72AFAABD0  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAABD7  lea     rdx, aThrottleDevFb; "--throttle_dev_fb"
+00007FF72AFAABDE  call    sub_7FF72AFAC990
+00007FF72AFAABE3  jmp     short loc_7FF72AFAAC06
+00007FF72AFAABE5  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFAA8E6 case 8
+00007FF72AFAABEC  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAABF3  lea     rdx, aThrottleDevFb; "--throttle_dev_fb"
+00007FF72AFAABFA  lea     r9, aFloat; "float"
+00007FF72AFAAC01  call    sub_7FF72AFAC990
+00007FF72AFAAC06  mov     al, 2
+00007FF72AFAAC08  xor     edx, edx
+00007FF72AFAAC0A  mov     cs:byte_7FF734B8D5B0, al
+00007FF72AFAAC10  cmp     cs:byte_7FF734B8D7D0, 0
+00007FF72AFAAC17  mov     [rsp+0F8h+var_7C], edx
+00007FF72AFAAC1B  jz      loc_7FF72AFAA965
+00007FF72AFAAC21  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAAC28  lea     rdx, aThrottleProd; "--throttle_prod"
+00007FF72AFAAC2F  call    sub_7FF72AFAC990
+00007FF72AFAAC34  jmp     short loc_7FF72AFAAC57
+00007FF72AFAAC36  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFAA984 case 8
+00007FF72AFAAC3D  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAAC44  lea     rdx, aThrottleProd; "--throttle_prod"
+00007FF72AFAAC4B  lea     r9, aFloat; "float"
+00007FF72AFAAC52  call    sub_7FF72AFAC990
+00007FF72AFAAC57  mov     al, 2
+00007FF72AFAAC59  xor     edx, edx
+00007FF72AFAAC5B  mov     cs:byte_7FF734B8D7D0, al
+00007FF72AFAAC61  cmp     cs:byte_7FF734B8D9F0, 0
+00007FF72AFAAC68  mov     [rsp+0F8h+var_80], edx
+00007FF72AFAAC6C  jz      loc_7FF72AFAAA03
+00007FF72AFAAC72  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAAC79  lea     rdx, aThrottleProdFb; "--throttle_prod_fb"
+00007FF72AFAAC80  call    sub_7FF72AFAC990
+00007FF72AFAAC85  jmp     short loc_7FF72AFAACA8
+00007FF72AFAAC87  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFAAA22 case 8
+00007FF72AFAAC8E  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAAC95  lea     rdx, aThrottleProdFb; "--throttle_prod_fb"
+00007FF72AFAAC9C  lea     r9, aFloat; "float"
+00007FF72AFAACA3  call    sub_7FF72AFAC990
+00007FF72AFAACA8  mov     al, 2
+00007FF72AFAACAA  xor     edx, edx
+00007FF72AFAACAC  mov     cs:byte_7FF734B8D9F0, al
+00007FF72AFAACB2  cmp     cs:byte_7FF734B8DC10, 0
+00007FF72AFAACB9  mov     [rsp+0F8h+var_84], edx
+00007FF72AFAACBD  jz      loc_7FF72AFAAAA1
+00007FF72AFAACC3  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAACCA  lea     rdx, aTitleidDev; "--titleid_dev"
+00007FF72AFAACD1  call    sub_7FF72AFAC990
+00007FF72AFAACD6  jmp     short loc_7FF72AFAACF9
+00007FF72AFAACD8  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFAAAC0 case 8
+00007FF72AFAACDF  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAACE6  lea     rdx, aTitleidDev; "--titleid_dev"
+00007FF72AFAACED  lea     r9, aUint32; "uint32"
+00007FF72AFAACF4  call    sub_7FF72AFAC990
+00007FF72AFAACF9  mov     al, 2
+00007FF72AFAACFB  xor     edx, edx
+00007FF72AFAACFD  mov     cs:byte_7FF734B8DC10, al
+00007FF72AFAAD03  cmp     cs:byte_7FF734B8DE30, 0
+00007FF72AFAAD0A  mov     [rsp+0F8h+var_68], r12d
+00007FF72AFAAD12  mov     [rsp+0F8h+var_88], edx
+00007FF72AFAAD16  jz      short loc_7FF72AFAAD30
+00007FF72AFAAD18  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAAD1F  lea     rdx, aTitleidProd; "--titleid_prod"
+00007FF72AFAAD26  call    sub_7FF72AFAC990
+00007FF72AFAAD2B  jmp     loc_7FF72AFAAEC7
+00007FF72AFAAD30  movzx   eax, cs:byte_7FF734B8DE38
+00007FF72AFAAD37  cmp     rax, 9; switch 10 cases
+00007FF72AFAAD3B  ja      def_7FF72AFAAD4F; jumptable 00007FF72AFAAD4F default case
+00007FF72AFAAD41  lea     rcx, jpt_7FF72AFAAD4F
+00007FF72AFAAD48  movsxd  rax, ds:(jpt_7FF72AFAAD4F - 7FF72C3B5578h)[rcx+rax*4]
+00007FF72AFAAD4C  add     rax, rcx
+00007FF72AFAAD4F  jmp     rax; switch jump
+00007FF72AFAAD51  lea     r8, aNone_3; jumptable 00007FF72AFAAD4F case 0
+00007FF72AFAAD58  jmp     loc_7FF72AFAAEAD
+00007FF72AFAAD5D  lea     r8, aUint64; jumptable 00007FF72AFAAD4F case 4
+00007FF72AFAAD64  jmp     loc_7FF72AFAAEAD
+00007FF72AFAAD69  lea     r8, aCrashhandleren; jumptable 00007FF72AFAAD4F case 9
+00007FF72AFAAD70  jmp     loc_7FF72AFAAEAD
+00007FF72AFAAD75  lea     r8, aInt64; jumptable 00007FF72AFAAD4F case 2
+00007FF72AFAAD7C  jmp     loc_7FF72AFAAEAD
+00007FF72AFAAD81  mov     eax, [r13+60h]; jumptable 00007FF72AFAAD4F case 3
+00007FF72AFAAD85  mov     cs:dword_7FF734B8DE40, eax
+00007FF72AFAAD8B  mov     dl, 1
+00007FF72AFAAD8D  mov     al, 1
+00007FF72AFAAD8F  mov     cs:byte_7FF734B8DE30, al
+00007FF72AFAAD95  cmp     cs:byte_7FF734B8E050, 0
+00007FF72AFAAD9C  mov     [rsp+0F8h+var_8C], edx
+00007FF72AFAADA0  jnz     loc_7FF72AFAAEE2
+00007FF72AFAADA6  movzx   eax, cs:byte_7FF734B8E058
+00007FF72AFAADAD  cmp     rax, 9; switch 10 cases
+00007FF72AFAADB1  ja      def_7FF72AFAADC5; jumptable 00007FF72AFAADC5 default case
+00007FF72AFAADB7  lea     rcx, jpt_7FF72AFAADC5
+00007FF72AFAADBE  movsxd  rax, ds:(jpt_7FF72AFAADC5 - 7FF72C3B55A0h)[rcx+rax*4]
+00007FF72AFAADC2  add     rax, rcx
+00007FF72AFAADC5  jmp     rax; switch jump
+00007FF72AFAADC7  mov     r12d, edi; jumptable 00007FF72AFAADC5 case 0
+00007FF72AFAADCA  lea     r8, aNone_3; "none"
+00007FF72AFAADD1  jmp     loc_7FF72AFAAF04
+00007FF72AFAADD6  mov     r12d, edi; jumptable 00007FF72AFAADC5 case 4
+00007FF72AFAADD9  lea     r8, aUint64; "uint64"
+00007FF72AFAADE0  jmp     loc_7FF72AFAAF04
+00007FF72AFAADE5  mov     r12d, edi; jumptable 00007FF72AFAADC5 case 9
+00007FF72AFAADE8  movzx   eax, byte ptr [r13+29h]
+00007FF72AFAADED  mov     cs:byte_7FF734B8E060, al
+00007FF72AFAADF3  mov     dil, 1
+00007FF72AFAADF6  mov     al, 1
+00007FF72AFAADF8  mov     cs:byte_7FF734B8E050, al
+00007FF72AFAADFE  mov     r8, [r13+30h]
+00007FF72AFAAE02  test    r8, r8
+00007FF72AFAAE05  jnz     loc_7FF72AFAAF35
+00007FF72AFAAE0B  mov     r13d, r15d
+00007FF72AFAAE0E  xor     r15d, r15d
+00007FF72AFAAE11  jmp     loc_7FF72AFAB033
+00007FF72AFAAE16  mov     r12d, edi; jumptable 00007FF72AFAADC5 case 2
+00007FF72AFAAE19  lea     r8, aInt64; "int64"
+00007FF72AFAAE20  jmp     loc_7FF72AFAAF04
+00007FF72AFAAE25  mov     r12d, edi; jumptable 00007FF72AFAADC5 case 3
+00007FF72AFAAE28  lea     r8, aUint32; "uint32"
+00007FF72AFAAE2F  jmp     loc_7FF72AFAAF04
+00007FF72AFAAE34  lea     r8, aWstring; jumptable 00007FF72AFAAD4F case 7
+00007FF72AFAAE3B  jmp     short loc_7FF72AFAAEAD
+00007FF72AFAAE3D  mov     r12d, edi; jumptable 00007FF72AFAADC5 case 7
+00007FF72AFAAE40  lea     r8, aWstring; "wstring"
+00007FF72AFAAE47  jmp     loc_7FF72AFAAF04
+00007FF72AFAAE4C  lea     r8, aInt32; jumptable 00007FF72AFAAD4F case 1
+00007FF72AFAAE53  jmp     short loc_7FF72AFAAEAD
+00007FF72AFAAE55  mov     r12d, edi; jumptable 00007FF72AFAADC5 case 1
+00007FF72AFAAE58  lea     r8, aInt32; "int32"
+00007FF72AFAAE5F  jmp     loc_7FF72AFAAF04
+00007FF72AFAAE64  lea     r8, aFloat; jumptable 00007FF72AFAAD4F case 5
+00007FF72AFAAE6B  jmp     short loc_7FF72AFAAEAD
+00007FF72AFAAE6D  mov     r12d, edi; jumptable 00007FF72AFAADC5 case 5
+00007FF72AFAAE70  lea     r8, aFloat; "float"
+00007FF72AFAAE77  jmp     loc_7FF72AFAAF04
+00007FF72AFAAE7C  lea     r8, aString; jumptable 00007FF72AFAAD4F case 6
+00007FF72AFAAE83  jmp     short loc_7FF72AFAAEAD
+00007FF72AFAAE85  mov     r12d, edi; jumptable 00007FF72AFAADC5 case 6
+00007FF72AFAAE88  lea     r8, aString; "string"
+00007FF72AFAAE8F  jmp     short loc_7FF72AFAAF04
+00007FF72AFAAE91  lea     r8, aInvalid_1; jumptable 00007FF72AFAAD4F default case
+00007FF72AFAAE98  jmp     short loc_7FF72AFAAEAD
+00007FF72AFAAE9A  mov     r12d, edi; jumptable 00007FF72AFAADC5 default case
+00007FF72AFAAE9D  lea     r8, aInvalid_1; "invalid"
+00007FF72AFAAEA4  jmp     short loc_7FF72AFAAF04
+00007FF72AFAAEA6  lea     r8, aCrashhandleren_0; jumptable 00007FF72AFAAD4F case 8
+00007FF72AFAAEAD  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAAEB4  lea     rdx, aTitleidProd; "--titleid_prod"
+00007FF72AFAAEBB  lea     r9, aUint32; "uint32"
+00007FF72AFAAEC2  call    sub_7FF72AFAC990
+00007FF72AFAAEC7  mov     al, 2
+00007FF72AFAAEC9  xor     edx, edx
+00007FF72AFAAECB  mov     cs:byte_7FF734B8DE30, al
+00007FF72AFAAED1  cmp     cs:byte_7FF734B8E050, 0
+00007FF72AFAAED8  mov     [rsp+0F8h+var_8C], edx
+00007FF72AFAAEDC  jz      loc_7FF72AFAADA6
+00007FF72AFAAEE2  mov     r12d, edi
+00007FF72AFAAEE5  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAAEEC  lea     rdx, aFirstParty; "--first_party"
+00007FF72AFAAEF3  call    sub_7FF72AFAC990
+00007FF72AFAAEF8  jmp     short loc_7FF72AFAAF1E
+00007FF72AFAAEFA  mov     r12d, edi; jumptable 00007FF72AFAADC5 case 8
+00007FF72AFAAEFD  lea     r8, aCrashhandleren_0; "CrashHandlerEngineBuild"
+00007FF72AFAAF04  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAAF0B  lea     rdx, aFirstParty; "--first_party"
+00007FF72AFAAF12  lea     r9, aCrashhandleren; "CrashHandlerEngineFirstParty"
+00007FF72AFAAF19  call    sub_7FF72AFAC990
+00007FF72AFAAF1E  mov     al, 2
+00007FF72AFAAF20  xor     edi, edi
+00007FF72AFAAF22  mov     cs:byte_7FF734B8E050, al
+00007FF72AFAAF28  mov     r8, [r13+30h]
+00007FF72AFAAF2C  test    r8, r8
+00007FF72AFAAF2F  jz      loc_7FF72AFAAE0B
+00007FF72AFAAF35  cmp     cs:byte_7FF734B8E270, 0
+00007FF72AFAAF3C  jz      short loc_7FF72AFAAF59
+00007FF72AFAAF3E  mov     r13d, r15d
+00007FF72AFAAF41  lea     rcx, aTheArgumentSHa; "The Argument '%s' has already been give"...
+00007FF72AFAAF48  lea     rdx, aFirstPartyProj; "--first_party_project"
+00007FF72AFAAF4F  call    sub_7FF72AFAC990
+00007FF72AFAAF54  jmp     loc_7FF72AFAB028
+00007FF72AFAAF59  movzx   eax, cs:byte_7FF734B8E278
+00007FF72AFAAF60  cmp     rax, 9; switch 10 cases
+00007FF72AFAAF64  ja      def_7FF72AFAAF78; jumptable 00007FF72AFAAF78 default case
+00007FF72AFAAF6A  lea     rcx, jpt_7FF72AFAAF78
+00007FF72AFAAF71  movsxd  rax, ds:(jpt_7FF72AFAAF78 - 7FF72C3B55C8h)[rcx+rax*4]
+00007FF72AFAAF75  add     rax, rcx
+00007FF72AFAAF78  jmp     rax; switch jump
+00007FF72AFAAF7A  mov     r13d, r15d; jumptable 00007FF72AFAAF78 case 0
+00007FF72AFAAF7D  lea     r8, aNone_3; "none"
+00007FF72AFAAF84  jmp     loc_7FF72AFAB00E
+00007FF72AFAAF89  mov     r13d, r15d; jumptable 00007FF72AFAAF78 case 4
+00007FF72AFAAF8C  lea     r8, aUint64; "uint64"
+00007FF72AFAAF93  jmp     short loc_7FF72AFAB00E
+00007FF72AFAAF95  mov     r13d, r15d; jumptable 00007FF72AFAAF78 case 9
+00007FF72AFAAF98  lea     r8, aCrashhandleren; "CrashHandlerEngineFirstParty"
+00007FF72AFAAF9F  jmp     short loc_7FF72AFAB00E
+00007FF72AFAAFA1  mov     r13d, r15d; jumptable 00007FF72AFAAF78 case 2
+00007FF72AFAAFA4  lea     r8, aInt64; "int64"
+00007FF72AFAAFAB  jmp     short loc_7FF72AFAB00E
+00007FF72AFAAFAD  mov     r13d, r15d; jumptable 00007FF72AFAAF78 case 3
+00007FF72AFAAFB0  lea     r8, aUint32; "uint32"
+00007FF72AFAAFB7  jmp     short loc_7FF72AFAB00E
+00007FF72AFAAFB9  mov     r13d, r15d; jumptable 00007FF72AFAAF78 case 7
+00007FF72AFAAFBC  lea     r8, aWstring; "wstring"
+00007FF72AFAAFC3  jmp     short loc_7FF72AFAB00E
+00007FF72AFAAFC5  mov     r13d, r15d; jumptable 00007FF72AFAAF78 case 1
+00007FF72AFAAFC8  lea     r8, aInt32; "int32"
+00007FF72AFAAFCF  jmp     short loc_7FF72AFAB00E
+00007FF72AFAAFD1  mov     r13d, r15d; jumptable 00007FF72AFAAF78 case 5
+00007FF72AFAAFD4  lea     r8, aFloat; "float"
+00007FF72AFAAFDB  jmp     short loc_7FF72AFAB00E
+00007FF72AFAAFDD  mov     r13d, r15d; jumptable 00007FF72AFAAF78 case 6
+00007FF72AFAAFE0  lea     rcx, unk_7FF734B8E280
+00007FF72AFAAFE7  mov     edx, 105h
+00007FF72AFAAFEC  call    sub_7FF72AE78470
+00007FF72AFAAFF1  mov     r15b, 1
+00007FF72AFAAFF4  mov     al, 1
+00007FF72AFAAFF6  jmp     short loc_7FF72AFAB02D
+00007FF72AFAAFF8  mov     r13d, r15d; jumptable 00007FF72AFAAF78 default case
+00007FF72AFAAFFB  lea     r8, aInvalid_1; "invalid"
+00007FF72AFAB002  jmp     short loc_7FF72AFAB00E
+00007FF72AFAB004  mov     r13d, r15d; jumptable 00007FF72AFAAF78 case 8
+00007FF72AFAB007  lea     r8, aCrashhandleren_0; "CrashHandlerEngineBuild"
+00007FF72AFAB00E  lea     rcx, aInvalidParamet; "Invalid parameter type given for initia"...
+00007FF72AFAB015  lea     rdx, aFirstPartyProj; "--first_party_project"
+00007FF72AFAB01C  lea     r9, aString; "string"
+00007FF72AFAB023  call    sub_7FF72AFAC990
+00007FF72AFAB028  mov     al, 2
+00007FF72AFAB02A  xor     r15d, r15d
+00007FF72AFAB02D  mov     cs:byte_7FF734B8E270, al
+00007FF72AFAB033  xor     eax, eax
+00007FF72AFAB035  xor     ecx, ecx
+00007FF72AFAB037  jmp     short loc_7FF72AFAB051
+00007FF72AFAB039  align 20h
+00007FF72AFAB040  add     rax, 2
+00007FF72AFAB044  add     rcx, 88h
+00007FF72AFAB04B  cmp     rax, 2Ch ; ','
+00007FF72AFAB04F  jz      short loc_7FF72AFAB09A
+00007FF72AFAB051  cmp     byte ptr [rcx+rbx+42h], 0
+00007FF72AFAB056  jnz     short loc_7FF72AFAB05F
+00007FF72AFAB058  cmp     byte ptr [r14+rcx*8], 1
+00007FF72AFAB05D  jnz     short loc_7FF72AFAB077
+00007FF72AFAB05F  cmp     byte ptr [rcx+rbx+86h], 0
+00007FF72AFAB067  jnz     short loc_7FF72AFAB040
+00007FF72AFAB069  cmp     byte ptr [r14+rcx*8+220h], 1
+00007FF72AFAB072  jz      short loc_7FF72AFAB040
+00007FF72AFAB074  inc     rax
+00007FF72AFAB077  mov     rcx, rax
+00007FF72AFAB07A  shl     rcx, 6
+00007FF72AFAB07E  lea     rax, [rcx+rax*4]
+00007FF72AFAB082  lea     rdx, [rbx+rax]
+00007FF72AFAB086  add     rdx, 2
+00007FF72AFAB08A  lea     rcx, aAtLeastOneRequ; "At least one required argument ( %s ) i"...
+00007FF72AFAB091  call    sub_7FF72AFAC990
+00007FF72AFAB096  xor     eax, eax
+00007FF72AFAB098  jmp     short loc_7FF72AFAB09C
+00007FF72AFAB09A  mov     al, 1
+00007FF72AFAB09C  mov     rcx, [rsp+0F8h+var_48]
+00007FF72AFAB0A4  xor     rcx, rsp
+00007FF72AFAB0A7  mov     rdx, cs:__security_cookie
+00007FF72AFAB0AE  cmp     rdx, rcx
+00007FF72AFAB0B1  jnz     loc_7FF72AFAB14F
+00007FF72AFAB0B7  and     r13b, byte ptr [rsp+0F8h+var_5C]
+00007FF72AFAB0BF  mov     ecx, [rsp+0F8h+var_60]
+00007FF72AFAB0C6  and     cl, byte ptr [rsp+0F8h+var_64]
+00007FF72AFAB0CD  and     cl, r13b
+00007FF72AFAB0D0  mov     edx, [rsp+0F8h+var_68]
+00007FF72AFAB0D7  and     dl, byte ptr [rsp+0F8h+var_90]
+00007FF72AFAB0DB  and     dl, byte ptr [rsp+0F8h+var_94]
+00007FF72AFAB0DF  and     dl, cl
+00007FF72AFAB0E1  mov     ecx, [rsp+0F8h+var_6C]
+00007FF72AFAB0E8  and     cl, byte ptr [rsp+0F8h+var_70]
+00007FF72AFAB0EF  and     cl, byte ptr [rsp+0F8h+var_98]
+00007FF72AFAB0F3  and     cl, byte ptr [rsp+0F8h+var_9C]
+00007FF72AFAB0F7  and     cl, dl
+00007FF72AFAB0F9  and     sil, r12b
+00007FF72AFAB0FC  and     sil, byte ptr [rsp+0F8h+var_74]
+00007FF72AFAB104  and     sil, byte ptr [rsp+0F8h+var_A0]
+00007FF72AFAB109  and     sil, byte ptr [rsp+0F8h+var_78]
+00007FF72AFAB111  and     sil, cl
+00007FF72AFAB114  and     bpl, byte ptr [rsp+0F8h+var_7C]
+00007FF72AFAB119  and     bpl, byte ptr [rsp+0F8h+var_80]
+00007FF72AFAB11E  and     bpl, byte ptr [rsp+0F8h+var_84]
+00007FF72AFAB123  and     bpl, byte ptr [rsp+0F8h+var_88]
+00007FF72AFAB128  and     bpl, byte ptr [rsp+0F8h+var_8C]
+00007FF72AFAB12D  and     bpl, sil
+00007FF72AFAB130  and     dil, r15b
+00007FF72AFAB133  and     dil, al
+00007FF72AFAB136  and     dil, bpl
+00007FF72AFAB139  mov     eax, edi
+00007FF72AFAB13B  add     rsp, 0B8h
+00007FF72AFAB142  pop     rbx
+00007FF72AFAB143  pop     rbp
+00007FF72AFAB144  pop     rdi
+00007FF72AFAB145  pop     rsi
+00007FF72AFAB146  pop     r12
+00007FF72AFAB148  pop     r13
+00007FF72AFAB14A  pop     r14
+00007FF72AFAB14C  pop     r15
+00007FF72AFAB14E  retn
+00007FF72AFAB14F  mov     rcx, [rsp+0F8h+var_48]
+00007FF72AFAB157  xor     rcx, rsp; StackCookie
+00007FF72AFAB15A  call    __security_check_cookie
+00007FF72AFAB15F  int     3; Trap to Debugger
+

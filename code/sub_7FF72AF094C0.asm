@@ -1,0 +1,51 @@
+00007FF72AF094C0  push    rsi
+00007FF72AF094C1  push    rdi
+00007FF72AF094C2  push    rbx
+00007FF72AF094C3  sub     rsp, 20h
+00007FF72AF094C7  mov     eax, [rcx+110h]
+00007FF72AF094CD  test    eax, eax
+00007FF72AF094CF  jz      short loc_7FF72AF0952E
+00007FF72AF094D1  dec     eax
+00007FF72AF094D3  cmp     dword ptr [rcx+rax*8+10h], 5
+00007FF72AF094D8  jnz     short loc_7FF72AF0952E
+00007FF72AF094DA  mov     rsi, rcx
+00007FF72AF094DD  mov     rcx, rdx
+00007FF72AF094E0  mov     rdi, rdx
+00007FF72AF094E3  xor     edx, edx
+00007FF72AF094E5  mov     bl, r8b
+00007FF72AF094E8  xor     r8d, r8d
+00007FF72AF094EB  xor     r9d, r9d
+00007FF72AF094EE  call    sub_7FF72B477360
+00007FF72AF094F3  cmp     eax, 7FFFFFFDh
+00007FF72AF094F8  ja      short loc_7FF72AF0952E
+00007FF72AF094FA  mov     rcx, rsi
+00007FF72AF094FD  cmp     qword ptr [rsi], 0
+00007FF72AF09501  jz      short loc_7FF72AF0952E
+00007FF72AF09503  mov     r9b, bl
+00007FF72AF09506  mov     r8d, [rcx+110h]
+00007FF72AF0950D  dec     r8d
+00007FF72AF09510  movzx   r8d, byte ptr [rcx+r8*8+14h]
+00007FF72AF09516  movzx   r10d, bl
+00007FF72AF0951A  sub     eax, r10d
+00007FF72AF0951D  add     eax, [rcx+0Ch]
+00007FF72AF09520  xor     r8d, 1
+00007FF72AF09524  lea     eax, [r8+rax+8]
+00007FF72AF09529  cmp     eax, [rcx+8]
+00007FF72AF0952C  jbe     short loc_7FF72AF09538
+00007FF72AF0952E  xor     eax, eax
+00007FF72AF09530  add     rsp, 20h
+00007FF72AF09534  pop     rbx
+00007FF72AF09535  pop     rdi
+00007FF72AF09536  pop     rsi
+00007FF72AF09537  retn
+00007FF72AF09538  mov     rdx, rdi
+00007FF72AF0953B  lea     rax, aTrue_2; "true"
+00007FF72AF09542  lea     r8, aFalse_1; "false"
+00007FF72AF09549  test    r9b, r9b
+00007FF72AF0954C  cmovnz  r8, rax
+00007FF72AF09550  xor     r9d, r9d
+00007FF72AF09553  add     rsp, 20h
+00007FF72AF09557  pop     rbx
+00007FF72AF09558  pop     rdi
+00007FF72AF09559  pop     rsi
+00007FF72AF0955A  jmp     sub_7FF72AF08FF0

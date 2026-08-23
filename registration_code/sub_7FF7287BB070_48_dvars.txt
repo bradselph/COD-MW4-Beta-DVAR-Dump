@@ -1,0 +1,910 @@
+// sub_7FF7287BB070 @ rva 0x8BDB070 - registers 48 dvars
+
+00007FF7287BB070  push    r15
+00007FF7287BB072  push    r14
+00007FF7287BB074  push    r13
+00007FF7287BB076  push    r12
+00007FF7287BB078  push    rsi
+00007FF7287BB079  push    rdi
+00007FF7287BB07A  push    rbp
+00007FF7287BB07B  push    rbx
+00007FF7287BB07C  sub     rsp, 158h
+00007FF7287BB083  vmovaps xmmword ptr [rsp+140h], xmm6
+00007FF7287BB08C  mov     rsi, rcx
+00007FF7287BB08F  mov     rax, cs:__security_cookie
+00007FF7287BB096  xor     rax, rsp
+00007FF7287BB099  mov     [rsp+198h+Stream._tmpfname], rax
+00007FF7287BB0A1  call    sub_7FF72AEB9390
+00007FF7287BB0A6  cmp     eax, 16h
+00007FF7287BB0A9  jg      short loc_7FF7287BB125
+00007FF7287BB0AB  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BB0B3  lea     rdi, stru_7FF72C04594A
+00007FF7287BB0BA  lea     rbx, [rsp+198h+Stream._base+4]
+00007FF7287BB0C2  mov     r9, 0DDFB0D026A699CB9h
+00007FF7287BB0CC  mov     rcx, rbx; Stream
+00007FF7287BB0CF  mov     rdx, rdi; Locale
+00007FF7287BB0D2  mov     r8d, 30h ; '0'
+00007FF7287BB0D8  call    sub_7FF720ADBB00
+00007FF7287BB0DD  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BB0E5  lea     r14, [rsp+198h+Stream]
+00007FF7287BB0ED  mov     rcx, r14; Stream
+00007FF7287BB0F0  mov     rdx, rdi; Locale
+00007FF7287BB0F3  mov     r8d, 30h ; '0'
+00007FF7287BB0F9  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BB103  call    sub_7FF720ADBB00
+00007FF7287BB108  mov     [rsp+198h+var_178], rbx
+00007FF7287BB10D  lea     rdx, aSDS; "%s:%d : %s"
+00007FF7287BB114  mov     rcx, rsi
+00007FF7287BB117  mov     r8, r14
+00007FF7287BB11A  mov     r9d, 566Dh
+00007FF7287BB120  call    sub_7FF72AE420D0
+00007FF7287BB125  mov     rcx, rsi
+00007FF7287BB128  mov     edx, 1
+00007FF7287BB12D  call    sub_7FF7284A3910
+00007FF7287BB132  test    eax, eax
+00007FF7287BB134  jnz     loc_7FF7287BB1C9
+00007FF7287BB13A  mov     rcx, rsi
+00007FF7287BB13D  mov     edx, 1
+00007FF7287BB142  call    sub_7FF7285AD2E0
+00007FF7287BB147  mov     rdi, rax
+00007FF7287BB14A  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BB152  lea     rbx, stru_7FF72C04594A
+00007FF7287BB159  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BB161  mov     r9, 2386997DA3930633h
+00007FF7287BB16B  mov     rcx, r14; Stream
+00007FF7287BB16E  mov     rdx, rbx; Locale
+00007FF7287BB171  mov     r8d, 30h ; '0'
+00007FF7287BB177  call    sub_7FF720ADBB00
+00007FF7287BB17C  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BB184  lea     r15, [rsp+198h+Stream]
+00007FF7287BB18C  mov     rcx, r15; Stream
+00007FF7287BB18F  mov     rdx, rbx; Locale
+00007FF7287BB192  mov     r8d, 30h ; '0'
+00007FF7287BB198  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BB1A2  call    sub_7FF720ADBB00
+00007FF7287BB1A7  mov     [rsp+198h+var_170], rdi
+00007FF7287BB1AC  mov     [rsp+198h+var_178], r14
+00007FF7287BB1B1  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BB1B8  mov     rcx, rsi
+00007FF7287BB1BB  mov     r8, r15
+00007FF7287BB1BE  mov     r9d, 566Fh
+00007FF7287BB1C4  call    sub_7FF72AE420D0
+00007FF7287BB1C9  mov     rcx, rsi
+00007FF7287BB1CC  mov     edx, 1
+00007FF7287BB1D1  call    sub_7FF7284A3770
+00007FF7287BB1D6  mov     [rsp+198h+var_8C], eax
+00007FF7287BB1DD  mov     rcx, rsi
+00007FF7287BB1E0  mov     edx, 2
+00007FF7287BB1E5  call    sub_7FF7284A3910
+00007FF7287BB1EA  test    eax, eax
+00007FF7287BB1EC  jnz     loc_7FF7287BB281
+00007FF7287BB1F2  mov     rcx, rsi
+00007FF7287BB1F5  mov     edx, 2
+00007FF7287BB1FA  call    sub_7FF7285AD2E0
+00007FF7287BB1FF  mov     rdi, rax
+00007FF7287BB202  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BB20A  lea     rbx, stru_7FF72C04594A
+00007FF7287BB211  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BB219  mov     r9, 9796C2C9D3FD94CDh
+00007FF7287BB223  mov     rcx, r14; Stream
+00007FF7287BB226  mov     rdx, rbx; Locale
+00007FF7287BB229  mov     r8d, 30h ; '0'
+00007FF7287BB22F  call    sub_7FF720ADBB00
+00007FF7287BB234  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BB23C  lea     r15, [rsp+198h+Stream]
+00007FF7287BB244  mov     rcx, r15; Stream
+00007FF7287BB247  mov     rdx, rbx; Locale
+00007FF7287BB24A  mov     r8d, 30h ; '0'
+00007FF7287BB250  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BB25A  call    sub_7FF720ADBB00
+00007FF7287BB25F  mov     [rsp+198h+var_170], rdi
+00007FF7287BB264  mov     [rsp+198h+var_178], r14
+00007FF7287BB269  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BB270  mov     rcx, rsi
+00007FF7287BB273  mov     r8, r15
+00007FF7287BB276  mov     r9d, 5672h
+00007FF7287BB27C  call    sub_7FF72AE420D0
+00007FF7287BB281  mov     rcx, rsi
+00007FF7287BB284  mov     edx, 2
+00007FF7287BB289  call    sub_7FF7284A3770
+00007FF7287BB28E  mov     [rsp+198h+var_90], eax
+00007FF7287BB295  mov     rcx, rsi
+00007FF7287BB298  mov     edx, 3
+00007FF7287BB29D  call    sub_7FF72AEB9E80
+00007FF7287BB2A2  test    eax, eax
+00007FF7287BB2A4  jnz     loc_7FF7287BB339
+00007FF7287BB2AA  mov     rcx, rsi
+00007FF7287BB2AD  mov     edx, 3
+00007FF7287BB2B2  call    sub_7FF7285AD2E0
+00007FF7287BB2B7  mov     rdi, rax
+00007FF7287BB2BA  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BB2C2  lea     rbx, stru_7FF72C04594A
+00007FF7287BB2C9  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BB2D1  mov     r9, 967A84FA1529C15h
+00007FF7287BB2DB  mov     rcx, r14; Stream
+00007FF7287BB2DE  mov     rdx, rbx; Locale
+00007FF7287BB2E1  mov     r8d, 30h ; '0'
+00007FF7287BB2E7  call    sub_7FF720ADBB00
+00007FF7287BB2EC  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BB2F4  lea     r15, [rsp+198h+Stream]
+00007FF7287BB2FC  mov     rcx, r15; Stream
+00007FF7287BB2FF  mov     rdx, rbx; Locale
+00007FF7287BB302  mov     r8d, 30h ; '0'
+00007FF7287BB308  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BB312  call    sub_7FF720ADBB00
+00007FF7287BB317  mov     [rsp+198h+var_170], rdi
+00007FF7287BB31C  mov     [rsp+198h+var_178], r14
+00007FF7287BB321  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BB328  mov     rcx, rsi
+00007FF7287BB32B  mov     r8, r15
+00007FF7287BB32E  mov     r9d, 5675h
+00007FF7287BB334  call    sub_7FF72AE420D0
+00007FF7287BB339  mov     rcx, rsi
+00007FF7287BB33C  mov     edx, 3
+00007FF7287BB341  call    sub_7FF7284A3780
+00007FF7287BB346  vmovaps xmm6, xmm0
+00007FF7287BB34A  mov     rcx, rsi
+00007FF7287BB34D  mov     edx, 4
+00007FF7287BB352  call    sub_7FF72AEB9B10
+00007FF7287BB357  cmp     eax, 1
+00007FF7287BB35A  jz      loc_7FF7287BB3EF
+00007FF7287BB360  mov     rcx, rsi
+00007FF7287BB363  mov     edx, 4
+00007FF7287BB368  call    sub_7FF7285AD2E0
+00007FF7287BB36D  mov     rdi, rax
+00007FF7287BB370  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BB378  lea     rbx, stru_7FF72C04594A
+00007FF7287BB37F  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BB387  mov     r9, 955010817B922641h
+00007FF7287BB391  mov     rcx, r14; Stream
+00007FF7287BB394  mov     rdx, rbx; Locale
+00007FF7287BB397  mov     r8d, 30h ; '0'
+00007FF7287BB39D  call    sub_7FF720ADBB00
+00007FF7287BB3A2  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BB3AA  lea     r15, [rsp+198h+Stream]
+00007FF7287BB3B2  mov     rcx, r15; Stream
+00007FF7287BB3B5  mov     rdx, rbx; Locale
+00007FF7287BB3B8  mov     r8d, 30h ; '0'
+00007FF7287BB3BE  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BB3C8  call    sub_7FF720ADBB00
+00007FF7287BB3CD  mov     [rsp+198h+var_170], rdi
+00007FF7287BB3D2  mov     [rsp+198h+var_178], r14
+00007FF7287BB3D7  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BB3DE  mov     rcx, rsi
+00007FF7287BB3E1  mov     r8, r15
+00007FF7287BB3E4  mov     r9d, 5678h
+00007FF7287BB3EA  call    sub_7FF72AE420D0
+00007FF7287BB3EF  mov     rcx, rsi
+00007FF7287BB3F2  mov     edx, 4
+00007FF7287BB3F7  call    sub_7FF72AEBACE0
+00007FF7287BB3FC  mov     [rsp+198h+var_94], eax
+00007FF7287BB403  mov     rcx, rsi
+00007FF7287BB406  mov     edx, 5
+00007FF7287BB40B  call    sub_7FF7284A3910
+00007FF7287BB410  test    eax, eax
+00007FF7287BB412  jnz     loc_7FF7287BB4A7
+00007FF7287BB418  mov     rcx, rsi
+00007FF7287BB41B  mov     edx, 5
+00007FF7287BB420  call    sub_7FF7285AD2E0
+00007FF7287BB425  mov     rdi, rax
+00007FF7287BB428  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BB430  lea     rbx, stru_7FF72C04594A
+00007FF7287BB437  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BB43F  mov     r9, 0D6FBD8B9F86E59Ch
+00007FF7287BB449  mov     rcx, r14; Stream
+00007FF7287BB44C  mov     rdx, rbx; Locale
+00007FF7287BB44F  mov     r8d, 30h ; '0'
+00007FF7287BB455  call    sub_7FF720ADBB00
+00007FF7287BB45A  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BB462  lea     r15, [rsp+198h+Stream]
+00007FF7287BB46A  mov     rcx, r15; Stream
+00007FF7287BB46D  mov     rdx, rbx; Locale
+00007FF7287BB470  mov     r8d, 30h ; '0'
+00007FF7287BB476  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BB480  call    sub_7FF720ADBB00
+00007FF7287BB485  mov     [rsp+198h+var_170], rdi
+00007FF7287BB48A  mov     [rsp+198h+var_178], r14
+00007FF7287BB48F  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BB496  mov     rcx, rsi
+00007FF7287BB499  mov     r8, r15
+00007FF7287BB49C  mov     r9d, 567Bh
+00007FF7287BB4A2  call    sub_7FF72AE420D0
+00007FF7287BB4A7  mov     rcx, rsi
+00007FF7287BB4AA  mov     edx, 5
+00007FF7287BB4AF  call    sub_7FF7284A3770
+00007FF7287BB4B4  mov     [rsp+198h+var_98], eax
+00007FF7287BB4BB  mov     rcx, rsi
+00007FF7287BB4BE  mov     edx, 6
+00007FF7287BB4C3  call    sub_7FF7284A3910
+00007FF7287BB4C8  test    eax, eax
+00007FF7287BB4CA  jnz     loc_7FF7287BB55F
+00007FF7287BB4D0  mov     rcx, rsi
+00007FF7287BB4D3  mov     edx, 6
+00007FF7287BB4D8  call    sub_7FF7285AD2E0
+00007FF7287BB4DD  mov     rdi, rax
+00007FF7287BB4E0  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BB4E8  lea     rbx, stru_7FF72C04594A
+00007FF7287BB4EF  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BB4F7  mov     r9, 7FC5F9AFF417A412h
+00007FF7287BB501  mov     rcx, r14; Stream
+00007FF7287BB504  mov     rdx, rbx; Locale
+00007FF7287BB507  mov     r8d, 30h ; '0'
+00007FF7287BB50D  call    sub_7FF720ADBB00
+00007FF7287BB512  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BB51A  lea     r15, [rsp+198h+Stream]
+00007FF7287BB522  mov     rcx, r15; Stream
+00007FF7287BB525  mov     rdx, rbx; Locale
+00007FF7287BB528  mov     r8d, 30h ; '0'
+00007FF7287BB52E  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BB538  call    sub_7FF720ADBB00
+00007FF7287BB53D  mov     [rsp+198h+var_170], rdi
+00007FF7287BB542  mov     [rsp+198h+var_178], r14
+00007FF7287BB547  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BB54E  mov     rcx, rsi
+00007FF7287BB551  mov     r8, r15
+00007FF7287BB554  mov     r9d, 567Eh
+00007FF7287BB55A  call    sub_7FF72AE420D0
+00007FF7287BB55F  mov     rcx, rsi
+00007FF7287BB562  mov     edx, 6
+00007FF7287BB567  call    sub_7FF7284A3770
+00007FF7287BB56C  mov     [rsp+198h+var_9C], eax
+00007FF7287BB573  mov     rcx, rsi
+00007FF7287BB576  mov     edx, 7
+00007FF7287BB57B  call    sub_7FF72AEB9B10
+00007FF7287BB580  cmp     eax, 1
+00007FF7287BB583  jz      loc_7FF7287BB618
+00007FF7287BB589  mov     rcx, rsi
+00007FF7287BB58C  mov     edx, 7
+00007FF7287BB591  call    sub_7FF7285AD2E0
+00007FF7287BB596  mov     rdi, rax
+00007FF7287BB599  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BB5A1  lea     rbx, stru_7FF72C04594A
+00007FF7287BB5A8  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BB5B0  mov     r9, 3F626AF5BE9734D6h
+00007FF7287BB5BA  mov     rcx, r14; Stream
+00007FF7287BB5BD  mov     rdx, rbx; Locale
+00007FF7287BB5C0  mov     r8d, 30h ; '0'
+00007FF7287BB5C6  call    sub_7FF720ADBB00
+00007FF7287BB5CB  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BB5D3  lea     r15, [rsp+198h+Stream]
+00007FF7287BB5DB  mov     rcx, r15; Stream
+00007FF7287BB5DE  mov     rdx, rbx; Locale
+00007FF7287BB5E1  mov     r8d, 30h ; '0'
+00007FF7287BB5E7  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BB5F1  call    sub_7FF720ADBB00
+00007FF7287BB5F6  mov     [rsp+198h+var_170], rdi
+00007FF7287BB5FB  mov     [rsp+198h+var_178], r14
+00007FF7287BB600  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BB607  mov     rcx, rsi
+00007FF7287BB60A  mov     r8, r15
+00007FF7287BB60D  mov     r9d, 5681h
+00007FF7287BB613  call    sub_7FF72AE420D0
+00007FF7287BB618  mov     rcx, rsi
+00007FF7287BB61B  mov     edx, 7
+00007FF7287BB620  call    sub_7FF72AEBACE0
+00007FF7287BB625  mov     [rsp+198h+var_A0], eax
+00007FF7287BB62C  mov     rcx, rsi
+00007FF7287BB62F  mov     edx, 8
+00007FF7287BB634  call    sub_7FF7284A3910
+00007FF7287BB639  test    eax, eax
+00007FF7287BB63B  jnz     loc_7FF7287BB6D0
+00007FF7287BB641  mov     rcx, rsi
+00007FF7287BB644  mov     edx, 8
+00007FF7287BB649  call    sub_7FF7285AD2E0
+00007FF7287BB64E  mov     rdi, rax
+00007FF7287BB651  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BB659  lea     rbx, stru_7FF72C04594A
+00007FF7287BB660  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BB668  mov     r9, 0B144D41FF44E7812h
+00007FF7287BB672  mov     rcx, r14; Stream
+00007FF7287BB675  mov     rdx, rbx; Locale
+00007FF7287BB678  mov     r8d, 30h ; '0'
+00007FF7287BB67E  call    sub_7FF720ADBB00
+00007FF7287BB683  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BB68B  lea     r15, [rsp+198h+Stream]
+00007FF7287BB693  mov     rcx, r15; Stream
+00007FF7287BB696  mov     rdx, rbx; Locale
+00007FF7287BB699  mov     r8d, 30h ; '0'
+00007FF7287BB69F  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BB6A9  call    sub_7FF720ADBB00
+00007FF7287BB6AE  mov     [rsp+198h+var_170], rdi
+00007FF7287BB6B3  mov     [rsp+198h+var_178], r14
+00007FF7287BB6B8  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BB6BF  mov     rcx, rsi
+00007FF7287BB6C2  mov     r8, r15
+00007FF7287BB6C5  mov     r9d, 5684h
+00007FF7287BB6CB  call    sub_7FF72AE420D0
+00007FF7287BB6D0  mov     rcx, rsi
+00007FF7287BB6D3  mov     edx, 8
+00007FF7287BB6D8  call    sub_7FF7284A3770
+00007FF7287BB6DD  mov     [rsp+198h+var_A4], eax
+00007FF7287BB6E4  mov     rcx, rsi
+00007FF7287BB6E7  mov     edx, 9
+00007FF7287BB6EC  call    sub_7FF7284A3910
+00007FF7287BB6F1  test    eax, eax
+00007FF7287BB6F3  jnz     loc_7FF7287BB788
+00007FF7287BB6F9  mov     rcx, rsi
+00007FF7287BB6FC  mov     edx, 9
+00007FF7287BB701  call    sub_7FF7285AD2E0
+00007FF7287BB706  mov     rdi, rax
+00007FF7287BB709  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BB711  lea     rbx, stru_7FF72C04594A
+00007FF7287BB718  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BB720  mov     r9, 68913CF16EC67626h
+00007FF7287BB72A  mov     rcx, r14; Stream
+00007FF7287BB72D  mov     rdx, rbx; Locale
+00007FF7287BB730  mov     r8d, 30h ; '0'
+00007FF7287BB736  call    sub_7FF720ADBB00
+00007FF7287BB73B  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BB743  lea     r15, [rsp+198h+Stream]
+00007FF7287BB74B  mov     rcx, r15; Stream
+00007FF7287BB74E  mov     rdx, rbx; Locale
+00007FF7287BB751  mov     r8d, 30h ; '0'
+00007FF7287BB757  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BB761  call    sub_7FF720ADBB00
+00007FF7287BB766  mov     [rsp+198h+var_170], rdi
+00007FF7287BB76B  mov     [rsp+198h+var_178], r14
+00007FF7287BB770  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BB777  mov     rcx, rsi
+00007FF7287BB77A  mov     r8, r15
+00007FF7287BB77D  mov     r9d, 5687h
+00007FF7287BB783  call    sub_7FF72AE420D0
+00007FF7287BB788  mov     rcx, rsi
+00007FF7287BB78B  mov     edx, 9
+00007FF7287BB790  call    sub_7FF7284A3770
+00007FF7287BB795  mov     [rsp+198h+var_A8], eax
+00007FF7287BB79C  mov     rcx, rsi
+00007FF7287BB79F  mov     edx, 0Ah
+00007FF7287BB7A4  call    sub_7FF7284A3910
+00007FF7287BB7A9  test    eax, eax
+00007FF7287BB7AB  jnz     loc_7FF7287BB840
+00007FF7287BB7B1  mov     rcx, rsi
+00007FF7287BB7B4  mov     edx, 0Ah
+00007FF7287BB7B9  call    sub_7FF7285AD2E0
+00007FF7287BB7BE  mov     rdi, rax
+00007FF7287BB7C1  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BB7C9  lea     rbx, stru_7FF72C04594A
+00007FF7287BB7D0  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BB7D8  mov     r9, 55F65AC2AEEFA42Bh
+00007FF7287BB7E2  mov     rcx, r14; Stream
+00007FF7287BB7E5  mov     rdx, rbx; Locale
+00007FF7287BB7E8  mov     r8d, 30h ; '0'
+00007FF7287BB7EE  call    sub_7FF720ADBB00
+00007FF7287BB7F3  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BB7FB  lea     r15, [rsp+198h+Stream]
+00007FF7287BB803  mov     rcx, r15; Stream
+00007FF7287BB806  mov     rdx, rbx; Locale
+00007FF7287BB809  mov     r8d, 30h ; '0'
+00007FF7287BB80F  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BB819  call    sub_7FF720ADBB00
+00007FF7287BB81E  mov     [rsp+198h+var_170], rdi
+00007FF7287BB823  mov     [rsp+198h+var_178], r14
+00007FF7287BB828  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BB82F  mov     rcx, rsi
+00007FF7287BB832  mov     r8, r15
+00007FF7287BB835  mov     r9d, 568Ah
+00007FF7287BB83B  call    sub_7FF72AE420D0
+00007FF7287BB840  mov     rcx, rsi
+00007FF7287BB843  mov     edx, 0Ah
+00007FF7287BB848  call    sub_7FF7284A3770
+00007FF7287BB84D  mov     [rsp+198h+var_AC], eax
+00007FF7287BB854  mov     rcx, rsi
+00007FF7287BB857  mov     edx, 0Bh
+00007FF7287BB85C  call    sub_7FF7284A3910
+00007FF7287BB861  test    eax, eax
+00007FF7287BB863  jnz     loc_7FF7287BB8F8
+00007FF7287BB869  mov     rcx, rsi
+00007FF7287BB86C  mov     edx, 0Bh
+00007FF7287BB871  call    sub_7FF7285AD2E0
+00007FF7287BB876  mov     rdi, rax
+00007FF7287BB879  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BB881  lea     rbx, stru_7FF72C04594A
+00007FF7287BB888  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BB890  mov     r9, 6B6438914B834A22h
+00007FF7287BB89A  mov     rcx, r14; Stream
+00007FF7287BB89D  mov     rdx, rbx; Locale
+00007FF7287BB8A0  mov     r8d, 30h ; '0'
+00007FF7287BB8A6  call    sub_7FF720ADBB00
+00007FF7287BB8AB  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BB8B3  lea     r15, [rsp+198h+Stream]
+00007FF7287BB8BB  mov     rcx, r15; Stream
+00007FF7287BB8BE  mov     rdx, rbx; Locale
+00007FF7287BB8C1  mov     r8d, 30h ; '0'
+00007FF7287BB8C7  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BB8D1  call    sub_7FF720ADBB00
+00007FF7287BB8D6  mov     [rsp+198h+var_170], rdi
+00007FF7287BB8DB  mov     [rsp+198h+var_178], r14
+00007FF7287BB8E0  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BB8E7  mov     rcx, rsi
+00007FF7287BB8EA  mov     r8, r15
+00007FF7287BB8ED  mov     r9d, 568Dh
+00007FF7287BB8F3  call    sub_7FF72AE420D0
+00007FF7287BB8F8  mov     rcx, rsi
+00007FF7287BB8FB  mov     edx, 0Bh
+00007FF7287BB900  call    sub_7FF7284A3770
+00007FF7287BB905  mov     [rsp+198h+var_B0], eax
+00007FF7287BB90C  mov     rcx, rsi
+00007FF7287BB90F  mov     edx, 0Ch
+00007FF7287BB914  call    sub_7FF7284A3910
+00007FF7287BB919  test    eax, eax
+00007FF7287BB91B  jnz     loc_7FF7287BB9B0
+00007FF7287BB921  mov     rcx, rsi
+00007FF7287BB924  mov     edx, 0Ch
+00007FF7287BB929  call    sub_7FF7285AD2E0
+00007FF7287BB92E  mov     rdi, rax
+00007FF7287BB931  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BB939  lea     rbx, stru_7FF72C04594A
+00007FF7287BB940  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BB948  mov     r9, 19E210E0459E3838h
+00007FF7287BB952  mov     rcx, r14; Stream
+00007FF7287BB955  mov     rdx, rbx; Locale
+00007FF7287BB958  mov     r8d, 30h ; '0'
+00007FF7287BB95E  call    sub_7FF720ADBB00
+00007FF7287BB963  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BB96B  lea     r15, [rsp+198h+Stream]
+00007FF7287BB973  mov     rcx, r15; Stream
+00007FF7287BB976  mov     rdx, rbx; Locale
+00007FF7287BB979  mov     r8d, 30h ; '0'
+00007FF7287BB97F  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BB989  call    sub_7FF720ADBB00
+00007FF7287BB98E  mov     [rsp+198h+var_170], rdi
+00007FF7287BB993  mov     [rsp+198h+var_178], r14
+00007FF7287BB998  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BB99F  mov     rcx, rsi
+00007FF7287BB9A2  mov     r8, r15
+00007FF7287BB9A5  mov     r9d, 5690h
+00007FF7287BB9AB  call    sub_7FF72AE420D0
+00007FF7287BB9B0  mov     rcx, rsi
+00007FF7287BB9B3  mov     edx, 0Ch
+00007FF7287BB9B8  call    sub_7FF7284A3770
+00007FF7287BB9BD  mov     [rsp+198h+var_B4], eax
+00007FF7287BB9C4  mov     rcx, rsi
+00007FF7287BB9C7  mov     edx, 0Dh
+00007FF7287BB9CC  call    sub_7FF7284A3910
+00007FF7287BB9D1  test    eax, eax
+00007FF7287BB9D3  jnz     loc_7FF7287BBA68
+00007FF7287BB9D9  mov     rcx, rsi
+00007FF7287BB9DC  mov     edx, 0Dh
+00007FF7287BB9E1  call    sub_7FF7285AD2E0
+00007FF7287BB9E6  mov     rdi, rax
+00007FF7287BB9E9  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BB9F1  lea     rbx, stru_7FF72C04594A
+00007FF7287BB9F8  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BBA00  mov     r9, 85026B3BF75F0AD0h
+00007FF7287BBA0A  mov     rcx, r14; Stream
+00007FF7287BBA0D  mov     rdx, rbx; Locale
+00007FF7287BBA10  mov     r8d, 30h ; '0'
+00007FF7287BBA16  call    sub_7FF720ADBB00
+00007FF7287BBA1B  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BBA23  lea     r15, [rsp+198h+Stream]
+00007FF7287BBA2B  mov     rcx, r15; Stream
+00007FF7287BBA2E  mov     rdx, rbx; Locale
+00007FF7287BBA31  mov     r8d, 30h ; '0'
+00007FF7287BBA37  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BBA41  call    sub_7FF720ADBB00
+00007FF7287BBA46  mov     [rsp+198h+var_170], rdi
+00007FF7287BBA4B  mov     [rsp+198h+var_178], r14
+00007FF7287BBA50  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BBA57  mov     rcx, rsi
+00007FF7287BBA5A  mov     r8, r15
+00007FF7287BBA5D  mov     r9d, 5693h
+00007FF7287BBA63  call    sub_7FF72AE420D0
+00007FF7287BBA68  mov     rcx, rsi
+00007FF7287BBA6B  mov     edx, 0Dh
+00007FF7287BBA70  call    sub_7FF7284A3770
+00007FF7287BBA75  mov     [rsp+198h+var_B8], eax
+00007FF7287BBA7C  mov     rcx, rsi
+00007FF7287BBA7F  mov     edx, 0Eh
+00007FF7287BBA84  call    sub_7FF72AEB9B10
+00007FF7287BBA89  cmp     eax, 1
+00007FF7287BBA8C  jz      loc_7FF7287BBB21
+00007FF7287BBA92  mov     rcx, rsi
+00007FF7287BBA95  mov     edx, 0Eh
+00007FF7287BBA9A  call    sub_7FF7285AD2E0
+00007FF7287BBA9F  mov     rdi, rax
+00007FF7287BBAA2  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BBAAA  lea     rbx, stru_7FF72C04594A
+00007FF7287BBAB1  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BBAB9  mov     r9, 2E86B791AEF65AAh
+00007FF7287BBAC3  mov     rcx, r14; Stream
+00007FF7287BBAC6  mov     rdx, rbx; Locale
+00007FF7287BBAC9  mov     r8d, 30h ; '0'
+00007FF7287BBACF  call    sub_7FF720ADBB00
+00007FF7287BBAD4  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BBADC  lea     r15, [rsp+198h+Stream]
+00007FF7287BBAE4  mov     rcx, r15; Stream
+00007FF7287BBAE7  mov     rdx, rbx; Locale
+00007FF7287BBAEA  mov     r8d, 30h ; '0'
+00007FF7287BBAF0  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BBAFA  call    sub_7FF720ADBB00
+00007FF7287BBAFF  mov     [rsp+198h+var_170], rdi
+00007FF7287BBB04  mov     [rsp+198h+var_178], r14
+00007FF7287BBB09  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BBB10  mov     rcx, rsi
+00007FF7287BBB13  mov     r8, r15
+00007FF7287BBB16  mov     r9d, 5696h
+00007FF7287BBB1C  call    sub_7FF72AE420D0
+00007FF7287BBB21  mov     rcx, rsi
+00007FF7287BBB24  mov     edx, 0Eh
+00007FF7287BBB29  call    sub_7FF72AEBACE0
+00007FF7287BBB2E  mov     [rsp+198h+var_BC], eax
+00007FF7287BBB35  mov     rcx, rsi
+00007FF7287BBB38  mov     edx, 0Fh
+00007FF7287BBB3D  call    sub_7FF7284A3910
+00007FF7287BBB42  test    eax, eax
+00007FF7287BBB44  jnz     loc_7FF7287BBBD9
+00007FF7287BBB4A  mov     rcx, rsi
+00007FF7287BBB4D  mov     edx, 0Fh
+00007FF7287BBB52  call    sub_7FF7285AD2E0
+00007FF7287BBB57  mov     rdi, rax
+00007FF7287BBB5A  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BBB62  lea     rbx, stru_7FF72C04594A
+00007FF7287BBB69  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BBB71  mov     r9, 0FE5BE8019A6AAC30h
+00007FF7287BBB7B  mov     rcx, r14; Stream
+00007FF7287BBB7E  mov     rdx, rbx; Locale
+00007FF7287BBB81  mov     r8d, 30h ; '0'
+00007FF7287BBB87  call    sub_7FF720ADBB00
+00007FF7287BBB8C  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BBB94  lea     r15, [rsp+198h+Stream]
+00007FF7287BBB9C  mov     rcx, r15; Stream
+00007FF7287BBB9F  mov     rdx, rbx; Locale
+00007FF7287BBBA2  mov     r8d, 30h ; '0'
+00007FF7287BBBA8  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BBBB2  call    sub_7FF720ADBB00
+00007FF7287BBBB7  mov     [rsp+198h+var_170], rdi
+00007FF7287BBBBC  mov     [rsp+198h+var_178], r14
+00007FF7287BBBC1  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BBBC8  mov     rcx, rsi
+00007FF7287BBBCB  mov     r8, r15
+00007FF7287BBBCE  mov     r9d, 5699h
+00007FF7287BBBD4  call    sub_7FF72AE420D0
+00007FF7287BBBD9  mov     rcx, rsi
+00007FF7287BBBDC  mov     edx, 0Fh
+00007FF7287BBBE1  call    sub_7FF7284A3770
+00007FF7287BBBE6  mov     [rsp+198h+var_C0], eax
+00007FF7287BBBED  mov     rcx, rsi
+00007FF7287BBBF0  mov     edx, 10h
+00007FF7287BBBF5  call    sub_7FF7284A3910
+00007FF7287BBBFA  test    eax, eax
+00007FF7287BBBFC  jnz     loc_7FF7287BBC91
+00007FF7287BBC02  mov     rcx, rsi
+00007FF7287BBC05  mov     edx, 10h
+00007FF7287BBC0A  call    sub_7FF7285AD2E0
+00007FF7287BBC0F  mov     rdi, rax
+00007FF7287BBC12  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BBC1A  lea     rbx, stru_7FF72C04594A
+00007FF7287BBC21  lea     r14, [rsp+198h+Stream._base+4]
+00007FF7287BBC29  mov     r9, 75A4EF1696B9AABBh
+00007FF7287BBC33  mov     rcx, r14; Stream
+00007FF7287BBC36  mov     rdx, rbx; Locale
+00007FF7287BBC39  mov     r8d, 30h ; '0'
+00007FF7287BBC3F  call    sub_7FF720ADBB00
+00007FF7287BBC44  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BBC4C  lea     r15, [rsp+198h+Stream]
+00007FF7287BBC54  mov     rcx, r15; Stream
+00007FF7287BBC57  mov     rdx, rbx; Locale
+00007FF7287BBC5A  mov     r8d, 30h ; '0'
+00007FF7287BBC60  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BBC6A  call    sub_7FF720ADBB00
+00007FF7287BBC6F  mov     [rsp+198h+var_170], rdi
+00007FF7287BBC74  mov     [rsp+198h+var_178], r14
+00007FF7287BBC79  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BBC80  mov     rcx, rsi
+00007FF7287BBC83  mov     r8, r15
+00007FF7287BBC86  mov     r9d, 569Ch
+00007FF7287BBC8C  call    sub_7FF72AE420D0
+00007FF7287BBC91  mov     rcx, rsi
+00007FF7287BBC94  mov     edx, 10h
+00007FF7287BBC99  call    sub_7FF7284A3770
+00007FF7287BBC9E  mov     [rsp+198h+var_C4], eax
+00007FF7287BBCA5  mov     rcx, rsi
+00007FF7287BBCA8  mov     edx, 11h
+00007FF7287BBCAD  call    sub_7FF72AEB9B10
+00007FF7287BBCB2  cmp     eax, 1
+00007FF7287BBCB5  jz      loc_7FF7287BBD4A
+00007FF7287BBCBB  mov     rcx, rsi
+00007FF7287BBCBE  mov     edx, 11h
+00007FF7287BBCC3  call    sub_7FF7285AD2E0
+00007FF7287BBCC8  mov     rdi, rax
+00007FF7287BBCCB  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BBCD3  lea     rbx, stru_7FF72C04594A
+00007FF7287BBCDA  lea     r15, [rsp+198h+Stream._base+4]
+00007FF7287BBCE2  mov     r9, 95FC856E27791DB4h
+00007FF7287BBCEC  mov     rcx, r15; Stream
+00007FF7287BBCEF  mov     rdx, rbx; Locale
+00007FF7287BBCF2  mov     r8d, 30h ; '0'
+00007FF7287BBCF8  call    sub_7FF720ADBB00
+00007FF7287BBCFD  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BBD05  lea     r12, [rsp+198h+Stream]
+00007FF7287BBD0D  mov     rcx, r12; Stream
+00007FF7287BBD10  mov     rdx, rbx; Locale
+00007FF7287BBD13  mov     r8d, 30h ; '0'
+00007FF7287BBD19  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BBD23  call    sub_7FF720ADBB00
+00007FF7287BBD28  mov     [rsp+198h+var_170], rdi
+00007FF7287BBD2D  mov     [rsp+198h+var_178], r15
+00007FF7287BBD32  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BBD39  mov     rcx, rsi
+00007FF7287BBD3C  mov     r8, r12
+00007FF7287BBD3F  mov     r9d, 569Fh
+00007FF7287BBD45  call    sub_7FF72AE420D0
+00007FF7287BBD4A  mov     rcx, rsi
+00007FF7287BBD4D  mov     edx, 11h
+00007FF7287BBD52  call    sub_7FF72AEBACE0
+00007FF7287BBD57  mov     [rsp+198h+var_C8], eax
+00007FF7287BBD5E  mov     rcx, rsi
+00007FF7287BBD61  mov     edx, 12h
+00007FF7287BBD66  call    sub_7FF7284A3910
+00007FF7287BBD6B  test    eax, eax
+00007FF7287BBD6D  jnz     loc_7FF7287BBE02
+00007FF7287BBD73  mov     rcx, rsi
+00007FF7287BBD76  mov     edx, 12h
+00007FF7287BBD7B  call    sub_7FF7285AD2E0
+00007FF7287BBD80  mov     rdi, rax
+00007FF7287BBD83  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BBD8B  lea     rbx, stru_7FF72C04594A
+00007FF7287BBD92  lea     r12, [rsp+198h+Stream._base+4]
+00007FF7287BBD9A  mov     r9, 84A16D03C1A41108h
+00007FF7287BBDA4  mov     rcx, r12; Stream
+00007FF7287BBDA7  mov     rdx, rbx; Locale
+00007FF7287BBDAA  mov     r8d, 30h ; '0'
+00007FF7287BBDB0  call    sub_7FF720ADBB00
+00007FF7287BBDB5  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BBDBD  lea     r13, [rsp+198h+Stream]
+00007FF7287BBDC5  mov     rcx, r13; Stream
+00007FF7287BBDC8  mov     rdx, rbx; Locale
+00007FF7287BBDCB  mov     r8d, 30h ; '0'
+00007FF7287BBDD1  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BBDDB  call    sub_7FF720ADBB00
+00007FF7287BBDE0  mov     [rsp+198h+var_170], rdi
+00007FF7287BBDE5  mov     [rsp+198h+var_178], r12
+00007FF7287BBDEA  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BBDF1  mov     rcx, rsi
+00007FF7287BBDF4  mov     r8, r13
+00007FF7287BBDF7  mov     r9d, 56A2h
+00007FF7287BBDFD  call    sub_7FF72AE420D0
+00007FF7287BBE02  mov     rcx, rsi
+00007FF7287BBE05  mov     edx, 12h
+00007FF7287BBE0A  call    sub_7FF7284A3770
+00007FF7287BBE0F  mov     r12d, eax
+00007FF7287BBE12  mov     rcx, rsi
+00007FF7287BBE15  mov     edx, 13h
+00007FF7287BBE1A  call    sub_7FF72AEB9B10
+00007FF7287BBE1F  cmp     eax, 1
+00007FF7287BBE22  jz      loc_7FF7287BBEB7
+00007FF7287BBE28  mov     rcx, rsi
+00007FF7287BBE2B  mov     edx, 13h
+00007FF7287BBE30  call    sub_7FF7285AD2E0
+00007FF7287BBE35  mov     rdi, rax
+00007FF7287BBE38  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BBE40  lea     rbx, stru_7FF72C04594A
+00007FF7287BBE47  lea     r13, [rsp+198h+Stream._base+4]
+00007FF7287BBE4F  mov     r9, 0FD758B60C7ADE07Dh
+00007FF7287BBE59  mov     rcx, r13; Stream
+00007FF7287BBE5C  mov     rdx, rbx; Locale
+00007FF7287BBE5F  mov     r8d, 30h ; '0'
+00007FF7287BBE65  call    sub_7FF720ADBB00
+00007FF7287BBE6A  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BBE72  lea     rbp, [rsp+198h+Stream]
+00007FF7287BBE7A  mov     rcx, rbp; Stream
+00007FF7287BBE7D  mov     rdx, rbx; Locale
+00007FF7287BBE80  mov     r8d, 30h ; '0'
+00007FF7287BBE86  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BBE90  call    sub_7FF720ADBB00
+00007FF7287BBE95  mov     [rsp+198h+var_170], rdi
+00007FF7287BBE9A  mov     [rsp+198h+var_178], r13
+00007FF7287BBE9F  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BBEA6  mov     rcx, rsi
+00007FF7287BBEA9  mov     r8, rbp
+00007FF7287BBEAC  mov     r9d, 56A5h
+00007FF7287BBEB2  call    sub_7FF72AE420D0
+00007FF7287BBEB7  mov     rcx, rsi
+00007FF7287BBEBA  mov     edx, 13h
+00007FF7287BBEBF  call    sub_7FF72AEBACE0
+00007FF7287BBEC4  mov     [rsp+198h+var_CC], eax
+00007FF7287BBECB  mov     rcx, rsi
+00007FF7287BBECE  mov     edx, 14h
+00007FF7287BBED3  call    sub_7FF7284A3910
+00007FF7287BBED8  test    eax, eax
+00007FF7287BBEDA  jnz     loc_7FF7287BBF6F
+00007FF7287BBEE0  mov     rcx, rsi
+00007FF7287BBEE3  mov     edx, 14h
+00007FF7287BBEE8  call    sub_7FF7285AD2E0
+00007FF7287BBEED  mov     rdi, rax
+00007FF7287BBEF0  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BBEF8  lea     rbx, stru_7FF72C04594A
+00007FF7287BBEFF  lea     rbp, [rsp+198h+Stream._base+4]
+00007FF7287BBF07  mov     r9, 6EB06CC72726D0E6h
+00007FF7287BBF11  mov     rcx, rbp; Stream
+00007FF7287BBF14  mov     rdx, rbx; Locale
+00007FF7287BBF17  mov     r8d, 30h ; '0'
+00007FF7287BBF1D  call    sub_7FF720ADBB00
+00007FF7287BBF22  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BBF2A  lea     r14, [rsp+198h+Stream]
+00007FF7287BBF32  mov     rcx, r14; Stream
+00007FF7287BBF35  mov     rdx, rbx; Locale
+00007FF7287BBF38  mov     r8d, 30h ; '0'
+00007FF7287BBF3E  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BBF48  call    sub_7FF720ADBB00
+00007FF7287BBF4D  mov     [rsp+198h+var_170], rdi
+00007FF7287BBF52  mov     [rsp+198h+var_178], rbp
+00007FF7287BBF57  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BBF5E  mov     rcx, rsi
+00007FF7287BBF61  mov     r8, r14
+00007FF7287BBF64  mov     r9d, 56A8h
+00007FF7287BBF6A  call    sub_7FF72AE420D0
+00007FF7287BBF6F  mov     rcx, rsi
+00007FF7287BBF72  mov     edx, 14h
+00007FF7287BBF77  call    sub_7FF7284A3770
+00007FF7287BBF7C  mov     ebx, eax
+00007FF7287BBF7E  mov     rcx, rsi
+00007FF7287BBF81  mov     edx, 15h
+00007FF7287BBF86  call    sub_7FF72AEB9B10
+00007FF7287BBF8B  cmp     eax, 1
+00007FF7287BBF8E  jz      loc_7FF7287BC023
+00007FF7287BBF94  mov     rcx, rsi
+00007FF7287BBF97  mov     edx, 15h
+00007FF7287BBF9C  call    sub_7FF7285AD2E0
+00007FF7287BBFA1  mov     rdi, rax
+00007FF7287BBFA4  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BBFAC  lea     r14, stru_7FF72C04594A
+00007FF7287BBFB3  lea     rbp, [rsp+198h+Stream._base+4]
+00007FF7287BBFBB  mov     r9, 1D5F4790739DFEDBh
+00007FF7287BBFC5  mov     rcx, rbp; Stream
+00007FF7287BBFC8  mov     rdx, r14; Locale
+00007FF7287BBFCB  mov     r8d, 30h ; '0'
+00007FF7287BBFD1  call    sub_7FF720ADBB00
+00007FF7287BBFD6  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BBFDE  lea     r15, [rsp+198h+Stream]
+00007FF7287BBFE6  mov     rcx, r15; Stream
+00007FF7287BBFE9  mov     rdx, r14; Locale
+00007FF7287BBFEC  mov     r8d, 30h ; '0'
+00007FF7287BBFF2  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BBFFC  call    sub_7FF720ADBB00
+00007FF7287BC001  mov     [rsp+198h+var_170], rdi
+00007FF7287BC006  mov     [rsp+198h+var_178], rbp
+00007FF7287BC00B  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BC012  mov     rcx, rsi
+00007FF7287BC015  mov     r8, r15
+00007FF7287BC018  mov     r9d, 56ABh
+00007FF7287BC01E  call    sub_7FF72AE420D0
+00007FF7287BC023  mov     rcx, rsi
+00007FF7287BC026  mov     edx, 15h
+00007FF7287BC02B  call    sub_7FF72AEBACE0
+00007FF7287BC030  mov     ebp, eax
+00007FF7287BC032  mov     rcx, rsi
+00007FF7287BC035  mov     edx, 16h
+00007FF7287BC03A  call    sub_7FF7284A3910
+00007FF7287BC03F  test    eax, eax
+00007FF7287BC041  jnz     loc_7FF7287BC0E2
+00007FF7287BC047  mov     rcx, rsi
+00007FF7287BC04A  mov     edx, 16h
+00007FF7287BC04F  call    sub_7FF7285AD2E0
+00007FF7287BC054  mov     rdi, rax
+00007FF7287BC057  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BC05F  lea     r14, stru_7FF72C04594A
+00007FF7287BC066  lea     r15, [rsp+198h+Stream._base+4]
+00007FF7287BC06E  mov     r9, 99EE70B8BDFF6ACBh
+00007FF7287BC078  mov     rcx, r15; Stream
+00007FF7287BC07B  mov     rdx, r14; Locale
+00007FF7287BC07E  mov     r8d, 30h ; '0'
+00007FF7287BC084  call    sub_7FF720ADBB00
+00007FF7287BC089  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BC091  mov     r13d, ebx
+00007FF7287BC094  mov     ebx, r12d
+00007FF7287BC097  lea     r12, [rsp+198h+Stream]
+00007FF7287BC09F  mov     rcx, r12; Stream
+00007FF7287BC0A2  mov     rdx, r14; Locale
+00007FF7287BC0A5  mov     r8d, 30h ; '0'
+00007FF7287BC0AB  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BC0B5  call    sub_7FF720ADBB00
+00007FF7287BC0BA  mov     [rsp+198h+var_170], rdi
+00007FF7287BC0BF  mov     [rsp+198h+var_178], r15
+00007FF7287BC0C4  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BC0CB  mov     rcx, rsi
+00007FF7287BC0CE  mov     r8, r12
+00007FF7287BC0D1  mov     r12d, ebx
+00007FF7287BC0D4  mov     ebx, r13d
+00007FF7287BC0D7  mov     r9d, 56AEh
+00007FF7287BC0DD  call    sub_7FF72AE420D0
+00007FF7287BC0E2  mov     rcx, rsi
+00007FF7287BC0E5  mov     edx, 16h
+00007FF7287BC0EA  call    sub_7FF7284A3770
+00007FF7287BC0EF  mov     edi, eax
+00007FF7287BC0F1  mov     rcx, rsi
+00007FF7287BC0F4  mov     edx, 17h
+00007FF7287BC0F9  call    sub_7FF7284A3910
+00007FF7287BC0FE  test    eax, eax
+00007FF7287BC100  jnz     loc_7FF7287BC19A
+00007FF7287BC106  mov     rcx, rsi
+00007FF7287BC109  mov     edx, 17h
+00007FF7287BC10E  call    sub_7FF7285AD2E0
+00007FF7287BC113  mov     r14, rax
+00007FF7287BC116  mov     byte ptr [rsp+198h+Stream._base+4], 0
+00007FF7287BC11E  lea     r15, stru_7FF72C04594A
+00007FF7287BC125  lea     rcx, [rsp+198h+Stream._base+4]; Stream
+00007FF7287BC12D  mov     r9, 8275A01CE48B31BAh
+00007FF7287BC137  mov     rdx, r15; Locale
+00007FF7287BC13A  mov     r8d, 30h ; '0'
+00007FF7287BC140  call    sub_7FF720ADBB00
+00007FF7287BC145  mov     byte ptr [rsp+198h+Stream._ptr], 0
+00007FF7287BC14D  lea     r13, [rsp+198h+Stream]
+00007FF7287BC155  mov     rcx, r13; Stream
+00007FF7287BC158  mov     rdx, r15; Locale
+00007FF7287BC15B  mov     r8d, 30h ; '0'
+00007FF7287BC161  mov     r9, 580E7A1C78D7C56Ah
+00007FF7287BC16B  call    sub_7FF720ADBB00
+00007FF7287BC170  mov     [rsp+198h+var_170], r14
+00007FF7287BC175  lea     rax, [rsp+198h+Stream._base+4]
+00007FF7287BC17D  mov     [rsp+198h+var_178], rax
+00007FF7287BC182  lea     rdx, aSDSS_0; "%s:%d : %s (%s)"
+00007FF7287BC189  mov     rcx, rsi
+00007FF7287BC18C  mov     r8, r13
+00007FF7287BC18F  mov     r9d, 56B1h
+00007FF7287BC195  call    sub_7FF72AE420D0
+00007FF7287BC19A  mov     rcx, rsi
+00007FF7287BC19D  mov     edx, 17h
+00007FF7287BC1A2  call    sub_7FF7284A3770
+00007FF7287BC1A7  cmp     [rsp+198h+var_C8], 0
+00007FF7287BC1AF  setnz   [rsp+198h+var_110]
+00007FF7287BC1B7  cmp     [rsp+198h+var_BC], 0
+00007FF7287BC1BF  setnz   [rsp+198h+var_128]
+00007FF7287BC1C4  cmp     [rsp+198h+var_CC], 0
+00007FF7287BC1CC  setnz   [rsp+198h+var_100]
+00007FF7287BC1D4  cmp     [rsp+198h+var_A0], 0
+00007FF7287BC1DC  setnz   [rsp+198h+var_160]
+00007FF7287BC1E1  test    ebp, ebp
+00007FF7287BC1E3  setnz   [rsp+198h+var_F0]
+00007FF7287BC1EB  cmp     [rsp+198h+var_94], 0
+00007FF7287BC1F3  mov     [rsp+198h+var_E0], eax
+00007FF7287BC1FA  mov     [rsp+198h+var_E8], edi
+00007FF7287BC201  mov     [rsp+198h+var_F8], ebx
+00007FF7287BC208  mov     [rsp+198h+var_108], r12d
+00007FF7287BC210  mov     eax, [rsp+198h+var_C4]
+00007FF7287BC217  mov     [rsp+198h+var_118], al
+00007FF7287BC21E  mov     eax, [rsp+198h+var_C0]
+00007FF7287BC225  mov     [rsp+198h+var_120], eax
+00007FF7287BC229  mov     eax, [rsp+198h+var_B8]
+00007FF7287BC230  mov     [rsp+198h+var_130], eax
+00007FF7287BC234  mov     eax, [rsp+198h+var_B4]
+00007FF7287BC23B  mov     [rsp+198h+var_138], eax
+00007FF7287BC23F  mov     eax, [rsp+198h+var_B0]
+00007FF7287BC246  mov     [rsp+198h+var_140], al
+00007FF7287BC24A  mov     eax, [rsp+198h+var_AC]
+00007FF7287BC251  mov     [rsp+198h+var_148], eax
+00007FF7287BC255  mov     eax, [rsp+198h+var_A8]
+00007FF7287BC25C  mov     [rsp+198h+var_150], eax
+00007FF7287BC260  mov     eax, [rsp+198h+var_A4]
+00007FF7287BC267  mov     [rsp+198h+var_158], eax
+00007FF7287BC26B  mov     eax, [rsp+198h+var_9C]
+00007FF7287BC272  mov     [rsp+198h+var_168], eax
+00007FF7287BC276  mov     eax, [rsp+198h+var_98]
+00007FF7287BC27D  mov     dword ptr [rsp+198h+var_170], eax
+00007FF7287BC281  setnz   byte ptr [rsp+198h+var_178]
+00007FF7287BC286  mov     r8d, [rsp+198h+var_90]
+00007FF7287BC28E  mov     rcx, rsi
+00007FF7287BC291  mov     edx, [rsp+198h+var_8C]
+00007FF7287BC298  vmovaps xmm3, xmm6
+00007FF7287BC29C  call    sub_7FF7286632A0
+00007FF7287BC2A1  mov     rcx, [rsp+198h+Stream._tmpfname]
+00007FF7287BC2A9  xor     rcx, rsp
+00007FF7287BC2AC  mov     rdx, cs:__security_cookie
+00007FF7287BC2B3  cmp     rdx, rcx
+00007FF7287BC2B6  jnz     short loc_7FF7287BC2D5
+00007FF7287BC2B8  vmovaps xmm6, xmmword ptr [rsp+140h]
+00007FF7287BC2C1  add     rsp, 158h
+00007FF7287BC2C8  pop     rbx
+00007FF7287BC2C9  pop     rbp
+00007FF7287BC2CA  pop     rdi
+00007FF7287BC2CB  pop     rsi
+00007FF7287BC2CC  pop     r12
+00007FF7287BC2CE  pop     r13
+00007FF7287BC2D0  pop     r14
+00007FF7287BC2D2  pop     r15
+00007FF7287BC2D4  retn
+00007FF7287BC2D5  mov     rcx, [rsp+198h+Stream._tmpfname]
+00007FF7287BC2DD  xor     rcx, rsp; StackCookie
+00007FF7287BC2E0  call    __security_check_cookie
+00007FF7287BC2E5  int     3; Trap to Debugger
+
